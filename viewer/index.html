@@ -183,6 +183,12 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
 #y99body .ys{list-style:none;margin:0;padding:0}#y99body .ys>li{padding:10px 0;border-top:1px solid var(--line);scroll-margin-top:72px}#y99body .ys li li+li{margin-top:4px}#y99body .ys .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#y99body .ys .hd button{min-height:36px;padding:2px 10px;font-weight:600}#y99body .ys p{margin:6px 0 0}#y99body .ys ul{margin:6px 0 0;padding-inline-start:18px}
+#svc{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#svc::backdrop{background:rgba(14,22,27,.5)}#svc .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+#svcbody{padding:4px 16px 16px;font-size:.9375rem}#svcbody h2{margin:18px 0 6px}#svcbody h3{margin:12px 0 4px;font-size:.9375rem;color:var(--soft)}#svcbody p{margin:0 0 8px;max-width:68ch}#svcbody a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}
+.svf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 8px}.svf label{display:grid;gap:4px;font-weight:600}.svf input,.svf select{font-weight:400}
+.svs ul{list-style:none;margin:0;padding:0}.svs li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.svs li>span{font-weight:600}.svs li small{grid-column:1;color:var(--soft)}.svs li button{grid-column:2;grid-row:1/span 3;min-height:36px;padding:2px 10px;font-size:.875rem}.svs li .fit{justify-self:start;margin:0}
+#svcbody table{width:100%;border-collapse:collapse}#svcbody th,#svcbody td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#svcbody th{border-top:0;color:var(--soft);font-weight:400}#svcbody details ul{margin:0 0 8px;padding-inline-start:18px}#svch{margin:10px 0 0 8px}
+@media (max-width:520px){.svf{grid-template-columns:1fr}.svs li{grid-template-columns:1fr}.svs li button{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}#svch{margin-inline-start:0}}
 @media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}#y99w{display:none}}
 </style>
 <script>
@@ -228,6 +234,10 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 <dialog id="y99" aria-labelledby="y99t" closedby="any">
   <div class="th"><h1 id="y99t">What differs on a 1999</h1><button id="y99x" type="button">Close</button></div>
   <div id="y99body"></div>
+</dialog>
+<dialog id="svc" aria-labelledby="svct" closedby="any">
+  <div class="th"><h1 id="svct">Service plan for a 1999</h1><button id="svcx" type="button">Close</button></div>
+  <div id="svcbody"></div>
 </dialog>
 <dialog id="fuseDialog" aria-labelledby="fuseTitle">
   <div class="fuseInner">
@@ -473,6 +483,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     <h2>1999 edition, in progress</h2>
     <p class="soft" id="y99say"></p>
     <button id="y99h" type="button" aria-haspopup="dialog">What differs on a 1999</button>
+    <button id="svch" type="button" aria-haspopup="dialog">Service plan</button>
   </section>
   <section class="truck" id="homeslot">
     <div id="br">
@@ -19009,6 +19020,133 @@ function fitInit() {
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
   for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close();
 }
+// ---- 1999 service plan: what Toyota asks for at each mileage. SVC is src/page/service.json
+// an item is due at a stop when the stop is a multiple of its miles for the chosen use: n = normal use, h = hard use, 0 = not for this use
+// "from" is the first stop of the item, and at a multiple of "skip" a stronger item takes its place
+const SVC = {
+ "intro": "This plan says what Toyota asks for at each mileage on a 1999 Land Cruiser. It comes from Toyota's 1999 scheduled maintenance guide, which is a 1999 source. The fluids and amounts come from the 1999 owner's manual.",
+ "warn": "The repair steps that this plan opens are 2006 steps. The mark on each repair says how it fits a 1999.",
+ "after": "Toyota's guide stops at 120,000 miles. Past that, this plan repeats the same pattern. That is common practice, and it is not from the guide.",
+ "months": "Toyota also gives a time for each stop, at 1,250 miles for each month. Use the miles or the months, whichever comes first.",
+ "private": "The page does not keep or send the miles that you type.",
+ "offroad": "After deep sand, mud or water: grease the propeller shafts that day, and look at the brake lines, the brake pads, the engine air filter, the oil of the differentials, the transfer case and the transmission, the steering linkage and the wheel bearings.",
+ "airbag": "Toyota asks for an airbag inspection when the truck is 10 years old. Each 1999 truck is past that age.",
+ "use": {
+  "n": {
+   "name": "Normal use",
+   "every": 7500,
+   "say": "A stop every 7,500 miles or 6 months."
+  },
+  "h": {
+   "name": "Hard use",
+   "every": 5000,
+   "say": "A stop every 5,000 miles or 4 months. Toyota asks for this if you drive mostly on unpaved or dusty roads, tow a trailer, carry a camper or a roof carrier, or make many trips of less than 5 miles below freezing."
+  }
+ },
+ "items": [
+  {"kind": "do", "t": "Replace the engine oil and the oil filter", "n": 7500, "h": 5000, "sys": "eng", "job": "Change the oil and the filter", "spec": "6.8 L (7.2 qt) with the filter."},
+  {"kind": "do", "t": "Rotate the tires", "n": 7500, "h": 5000, "spec": "32 psi front and rear on the 1999 tire size. Wheel nuts: 131 N·m (96.6 ft·lbf)."},
+  {"kind": "do", "t": "Grease the propeller shafts and tighten their bolts", "n": 15000, "h": 5000, "sys": "drv", "job": "Grease the propeller shafts", "note": "Toyota asks for this every 5,000 miles on rough, muddy, salted or dusty roads, or with a trailer."},
+  {"kind": "do", "t": "Replace the engine air filter", "n": 30000, "h": 30000},
+  {"kind": "do", "t": "Replace the engine coolant", "n": 30000, "h": 30000, "sys": "coo", "job": "Change the coolant", "spec": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant."},
+  {"kind": "do", "t": "Replace the oil of a limited-slip differential", "n": 30000, "h": 30000, "note": "Only if the truck has a limited-slip differential. The rear differential lock is not one."},
+  {"kind": "do", "t": "Replace the spark plugs", "n": 90000, "h": 90000, "sys": "ign", "job": "Replace the spark plugs", "spec": "Iridium plugs: Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).", "note": "The emission control warranty requires this."},
+  {"kind": "do", "t": "Replace the timing belt", "n": 90000, "h": 90000, "sys": "eng", "job": "Replace the timing belt"},
+  {"kind": "do", "t": "Replace the automatic transmission fluid", "n": 0, "h": 15000, "sys": "trn", "spec": "ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt).", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
+  {"kind": "do", "t": "Replace the oil of both differentials", "n": 0, "h": 15000, "sys": "drv", "job": "Change the oil of both differentials", "spec": "Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5.", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
+  {"kind": "do", "t": "Replace the transfer case oil", "n": 0, "h": 30000, "sys": "drv", "job": "Change the transfer case oil", "spec": "1.3 L of 75W-90, GL-4 or GL-5.", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
+  {"kind": "look", "t": "Ball joints and their dust covers", "n": 15000, "h": 5000},
+  {"kind": "look", "t": "Brake pads and discs, and the parking brake shoes", "n": 15000, "h": 5000, "sys": "brk"},
+  {"kind": "look", "t": "Boots of the front drive shafts", "n": 15000, "h": 5000, "sys": "drv"},
+  {"kind": "look", "t": "Steering linkage", "n": 15000, "h": 5000, "sys": "str"},
+  {"kind": "look", "t": "Engine air filter", "n": 0, "h": 5000, "skip": 30000},
+  {"kind": "look", "t": "Nuts and bolts on the chassis and the body", "n": 0, "h": 5000},
+  {"kind": "look", "t": "Automatic transmission fluid, for leaks", "n": 15000, "h": 15000, "sys": "trn", "job": "Look at the fluid level"},
+  {"kind": "look", "t": "Brake lines and hoses", "n": 15000, "h": 15000, "sys": "brk"},
+  {"kind": "look", "t": "Oil of both differentials", "n": 15000, "h": 15000, "sys": "drv"},
+  {"kind": "look", "t": "Exhaust pipes and their mountings", "n": 15000, "h": 15000, "sys": "exh"},
+  {"kind": "look", "t": "Steering gear", "n": 15000, "h": 15000, "sys": "str"},
+  {"kind": "look", "t": "Fuel lines and connections, the tank band and the vapor hoses", "n": 30000, "h": 30000, "sys": "fue"},
+  {"kind": "look", "t": "Gasket of the fuel tank cap", "n": 30000, "h": 30000},
+  {"kind": "look", "t": "Transfer case oil", "n": 30000, "h": 30000, "sys": "drv"},
+  {"kind": "look", "t": "Drive belt", "n": 30000, "h": 30000, "from": 60000},
+  {"kind": "look", "t": "Valve clearance", "n": 60000, "h": 60000, "note": "The guide names this \"engine valves\"."},
+  {"kind": "look", "t": "Charcoal canister", "n": 60000, "h": 60000, "note": "Only for trucks in California, Massachusetts and New York."}
+ ],
+ "open": [
+  "The guide is one book for each 1999 Toyota truck. A line that names another model is not in this plan.",
+  "The guide gives no fluid amounts. They come from the 1999 owner's manual.",
+  "Nobody compared a repair step or a torque here with the 1999 repair manual yet."
+ ],
+ "sources": [
+  ["Toyota 1999 scheduled maintenance guide, pages 17 to 19 and 40 to 55", "https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf"],
+  ["Toyota 1999 Land Cruiser owner's manual, OM60850U", "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"]
+ ]
+}
+, svcNum = n => n.toLocaleString('en-US');
+const svcDue = (it, stop, use) => !!it[use] && stop % it[use] === 0 && !(it.from && stop < it.from) && !(it.skip && stop % it.skip === 0);
+const svcStops = (miles, use, count) => { const e = SVC.use[use].every, first = Math.max(1, Math.ceil(miles/e)); return Array.from({length: count}, (_, i) => (first+i)*e); };
+function svcGo(it) {                                                     // open the repair, or the system if the plan names no repair
+  $('svc').close(); leaveBrowse(); jump = true;
+  if (it.job) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
+}
+function svcItem(it) {
+  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job); li.append(MK('span', it.t));
+  if (tag) li.append(' ', tag);
+  for (const k of ['spec', 'note']) if (it[k]) li.append(MK('small', it[k]));
+  if (it.sys && VW[it.sys]) { const b = MK('button', it.job ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
+  return li;
+}
+function svcStop(stop, use) {                                            // the two lists of one stop
+  const box = MK('div', '', 'svs');
+  for (const [kind, name] of [['do', 'Replace and service'], ['look', 'Inspect']]) {
+    const l = SVC.items.filter(it => it.kind === kind && svcDue(it, stop, use)); if (!l.length) continue;
+    const u = MK('ul'); u.append(...l.map(svcItem)); box.append(MK('h3', name), u);
+  }
+  return box;
+}
+function svcBig(miles, use) {                                            // the items that come seldom: when each one was due and when it comes next
+  const t = MK('table'), hd = MK('tr'); hd.append(MK('th', 'Item'), MK('th', 'Was due at'), MK('th', 'Comes next at')); t.append(hd);
+  for (const it of SVC.items.filter(it => it.kind === 'do' && it[use] >= 30000)) {
+    const e = it[use], last = Math.floor(miles/e)*e, r = MK('tr'); r.append(MK('td', it.t), MK('td', last ? svcNum(last)+' miles' : 'Not yet'), MK('td', svcNum(last+e)+' miles')); t.append(r);
+  }
+  return t;
+}
+function svcAll(use) {                                                   // the whole plan, one group for each distance
+  const box = MK('div'), by = {};
+  for (const it of SVC.items) if (it[use]) (by[it[use]] = by[it[use]] || []).push(it);
+  for (const e of Object.keys(by).map(Number).sort((a, b) => a-b)) {
+    const d = MK('details'), u = MK('ul'); u.append(...by[e].map(it => MK('li', (it.kind === 'look' ? 'Inspect: ' : '')+it.t+(it.from ? `. First at ${svcNum(it.from)} miles` : ''))));
+    d.append(MK('summary', `Every ${svcNum(e)} miles or ${e/1250} months`), u); box.append(d);
+  }
+  return box;
+}
+function svcShow() {
+  const use = $('svcu').value, raw = $('svcm').value.trim(), miles = Math.min(2e6, Math.max(0, Math.round(+raw || 0))), has = raw !== '' && isFinite(+raw), O = $('svco');
+  const stops = svcStops(has ? miles : 0, use, 4), now = has && miles > 0 && miles === stops[0], kids = [MK('p', SVC.use[use].say, 'soft')];
+  kids.push(MK('h2', (now ? 'Due now: ' : has ? 'Next stop: ' : 'First stop: ')+svcNum(stops[0])+' miles'), svcStop(stops[0], use));
+  kids.push(MK('h2', 'After that'), ...stops.slice(1).map(s => { const d = MK('details'); d.append(MK('summary', svcNum(s)+' miles'), svcStop(s, use)); return d; }));
+  if (has) kids.push(MK('h2', 'The items that come seldom'), svcBig(miles, use));
+  if (stops[0] > 120000) kids.push(MK('p', SVC.after, 'soft'));
+  kids.push(MK('h2', 'The whole plan for '+SVC.use[use].name.toLowerCase()), svcAll(use));
+  O.replaceChildren(...kids);
+}
+function svcOpen() {
+  const B = $('svcbody');
+  if (!B.firstChild) {
+    const open = MK('ul'); open.append(...SVC.open.map(t => MK('li', t)));
+    const f = MK('div', '', 'svf'), lm = MK('label', 'Miles on the truck'), m = MK('input'), lu = MK('label', 'How you use the truck'), u = MK('select'), out = MK('div');
+    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = svcShow; lm.append(m);
+    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = svcShow; lu.append(u); f.append(lm, lu);
+    out.id = 'svco'; out.setAttribute('aria-live', 'polite');
+    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, MK('p', SVC.private, 'soft'), out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+  }
+  svcShow(); if (!$('svc').open) $('svc').showModal(); $('svc').scrollTop = 0;
+}
+function svcInit() {
+  $('svch').onclick = svcOpen; $('svcx').onclick = () => $('svc').close();
+  if (!('closedBy' in HTMLDialogElement.prototype)) $('svc').addEventListener('click', e => { if (e.target === $('svc')) $('svc').close(); });   // a click outside closes it in older browsers
+}
 // ---- views of one system: every view fills the same panel. VW[key] holds its text, diagram, states, repairs, symptoms and codes
 const VW = {ahc: {
   n: 'AHC height control', h: 'How AHC works', i: 'AHC (active height control) lifts and lowers the truck with fluid. At each wheel, a spring and the fluid carry the weight together. Gas in four globes makes the fluid springy, so the globes set how soft the ride is.',
@@ -26689,6 +26827,7 @@ function index() {
     for (const g of a.groups) { if (g.l.length > 1) add('Area', g.n, a.name+', '+g.l.length+' close-ups', a.name+' '+a.kw, () => browse(a.id, g.n)); for (const {k} of g.l) add('Close-up', inspectionViews[k][0], a.name+', '+g.n, a.name+' '+g.n+' '+a.kw+' '+(inspectionViews[k][5] || ''), () => closeUp(k), -.5); }
   }
   add('Reference','What differs on a 1999','Engine, transmission, brakes and the systems a 1999 does not have','1998 2000 2001 2002 year fit differences vvt-i a343f four speed ahc early model',()=>fitOpen(),2);
+  add('Reference','Service plan for a 1999','What Toyota asks for at each mileage','maintenance schedule interval service miles oil change timing belt 90000 spark plugs coolant tune up',()=>svcOpen(),2);
   add('Reference','Move, fold or take out the seats','Front, second and third row','3rd row remove delete fold tumble slide recline cargo space',()=>seatOpen('L3'));
   add('Reference','Connector pin locator','EM0011U','connector face diagram terminals wiring',()=>pinOpen());
   for (const code of plugCodes) {
@@ -26876,7 +27015,7 @@ function trailUI() {
   $('browse').addEventListener('close', () => { if (!$('browse').open) $('homeslot').append($('br')); }); $('brs').onclick = () => browseTab(false); $('bra').onclick = () => browseTab(true);
   if (!('closedBy' in HTMLDialogElement.prototype)) { const out = e => { const r = $('browse').getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; }; let at = false; $('browse').addEventListener('pointerdown', e => { at = out(e); }); $('browse').addEventListener('pointerup', e => { if (at && out(e)) leaveBrowse(); }); }
   $('midp').addEventListener('toggle', e => { if (e.newState !== 'open') return; const r = $('crumbs').querySelector('.more').getBoundingClientRect(); $('midp').style.top = r.bottom+4+'px'; $('midp').style.left = Math.max(8, Math.min(r.left, innerWidth-$('midp').offsetWidth-8))+'px'; });
-  fitInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
+  fitInit(); svcInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
   $('ar').append(...AREAS.map(a => {
     const d = MK('details'); d.name = 'area'; d.dataset.id = a.id; d.append(MK('summary', a.name));
     d.append(...a.groups.map(g => { const e = MK('details'), s = MK('summary', g.n); e.name = 'g-'+a.id; e.dataset.id = g.n; s.append(MK('span', String(g.l.length))); e.append(s, viewList(g.l.map(v => v.k), '')); return e; })); return d;

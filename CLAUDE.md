@@ -66,6 +66,14 @@ You need Blender, Node.js, Python and a Bash shell. The scripts were used only o
 
 Coordinates are in millimeters from the front axle. x goes to the rear, y to the left and z up. The part data is in `src/lc_parts.py`, `src/ids.py` and `src/lc_torque.py`.
 
+## The 1999 service plan
+
+`src/page/service.json` holds the plan, from Toyota's 1999 scheduled maintenance guide. `src/page/service.txt` shows it. An item is due at a stop when the stop is a multiple of its miles: `n` for normal use and `h` for hard use. If an item names a repair, the name must be a repair of that system in the page.
+
+After a change, run `python3 -X utf8 src/knowledge/service_md.py` to make `knowledge/1999-SERVICE.md` again, and run `src/tests/service_test.js` as the next section says.
+
+The page keeps nothing about the reader's truck. Do not add browser storage without the owner's decision.
+
 ## Test the 1999 marks
 
 Build the page with `test`, start `python3 src/tools/open_manual.py --test --no-open --port 4199`, copy `src/tests/y1999_test.js` to `viewer/_test.js`, open `http://127.0.0.1:4199/_t.html` and load `/_test.js` in the page. `window.RES` holds the result. The other files in `src/tests` run the same way.
