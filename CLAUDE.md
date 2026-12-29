@@ -10,6 +10,7 @@ This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](h
 - A fit is one of five words. `same`: checked against a 1999 source and the same. `check`: 2006 data that nobody compared yet, the default. `differs`: a 1999 has it, but it is different. `option`: only trucks with the option have it. `absent`: a US 1999 truck does not have it.
 - Each fit other than `check` needs a note and a source. Never mark a value `same` from memory. A torque, a pin, a wire color or a part number counts as 1999 data only when a 1999 source gives it.
 - A source is a link to a page that may show it (Toyota, NHTSA, EPA, a parts catalog, a forum thread), or a Toyota book named by its number with no link.
+- Toyota TIS is not a source for this repository. Its terms of use do not allow a subscriber to publish its data or to collect it with software. Put nothing from TIS here, and do not sign in to TIS for the owner. [knowledge/1999-TIS.md](knowledge/1999-TIS.md) says how the owner gets the 1999 books and what to look up first.
 - Keep the credit to the 2006 project in the page, the README and `LICENSE-CONTENT.md`. The CC BY license needs it.
 - This repository is public. Put nothing about one owner or one truck in it: no VIN, license plate, registration, address or purchase record.
 
