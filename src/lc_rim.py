@@ -4,8 +4,8 @@ pointing outboard and the valve indexed to the bottom window.
 """
 import math
 import numpy as np
-from lc_year import DR
-Y,D=-49,208-DR
+from lc_year import DV
+Y,D=-49,208-DV
 A=.635
 B=math.sqrt(1-A*A)
 N=24
@@ -15,7 +15,7 @@ def hub_relief():
     # Clearance in the hidden edge of the spoke casting. The cylindrical
     # valve seat itself is in the barrel and centered on the pitched stem.
     a=np.arange(N)*(2*math.pi/N)
-    return np.c_[10.7*np.cos(a),-210.43+DR+14.78*np.sin(a)]
+    return np.c_[10.7*np.cos(a),-210.43+DV+14.78*np.sin(a)]
 
 def pierce(points,faces,profile,station=90):
     """Bridge each conic sector to the cylindrical passage. Share every

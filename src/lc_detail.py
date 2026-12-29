@@ -32,7 +32,7 @@ def strip(name, patch, uv, w, mat, group, off, mirror=True, step=14):
     p = resample(np.asarray(uv, float), step, False); t = np.gradient(p, axis=0); t /= np.linalg.norm(t, axis=1, keepdims=True); n = np.c_[-t[:, 1], t[:, 0]]; a, b = p+n*w/2, p-n*w/2; lim = [patch.U, patch.V]
     a, b = np.clip(a, 0, lim), np.clip(b, 0, lim); V = np.vstack([patch(a)+patch.normal(a)*off, patch(b)+patch.normal(b)*off]); k = len(p); return mesh(name, V, [(i, i+1, k+i+1, k+i) for i in range(k-1)], mat, group, 0, mirror)
 # ================================================================ wheels: traced from NCF229E p.145 (18 x 8JJ, PCD 150, offset 60), tyre 275/60R18
-from lc_year import Y99, DR, RT
+from lc_year import Y99, DR, DW, RT
 WZ = 382.0
 from functools import lru_cache
 
@@ -79,7 +79,7 @@ def wheel_shells():
     m=len(port)
     F.extend((k+i,k+(i+1)%m,k+m+(i+1)%m,k+m+i) for i in range(m))
     V = np.vstack(V); w = 101.6                                      # half rim width
-    rim = [(r-DR, y) for r, y in [(224,-19),(228,-10),(233,0),(238,9),(243,14),(246,12),(246,5),(236,-2),(231,-14),(228,-34),(205,-60),(205,-120),(228,-170),(231,-190),(246,-196),(246,-203),(224,-200),(198,-124),(198,-58),(218,-30)]]
+    rim = [(r-DW-(DR-DW)*min(1., max(0., (r-205)/19.)), y) for r, y in [(224,-19),(228,-10),(233,0),(238,9),(243,14),(246,12),(246,5),(236,-2),(231,-14),(228,-34),(205,-60),(205,-120),(228,-170),(231,-190),(246,-196),(246,-203),(224,-200),(198,-124),(198,-58),(218,-30)]]
     tr = lambda x: RT-6*np.abs(x/112)**2.6                             # tread crown
     prof = [(244,-6),(252,6),(262,16),(266,18.5),(270,18),(290,32),(296,36.5),(301,36),(320,41),(338,39),(342,41),(346,37.5),(362,30),(374,21),(382,13)]; ins = [(382,-210),(366,-224),(345,-234),(318,-238),(285,-230),(258,-212),(244,-191)]
     tall = lambda r: 244-DR+(r-244)*(RT-11.6-244+DR)/138      # the side wall of the 16 inch tire is taller
@@ -461,8 +461,11 @@ def tail():
     patch_z = lambda P: P
     from lc_mat import mat as newmat
     prism=newmat('Clear prismatic lens',(205,211,214),.54,.23)
-    zb = ((1016,1088),(936,1006),(815,926)); band('Turn signal rear', O, *zb[0], RED); band('Reverse lamp outer', O, *zb[1], prism); band('Reverse lamp inner', Il, *zb[1], prism)
-    for lname, L, rows in (('outer', O, (840, 868, 896)), ('inner', Il, (840, 868, 896, 1034, 1062))):
+    zb = ((1016,1088),(936,1006),(815,926))
+    # 1999 lamps have bulbs: a clear band at the top, an amber turn signal band below it and a red lamp below that. The shape comes from photos of 1998 to 2002 trucks of other markets (Wikimedia Commons), so it is not confirmed for a US truck.
+    if Y99: band('Reverse lamp outer', O, *zb[0], prism); band('Turn signal rear', O, *zb[1], AMBER); band('Reverse lamp inner', Il, *zb[0], prism); band('Tail lamp body inner turn', Il, *zb[1], AMBER)
+    else: band('Turn signal rear', O, *zb[0], RED); band('Reverse lamp outer', O, *zb[1], prism); band('Reverse lamp inner', Il, *zb[1], prism)
+    for lname, L, rows in (() if Y99 else (('outer', O, (840, 868, 896)), ('inner', Il, (840, 868, 896, 1034, 1062)))):
         V, F = [], []; k = 0; hexa = np.linspace(0, TAU, 20, endpoint=False); dome = ((7, 5), (6.8, 6.6), (5.6, 8), (3.4, 8.9))
         P = offset(resample(ccw(L), 5), 16)
         for z in rows:
