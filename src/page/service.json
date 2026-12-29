@@ -3,7 +3,8 @@
  "warn": "The repair steps that this plan opens are 2006 steps. The mark on each repair says how it fits a 1999.",
  "after": "Toyota's guide stops at 120,000 miles. Past that, this plan repeats the same pattern. That is common practice, and it is not from the guide.",
  "months": "Toyota also gives a time for each stop, at 1,250 miles for each month. Use the miles or the months, whichever comes first.",
- "private": "The page does not keep or send the miles that you type.",
+ "private": "The page keeps your miles and your done marks in this browser only. It sends nothing.",
+  "shut": "This browser does not let the page keep your miles. They stay until you close the page.",
  "offroad": "After deep sand, mud or water: grease the propeller shafts that day, and look at the brake lines, the brake pads, the engine air filter, the oil of the differentials, the transfer case and the transmission, the steering linkage and the wheel bearings.",
  "airbag": "Toyota asks for an airbag inspection when the truck is 10 years old. Each 1999 truck is past that age.",
  "use": {

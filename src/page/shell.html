@@ -6,6 +6,9 @@
 <meta name="claude:search" content="1999 edition of an interactive 3D manual for the US Toyota Land Cruiser 100 series. Each system and repair shows whether it fits a 1999 truck. The 3D model and most values come from the 2006 truck, with @@COUNT@@ named parts. One search box finds parts, part numbers, repairs, symptoms, trouble codes and plug pins. Each system has Learn, Repair, Diagnose and Wiring tabs, and a repair mode shows one step at a time with its fasteners. Pick a part to see its source, tolerance, fasteners and torque. Raise and lower the truck between Lo, N and Hi, and see the suspension joints move. An AHC height control view explains the hydraulic suspension: fluid circuit, globe and reservoir pressures, a pressure and globe check, repair steps, symptoms and trouble codes. A brakes view does the same for the hydraulic booster, ABS, traction and stability control, parking brake, pad and disc checks, and brake repairs. A power steering view turns the wheels in 3D and explains the pump, the control valve and the rack, with repairs, checks, symptoms and codes. A cooling view shows the coolant circuit cold, warm and hot, with thermostat, pump, radiator cap, heater and reserve tank, and the steps to change coolant, thermostat and water pump. A fuel view shows the tank, pump, filter, injectors, regulator and the vapor system. An ignition and engine control view shows the sensors, the engine ECU, the coils and the throttle, with spark plug steps and engine codes. A starting and charging view explains the starter, the relay and the alternator. An engine view turns the crankshaft with pistons, camshafts and valves, shows the oil circuit, and gives the steps for the timing belt, the oil change and the compression test. A VVT-i view shows how oil turns the intake camshafts and how the two path intake manifold works. An air injection view explains the pump, valves and driver, with codes from a Toyota bulletin. A transmission view turns the planetary gears of the A750F in each gear and shows which clutches, brakes and solenoids are on, with fluid level, strainer, solenoid and removal steps. A 4WD view shows the transfer case, center differential lock, propeller shafts, differentials and axles, with oil, grease, drive shaft and wheel bearing steps. An air conditioning and heater view shows the refrigerant circuit front and rear, the compressor, a gauge check, repairs and self test codes. An exhaust view shows the gas path, converters and the muffler valve. Wiring diagrams for the height control, the brakes, the steering column, the engine control, the fuel pump, the starter and the alternator show each wire with its color, pins, plugs, fuses, relays and grounds, in the truck and in a diagram, with multimeter tests. A label shows the name and Toyota part number of the picked part. Open the doors, hood and hatch, step through a part removal, show measured points, measure distances, and pin comments to a spot on a part.">
 <meta name="description" content="Interactive 3D manual for the 1999 US Land Cruiser 100: systems, repair steps, wiring and part numbers, each marked for how it fits a 1999 truck. Independent project, not connected with Toyota.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#15181a">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#eef0f1,#15181a);--panel:light-dark(#fff,#1e2224);--ink:light-dark(#1b2023,#e9ecee);--soft:light-dark(#566066,#a3adb3);--line:light-dark(#d3d9dc,#363d41);--btn:light-dark(#f3f5f6,#292f32);--act:light-dark(#7a3f1c,#e0a47c);--acton:light-dark(#fff,#201208);--stage:light-dark(#cfd5d8,#2a3033)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -194,7 +197,8 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 #svcbody{padding:4px 16px 16px;font-size:.9375rem}#svcbody h2{margin:18px 0 6px}#svcbody h3{margin:12px 0 4px;font-size:.9375rem;color:var(--soft)}#svcbody p{margin:0 0 8px;max-width:68ch}#svcbody a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}
 .svf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 8px}.svf label{display:grid;gap:4px;font-weight:600}.svf input,.svf select{font-weight:400}
 .svs ul{list-style:none;margin:0;padding:0}.svs li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.svs li>span{font-weight:600}.svs li small{grid-column:1;color:var(--soft)}.svs li button{grid-column:2;grid-row:1/span 3;min-height:36px;padding:2px 10px;font-size:.875rem}.svs li .fit{justify-self:start;margin:0}
-#svcbody table{width:100%;border-collapse:collapse}#svcbody th,#svcbody td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#svcbody th{border-top:0;color:var(--soft);font-weight:400}#svcbody details ul{margin:0 0 8px;padding-inline-start:18px}#svch{margin:10px 0 0 8px}
+#svcbody table{width:100%;border-collapse:collapse}#svcbody th,#svcbody td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#svcbody th{border-top:0;color:var(--soft);font-weight:400}#svcbody details ul{margin:0 0 8px;padding-inline-start:18px}#svch{margin:10px 0 0 8px}#offs,#offnew{margin:10px 0 0;font-size:.875rem}#offnewb{min-height:36px;padding:2px 10px;font-size:.875rem;margin-inline-start:6px}
+.svs li .svd{grid-column:1;justify-self:start;display:flex;align-items:center;gap:6px;min-height:32px;font-size:.875rem;color:var(--soft);cursor:pointer}.svs li .svd input{width:18px;height:18px;margin:0}.svs li.done>span{text-decoration:line-through;color:var(--soft)}#svck{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}#svck button{min-height:36px;padding:2px 10px;font-size:.875rem}
 @media (max-width:520px){.svf{grid-template-columns:1fr}.svs li{grid-template-columns:1fr}.svs li button{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}#svch{margin-inline-start:0}}
 @media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}#y99w{display:none}}
 </style>
@@ -495,6 +499,8 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     <p class="soft" id="y99say"></p>
     <button id="y99h" type="button" aria-haspopup="dialog">What differs on a 1999</button>
     <button id="svch" type="button" aria-haspopup="dialog">Service plan</button>
+    <p class="soft" id="offs" role="status" hidden></p>
+    <p id="offnew" hidden>A newer copy of the manual is ready. <button id="offnewb" type="button">Load it</button></p>
   </section>
   <section class="truck" id="homeslot">
     <div id="br">
@@ -865,6 +871,7 @@ function measure(at) {
 //@@FILE:y1999.txt
 //@@FILE:service.txt
 //@@FILE:sheet.txt
+//@@FILE:offline.txt
 //@@FILE:sys.txt
 
 //@@FILE:wir.txt

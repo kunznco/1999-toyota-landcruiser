@@ -3,23 +3,44 @@
 // "from" is the first stop of the item, and at a multiple of "skip" a stronger item takes its place
 const SVC = @@SERVICE@@, svcNum = n => n.toLocaleString('en-US');
 const svcDue = (it, stop, use) => !!it[use] && stop % it[use] === 0 && !(it.from && stop < it.from) && !(it.skip && stop % it.skip === 0);
+// the reader's truck: the miles, the use and the done marks stay in this browser only (localStorage). The page sends nothing
+const SVK = 'lc100.service', svcDone = new Set(); let svcShut = false;      // svcShut: this browser does not let the page keep an entry
+function svcMem() {                                                      // what the browser holds, checked, or null
+  try { const d = JSON.parse(localStorage.getItem(SVK)); if (!d || typeof d !== 'object') return null;
+    return {miles: Number.isFinite(d.miles) && d.miles >= 0 ? Math.min(2e6, Math.round(d.miles)) : null, use: Object.hasOwn(SVC.use, d.use) ? d.use : 'n', done: Array.isArray(d.done) ? d.done.filter(k => typeof k === 'string').slice(0, 600) : [], at: typeof d.at === 'string' ? d.at.slice(0, 10) : ''}; } catch (err) { if (!(err instanceof SyntaxError)) svcShut = true; return null; }      // a broken entry counts as no entry
+}
+const svcDay = (d = new Date()) => [d.getFullYear(), d.getMonth()+1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');      // the day here, not in UTC
+function svcKeep() {                                                     // write the form and the done marks, or remove the entry when both are empty
+  const raw = $('svcm').value.trim(), miles = raw !== '' && isFinite(+raw) ? Math.min(2e6, Math.max(0, Math.round(+raw))) : null;
+  try { if (miles === null && !svcDone.size) localStorage.removeItem(SVK); else localStorage.setItem(SVK, JSON.stringify({miles, use: $('svcu').value, done: [...svcDone].slice(-600), at: svcDay()})); svcShut = false; } catch (err) { svcShut = true; }
+  svcKept();
+}
+function svcKept() {                                                     // the line that says what is kept, with the button that removes it
+  const d = svcMem(), P = $('svck'); if (!d) return P.replaceChildren(MK('span', svcShut ? SVC.shut : SVC.private));
+  const b = MK('button', 'Forget my truck'); b.type = 'button';
+  b.onclick = () => { try { localStorage.removeItem(SVK); } catch (err) { svcShut = true; } svcDone.clear(); $('svcm').value = ''; $('svcu').value = 'n'; svcShow(); svcKept(); $('svcm').focus(); };
+  const day = /^\d{4}-\d\d-\d\d$/.test(d.at) ? new Date(d.at+'T12:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'short', day: 'numeric'}) : '';
+  P.replaceChildren(MK('span', 'Kept in this browser only'+(d.miles !== null ? ': '+svcNum(d.miles)+' miles' : '')+(d.done.length ? `, ${d.done.length} done` : '')+(day ? ', saved '+day : '')+'.'), b);
+}
 const svcStops = (miles, use, count) => { const e = SVC.use[use].every, first = Math.max(1, Math.ceil(miles/e)); return Array.from({length: count}, (_, i) => (first+i)*e); };
 function svcGo(it) {                                                     // open the repair, or the system if the plan names no repair
   $('svc').close(); leaveBrowse(); jump = true;
   if (it.job) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
 }
-function svcItem(it) {
-  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job); li.append(MK('span', it.t));
+function svcItem(it, stop) {
+  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job), k = stop+'|'+it.t, box = MK('input'), lab = MK('label', '', 'svd'); li.append(MK('span', it.t));
+  box.type = 'checkbox'; box.checked = svcDone.has(k); li.classList.toggle('done', box.checked); lab.append(box, 'Done at this stop');
+  box.onchange = () => { box.checked ? svcDone.add(k) : svcDone.delete(k); li.classList.toggle('done', box.checked); svcKeep(); };
   if (tag) li.append(' ', tag);
   for (const k of ['spec', 'note']) if (it[k]) li.append(MK('small', it[k]));
   if (it.sys && VW[it.sys]) { const b = MK('button', it.job ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
-  return li;
+  li.append(lab); return li;
 }
 function svcStop(stop, use) {                                            // the two lists of one stop
   const box = MK('div', '', 'svs');
   for (const [kind, name] of [['do', 'Replace and service'], ['look', 'Inspect']]) {
     const l = SVC.items.filter(it => it.kind === kind && svcDue(it, stop, use)); if (!l.length) continue;
-    const u = MK('ul'); u.append(...l.map(svcItem)); box.append(MK('h3', name), u);
+    const u = MK('ul'); u.append(...l.map(it => svcItem(it, stop))); box.append(MK('h3', name), u);
   }
   return box;
 }
@@ -54,10 +75,13 @@ function svcOpen() {
   if (!B.firstChild) {
     const open = MK('ul'); open.append(...SVC.open.map(t => MK('li', t)));
     const f = MK('div', '', 'svf'), lm = MK('label', 'Miles on the truck'), m = MK('input'), lu = MK('label', 'How you use the truck'), u = MK('select'), out = MK('div');
-    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = svcShow; lm.append(m);
-    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = svcShow; lu.append(u); f.append(lm, lu);
+    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = () => { svcShow(); svcKeep(); }; lm.append(m);
+    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = () => { svcShow(); svcKeep(); }; lu.append(u); f.append(lm, lu);
     out.id = 'svco'; out.setAttribute('aria-live', 'polite');
-    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, MK('p', SVC.private, 'soft'), out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+    const kept = MK('p', '', 'soft'), mem = svcMem(); kept.id = 'svck';
+    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, kept, out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+    if (mem) { if (mem.miles !== null) m.value = mem.miles; u.value = mem.use; mem.done.forEach(k => svcDone.add(k)); }
+    svcKept();
   }
   svcShow(); if (!$('svc').open) $('svc').showModal(); $('svc').scrollTop = 0;
 }
