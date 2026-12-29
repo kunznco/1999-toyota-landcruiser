@@ -86,7 +86,7 @@ See the [wiring guide](../WIRING.md) for connector views, color changes, product
 
 ### Key cylinders and door lock switches
 
-B1222 concerns the driver switch circuit. Check D18, P12 and their wiring. The passenger door has a separate rocker D20 and a cylinder switch D19. The lower tailgate has switch B3. Start with the doors closed to match the displayed harnesses. Isolate power before unplugging. Measure continuity only on disconnected parts. Use the switch side of the correct housing. EM0011U DLC 1–2, 5–6, PW 1–3, GP 1 and 3–4. RM0010U RM0000018AH000X, RM0000019PF000X, RM0000018AG000X, RM000001A0M000X and RM000001F1I000X.
+B1222 concerns the driver switch circuit. Check D18, P12 and their wiring. The passenger door has a separate rocker D20 and a cylinder switch D19. The lower tailgate has switch B3. Start with the doors closed to match the displayed harnesses. Isolate power before unplugging. Measure continuity only on disconnected parts. Use the switch side of the correct housing. EM0011U DLC 1 to 2, 5 to 6, PW 1 to 3, GP 1 and 3 to 4. RM0010U RM0000018AH000X, RM0000019PF000X, RM0000018AG000X, RM000001A0M000X and RM000001F1I000X.
 
 From | signal | color | through | to
 
@@ -113,15 +113,15 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - B1222 | Driver lock circuit | Record codes and compare live data with each switch released and operated. Check the switch and wiring for a stuck input.
-- P12 master switch | Unplugged switch, RM0000019PF000X §1 | 3–4 closed at LOCK, 3–14 closed at UNLOCK. Both open at rest.
-- D20 passenger rocker | Unplugged switch, same article §2 | 2–3 closed at LOCK, 2–1 closed at UNLOCK. Both open at rest.
+- P12 master switch | Unplugged switch, RM0000019PF000X §1 | 3 to 4 closed at LOCK, 3 to 14 closed at UNLOCK. Both open at rest.
+- D20 passenger rocker | Unplugged switch, same article §2 | 2 to 3 closed at LOCK, 2 to 1 closed at UNLOCK. Both open at rest.
 - D18 and D19 cylinder switches | DLC sheets 2 and 6, switches isolated | Terminal 3 is common. Terminal 2 is LOCK and 1 is UNLOCK. B3 has a different pinout.
-- P12 supply | Meter on connected switch to P12-2, RM0000018AG000X §1 | P12-9 and P12-10 each 10–14 V. P12-20 also 10–14 V with ignition ON.
+- P12 supply | Meter on connected switch to P12-2, RM0000018AG000X §1 | P12-9 and P12-10 each 10 to 14 V. P12-20 also 10 to 14 V with ignition ON.
 - Conflicting labels | Check the individual KL, KUL and UL2 rows | DLC shows KEYE on P12-3, SGND on P12-13 and D19-1 for unlock. Keep those distinctions when reading the terminal table.
 
 ### Door lock motors and latch feedback
 
-Lock wiring follows the doors and hatch in their closed positions on the factory navigation layout. The front latches use separate short leads through BS1 and BT1. The driver motor uses ACTD. Both rear doors and the hatch share LSR. Check the 25 A DOOR fuse and ECU feeds before isolating a load. Leave airbag wiring alone. EM0011U DLC 3–5, GP 1, 3–4, BodyL-W1. RM0010U RM000001A0K000X, RM000001A0L000X, RM0000019OM000X, RM0000019OQ000X and RM0000019OU000X.
+Lock wiring follows the doors and hatch in their closed positions on the factory navigation layout. The front latches use separate short leads through BS1 and BT1. The driver motor uses ACTD. Both rear doors and the hatch share LSR. Check the 25 A DOOR fuse and ECU feeds before isolating a load. Leave airbag wiring alone. EM0011U DLC 3 to 5, GP 1, 3 to 4, BodyL-W1. RM0010U RM000001A0K000X, RM000001A0L000X, RM0000019OM000X, RM0000019OQ000X and RM0000019OU000X.
 
 From | signal | color | through | to
 
@@ -148,7 +148,7 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D21–D24 and B4, pins 1 to 4 | Each latch disconnected, measure between 1 and 4 with mechanism at UNLOCK | Continuity. Repeat at LOCK and expect no continuity.
+- D21 to D24 and B4, pins 1 to 4 | Each latch disconnected, measure between 1 and 4 with mechanism at UNLOCK | Continuity. Repeat at LOCK and expect no continuity.
 - Terminals 2 and 3 | Motor pair. Use the inspection for the disconnected latch | Keep test power off the vehicle harness. See the applicable lock inspection §2 for bench procedure and §3 for overload protection.
 - BS1 driver harness | Two L-B leads | Pin 2 goes to D21-3 on the motor. Pin 8 goes to D21-4 on the detection switch.
 - LSR | Rear latch detection | A closed contact at either rear door or B4 can pull the common line low. Check each latch separately.
@@ -156,7 +156,7 @@ Measure at | condition | correct value
 
 ### Door opening and key reminder inputs
 
-D14–D17 sense opening at the body. B2 is the upper hatch switch. RM000001AFU000X lists continuity in both switch positions across two pins, but D16 and D17 are single-terminal switches in EM0011U. Use the data list instead. Check the live data one opening at a time and close it again before testing the next. Trace positions assume closed doors and hatch. Keep the steering wheel centered. Avoid all airbag leads. EM0011U DLC 1 and 4–6, IL 4, GP 1 and 4. RM0010U RM0000018AG000X, RM0000018AV000X, RM00000184T000X and RM000001CHQ000X.
+D14 to D17 sense opening at the body. B2 is the upper hatch switch. RM000001AFU000X lists continuity in both switch positions across two pins, but D16 and D17 are single-terminal switches in EM0011U. Use the data list instead. Check the live data one opening at a time and close it again before testing the next. Trace positions assume closed doors and hatch. Keep the steering wheel centered. Avoid all airbag leads. EM0011U DLC 1 and 4 to 6, IL 4, GP 1 and 4. RM0010U RM0000018AG000X, RM0000018AV000X, RM00000184T000X and RM000001CHQ000X.
 
 From | signal | color | through | to
 
@@ -171,10 +171,10 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D14–D17 | Data list with switches connected. Open and close one door at a time. | D DOR CTY SW and P DOR CTY SW identify the front doors. Rr DOR CTY SW reads ON if either rear door is open. Close both before rechecking. See RM0000018AV000X.
+- D14 to D17 | Data list with switches connected. Open and close one door at a time. | D DOR CTY SW and P DOR CTY SW identify the front doors. Rr DOR CTY SW reads ON if either rear door is open. Close both before rechecking. See RM0000018AV000X.
 - B8-23, 24, 11, 12 | Connected body ECU, to GND1 (4) or GND2 (16) per RM0000018AG000X §2 | Below 1 V with the corresponding door open. The order is left front, right front, left rear, right rear.
 - B2 | Upper hatch | The switch uses BP4-11 and a separate W-B return via BP3-6. B4 is the actuator and unlock detector.
-- U1 terminals 1–2 | Isolated switch with pin pressed / released | Below 1 Ω / 10 kΩ or more. On the vehicle the key activates this switch independently of door position. RM00000184T000X §1.
+- U1 terminals 1 to 2 | Isolated switch with pin pressed / released | Below 1 Ω / 10 kΩ or more. On the vehicle the key activates this switch independently of door position. RM00000184T000X §1.
 
 ### Wireless door lock receiver
 
@@ -182,7 +182,7 @@ B1242 indicates a receiver data line short to ground. D27 is at the left rear pi
 
 From | signal | color | through | to
 
-- Fuses, right side panel DOME-10A | +B | SB → L-Y | 3Q-17 > 2Q-79 > 2K-9 > BP4-1 | Lock receiver D27-5 | Changes after 2K-9 → L-Y | Source conflict. RM000001DOH000X §2(c) prints 4.6–5.4 V unplugged. EM0011U WDLC sheet 6 shows the battery feed before the DOME relay contact, no regulator. Confirm vehicle, connector and Toyota service data. Do not jumper this line or judge a receiver by that number.
+- Fuses, right side panel DOME-10A | +B | SB → L-Y | 3Q-17 > 2Q-79 > 2K-9 > BP4-1 | Lock receiver D27-5 | Changes after 2K-9 → L-Y | Source conflict. RM000001DOH000X §2(c) prints 4.6 to 5.4 V unplugged. EM0011U WDLC sheet 6 shows the battery feed before the DOME relay contact, no regulator. Confirm vehicle, connector and Toyota service data. Do not jumper this line or judge a receiver by that number.
 - Body control unit B8-4 | RDA | L | ID4-17 > BP4-8 | Lock receiver D27-2 | B1242 concerns RDA shorted to ground. The two ends have different published idle voltage limits. Keep the location and test state with the reading.
 - Body control unit B8-3 | PRG | V | ID4-18 > BP4-3 | Lock receiver D27-3 | PRG is V on WDLC sheet 6 and IL sheet 4. RM000001BHZ000X lists both V and R-B for B8-3 and gives no voltage threshold. Do not apply test power.
 - Lock receiver D27-1 | E | W-B | BP4-9 > J22-E | Ground BM BM | The return is W-B through BP4-9 and junction J22 group E. GP sheet 4 identifies ground BM.
@@ -190,7 +190,7 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - D27-1 | Power isolated, receiver disconnected, harness side to body | Continuity. See RM000001DOH000X §2(b).
-- D27-2 RDA | Receiver connected, ignition OFF, all doors and hatch closed | 10–14 V to body with no button pressed. Pulses when the remote is pressed. See RM000001DOH000X §2(e).
-- B8-4 RDA | Body ECU connected, ignition OFF, all doors and hatch closed. Use the specified reference for each state. | Button released, 11–14 V to GND1 (4). Button pressed, pulses to GND2 (16). See RM000001BHZ000X §1.
+- D27-2 RDA | Receiver connected, ignition OFF, all doors and hatch closed | 10 to 14 V to body with no button pressed. Pulses when the remote is pressed. See RM000001DOH000X §2(e).
+- B8-4 RDA | Body ECU connected, ignition OFF, all doors and hatch closed. Use the specified reference for each state. | Button released, 11 to 14 V to GND1 (4). Button pressed, pulses to GND2 (16). See RM000001BHZ000X §1.
 - B1242 | Ignition OFF, power isolated, receiver and body ECU disconnected | The RDA lead must have no continuity to ground. Follow RM0000017AL001X §2 with only the ECU reconnected before assigning a cause.
 - D27-5 and B8-3 | Resolve conflicting data before testing | Do not inject power or use those entries as pass or fail limits.

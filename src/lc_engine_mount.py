@@ -1,7 +1,7 @@
 """Front engine mounting, U.S. UZJ100, 2UZ-FE.
 
-Toyota RM000000W6V003X A115083E07, RM000000W6W003X §§37–38,
-RM000000W6T003X §§20–21 and 31, EPC 110979-B. Profiles and local
+Toyota RM000000W6V003X A115083E07, RM000000W6W003X §§37 to 38,
+RM000000W6T003X §§20 to 21 and 31, EPC 110979-B. Profiles and local
 dimensions are estimates from those plates and detached hardware.
 """
 import math

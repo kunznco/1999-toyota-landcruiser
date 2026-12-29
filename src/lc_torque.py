@@ -88,7 +88,7 @@ T.update({'Tie rod end': ('castle nut with cotter pin, lock nut', 'castle nut 12
 # RM0010U (2006 US) distinguishes the tensioner arm from the fixed idler.
 T.pop('Timing belt idler',None)
 T.update({
-   'Timing belt idler No.1':('10 mm hex pivot bolt and plate washer. Adhesive 1344 on 2–3 threads. Check bracket travel.','34.5','RM0010U RM000000SMJ003X'),
+   'Timing belt idler No.1':('10 mm hex pivot bolt and plate washer. Adhesive 1344 on 2 to 3 threads. Check bracket travel.','34.5','RM0010U RM000000SMJ003X'),
    'Timing belt idler No.2':('Idler bolt. Check for smooth rotation.','34.5','RM0010U RM000000SMJ003X'),
    'Timing belt tensioner':('2 bolts, tighten evenly','26','RM0010U RM000000SLB004X'),
    'Rear timing belt plate':('bolt','7.5','RM0010U RM000000SMR003X'),
@@ -484,7 +484,7 @@ _specs('RM000001EH2000X',
 _specs('RM000001ADE000X',
     ('Front differential axle tube', '4 bolts to carrier, specified seal packing', '105'),
     ('Front differential carrier cover', '9 cover bolts, specified seal packing. Excludes the mount.', '47'),
-    ('Front differential drive pinion', 'Set bearing preload by measurement. The chart gives a ceiling. See steps 23–24 before touching the nut.', ''),
+    ('Front differential drive pinion', 'Set bearing preload by measurement. The chart gives a ceiling. See steps 23 to 24 before touching the nut.', ''),
     ('Front differential ring gear and case', '10 ring bolts and 5 new lock plates, 8 case bolts. Follow heat, cooling and staking instructions.', 'ring 97, case 47'))
 _specs('RM000001ADB000X',
     ('Front differential support, left', '2 bolts at tube and 1 horizontal bolt at No. 3 crossmember', '186'),
@@ -493,7 +493,7 @@ _specs('RM000001ADB000X',
 _specs('RM000001AD8000X',
     ('Front differential side gear oil seal', 'Press with SST. Check seat and grease the lip.', ''))
 _specs('RM000001ACY000X',
-    ('Rear differential drive pinion', 'Set bearing preload by measurement. The chart gives a ceiling. See steps 24–25 before touching the nut.', ''),
+    ('Rear differential drive pinion', 'Set bearing preload by measurement. The chart gives a ceiling. See steps 24 to 25 before touching the nut.', ''),
     ('Rear differential ring gear and case', '12 ring bolts, 8 case bolts. Follow heating, cooling and 1360K thread locking instructions.', 'ring 137, case 47'))
 _specs('RM000001ACW000X',
     ('Rear differential carrier', '10 nuts to axle housing, new gasket', '72'))
@@ -913,9 +913,9 @@ _specs('RM000001BCK000X · RM000001BCH000X · RM0000018QE000X',
 _specs('RM0000018QE000X · RM0000018QD000X · RM000001BCR000X',
     ('Blower motor controller', 'One screw and an electrical connector on the blower unit. Toyota calls this the blower motor control relay. Follow the unit access procedure and SRS precautions.', ''))
 _specs('RM000000SMR003X',
-    ('Camshaft bearing caps', '22 bolts per head. Four new seal washers at positions 1–4. Use the illustrated sequence and lubrication instructions.', 'bolts 1–20 16, bolts 21 and 22 7.5'),
-    ('Camshaft oil feed pipe', 'Fit the oil feed pipe with the bearing caps. Use Toyota’s bolt diagram, locations 1–22.', ''),
-    ('Camshaft bearing cap seal washers', '4 new per head on cap bolts 1–4. Do not oil under those heads. Oil the threads and head seats for 5–22.', ''))
+    ('Camshaft bearing caps', '22 bolts per head. Four new seal washers at positions 1 to 4. Use the illustrated sequence and lubrication instructions.', 'bolts 1 to 20 16, bolts 21 and 22 7.5'),
+    ('Camshaft oil feed pipe', 'Fit the oil feed pipe with the bearing caps. Use Toyota’s bolt diagram, locations 1 to 22.', ''),
+    ('Camshaft bearing cap seal washers', '4 new per head on cap bolts 1 to 4. Do not oil under those heads. Oil the threads and head seats for 5 to 22.', ''))
 _specs('RM0000018T5000X',
     ('Radio receiver bracket L', 'Release connector clamp, 3 screws, 4 bolts. Remove the bracket before the front A/C amplifier.', ''),
     ('Radio receiver bracket R', 'Release connector clamps, 1 screw, 2 bolts. Remove after the display.', ''),
@@ -1011,7 +1011,7 @@ _specs('RM0000018PY000X · RM0000018PZ000X · RM0000018Q0000X · RM0000018Q1000X
     ('Rear air mix servomotor','Three screws. Separate the linkage carefully.',''),
     ('Rear heater unit case', 'Rear heater assembly held by three bolts. Isolate SRS before seat removal. Follow the complete disassembly sequence for the housing halves.', ''))
 _specs('RM000001B6U000X · RM000001FUG000X · OM60B63U',
-    ('Roof rack cross bars', 'Factory rack. Keep both moonroof stops in place. Loosen the upper and side knobs to slide. Tighten side knobs first, then upper knobs. Push and pull to verify. Owner’s manual pp. 218–220.', ''))
+    ('Roof rack cross bars', 'Factory rack. Keep both moonroof stops in place. Loosen the upper and side knobs to slide. Tighten side knobs first, then upper knobs. Push and pull to verify. Owner’s manual pp. 218 to 220.', ''))
 _specs('RM000001B6U000X · RM000001FUG000X',
     ('Roof rack reinforcement, front', 'The front pad sits on the No.2 reinforcement. Keep the shorter reinforcing plate at the front. Torque applies only to the carrier bolts.', ''))
 _specs('RM000001B6U000X',
@@ -1043,7 +1043,7 @@ _specs('RM000001CM3000X · RM000001CM4000X · OM60B63U',
     ('Sun visor', 'Protect the cap with a taped tool. Remove two screws and disconnect the vanity connector. Slide the main visor only when swung to the side.', ''),
     ('Double visor', 'Two screws per side. Remove the main sun visor first. This second blade stays forward when the main visor swings to the side.', ''))
 _specs('RM000001CM3000X · RM000001CM4000X',
-    ('Visor holder', 'One screw per holder. See the roof lining drawing and removal steps 28–32 for the visor order.', ''))
+    ('Visor holder', 'One screw per holder. See the roof lining drawing and removal steps 28 to 32 for the visor order.', ''))
 _specs('RM000000V25003X · RM000000V27003X',
     ('Water pump', '5 bolts (35 mm), 2 stud bolts and 1 nut. Tighten in several passes. Use SI values on components plate 5. The alternate units at installation step 1 conflict with that plate.', 'bolts 21, stud bolts and nut 18'),
     ('Water pump gasket', 'New gasket between the casting and the block. Also renew the small O-ring at the bypass pipe.', ''),
@@ -1079,8 +1079,8 @@ _specs('RM0000019ZZ000X · RM000001A02000X',
 _specs('RM000001A02000X · RM000001A01000X',
     ('Windshield wiper motor', 'Four motor bolts. Isolate battery negative and wait at least 90 seconds before removal. Keep clear of linkage during powered checks.', '5.4'))
 _specs('RM0000019ZZ000X · RM000001A01000X',
-    ('Front wiper, driver', 'One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16–26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.', '20'),
-    ('Front wiper, passenger', 'One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16–26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.', '20'))
+    ('Front wiper, driver', 'One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16 to 26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.', '20'),
+    ('Front wiper, passenger', 'One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16 to 26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.', '20'))
 _specs('RM000001AEO000X',
     ('Rear upper control arm heat insulator', 'One bolt to RH upper arm frame bracket', '18'))
 _specs('RM0000018PT000X',
@@ -1163,7 +1163,7 @@ _specs('RM000001ATV001X · RM000001ATW001X · RM000001ATU001X',
     ('Instrument panel under cover No.1', 'A27 slides off the back of this cover. Follow the Toyota SRS isolation instructions. Never probe or energize the squib.', ''))
 _specs('RM0000018QH000X · RM0000018QJ000X · RM0000018QK000X',
     ('A/C clutch pressure plate','Center bolt. Hold with SST 07112-76060. Check travel after tightening.','13.2'),
-    ('A/C clutch shims','0.1, 0.3 and 0.5 mm shims. Select to achieve 0.35–0.65 mm travel. Verify with a dial indicator.',''),
+    ('A/C clutch shims','0.1, 0.3 and 0.5 mm shims. Select to achieve 0.35 to 0.65 mm travel. Verify with a dial indicator.',''),
     ('A/C clutch armature','Part of the pressure plate. Shown separately for the gap animation. No separate fasteners.',''),
     ('A/C compressor pulley (rotor)','Use SST 95994-10020. Use a new snap ring with the bevel facing up as illustrated. Protect the pulley.',''),
     ('A/C clutch coil (stator)','Release the lead clamp and use SST 95994-10020. Use a new snap ring with the bevel up as illustrated.',''))
@@ -1246,7 +1246,7 @@ _specs('RM000000SM0004X',
     ('VVT-i lock pin', 'Illustration only. The pin belongs to the sealed timing tube. Leave its four setting screws in place.', ''),
     ('VVT-i vane rotor', 'Internal to the timing tube. The four housing screws set gear backlash. Never remove them.', ''))
 _specs('RM0000018CX000X · RM0000018CZ000X',
-    ('Transfer rear extension housing', '9 bolts. On the bench select the rear idler and output taper bearing shims by the two separate Toyota measurements before applying Toyota or Three Bond 1281 seal packing. Follow Transfer Assembly steps 15–17. The exploded view only illustrates access.', '37'))
+    ('Transfer rear extension housing', '9 bolts. On the bench select the rear idler and output taper bearing shims by the two separate Toyota measurements before applying Toyota or Three Bond 1281 seal packing. Follow Transfer Assembly steps 15 to 17. The exploded view only illustrates access.', '37'))
 _specs('RM0000018CX000X · RM0000018CY000X · RM0000018CZ000X',
     ('Transfer oil strainer', '2 bolts to the rear case below the output bore. This is the HF2A transfer strainer. Use the transfer case assembly illustration to identify it.', '4.9'))
 _specs('RM0000018DC000X · RM0000018DD000X · RM0000018DE000X',
@@ -1280,8 +1280,8 @@ _specs('RM0000018RT000X',
     ('Front hub outer bearing cup', 'Seat the new cup with SST 09950-60020, driver 09951-00730 and handle 09950-70010 with 09951-07100. Keep the load on the cup.', ''),
     ('Front hub oil seal', 'Drive in a new seal with 09950-60020, 09951-01030 and 09950-70010 with 09951-07100. Coat its lip with multipurpose grease.', ''))
 _specs('RM0000018RP000X · RM0000018RY000X',
-    ('Front hub adjusting nut', 'Use SST 09607-60020. Seat, rotate the hub, loosen to hand-turnable and reset. Verify no play and 42–67 N tangential starting pull at a wheel stud. Repeat after the lock nut. Renew if removed per the knuckle plate.', 'seat 59, reset 4.3–6.5'),
-    ('Front hub lock nut', 'Use a new outer nut per the knuckle plate. Torque over a new tab washer. Check free rotation, no play and 42–67 N starting pull again before securing the tabs.', '64'),
+    ('Front hub adjusting nut', 'Use SST 09607-60020. Seat, rotate the hub, loosen to hand-turnable and reset. Verify no play and 42 to 67 N tangential starting pull at a wheel stud. Repeat after the lock nut. Renew if removed per the knuckle plate.', 'seat 59, reset 4.3 to 6.5'),
+    ('Front hub lock nut', 'Use a new outer nut per the knuckle plate. Torque over a new tab washer. Check free rotation, no play and 42 to 67 N starting pull again before securing the tabs.', '64'),
     ('Front hub claw washer', 'Key to the spindle against the outer cone. The knuckle plate marks it for renewal on removal.', ''))
 _specs('RM0000018RP000X',
     ('Front hub lock washer', 'Use a new washer. After the second pull check, bend a tooth inward against the adjusting nut and another outward against the lock nut.', ''),
@@ -1377,9 +1377,9 @@ _specs('RM000001CM4000X',
     ('Rear room lamp lens', 'Step 33. Release the rear lens with a taped screwdriver at the end shown. Four screws are behind it.', ''))
 _specs('RM000001BG6001X',
     ('Sliding roof drive gear', 'Step 6. The sliding roof must be fully closed. Unplug the drive and remove two bolts. Align the drive gear marks under the cam cover per the figure. The drive and roof must agree at fully closed.', ''),
-    ('Sliding roof housing', 'Step 7 after the glass and drive. Detach four drains and the room light harness. Support the housing before removing eight bolts and two nuts. Follow the SRS, headlining and electrical sequence in steps 1–6.', ''))
+    ('Sliding roof housing', 'Step 7 after the glass and drive. Detach four drains and the room light harness. Support the housing before removing eight bolts and two nuts. Follow the SRS, headlining and electrical sequence in steps 1 to 6.', ''))
 _specs('RM00000195D001X',
-    ('Rear quarter window motor', 'Installation steps 1–2 distinguish the window lock screw, motor screw and additional screw. See the article for placement. Step 5 uses two bolts and two nuts for the glass.', ''))
+    ('Rear quarter window motor', 'Installation steps 1 to 2 distinguish the window lock screw, motor screw and additional screw. See the article for placement. Step 5 uses two bolts and two nuts for the glass.', ''))
 _specs('RM000001ATX001X · RM000001ATV001X',
     ('Side defroster duct No.1', 'On the removed safety pad. Release No.2, then No.1 before the main nozzle. Check both ends of the duct for distortion.', ''),
     ('Side defroster duct No.2', 'On the removed safety pad. Release No.2, then No.1 before the main nozzle. Check both ends of the duct for distortion.', ''))
@@ -1502,7 +1502,7 @@ _specs('RM000001DOH000X',
     ('Door control receiver', 'D27 on the left rear pillar. One bolt at the foot of the stay. No torque verified. Confirm the connector and Toyota test data before checking its supply. See Body wiring for the D27-5 discrepancy.', ''))
 _specs('RM00000184S000X',
     ('Unlock warning switch', 'U1 slides into the lock guide. Secure the leads clear of the column and refit both steering column covers with three screws. No switch fastener.', ''))
-T['Fusible link block'] = ('Disconnect battery negative first. The clamp feeds the starter cable and a stamped link separately. MAIN and ALT connect to the battery. ALT feeds the three J/B links and HTR. Identify F15–F19 from the connector views. Never bridge a link.', '', 'EW-PS · EW-2UZFEL-P1 · PHOTO-FL06')
+T['Fusible link block'] = ('Disconnect battery negative first. The clamp feeds the starter cable and a stamped link separately. MAIN and ALT connect to the battery. ALT feeds the three J/B links and HTR. Identify F15 to F19 from the connector views. Never bridge a link.', '', 'EW-PS · EW-2UZFEL-P1 · PHOTO-FL06')
 T['Fusible link block cover'] = ('Illustrated separately to show the internal links. Isolate battery negative before access. Inspect for heat damage. Keep all insulating covers in place in service.', '', 'EW-PS · EW-2UZFEL-P1 · PHOTO-FL06')
 _specs('RM0000018O2000X',
     ('Power steering tube clamp', 'One clamp bolt holds the feed and return lines to the gear housing. Verify the separate return union specification before assembly.', '18'))
@@ -1518,7 +1518,7 @@ _specs('RM0000018ZB000X · RM000000W6T003X',
 _specs('RM000000SME003X · RM000000W6T003X · RM0000013F2002X',
     ('Rear crankshaft oil seal', 'Engine unit replacement step 3 permits either retainer method. Protect the crankshaft. Use the specified driver, fit flush to the retainer and apply MP grease to the lip. Resolve the drive plate torque before access.', ''))
 _specs('RM000000SMJ003X · RM000000SMI004X',
-    ('Rear oil seal retainer', 'Seven bolts at engine reassembly step 13(d). New O-ring. On dry faces follow the illustrated 1207B bead, 3–4.5 mm. Assemble within three minutes and wait at least an hour before starting.', '8.0'),
+    ('Rear oil seal retainer', 'Seven bolts at engine reassembly step 13(d). New O-ring. On dry faces follow the illustrated 1207B bead, 3 to 4.5 mm. Assemble within three minutes and wait at least an hour before starting.', '8.0'),
     ('Rear oil seal retainer O-ring', 'New O-ring at the block before installing the retainer. Follow engine unit reassembly step 13(c).', ''))
 _specs('RM0000013F0002X · RM0000013FA005X',
     ('Transmission oil pump', 'Ten pump-to-case bolts only, unit reassembly step 32(e). Fit the No. 1 thrust race and a new outer O-ring coated with ATF. Hold the input shaft and seat gently to protect the rings.', '21'))
@@ -1530,8 +1530,8 @@ _specs('RM0000013FA005X · RM0000013F8004X',
 _specs('RM0000013FA005X · RM0000013F0002X',
     ('Transmission pump outer O-ring', 'New seal around the assembled pump. Lubricate with ATF before seating the pump. See pump step 9 and unit step 32(b).', ''))
 _specs('RM0000013F7005X · RM0000013FA005X',
-    ('Transmission pump drive gear', 'Front pump reassembly steps 3–4. Lubricate with ATF and install the driven gear first. Check free rotation at step 8. Use the inspection limits for grade selection.', ''),
-    ('Transmission pump driven gear', 'Front pump reassembly steps 3–4. Lubricate with ATF and install the driven gear first. Check free rotation at step 8. Use the inspection limits for grade selection.', ''))
+    ('Transmission pump drive gear', 'Front pump reassembly steps 3 to 4. Lubricate with ATF and install the driven gear first. Check free rotation at step 8. Use the inspection limits for grade selection.', ''),
+    ('Transmission pump driven gear', 'Front pump reassembly steps 3 to 4. Lubricate with ATF and install the driven gear first. Check free rotation at step 8. Use the inspection limits for grade selection.', ''))
 _specs('RM0000013F0002X · RM0000013FC004X',
     ('Transmission input shaft', 'Turbine splines at the converter end. Follow unit reassembly steps 31 and 32 for the drum, bearing and pump race.', ''))
 _specs('RM0000013F0002X',
@@ -1545,7 +1545,7 @@ _specs('RM000001A8U001X · RM000001A8N000X',
     ('Rear No.1 seat armrest hinge', 'Two mounting bolts on the wider backrest after the hinge covers. No torque specified in step 12(c).', ''),
     ('Rear No.1 seat armrest bushings', 'Two sleeves at the center armrest pivots, shown with the hinge.', ''),
     ('Rear No.1 seat armrest hinge covers', 'After the armrest, remove the two screws and covers at step 12(b). Keep each cover with its hinge end.', ''))
-T['Quarter storage lid, right'] = ('Lift the upper lid from its lower edge. Close it before driving. See the owner’s manual, pages 214–215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06 · PHOTO-flap')
-T['First-aid compartment cover'] = ('Release at the side finger recess. Secure the cover before driving. See the owner’s manual, pages 214–215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')
-T['Quarter trim pocket No.1, right'] = ('The band retains a warning reflector. The reflector was optional. See the owner’s manual, pages 214–215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')
-T['Quarter trim pocket No.2, right'] = ('The band retains a first-aid kit. The kit was optional. See the owner’s manual, pages 214–215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')
+T['Quarter storage lid, right'] = ('Lift the upper lid from its lower edge. Close it before driving. See the owner’s manual, pages 214 to 215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06 · PHOTO-flap')
+T['First-aid compartment cover'] = ('Release at the side finger recess. Secure the cover before driving. See the owner’s manual, pages 214 to 215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')
+T['Quarter trim pocket No.1, right'] = ('The band retains a warning reflector. The reflector was optional. See the owner’s manual, pages 214 to 215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')
+T['Quarter trim pocket No.2, right'] = ('The band retains a first-aid kit. The kit was optional. See the owner’s manual, pages 214 to 215.', '', 'OM60B63U · EPC-box06 · PHOTO-quarter06')

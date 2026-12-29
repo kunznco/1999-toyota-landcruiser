@@ -1,4 +1,4 @@
-"""RH quarter pockets. OM60B63U 214–215 and U.S. plate 641084H.
+"""RH quarter pockets. OM60B63U 214 to 215 and U.S. plate 641084H.
 
 No.1 is above No.2. Show the retaining bands, with no assumption
 about whether a kit or a warning reflector is carried. The long lid

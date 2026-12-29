@@ -7,8 +7,8 @@ AHC (active height control) lifts and lowers the truck with fluid. At each wheel
 ## Where the values come from
 
 Sources and limits
-2006 U.S. NCF275U , pp. 90–111, covers AHC operation. The charge table uses pp. 100, 101 and 103. The diagram uses examples from pp. 108–111.
-Use the 2006 owner’s manual OM60B63U , pp. 158–166, for speed, loading and safety limits. The service inspection may specify a different test speed.
+2006 U.S. NCF275U , pp. 90 to 111, covers AHC operation. The charge table uses pp. 100, 101 and 103. The diagram uses examples from pp. 108 to 111.
+Use the 2006 owner’s manual OM60B63U , pp. 158 to 166, for speed, loading and safety limits. The service inspection may specify a different test speed.
 2006 U.S. RM0010U gives the procedures. Open Sources & precautions in each repair for links. Use the article illustrations to identify the fittings.
 For symptoms, codes and switch checks see RM000001CTJ000X, RM000001CTG000X, RM000001CU3000X and RM000001DW8002X. Test-mode codes require the complete input test before diagnosis.
 IH8MUD owner reports include a change of about 14 marks with new globes. Use Toyota’s seven-mark inspection limit. A mark count cannot predict remaining life.
@@ -62,7 +62,7 @@ Front pressure
 Rear pressure
 Reservoir mark at Lo
 Reservoir mark at Hi
-RM0010U, RM000001DW8002X steps 1 and 7–10, RM000001DUI000X step 1 and RM000001DWA000X step 3. Toyota’s tester estimates run about 1.2 MPa above line pressure. The direct gauge limits are front 5.7 ± 0.3 MPa and rear 4.4–5.5 MPa. Use the MPa limits for borderline results. The psi display converts from MPa.
+RM0010U, RM000001DW8002X steps 1 and 7 to 10, RM000001DUI000X step 1 and RM000001DWA000X step 3. Toyota’s tester estimates run about 1.2 MPa above line pressure. The direct gauge limits are front 5.7 ± 0.3 MPa and rear 4.4 to 5.5 MPa. Use the MPa limits for borderline results. The psi display converts from MPa.
 
 ## Repairs
 
@@ -95,9 +95,9 @@ Support the frame before releasing any pressure. Keep clear of the body, axles a
 2. On firm level ground chock the wheels. Switch AHC off, stop the engine and prevent restart. Wait for all movement to stop. Support the frame securely before reaching underneath. Keep clear of pinch points and wear eye protection. AHC OFF leaves the fluid pressurized. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Page 162, turning AHC off before jacking
 3. Corner branch for the shock or damping actuator. Lift the cap, leaving its tether attached. Secure a drain hose to the nipple and lead it to a container. Crack the plug carefully. Fluid can jet out and the body can drop suddenly. Do not remove the plug. · RM000001DUH000X Step 1(a), actuator bleeder and sudden lowering caution
 4. When pressure has fallen and flow ends, tighten this actuator bleeder to 8.3 N·m, remove the hose and refit the cap. If no fluid comes out or the plug is damaged, stop. A blockage can trap pressure. For corner service skip the central drain. · RM000001DUH000X Step 1(b), drain completion and actuator plug
-5. Central branch for pump, attenuator or height control accumulator removal. With the frame supported and power off, lift the central cap and secure a hose and container. Open the plug carefully without removing it. After pressure falls and flow stops, tighten to 6.9 N·m. Remove the hose and refit the cap. · RM000001DU1000X Step 1(a–b), accumulator bleeder
-6. If the accumulator bleeder will not drain, stop and seek specialist service. Never loosen a pipe to test for pressure. Removing the central accumulator also requires the actuator removal sequence with its own drain. Gas stays pressurized inside the components. · RM000001DU1000X Steps 1–2, accumulator drain and separate actuator removal
-7. Continue only with the matching removal article. After refitting, fill before starting, bleed the AHC system, verify the running level at N and check for leaks before returning to service. · RM000001DW9001X Steps 1–2, refill and bleed
+5. Central branch for pump, attenuator or height control accumulator removal. With the frame supported and power off, lift the central cap and secure a hose and container. Open the plug carefully without removing it. After pressure falls and flow stops, tighten to 6.9 N·m. Remove the hose and refit the cap. · RM000001DU1000X Step 1(a to b), accumulator bleeder
+6. If the accumulator bleeder will not drain, stop and seek specialist service. Never loosen a pipe to test for pressure. Removing the central accumulator also requires the actuator removal sequence with its own drain. Gas stays pressurized inside the components. · RM000001DU1000X Steps 1 to 2, accumulator drain and separate actuator removal
+7. Continue only with the matching removal article. After refitting, fill before starting, bleed the AHC system, verify the running level at N and check for leaks before returning to service. · RM000001DW9001X Steps 1 to 2, refill and bleed
 
 #### Scope and references
 
@@ -143,15 +143,15 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 
 #### Front left · Front right · Rear left · Rear right
 
-1. Verify both neutral pressures first. Test unloaded with a full fuel tank, engine running and everyone clear. Record the reservoir at Lo, then 30 seconds after Hi stays lit. A valid drop below seven graduations calls for all four gas chambers. Front and rear differ. · RM000001DUI000X Step 1(a–d), conditions and 30-second Hi delay
+1. Verify both neutral pressures first. Test unloaded with a full fuel tank, engine running and everyone clear. Record the reservoir at Lo, then 30 seconds after Hi stays lit. A valid drop below seven graduations calls for all four gas chambers. Front and rear differ. · RM000001DUI000X Step 1(a to d), conditions and 30-second Hi delay
 2. Chock the wheels on level ground. Switch AHC off, stop the engine and prevent restart. Wait for motion to end. Support the frame on stands and stay out of the drop path. Use eye protection and a catch container. · RM000001DUH000X Step 1(a), sudden lowering caution
-3. Lift the cap, secure a hose to the actuator bleeder and slowly loosen it. Expect high pressure and sudden lowering. Once pressure falls and draining ends, tighten to 8.3 N·m, remove the hose and refit the cap. If flow is blocked or pressure is uncertain, stop. · RM000001DUH000X Step 1(a–b), actuator drain
+3. Lift the cap, secure a hose to the actuator bleeder and slowly loosen it. Expect high pressure and sudden lowering. Once pressure falls and draining ends, tighten to 8.3 N·m, remove the hose and refit the cap. If flow is blocked or pressure is uncertain, stop. · RM000001DUH000X Step 1(a to b), actuator drain
 4. Remove the two guard bolts and the actuator cover. · RM000001DUH000X Step 2(a), cover
 5. Unplug the electrical connector and identify the inlet tube and the outlet hose to the shock. Keep both clean. · RM000001DUH000X Step 3, actuator connector
 6. Disconnect the two lines at the actuator and protect their openings from dirt. The hose flange at the shock can stay assembled. · RM000001DUH000X Step 4(a), two lines
 7. Support the unit and remove one nut and two bolts. Take the actuator and globe to the bench as one assembly. · RM000001DUH000X Step 4(b), actuator mounting
-8. Secure the actuator in a vise as shown. Use SST 09922-10010 to remove the globe. The nitrogen side remains charged. Keep away from heat and do not open or puncture the shell. · RM000001DUE000X Step 1(a–b), vise and special tool
-9. Discard the old seals. Fit a new backup ring toward the globe shoulder and a new O-ring toward the actuator. Check for factory-installed seals first. Protect the O-ring from cuts and coat it with suspension fluid AHC. · RM000001DUE000X Steps 1(c) and 2(a–b), two new seals
+8. Secure the actuator in a vise as shown. Use SST 09922-10010 to remove the globe. The nitrogen side remains charged. Keep away from heat and do not open or puncture the shell. · RM000001DUE000X Step 1(a to b), vise and special tool
+9. Discard the old seals. Fit a new backup ring toward the globe shoulder and a new O-ring toward the actuator. Check for factory-installed seals first. Protect the O-ring from cuts and coat it with suspension fluid AHC. · RM000001DUE000X Steps 1(c) and 2(a to b), two new seals
 10. Install the globe with SST 09922-10010 in the direction shown in the replacement article. With the specified 345 mm torque wrench, set 25 N·m. The parts plate lists 90 N·m at the joint. Never apply that setting through this SST. Stop if the setup differs. · RM000001DUE000X Step 2(c), SST direction and 345 mm wrench
 11. Refit the assembly with its nut and two bolts. Tighten to 29 N·m. · RM000001DUH000X Step 4(b), mounting torque on refit
 12. Reconnect the inlet tube at 15 N·m and the outlet hose to the shock at 44 N·m, both at the actuator. Ensure both seat correctly and reconnect the electrical plug. · RM000001DUH000X Steps 3 and 4(a), inlet and outlet torques
@@ -207,13 +207,13 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 #### Front left · Front right
 
 1. Secure the truck unloaded on level ground. Keep everyone clear of the suspension. With the engine stopped, fill the reservoir with Toyota suspension fluid AHC 08886-01805 before startup. Never run the pump dry. · RM000001DW9001X Step 1(a), fluid and no-start notice
-2. With the truck back on its wheels, all doors and tailgate closed and AHC enabled, start the engine and select N. Wait for adjustment to finish and the pump to stop. · RM000001DW9001X Opening notice and step 2(a–b), select N
+2. With the truck back on its wheels, all doors and tailgate closed and AHC enabled, start the engine and select N. Wait for adjustment to finish and the pump to stop. · RM000001DW9001X Opening notice and step 2(a to b), select N
 3. Only if an empty reservoir or pump removal has allowed air in and operation fails after filling, use the Toyota tester raise-front or raise-rear active test for about 10 seconds per the bleed article. Keep clear of sudden motion. Stop if control fails to recover. · RM000001DW9001X Step 2(a), notice for air in the pump
-4. At N with the pump stopped, disable height control and stop the engine. Secure the frame against a sudden drop. Wear eye protection. At the selected front actuator, lift the cap and secure a hose and catch container. Leave the central accumulator bleeder closed. · RM000001DW9001X Step 2(b–c), stop engine and connect hose
-5. Keep clear of the drop path. Loosen the plug carefully without removing it. When the aerated fluid has discharged, tighten to 8.3 N·m. Remove the hose and refit the cap. Keep the reservoir supplied. · RM000001DW9001X Step 2(d–e), lowering caution and plug torque
+4. At N with the pump stopped, disable height control and stop the engine. Secure the frame against a sudden drop. Wear eye protection. At the selected front actuator, lift the cap and secure a hose and catch container. Leave the central accumulator bleeder closed. · RM000001DW9001X Step 2(b to c), stop engine and connect hose
+5. Keep clear of the drop path. Loosen the plug carefully without removing it. When the aerated fluid has discharged, tighten to 8.3 N·m. Remove the hose and refit the cap. Keep the reservoir supplied. · RM000001DW9001X Step 2(d to e), lowering caution and plug torque
 6. With the engine still stopped and the frame secured, repeat at the rear actuator on the same side. Use the same hose precautions and 8.3 N·m closing torque. Remove the hose and refit the cap. · RM000001DW9001X Step 2(f), repeat at the rear
 7. Replenish the reservoir. Restore the vehicle to its wheels safely before each restart. Enable AHC, return to N and wait for the pump to stop. With height control disabled and engine off, secure the frame again and bleed front then rear on the other side. Alternate sides until clear. · RM000001DW9001X Step 2(g), alternate sides
-8. Close all bleeders and secure the caps. With everyone clear, return the vehicle to level ground. Start the engine, enable AHC and select N, unloaded. Near 20 °C check the reservoir against Toyota’s standard band with the engine still running. · RM000001DW8002X Step 1(a–b), running level and reservoir diagram
+8. Close all bleeders and secure the caps. With everyone clear, return the vehicle to level ground. Start the engine, enable AHC and select N, unloaded. Near 20 °C check the reservoir against Toyota’s standard band with the engine still running. · RM000001DW8002X Step 1(a to b), running level and reservoir diagram
 9. Inspect connections for leakage without touching a pressurized line. Check height response and warning lamps. Resolve any leak, fault, low level or abnormal movement before driving. · RM000001DW8002X Steps 2 and 11(a), height response and leak check
 
 #### Scope and references
@@ -234,7 +234,7 @@ Verified fill before startup, the limited active-test recovery case, engine-off 
 
 RM0010U · Neutral pressure and height sensor setup
 
-This method uses AHC scan data. Use 6.4–7.4 MPa for front inspection and 6.6–7.2 MPa after adjustment. The gauge at a bleeder has a different specification.
+This method uses AHC scan data. Use 6.4 to 7.4 MPa for front inspection and 6.6 to 7.2 MPa after adjustment. The gauge at a bleeder has a different specification.
 
 > The system can retain high pressure after shutdown. Before jacking, switch height control OFF and stop the engine. Lowering may continue for up to 12 seconds. Support the frame on stands. The truck can drop suddenly when a bleeder opens. Keep clear of the body and wheels.
 
@@ -252,17 +252,17 @@ Unload it on firm level ground. Switch height control off and stop the engine be
 **Engine running**  
 Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height. [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
-1. Use a shop with an AHC-capable tester. Work level, with correct tire pressures, full fuel, no cargo or occupants and engine compartment at 10–50 °C. Note equipment changes over 15 kg. Connect at DLC3 and save fault codes before adjustment. · RM000001DWA000X Step 3, setup notice and DLC3
-2. Close the doors and tailgate, ensure AHC is enabled, clear the vehicle and run the engine. Select Lo then N. Allow the body to settle. Disable automatic movement, switch off the ignition and secure the vehicle before touching any link or adjuster. · RM000001DWA000X Step 1(a–b), Lo to N
-3. Use the height diagram. Subtract the front lower arm front bolt center height from spindle center height. Nominal A minus B is 82.7 mm. Rear axle center minus the rear lower control arm front bolt center is 71.2 mm. Use the same ground plane throughout. · RM000001DWA000X Step 1(c), A–D measuring points
+1. Use a shop with an AHC-capable tester. Work level, with correct tire pressures, full fuel, no cargo or occupants and engine compartment at 10 to 50 °C. Note equipment changes over 15 kg. Connect at DLC3 and save fault codes before adjustment. · RM000001DWA000X Step 3, setup notice and DLC3
+2. Close the doors and tailgate, ensure AHC is enabled, clear the vehicle and run the engine. Select Lo then N. Allow the body to settle. Disable automatic movement, switch off the ignition and secure the vehicle before touching any link or adjuster. · RM000001DWA000X Step 1(a to b), Lo to N
+3. Use the height diagram. Subtract the front lower arm front bolt center height from spindle center height. Nominal A minus B is 82.7 mm. Rear axle center minus the rear lower control arm front bolt center is 71.2 mm. Use the same ground plane throughout. · RM000001DWA000X Step 1(c), A to D measuring points
 4. Compare tester sensor data to the signed height error. For example, 85.0 mm front corresponds to −2.3 mm on the tester. Allow ±5 mm from the expected value. Correct sensor errors before changing preload. · RM000001DWA000X Step 1(d)(1), signed reading example
 5. If needed, adjust the link at the slotted attachment as illustrated and tighten its nut to 5.6 N·m. Use the front upper arms and LH rear upper arm. Toyota’s removal step 2(c) and its drawing identify the rear upper arm. Both adjustment passages say rear lower arm in error. Its front bolt is the D height datum. Verify the bracket on the vehicle before loosening. · RM000001DUL000X Steps 1(c) and 2(c), upper-arm links and mounting nuts
-6. If the slot cannot give enough correction, use the adjustable threaded link where fitted. Clockwise raises and counterclockwise lowers in Toyota’s view. Tighten both locknuts to 5.4 N·m, then coat the threads with Toyota or Three Bond 1324 adhesive or equivalent. Recheck neutral height. · RM000001DWA000X Step 1(d)(4–6), threaded link and adhesive
-7. Set N again, then turn the ignition off. With the truck secured, check left and right heights. Correct any difference to under 10 mm using the torsion bar arms. Balance changes side to side as shown. The bars store energy. Never remove the loaded adjusting bolts. · RM000001DWA000X Step 3(a–c), use the metric side difference
-8. Keep everyone clear. Restore normal controls and run the engine through N to Lo to N. Stop the engine and read the front cylinder estimate. Inspection range is 6.4–7.4 MPa. A line gauge uses a different procedure and range. · RM000001DW8002X Step 7(a–e), tester inspection range
+6. If the slot cannot give enough correction, use the adjustable threaded link where fitted. Clockwise raises and counterclockwise lowers in Toyota’s view. Tighten both locknuts to 5.4 N·m, then coat the threads with Toyota or Three Bond 1324 adhesive or equivalent. Recheck neutral height. · RM000001DWA000X Step 1(d)(4 to 6), threaded link and adhesive
+7. Set N again, then turn the ignition off. With the truck secured, check left and right heights. Correct any difference to under 10 mm using the torsion bar arms. Balance changes side to side as shown. The bars store energy. Never remove the loaded adjusting bolts. · RM000001DWA000X Step 3(a to c), use the metric side difference
+8. Keep everyone clear. Restore normal controls and run the engine through N to Lo to N. Stop the engine and read the front cylinder estimate. Inspection range is 6.4 to 7.4 MPa. A line gauge uses a different procedure and range. · RM000001DW8002X Step 7(a to e), tester inspection range
 9. If adjustment is required, work only with ignition off and the truck secured. Tighten both bolts equally to lower front pressure or loosen equally to raise it. A turn on each changes pressure by about 0.2 MPa. Make small changes and remeasure. · RM000001DWA000X Step 3(f), ignition-off adjustment and direction
-10. Repeat the N to Lo to N cycle and engine-off reading after each correction. The adjustment target is 6.9 ± 0.3 MPa on the tester. Confirm side-to-side difference is still under 10 mm. If the setting cannot be reached, diagnose before proceeding. · RM000001DWA000X Step 3(c–f), final tester target after adjustment
-11. Return to level ground, restart and select N. Check fluid level with engine running and vehicle unloaded. Verify height response, no leaks or faults, rear pressure by the separate rear test and front alignment. · RM000001DW8002X Steps 1–2, 7(f–g), 9 and 11, final checks
+10. Repeat the N to Lo to N cycle and engine-off reading after each correction. The adjustment target is 6.9 ± 0.3 MPa on the tester. Confirm side-to-side difference is still under 10 mm. If the setting cannot be reached, diagnose before proceeding. · RM000001DWA000X Step 3(c to f), final tester target after adjustment
+11. Return to level ground, restart and select N. Check fluid level with engine running and vehicle unloaded. Verify height response, no leaks or faults, rear pressure by the separate rear test and front alignment. · RM000001DW8002X Steps 1 to 2, 7(f to g), 9 and 11, final checks
 
 #### Scope and references
 
@@ -316,14 +316,14 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 4. After the pressure falls and fluid stops draining, torque the bleeder to 8.3 N·m (73 in·lbf). Remove the hose and refit the cap. Stop if the plug is blocked or pressure release is uncertain. Never loosen a line to test it. · RM000001ADW000X Step 1(b), closing torque
 5. With the frame secure, remove the wheel on the repair side. · RM000001ADW000X Step 2, front wheel
 6. Remove the clips securing the splash apron at the shock opening. Note their positions. Replace missing or damaged clips. Toyota’s illustration shows a removable cover here. Leave the welded fender apron in place. · RM000001ADV000X Component plate, clipped front fender apron
-7. Move the inner wheelhouse shields clear as needed for access. Keep the upper arm, height link and brake hose free. Support the lower arm separately without taking weight off the frame stands. · RM000001ADW000X Steps 3–4(a), apron and lower arm access
+7. Move the inner wheelhouse shields clear as needed for access. Keep the upper arm, height link and brake hose free. Support the lower arm separately without taking weight off the frame stands. · RM000001ADW000X Steps 3 to 4(a), apron and lower arm access
 8. Support the front shock and the lower arm. Hold the lower bolt head and remove its nut. Leave the arm pivots, torsion bar and stabilizer link installed. · RM000001ADW000X Step 4(a), lower nut
 9. Withdraw the through-bolt and washer. Free the lower eye from the arm while keeping the shock supported. Ease the support only enough to take the load off the bolt. · RM000001ADW000X Step 4(a), lower bolt and eye
 10. Clean the upper fitting. Only after the corner is drained, remove the two flange bolts and lift the pressure hose off the stem. Keep the other end attached at the actuator. Support the hose without straining or twisting it. · RM000001ADW000X Step 4(b), pressure hose
 11. Remove and discard the O-ring and backup ring from the hose end without scratching the gland. Cap both openings to keep out dirt. Keep steering, brake and other fluids away from AHC components. · RM000001ADW000X Step 4(c), discard both seals
 12. Support the shock. Hold the cushion as shown in the removal figure, then remove the top nut. · RM000001ADW000X Step 4(d), cushion counterhold
 13. Lift off the upper cushion and retainer. Record the tab and dish orientation. The model groups the retainer with its cushion. · RM000001ADV000X Component plate, upper cushion and retainer
-14. Lower the shock clear of its mount with the lower cushion and retainer still on the stem. Do not let the suspension drop. · RM000001ADW000X Step 4(d–e), withdraw the shock
+14. Lower the shock clear of its mount with the lower cushion and retainer still on the stem. Do not let the suspension drop. · RM000001ADW000X Step 4(d to e), withdraw the shock
 15. Remove the lower cushion and retainer. Check the rubber, seats, rod and eye. On the bench, compress and extend the rod. Replace the shock for abnormal resistance or noise. Use qualified disposal for removed components. · RM000001ADU000X Step 1(a), resistance and noise
 16. If the replacement shock comes with its bush installed, skip both press operations. For a separate bush replacement, support the eye as shown in Toyota’s front bush illustration. Press the old bush out using SST 09710-14013 (09710-00061), 09710-28012 (09710-07031) and 09950-70010 (09951-07100). · RM000001DT1000X Step 1(a), optional bushing removal SSTs
 17. For a separate bush replacement only, use the installation arrangement of the same press tools to seat a NEW bush. Check that it is straight and the eye is undamaged. Keep press loads off the shock rod. · RM000001DT1000X Step 2(a), new bushing and press setup
@@ -335,7 +335,7 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 23. Fit the lower nut. Counterhold the bolt and tighten the nut to 135 N·m. Verify the eye is seated. Release the extra arm support carefully. · RM000001ADW000X Step 4(a), lower mounting torque
 24. Refit the splash shields in their original positions. Reinstall all retainers. Verify clearance to the shock hose and moving parts. · RM000001ADW000X Step 3, refit the apron in reverse order
 25. Install the wheel and snug the nuts in a star. Lower safely, secure the vehicle and tighten in a star to 131 N·m (97 ft·lbf). With the engine still stopped, fill the AHC reservoir with Toyota suspension fluid AHC 08886-01805 before startup. Keep the pump supplied throughout bleeding. · RM000001ADW000X Step 2, wheel torque
-26. With the truck on its wheels, doors closed and people clear, complete Bleed the system. Wait for the pump to stop at N before each shutdown. Secure the frame again before opening any actuator bleeder. Verify the running level at normal temperature, unloaded at N. · RM000001DW9001X Steps 1–2, fill before starting and bleed
+26. With the truck on its wheels, doors closed and people clear, complete Bleed the system. Wait for the pump to stop at N before each shutdown. Secure the frame again before opening any actuator bleeder. Verify the running level at normal temperature, unloaded at N. · RM000001DW9001X Steps 1 to 2, fill before starting and bleed
 27. Clear the vehicle and restore normal AHC operation. Inspect all opened connections for leaks without touching a pressurized line. Recheck hose routing, ride height, running level, warning lamps and all fasteners. Resolve any fault before driving. · RM000001ADT000X Installation hint, bleed and leak check
 
 #### Related repairs
@@ -405,7 +405,7 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 9. Remove and discard the O-ring and backup ring from the hose end without scratching the gland. Cap both openings to keep out dirt. Keep steering, brake and other fluids away from AHC components. · RM000001AEI000X Step 4(c), replace both seals
 10. Support the shock. Hold the cushion as shown in the removal figure, then remove the top nut. Discard the rear nut. · RM000001AEH000X Component plate, non-reusable stem nut
 11. Lift off the upper cushion and retainer. Record the tab and dish orientation. The model groups the retainer with its cushion. · RM000001AEH000X Component plate, upper cushion and retainer
-12. Lower the shock clear of its mount with the lower cushion and retainers still on the stem. Do not let the suspension drop. · RM000001AEI000X Step 4(d–e), withdraw the shock
+12. Lower the shock clear of its mount with the lower cushion and retainers still on the stem. Do not let the suspension drop. · RM000001AEI000X Step 4(d to e), withdraw the shock
 13. Remove the lower cushion and both lower retainers. Check the rubber, seats, rod and eye. On the bench, compress and extend the rod. Replace the shock for abnormal resistance or noise. Use qualified disposal for removed components. · RM000001AEG000X Step 1(a), resistance and noise
 14. If the replacement shock comes with its bush installed, skip both press operations. For a separate bush replacement, support the eye as shown in Toyota’s rear bush illustration. Press the old bush out using SST 09710-14013 (09710-00061), 09710-28012 (09710-07031) and 09950-70010 (09951-07100). · RM000001AEF000X Step 1(a), optional bushing removal SSTs
 15. For a separate bush replacement only, use the installation arrangement of the same press tools to seat a NEW bush. Check that it is straight and the eye is undamaged. Keep press loads off the shock rod. · RM000001AEF000X Step 2(a), new bushing and press setup
@@ -415,7 +415,7 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 19. Seat the hose flange squarely without pinching the seals. Start both bolts, then tighten to 18 N·m (13 ft·lbf). Verify the hose is clear through suspension travel. · RM000001AEI000X Step 4(b), two hose bolts and torque
 20. Guide the eye onto the axle mounting pin. Adjust the axle support for alignment. Start a NEW bolt with washer. Leave final tightening until the suspension is stabilized. Clear the brake hoses, wiring and rear height link before unloading the jack. · RM000001AEI000X Step 4(a), new bolt and delayed tightening
 21. Install the wheel and snug the nuts in a star. Lower safely, secure the vehicle and tighten in a star to 131 N·m (97 ft·lbf). With the engine still stopped, fill the AHC reservoir with Toyota suspension fluid AHC 08886-01805 before startup. Keep the pump supplied throughout bleeding. · RM000001AEI000X Step 2, wheel torque
-22. With the truck on its wheels, doors closed and people clear, complete Bleed the system. Wait for the pump to stop at N before each shutdown. Secure the frame again before opening any actuator bleeder. Verify the running level at normal temperature, unloaded at N. · RM000001DW9001X Steps 1–2, fill before starting and bleed
+22. With the truck on its wheels, doors closed and people clear, complete Bleed the system. Wait for the pump to stop at N before each shutdown. Secure the frame again before opening any actuator bleeder. Verify the running level at normal temperature, unloaded at N. · RM000001DW9001X Steps 1 to 2, fill before starting and bleed
 23. Once the suspension is stabilized at normal ride height, secure the vehicle on a wheel-supported lift, disable AHC and stop the engine. Keep the suspension loaded. Torque the new lower bolt to 98 N·m (72 ft·lbf). Do this before driving. · RM000001AEI000X Step 4(a), lower bolt after stabilization
 24. Clear the vehicle and restore normal AHC operation. Inspect all opened connections for leaks without touching a pressurized line. Recheck hose routing, ride height, running level, warning lamps and all fasteners. Resolve any fault before driving. · RM000001AEE000X Installation hint, bleed and leak check
 
@@ -472,7 +472,7 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 #### Front left · Front right
 
 1. For a stock AHC truck, verify the correct bar by VIN, equipment and side. A loaded spring can turn the rear anchor arm violently. Use a shop with frame stands, an AHC-capable tester and alignment equipment. Keep the hydraulic system closed. · RM000001ADY000X Component plate
-2. Unload and chock on firm level ground. Clear the truck, settle the suspension at N, disable height control and stop the engine. Prevent restart and wait for all motion to stop. Neither the OFF switch nor a hydraulic jack can support the truck safely. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Active height control, pp. 158–165
+2. Unload and chock on firm level ground. Clear the truck, settle the suspension at N, disable height control and stop the engine. Prevent restart and wait for all motion to stop. Neither the OFF switch nor a hydraulic jack can support the truck safely. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Active height control, pp. 158 to 165
 3. Chock both sides of the rear wheels. Use the illustrated front jack and stand points. Observe Toyota’s N and parking brake release directions during jacking. Secure the frame on stands and verify stability before working underneath. Keep the lower arms clear to droop. · RM0000018UP000X Steps 1 and 3, support diagram
 4. Remove the selected front wheel. Control access to the work area and leave the suspension links and shocks connected. · RM000001ADZ000X Step 1
 5. Match the rear engine guard to the component drawing. With the frame supported independently, support the guard, remove its fasteners and lower it. The drain door can stay attached. Keep the front jack point intact. · RM000001ADZ000X Step 2
@@ -487,16 +487,16 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 14. Remove the torque arm from the lower arm. Note which ear accepts the long bolt and which fits on the retained short bolt. Keep the ball joint and lower-arm pivots assembled. · RM000001ADZ000X Step 4(a), torque arm
 15. Fit the torque arm over the retained bolt and install the long bolt and both nuts. Tighten both nuts to 225 N·m (166 ft·lbf). This setting applies only to this joint. The rear adjusting bolt is set by measurement. · RM000001ADX000X Step 1(a)
 16. Locate the L or R and arrow on the rear end. Confirm the vehicle side before assembly. Lightly coat the splines with multipurpose grease. The letters identify sides. They do not replace the matchmarks for a reused spring. · RM000001ADX000X Step 2, side marks and grease
-17. For a new bar fit its anchor. For a reused bar restore the exact marks at both ends. Fit the bar and rear anchor together into the front torque arm. Confirm full engagement at both ends before loading. · RM000001ADX000X Step 2(a)(1–3) or 2(b)(1–3)
-18. Seat the adjuster under the anchor arm and locate the swivel in the support. Start the bolt by hand with the spring unloaded. For a new bar, check the bolt end is close to the recorded B. If the index or baseline cannot be established, stop and verify with Toyota. · RM000001ADX000X Step 2(a)(4–5) and 2(b)
-19. Load gradually with everyone clear. Restore the recorded A on a reused bar. On a new bar Toyota gives initial reference A of 8–25 mm on the left and 2–18 mm on the right. Use the drawing and check final ride height and pressure after settling. · RM000001ADX000X Step 2(a)(6) and 2(b)(4)
+17. For a new bar fit its anchor. For a reused bar restore the exact marks at both ends. Fit the bar and rear anchor together into the front torque arm. Confirm full engagement at both ends before loading. · RM000001ADX000X Step 2(a)(1 to 3) or 2(b)(1 to 3)
+18. Seat the adjuster under the anchor arm and locate the swivel in the support. Start the bolt by hand with the spring unloaded. For a new bar, check the bolt end is close to the recorded B. If the index or baseline cannot be established, stop and verify with Toyota. · RM000001ADX000X Step 2(a)(4 to 5) and 2(b)
+19. Load gradually with everyone clear. Restore the recorded A on a reused bar. On a new bar Toyota gives initial reference A of 8 to 25 mm on the left and 2 to 18 mm on the right. Use the drawing and check final ride height and pressure after settling. · RM000001ADX000X Step 2(a)(6) and 2(b)(4)
 20. Refit the guard. The illustrated eight original rear-cover bolts take 29 N·m (21 ft·lbf). Confirm the mounting pattern. This value does not apply to the small drain door or aftermarket plates. · RM000000PXQ002X First plate, rear engine under cover
-21. Seat the wheel, start the nuts by hand and snug in a cross pattern. Clear the area. Keep rear wheels chocked front and back. Lower safely and secure in P with parking brake applied. Tighten in a cross pattern to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001ADX000X Steps 3–4
-22. Clear the truck. Restore AHC and let the suspension settle. Use Adjust the front pressure on level ground, full fuel, no occupants or cargo, engine bay 10–50 °C. Check sensor height first. At N with ignition OFF, the left-right height difference must be under 10 mm. · RM000001DWA000X Steps 1 and 3(a–c)
-23. Use the tester method in Adjust the front pressure. Cycle N to Lo to N, stop the engine and read the estimate. After adjustment the target is 6.9 ± 0.3 MPa. Adjust only with ignition OFF, recheck side balance and verify the running fluid level at N. · RM000001DWA000X Step 3(d–h), final adjustment
-24. Have a shop verify and adjust front alignment after ride height stabilizes. Toyota’s general alignment setup and AHC neutral setup use different height values. Confirm the applicable setup before adjusting the cams or tie rods. · RM000001ADP000X Steps 1–7, front alignment
+21. Seat the wheel, start the nuts by hand and snug in a cross pattern. Clear the area. Keep rear wheels chocked front and back. Lower safely and secure in P with parking brake applied. Tighten in a cross pattern to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001ADX000X Steps 3 to 4
+22. Clear the truck. Restore AHC and let the suspension settle. Use Adjust the front pressure on level ground, full fuel, no occupants or cargo, engine bay 10 to 50 °C. Check sensor height first. At N with ignition OFF, the left-right height difference must be under 10 mm. · RM000001DWA000X Steps 1 and 3(a to c)
+23. Use the tester method in Adjust the front pressure. Cycle N to Lo to N, stop the engine and read the estimate. After adjustment the target is 6.9 ± 0.3 MPa. Adjust only with ignition OFF, recheck side balance and verify the running fluid level at N. · RM000001DWA000X Step 3(d to h), final adjustment
+24. Have a shop verify and adjust front alignment after ride height stabilizes. Toyota’s general alignment setup and AHC neutral setup use different height values. Confirm the applicable setup before adjusting the cams or tie rods. · RM000001ADP000X Steps 1 to 7, front alignment
 25. If alignment was adjusted, clear the VSC zero point with the Toyota tester. With the steering straight, selector in P, engine stopped and ignition ON, enter test mode. Hold stationary on a surface sloping less than 1° for at least two seconds. · RM000001A55000X Steps 1, 4 and 5
-26. For that calibration verify VSC TRAC blinks, then turn the ignition off. If it fails, diagnose and repeat from clearing. In all cases verify normal warning lights, steering, height control and all fasteners before driving. · RM000001A55000X Step 5(e–f)
+26. For that calibration verify VSC TRAC blinks, then turn the ignition off. If it fails, diagnose and repeat from clearing. In all cases verify normal warning lights, steering, height control and all fasteners before driving. · RM000001A55000X Step 5(e to f)
 
 #### Scope and references
 
@@ -519,7 +519,7 @@ The height adjuster uses measured dimensions. Only the two nuts at the forward t
 - [EPC-front-shock](<https://www.toyotapartsdeal.com/parts-list/2006-toyota-land_cruiser/power_train_chassis/front_spring_shock_absorber.html>) · U.S. parts listing • Front shock absorber and cushions
 - [EPC-lower-arm](<https://msk1.japancars.ru/index.php?area=US&blk_id=4802&cat=791450&pn=4816760020&route=catalog%2Ftoyota>) · U.S. parts plate • Front suspension arm and torque arm, 480625G
 - [EPC-torsion](<https://msk1.japancars.ru/index.php?area=US&blk_id=4803&cat=791450&pn=4817760010&route=catalog%2Ftoyota>) · U.S. parts plate • Torsion bars, seats and transverse support, 482090A
-- [MUD-lower-arm](<https://forum.ih8mud.com/threads/the-lower-control-arm-removal-and-replacement.1298941/>) · IH8MUD • Torque arm bolt positions and lower arm photographs, posts 1–4
+- [MUD-lower-arm](<https://forum.ih8mud.com/threads/the-lower-control-arm-removal-and-replacement.1298941/>) · IH8MUD • Torque arm bolt positions and lower arm photographs, posts 1 to 4
 - [MUD-torsion](<https://forum.ih8mud.com/threads/100-series-torsion-bar-options-definitive-table-w-part-nos-and-custom-pre-order-interest.1363376/>) · IH8MUD • Torsion bar options, diameter and spring rate comparison
 
 ### Replace the AHC reservoir
@@ -532,7 +532,7 @@ AHC-equipped trucks only. Follow “Release the pressure” for the central accu
 
 > The system can retain high pressure after shutdown. Before jacking, switch height control OFF and stop the engine. Lowering may continue for up to 12 seconds. Support the frame on stands. The truck can drop suddenly when a bleeder opens. Keep clear of the body and wheels.
 
-Plate 1 covers vehicle removal and lower supports. Plate 2 shows the tank, grommet and three-cushion reservoir bracket. Use removal §1 through §4 and disassembly §1–2. Refit using reassembly §8–9, reverse vehicle installation and the separate fluid bleeding article.
+Plate 1 covers vehicle removal and lower supports. Plate 2 shows the tank, grommet and three-cushion reservoir bracket. Use removal §1 through §4 and disassembly §1 to 2. Refit using reassembly §8 to 9, reverse vehicle installation and the separate fluid bleeding article.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -552,26 +552,26 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 1. For trucks with factory AHC. Identify the reservoir on the right inner fender above the pump and motor. Verify the fault, replacement tank and new grommet. Have clean plugs, drain equipment, Toyota suspension fluid AHC and a Toyota-capable tester ready. · RM000001DU8000X Plate 2, reservoir and new grommet
 2. Record codes and settings. On firm level ground secure in P with parking brake applied. Chock, disable height control and switch off. Wait for movement to stop. For a shop jack use step 3 of the lift article, including chocks before parking brake release and transmission N. Secure the frame before reaching underneath. · RM0000018UP000X Step 3, separate transmission and parking brake setup for jacking
 3. Isolate battery negative and wait at least 90 seconds before disassembly. Wear eye protection. In “Release the pressure” follow the central accumulator branch for the pump. AHC OFF and battery isolation leave stored pressure in the system. · RM0000018UO000X Step 2, negative cable and 90-second wait
-4. Confirm that the central accumulator drained through its hose and flow stopped. Tighten that bleeder to 6.9 N·m (61 in·lbf) and restore its cap. If it did not drain, stop and get specialist help. Never open a line to check for pressure. The corners and gas chambers can remain charged. · RM000001DU9000X Step 1(a–b), accumulator drain and closing torque
+4. Confirm that the central accumulator drained through its hose and flow stopped. Tighten that bleeder to 6.9 N·m (61 in·lbf) and restore its cap. If it did not drain, stop and get specialist help. Never open a line to check for pressure. The corners and gas chambers can remain charged. · RM000001DU9000X Step 1(a to b), accumulator drain and closing torque
 5. Clean around the pump and set up a catch pan. Identify and unplug the pump motor A49, pressure sensor F20 and temperature sensor T24. Release the harness retainers and protect the plugs from fluid. · RM000001DU9000X Step 2, connectors
 6. Only after successful pressure release, support the rigid line, free its support as required and disconnect the pump flare with SST 09023-00100. Stop for any sign of residual pressure. Plug the open line and port immediately and keep the metal tube in shape. · RM000001DU9000X Step 3(a), pump line and flare SST
 7. Support the complete unit upright. Remove the body mounting bolt and three nuts and lift the pump, reservoir and lower bracket together. Catch residual fluid. Secure the assembly on a clean bench. The next views retain its installed orientation. · RM000001DU9000X Step 4(a), complete assembly
 8. Mark the lower mounts. Remove the single bolt, collar, cushion and two nuts to separate the pump from its lower bracket. Retain the hardware by position. Use plate 1 for the cushions and separate support stay. · RM000001DU9000X Step 4(b), pump-to-bracket hardware
-9. Remove both holders, cushions and cushion bolts from the pump as shown. Remove the remaining bolt and support bracket. Keep these parts separate from the thin reservoir bracket directly under the tank. · RM000001DU9000X Step 4(c–d), holders and support
+9. Remove both holders, cushions and cushion bolts from the pump as shown. Remove the remaining bolt and support bracket. Keep these parts separate from the thin reservoir bracket directly under the tank. · RM000001DU9000X Step 4(c to d), holders and support
 10. Support the tank. Remove its two horizontal bolts, one at each end of the base. Pull the reservoir straight off the housing. Catch the remaining fluid and protect the pump intake. Check whether the grommet stayed in the tank or on the housing. · RM000001DUA000X Step 1(a), two tank bolts
-11. Insert a flat screwdriver into the cover slit only far enough to engage the cap. Turn the cover and cap together in the removal direction shown in §1. Lift them out and separate the cover from the cap. · RM000001DUA000X Step 1(b–c), cap and cover
+11. Insert a flat screwdriver into the cover slit only far enough to engage the cap. Turn the cover and cap together in the removal direction shown in §1. Lift them out and separate the cover from the cap. · RM000001DUA000X Step 1(b to c), cap and cover
 12. Remove the strainer and the old grommet. Discard the grommet. Inspect the screen, outlet, cap and tank for contamination or damage. Do not let dirt enter the pump. Investigate any debris before refilling. · RM000001DUA000X Step 1(d), strainer and grommet
-13. Remove the two vertical bolts of the upper reservoir bracket and lift it from the housing. Remove and inspect all three cushions. Stop here for reservoir service. Leave the pump, cover and sensors assembled. · RM000001DUA000X Step 2(a–b), tank bracket and cushions
-14. Fit three serviceable cushions to the upper reservoir bracket. Orient it over the housing as shown on plate 2. Tighten its two bolts to 12 N·m. This is the bracket setting. · RM000001DUB000X Step 8(a–b), bracket bolts and torque
-15. Seat one new grommet in the clean reservoir outlet. Fit the strainer at the neck. Join the cover to the cap, engage both through the slit and turn them together to install. Keep the tank upright. · RM000001DUB000X Step 9(a–d), new grommet, strainer, cap and cover
+13. Remove the two vertical bolts of the upper reservoir bracket and lift it from the housing. Remove and inspect all three cushions. Stop here for reservoir service. Leave the pump, cover and sensors assembled. · RM000001DUA000X Step 2(a to b), tank bracket and cushions
+14. Fit three serviceable cushions to the upper reservoir bracket. Orient it over the housing as shown on plate 2. Tighten its two bolts to 12 N·m. This is the bracket setting. · RM000001DUB000X Step 8(a to b), bracket bolts and torque
+15. Seat one new grommet in the clean reservoir outlet. Fit the strainer at the neck. Join the cover to the cap, engage both through the slit and turn them together to install. Keep the tank upright. · RM000001DUB000X Step 9(a to d), new grommet, strainer, cap and cover
 16. Uncover the pump intake and check the seal position. Lower the tank squarely onto its cushions, seating the grommet without folding it. Install the two side bolts and tighten to 6.9 N·m (61 in·lbf). · RM000001DUB000X Step 9(e), tank bolt torque
-17. Refit the single support bracket and bolt at 5.5 N·m (48 in·lbf). Refit both holders, cushions and cushion bolts in their marked positions. Tighten the cushion bolts to 6.9 N·m (61 in·lbf). · RM000001DU9000X Step 4(c–d), cushion bolts and stay torque
+17. Refit the single support bracket and bolt at 5.5 N·m (48 in·lbf). Refit both holders, cushions and cushion bolts in their marked positions. Tighten the cushion bolts to 6.9 N·m (61 in·lbf). · RM000001DU9000X Step 4(c to d), cushion bolts and stay torque
 18. Align the pump with the lower mounting bracket. Refit the cushion and collar, single mounting bolt and two nuts in the original positions. Tighten these pump-to-bracket fasteners to 5.5 N·m (48 in·lbf). · RM000001DU9000X Step 4(b), bracket torque
 19. Lower the complete assembly into its body mounts. Start the one bolt and three nuts by hand, then tighten them to 18 N·m (13 ft·lbf). Check that no line or harness is trapped. · RM000001DU9000X Step 4(a), body fastener torque
-20. Remove the plugs, align the flare without bending the pipe and start the nut by hand. Use SST 09023-00100 as illustrated at 15 N·m (11 ft·lbf). Restore the line support and verify clearance. Reconnect all three electrical plugs and secure the harness. · RM000001DU9000X Steps 2–3(a), flare SST, torque and connectors
+20. Remove the plugs, align the flare without bending the pipe and start the nut by hand. Use SST 09023-00100 as illustrated at 15 N·m (11 ft·lbf). Restore the line support and verify clearance. Reconnect all three electrical plugs and secure the harness. · RM000001DU9000X Steps 2 to 3(a), flare SST, torque and connectors
 21. With the engine stopped, fill with Toyota suspension fluid AHC 08886-01805 through the strainer and secure the cap. Never start with the reservoir empty. Account for all covers, tools and plugs, then safely return the truck to its wheels. · RM000001DW9001X Step 1(a), refill before starting
-22. With ignition off reconnect battery negative. Perform the required initialization. Keep the suspension clear, close all doors and the tailgate, enable AHC and complete “Bleed the system”. Follow its limited tester recovery only if air prevents operation after filling. · RM000001DW9001X Step 2(a–i), pump recovery notice and bleed
-23. Verify the running level with the unloaded truck level at N near 20 °C. Check normal height response, warning lamps and codes. Inspect all disturbed joints from a safe distance. Stop for leaks, pump noise, falling level or a fault. Release pressure again before any hydraulic correction. · RM000001DW8002X Steps 1–2 and 11(a), running level, operation and leaks
+22. With ignition off reconnect battery negative. Perform the required initialization. Keep the suspension clear, close all doors and the tailgate, enable AHC and complete “Bleed the system”. Follow its limited tester recovery only if air prevents operation after filling. · RM000001DW9001X Step 2(a to i), pump recovery notice and bleed
+23. Verify the running level with the unloaded truck level at N near 20 °C. Check normal height response, warning lamps and codes. Inspect all disturbed joints from a safe distance. Stop for leaks, pump noise, falling level or a fault. Release pressure again before any hydraulic correction. · RM000001DW8002X Steps 1 to 2 and 11(a), running level, operation and leaks
 
 #### Related repairs
 
@@ -619,18 +619,18 @@ Checked central accumulator drain and bleeder at 6.9 N·m, one bolt and three nu
 
 1. Allow overhead clearance. Lo returns to N as the truck starts moving. Toyota verifies the change by about 10 km/h. In high range, Hi returns to N at about 30 km/h.
 2. In low range, Hi changes to about 25 mm above N at about 50 km/h and can resume below about 20 km/h. A stuck vehicle in low range can rise from Hi to extra high.
-3. Lowering can continue up to 12 seconds after shutdown. Cold or long parking can lower the body. Check unexplained movement for fault codes, sensor errors and leaks. See U.S. owner’s manual pp. 158–165.
+3. Lowering can continue up to 12 seconds after shutdown. Cold or long parking can lower the body. Check unexplained movement for fault codes, sensor errors and leaks. See U.S. owner’s manual pp. 158 to 165.
 
 ### The truck rises slowly
 
 1. Check load, temperature, codes and accumulator recharge. Fluid below about −15 °C can slow movement. Avoid repeated cycles that overheat the pump.
-2. Unloaded with correct tire pressure, Toyota allows 15 seconds from N to Hi. About 5 seconds after settling, expect a rise of 30–45 mm at the front and 40–55 mm at the rear.
+2. Unloaded with correct tire pressure, Toyota allows 15 seconds from N to Hi. About 5 seconds after settling, expect a rise of 30 to 45 mm at the front and 40 to 55 mm at the rear.
 3. Check both neutral pressures, heights, links and accumulator performance before diagnosing the pump. The C1751 relay timeout is much longer than this operation check. RM000001CTJ000X · RM000001DW8002X
 
 ### The truck will not lower, or lowers slowly
 
 1. Check that the truck is stopped and clear of obstacles. Ground contact, very low vehicle weight or an obstruction at the spring or shock can prevent lowering. Never reach under an unsupported truck.
-2. Verify codes, input signals, both neutral pressures and height. Under Toyota’s test conditions N to Lo takes up to 10 seconds. Allow about 5 seconds to settle. Expect a drop of 40–55 mm at the front and 30–45 mm at the rear.
+2. Verify codes, input signals, both neutral pressures and height. Under Toyota’s test conditions N to Lo takes up to 10 seconds. Allow about 5 seconds to settle. Expect a drop of 40 to 55 mm at the front and 30 to 45 mm at the rear.
 3. If the truck tilts while descending, check the gas chambers and damping operation. Test the control valve if the other checks pass. RM000001CTJ000X · RM000001DW8002X · RM000001DUI000X
 
 ### The ride is hard
@@ -694,8 +694,8 @@ Checked central accumulator drain and bleeder at 6.9 N·m, one bolt and three nu
 - **C1751** · AHC 51. Raise timeout with relay energized. Limits are 85 s Lo to N and 100 s N to Hi. Check level, leaks and links before pump delivery, relay and wiring. Inspect restrictions and front preload. Never force a sustained pump run. RM000001CTQ000X
 - **C1761** · AHC 61. Suspension ECU memory fault. Save codes, clear with the tester and recheck. The article’s final check says C1767/67, conflicting with its heading and chart. Confirm a recurring memory fault with Toyota before replacing the ECU. RM000001CTW000X
 - **C1762** · AHC 62. Pump pressure below 0.5 MPa for 0.6 s with relay on, or little pressure change during delivery. Check level and pump operation. A shop should follow the specific air purge before checking relay, wiring and pressure sensor. Keep clear. RM000001CU9000X
-- **C1763** · AHC 63. Leveling valve may not open. Pump pressure exceeded 15.8 MPa for 0.3 s. Check solenoids, obstructions, wiring and pressure signal. The resistance table conflicts with C1731–36 step 4. Confirm the coil test before replacing parts. RM000001CUA000X
-- **C1764** · AHC 64. Accumulator valve may not open. Pump pressure exceeded 15.8 MPa for 0.3 s. Check solenoids, obstructions, wiring and pressure signal. The resistance table conflicts with C1731–36 step 4. Confirm the coil test before replacing parts. RM000001CUA000X
+- **C1763** · AHC 63. Leveling valve may not open. Pump pressure exceeded 15.8 MPa for 0.3 s. Check solenoids, obstructions, wiring and pressure signal. The resistance table conflicts with C1731 to 36 step 4. Confirm the coil test before replacing parts. RM000001CUA000X
+- **C1764** · AHC 64. Accumulator valve may not open. Pump pressure exceeded 15.8 MPa for 0.3 s. Check solenoids, obstructions, wiring and pressure signal. The resistance table conflicts with C1731 to 36 step 4. Confirm the coil test before replacing parts. RM000001CUA000X
 - **C1776** · AHC 76. Speed and height signals disagree at rest. Diagnose skid control codes first. Verify the front speed inputs and check live movement, supply and wiring for all three height sensors before the suspension ECU. RM000001CTX000X
 - **C1777** · AHC 77. Abnormal steering angle input. Check live angle, then C17 power and ground and the SS2 pair to S20. If the data fails with those circuits intact, check the sensor. Stay clear of SRS connectors. RM000001CTN006X
 - **C1781** · Input test only, AHC 81. No steering input of at least 36°. Confirm the test began straight ahead. Verify live angle, C17 supplies and the SS2 pair before the sensor. Avoid SRS circuits. RM000001CTN006X
@@ -715,7 +715,7 @@ See the [wiring guide](../WIRING.md) for connector views, color changes, product
 
 ### Power and grounds
 
-IG uses the 20 A AHC-IG fuse. MRLY commands A57. Its contacts pass the 15 A AHC-B feed to B. Both feeds originate at the left cowl junction block. Use S20-26 or S22-7 for ECU voltage reference. EM0011U PS 1–2 and AHCS 1–2 · RM0010U AHC terminals, C1743 and IG.
+IG uses the 20 A AHC-IG fuse. MRLY commands A57. Its contacts pass the 15 A AHC-B feed to B. Both feeds originate at the left cowl junction block. Use S20-26 or S22-7 for ECU voltage reference. EM0011U PS 1 to 2 and AHCS 1 to 2 · RM0010U AHC terminals, C1743 and IG.
 
 From | signal | color | through | to
 
@@ -731,10 +731,10 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- S22-1 IG | Ignition ON | 9–14 V
-- S20-13 B, S20-25 MRLY | Each with ignition ON | 9–14 V
+- S22-1 IG | Ignition ON | 9 to 14 V
+- S20-13 B, S20-25 MRLY | Each with ignition ON | 9 to 14 V
 - S20-26 and S22-7 | Each to body, ignition OFF, circuit de-energized | Below 1 Ω
-- A57 pins 1–3 / 2–4 | Removed relay, unpowered | About 62 Ω / ≥10 kΩ
+- A57 pins 1 to 3 / 2 to 4 | Removed relay, unpowered | About 62 Ω / ≥10 kΩ
 
 ### Pump motor
 
@@ -754,13 +754,13 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- AHC relay socket 1 to body | Relay out, battery connected. Protect against a short | 10–14 V
-- AHC relay pins 3–4 / 1–2 | Removed relay, unpowered | About 62 Ω / ≥10 kΩ
-- S20-5 RC | Doors closed, engine idling, request UP or DOWN from N | 9–14 V
+- AHC relay socket 1 to body | Relay out, battery connected. Protect against a short | 10 to 14 V
+- AHC relay pins 3 to 4 / 1 to 2 | Removed relay, unpowered | About 62 Ω / ≥10 kΩ
+- S20-5 RC | Doors closed, engine idling, request UP or DOWN from N | 9 to 14 V
 
 ### Height valves
 
-SLB feeds four coils on C36 and one on A58. Test each isolated coil with ignition OFF. Use the C1731–36 electrical test for resistance. C1763/64 gives conflicting continuity values. Verify before condemning a valve. Use S20-26 or S22-7 for ECU voltage reference. Keep clear of the suspension during any powered test. EM0011U AHCS 2 · RM0010U AHC terminals and C1731–36 step 4.
+SLB feeds four coils on C36 and one on A58. Test each isolated coil with ignition OFF. Use the C1731 to 36 electrical test for resistance. C1763/64 gives conflicting continuity values. Verify before condemning a valve. Use S20-26 or S22-7 for ECU voltage reference. Keep clear of the suspension during any powered test. EM0011U AHCS 2 · RM0010U AHC terminals and C1731 to 36 step 4.
 
 From | signal | color | through | to
 
@@ -774,15 +774,15 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- C36 pin 2 to 1, 3, 4 and 5 | Disconnected, valve side | 3.0–3.8 Ω each
-- A58 pins 1–2 | Disconnected, valve side | 3.0–3.6 Ω
-- S20-7 SLFG and S20-8 SLRG | Idling | 9–14 V each
-- S20-24 SLB | Idling, UP or DOWN from N | 9–14 V
-- S20-6 SLAC, S20-20 SLFL, S20-21 SLRL | Idling, UP or DOWN from N | 5–14 V each
+- C36 pin 2 to 1, 3, 4 and 5 | Disconnected, valve side | 3.0 to 3.8 Ω each
+- A58 pins 1 to 2 | Disconnected, valve side | 3.0 to 3.6 Ω
+- S20-7 SLFG and S20-8 SLRG | Idling | 9 to 14 V each
+- S20-24 SLB | Idling, UP or DOWN from N | 9 to 14 V
+- S20-6 SLAC, S20-20 SLFL, S20-21 SLRL | Idling, UP or DOWN from N | 5 to 14 V each
 
 ### Damping actuators, front
 
-Front stepper motors share four outputs and ground at BM. Check each motor separately. To test wiring, turn the ignition OFF and isolate the ECU and both motors on this axle. Keep clear of the suspension during any powered test. EM0011U AHCS 2–3 · RM0010U C1721/23 and damping actuator inspection.
+Front stepper motors share four outputs and ground at BM. Check each motor separately. To test wiring, turn the ignition OFF and isolate the ECU and both motors on this axle. Keep clear of the suspension during any powered test. EM0011U AHCS 2 to 3 · RM0010U C1721/23 and damping actuator inspection.
 
 From | signal | color | through | to
 
@@ -799,7 +799,7 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D29 left · D30 right | Each unplugged motor, pin 2 to 1, 3, 4 and 5 | 12.0–13.6 Ω each
+- D29 left · D30 right | Each unplugged motor, pin 2 to 1, 3, 4 and 5 | 12.0 to 13.6 Ω each
 - S22-4 to motor plug pin 5 | Isolated harness, each side | Continuity
 - S22-10 to motor plug pin 3 | Isolated harness, each side | Continuity
 - S22-5 to motor plug pin 1 | Isolated harness, each side | Continuity
@@ -808,7 +808,7 @@ Measure at | condition | correct value
 
 ### Damping actuators, rear
 
-Rear stepper motors share four outputs and ground at BM. Check each motor separately. To test wiring, turn the ignition OFF and isolate the ECU and both motors on this axle. Keep clear of the suspension during any powered test. EM0011U AHCS 2–3 · RM0010U C1721/23 and damping actuator inspection.
+Rear stepper motors share four outputs and ground at BM. Check each motor separately. To test wiring, turn the ignition OFF and isolate the ECU and both motors on this axle. Keep clear of the suspension during any powered test. EM0011U AHCS 2 to 3 · RM0010U C1721/23 and damping actuator inspection.
 
 From | signal | color | through | to
 
@@ -825,7 +825,7 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D31 left · D32 right | Each unplugged motor, pin 2 to 1, 3, 4 and 5 | 12.0–13.6 Ω each
+- D31 left · D32 right | Each unplugged motor, pin 2 to 1, 3, 4 and 5 | 12.0 to 13.6 Ω each
 - S22-2 to motor plug pin 5 | Isolated harness, each side | Continuity
 - S22-8 to motor plug pin 3 | Isolated harness, each side | Continuity
 - S22-3 to motor plug pin 1 | Isolated harness, each side | Continuity
@@ -834,7 +834,7 @@ Measure at | condition | correct value
 
 ### Height sensors
 
-All three sensors share SHB and SHG with the pressure sensor. The single rear sensor uses pin 1 for supply and pin 2 for signal. These two pins are reversed at the fronts. Use S20-26 or S22-7 for ECU voltage reference. Keep clear of the suspension during any powered test. EM0011U AHCS 3 · RM0010U AHC terminals and C1711–13.
+All three sensors share SHB and SHG with the pressure sensor. The single rear sensor uses pin 1 for supply and pin 2 for signal. These two pins are reversed at the fronts. Use S20-26 or S22-7 for ECU voltage reference. Keep clear of the suspension during any powered test. EM0011U AHCS 3 · RM0010U AHC terminals and C1711 to 13.
 
 From | signal | color | through | to
 
@@ -869,9 +869,9 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- F20-2 PACC to F20-3 SHG | Connected, engine running at N height | 1.48–1.85 V
+- F20-2 PACC to F20-3 SHG | Connected, engine running at N height | 1.48 to 1.85 V
 - S21-4 PACC to S20-26 or S22-7 | Idling at 6 MPa, reference only | 1.7 V
-- T24 pins 1–2 | Ignition OFF, disconnected sensor at 20 °C (68 °F) | 2.45 ± 0.45 kΩ
+- T24 pins 1 to 2 | Ignition OFF, disconnected sensor at 20 °C (68 °F) | 2.45 ± 0.45 kΩ
 
 ### Switches
 
@@ -893,17 +893,17 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - S21-8 UPSW / S21-7 DNSW | Ignition ON, press corresponding button | Below 1.5 V
-- S21-6 NSW | Ignition ON, OFF switch pressed / released | Below 1.5 V / 9–14 V
-- S21-5 TSW1 | Ignition ON, Comfort or Normal / Sport 1 or 2 | Below 1.5 V / 9–14 V
-- S21-13 TSW2 | Ignition ON, Normal or Sport 1 / Comfort or Sport 2 | Below 1.5 V / 9–14 V
-- S20-1 STP | Ignition ON, brake pedal down / released | 9–14 V / below 1.5 V
-- S20-15 DOOR | Ignition ON, a door open / all closed | Below 1.5 V / 9–14 V
+- S21-6 NSW | Ignition ON, OFF switch pressed / released | Below 1.5 V / 9 to 14 V
+- S21-5 TSW1 | Ignition ON, Comfort or Normal / Sport 1 or 2 | Below 1.5 V / 9 to 14 V
+- S21-13 TSW2 | Ignition ON, Normal or Sport 1 / Comfort or Sport 2 | Below 1.5 V / 9 to 14 V
+- S20-1 STP | Ignition ON, brake pedal down / released | 9 to 14 V / below 1.5 V
+- S20-15 DOOR | Ignition ON, a door open / all closed | Below 1.5 V / 9 to 14 V
 - S21-12 L4SW | AHC data list, L4 / H4 | ON / OFF
-- S20-18 EXI | Ignition ON, center lock indicator on / off | Below 1.5 V / 9–14 V
+- S20-18 EXI | Ignition ON, center lock indicator on / off | Below 1.5 V / 9 to 14 V
 
 ### Speed, steering and lights
 
-The skid control ECU sends front speed pulses. The combination switch supplies SS2. At the meter, HI, NR and LO change to SB after IU2 and VN after 3Q. Keep probes away from the SRS and secure a recorder before any road test. Use S20-26 or S22-7 for ECU voltage reference. EM0011U AHCS 4–5 · RM0010U AHC terminals.
+The skid control ECU sends front speed pulses. The combination switch supplies SS2. At the meter, HI, NR and LO change to SB after IU2 and VN after 3Q. Keep probes away from the SRS and secure a recorder before any road test. Use S20-26 or S22-7 for ECU voltage reference. EM0011U AHCS 4 to 5 · RM0010U AHC terminals.
 
 From | signal | color | through | to
 
@@ -927,13 +927,13 @@ Measure at | condition | correct value
 - S20-3 SS2+, S20-16 SS2− | Ignition ON, slowly turn wheel | 0 to about 5 V pulses
 - S20-4 FRO, S20-17 FLO | Record at about 20 km/h (12 mph) in a safe area | Pulses
 - S20-12 MOD4 | Ignition ON | 0 to about 5 V pulses
-- S20-2 REG | Ignition ON, engine off / idling | Below 1.5 V / 9–14 V
-- S20-11 HI, S20-10 NR, S20-9 LO, S20-23 VN | Ignition ON, respective light on / off. VN drives OFF | 9–14 V / below 1.5 V
-- S21-15 TC, S21-14 TS, S21-16 SIL | Ignition ON, no tester or jumper | 9–14 V each
+- S20-2 REG | Ignition ON, engine off / idling | Below 1.5 V / 9 to 14 V
+- S20-11 HI, S20-10 NR, S20-9 LO, S20-23 VN | Ignition ON, respective light on / off. VN drives OFF | 9 to 14 V / below 1.5 V
+- S21-15 TC, S21-14 TS, S21-16 SIL | Ignition ON, no tester or jumper | 9 to 14 V each
 
 ### DLC3 and underhood check connector
 
-Use D7 below the dash with a compatible tester. The engine and gateway use CAN. D7 also carries the separate SIL line. Record codes and freeze frames first. D1 on the right apron shares TC and TS with D7 but has a different terminal layout and supply. These traces identify wiring only. Do not bridge pins. For resistance, follow the specified power-down procedure and confirm the circuit is de-energized. EM0011U ECS 2–5, ABS 5–6, MPX-CAN 1 and GP 1–5. RM0010U SFI Diagnosis System §5, VSC and AHC Diagnosis System, CAN Bus Line.
+Use D7 below the dash with a compatible tester. The engine and gateway use CAN. D7 also carries the separate SIL line. Record codes and freeze frames first. D1 on the right apron shares TC and TS with D7 but has a different terminal layout and supply. These traces identify wiring only. Do not bridge pins. For resistance, follow the specified power-down procedure and confirm the circuit is de-energized. EM0011U ECS 2 to 5, ABS 5 to 6, MPX-CAN 1 and GP 1 to 5. RM0010U SFI Diagnosis System §5, VSC and AHC Diagnosis System, CAN Bus Line.
 
 From | signal | color | through | to
 
@@ -953,11 +953,11 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D7-16 BAT to body | Supply present with key off. SFI §5 | 9–14 V at D7. Check battery separately at 11–14 V
-- D7-16 BAT to body | VSC and AHC criteria | 11–14 V
-- D7-16 BAT to body | A/C diagnosis | 10–14 V
+- D7-16 BAT to body | Supply present with key off. SFI §5 | 9 to 14 V at D7. Check battery separately at 11 to 14 V
+- D7-16 BAT to body | VSC and AHC criteria | 11 to 14 V
+- D7-16 BAT to body | A/C diagnosis | 10 to 14 V
 - D7-4 CG and D7-5 SG, each to body | Isolated ground check | 1 Ω or less in SFI. Below 1 Ω for VSC, AHC and A/C
 - D7-7 SIL to D7-5 SG | During SIL communication | Pulses. CAN uses pins 6 and 14
-- D7-6 to D7-14 | SFI diagnosis, ignition OFF | 54–69 Ω
-- D7-6 to D7-14 | VSC Diagnosis System §2, ignition OFF | 54–67 Ω. This table does not call for unplugging T29.
-- D7-6 to D7-14 | CAN Bus Line step 1, ignition OFF with T29 disconnected | 54–67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding.
+- D7-6 to D7-14 | SFI diagnosis, ignition OFF | 54 to 69 Ω
+- D7-6 to D7-14 | VSC Diagnosis System §2, ignition OFF | 54 to 67 Ω. This table does not call for unplugging T29.
+- D7-6 to D7-14 | CAN Bus Line step 1, ignition OFF with T29 disconnected | 54 to 67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding.

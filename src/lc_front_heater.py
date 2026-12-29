@@ -1,6 +1,6 @@
 """US 2006 front heater and aspirator. Dimensions are illustrative.
 
-RM0010U RM0000018PM000X to 8PP and 8PK, AC-FRO 3–5, plates
+RM0010U RM0000018PM000X to 8PP and 8PK, AC-FRO 3 to 5, plates
 8712 and 8715. Earlier LHD NCF147E p. 257 gives a 216.9 x 140
 x 27 mm matrix, 46 mm deep with cold area equipment. The standard
 core, brackets and position of the pipe bends are shown here.

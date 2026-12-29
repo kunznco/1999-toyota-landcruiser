@@ -1,6 +1,6 @@
 """US built-2005 navigation rear gate, quarter and camera leads.
 
-EM0011U BodyL-W1 pp.1,3–4, NS p.5, RWW, RWD, SL, TL, IL, DLC,
+EM0011U BodyL-W1 pp.1,3 to 4, NS p.5, RWW, RWD, SL, TL, IL, DLC,
 PRQW and GP. BP3/BP4 are separate from the camera link through
 BY1/BZ1. BH3/BH4 belong to the non-navigation installation.
 """

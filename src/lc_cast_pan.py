@@ -1,6 +1,6 @@
 """2UZ-FE No.1 pan, pickup, oil pump bolt map and the three sealing faces.
 
-RM000000SJW002X 1–5, RM000000SMG003X plate 9. Bolt groups follow the
+RM000000SJW002X 1 to 5, RM000000SMG003X plate 9. Bolt groups follow the
 installed views. The shapes of the webs and the offsets away from them are
 estimated. The front of the engine is negative X. Never measure this model
 to choose bolts or place sealant. Use the illustrated procedure.

@@ -72,7 +72,7 @@ function fuseShow(n,focusSlot=false){
   $('fuseDuty').textContent=zone+' · '+f.use+(f.blank?' · Unassigned in this EWD':'');
   $('fuseNote').hidden=!f.note;$('fuseNote').textContent=f.note||'';
   $('fuseSrc').textContent='Toyota U.S. 2006 EWD, EM0011U p. '+pg+
-      (n<74?' · Owner’s manual OM60B63U pp. 345–347':'')+
+      (n<74?' · Owner’s manual OM60B63U pp. 345 to 347':'')+
       ' · Equipment and vehicle label take precedence.';
   $('fuseAbout').textContent=key==='bay'?'Rows grouped by function. Use the 3D view and lid to orient the main block.':
     key==='aux'?'Auxiliary box near the left front suspension tower.':
@@ -94,7 +94,7 @@ function fuseShow(n,focusSlot=false){
         if(id===56)b.style.flexGrow=2;
         const number=document.createElement('b'),amps=document.createElement('span');
         number.textContent=id===74?'M2':id===75?'ST':String(id);
-        amps.textContent=item.blank?'–':item.amps+'A';
+        amps.textContent=item.blank?'-':item.amps+'A';
         b.title=fuseLabel(id)+' · '+item.use;
         b.setAttribute('aria-label',b.title+(item.blank?' · Unassigned':''));
         if(!item.blank)b.style.setProperty('--rating',({7.5:'#885745',10:'#ca3e38',15:'#356bb5',20:'#daaa22',25:'#a5a6aa',30:'#378a57',40:'#bd682e',50:'#b73e3e',80:'#656064'})[item.amps]);

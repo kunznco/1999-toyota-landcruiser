@@ -1,6 +1,6 @@
 # Parts and fitment for the 2006 U.S. Land Cruiser
 
-Use the production date on the certification label and a VIN-specific Toyota parts lookup before ordering. The reference truck is a **2006 model built during 2005**. The month and the VIN are unknown. This guide uses the U.S. LHD UZJ100L-GNAEKA with the VVT-i 2UZ-FE, A750F and May–December 2005 catalog window. A 2005 model year lookup can select the earlier engine and transmission. If the label shows an earlier date, verify the model code, VIN and catalog period first.
+Use the production date on the certification label and a VIN-specific Toyota parts lookup before ordering. The reference truck is a **2006 model built during 2005**. The month and the VIN are unknown. This guide uses the U.S. LHD UZJ100L-GNAEKA with the VVT-i 2UZ-FE, A750F and May to December 2005 catalog window. A 2005 model year lookup can select the earlier engine and transmission. If the label shows an earlier date, verify the model code, VIN and catalog period first.
 
 The illustrated configuration has AHC and TEMS, factory navigation, rear heat and rear cooling, side and curtain airbags, power heated seats, factory roof rails, running boards and Type H 18-inch wheels. These are model assumptions. Compare the installed equipment, casting marks, plug keys, paint and trim codes, tire placard and prior repairs. Stone is the working color for many interior listings. Ivory alternatives appear where the catalog supports them. The illustration cannot resolve a paint or trim code.
 
@@ -14,13 +14,13 @@ Toyota’s catalog can list both versions in a boundary month. Confirm the frame
 
 | Production | What to compare |
 | --- | --- |
-| May–July 2005 | Engine ECU 89661-60C60. |
+| May to July 2005 | Engine ECU 89661-60C60. |
 | July 2005 | Roof rails change from LH 63408-60070 and RH 63407-60080 to LH 63408-60071 and RH 63407-60081. Crossbar 63409-60051 supersedes 63409-60050. Confirm clamp style. |
-| August–October 2005 | Engine ECU 89661-60C61. |
+| August to October 2005 | Engine ECU 89661-60C61. |
 | August 2005 | Fan coupling 16210-50100 changes to 16210-50101. Both lead to service coupling 16210-50102. Compare the front and rear A/C drawings on each side of the August change. |
 | September 2005 | Third-row outer belts change from LH 73570-60123 and RH 73560-60122 to LH 73570-60124 and RH 73560-60123. Add the proper color suffix. |
 | October 2005 | Rear bumper reinforcement changes from 52171-60010 to 52171-60070. The moon roof switch changes from 84862-60020 to 84862-60021 with trim suffix. Check the front and rear door opening seals, Type H wheel center caps and steering pump seal kit. |
-| November–December 2005 | Engine ECU 89661-60C62. This service listing also supersedes 89661-60C60 and 89661-60C61. Confirm the calibration, label, immobilizer requirements and VIN. |
+| November to December 2005 | Engine ECU 89661-60C62. This service listing also supersedes 89661-60C60 and 89661-60C61. Confirm the calibration, label, immobilizer requirements and VIN. |
 | November 2005 | Driver airbag listing changes from 45130-60320 to 45130-60321, with finish suffix. Front differential carrier cover 41108-60011 supersedes 41108-60010. |
 | December 2005 | Check the dash pad and front pad hardware. The later front and rear brake discs are 43512-60171 and 42431-60281. Earlier discs end in 60170 and 60280 respectively. |
 | January 2006 | Outside this build. Avoid carrying back the revisions to SRS equipment, passenger seat, front belts, floor and dash wiring, navigation controls, meter, register, trim and emissions diagrams. |
@@ -160,8 +160,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Air mix servomotor | 87106-60120 | Temperature actuator below the front heater. A25 has five connected wires and one unused position on AC-FRO 4. | [E065][catE065] · [87106M][pnc87106M] · [Servo positions](#part-acservo) · [Heater core, packing and air controls](#part-heatercase06) |
 | Air outlet damper | 87150-60664 | In front heater assembly. Cold area trucks have 87150-60674. | [E065][catE065] · [87150][pnc87150] |
 | Air outlet servomotor | 87106-60111 | Front outlet mode actuator at the driver end of the housing. A26 has seven connected leads on AC-FRO 3. | [E065][catE065] · [87106A][pnc87106A] · [Servo positions](#part-acservo) · [Heater core, packing and air controls](#part-heatercase06) |
-| Ambient temperature sensor | 88625-32171 | — | [E062][catE062] · [88625P][pnc88625P] |
-| Blower motor controller | 87165-22050 | — | [E065][catE065] · [87165][pnc87165] |
+| Ambient temperature sensor | 88625-32171 | - | [E062][catE062] · [88625P][pnc88625P] |
+| Blower motor controller | 87165-22050 | - | [E065][catE065] · [87165][pnc87165] |
 | Blower motor wire | Check | Short local harness beside the fan and controller. Verify the assembly and plugs before ordering. B1 identifies the vehicle connector. | [Heater and cooler units](#part-acunit) · [Front cooling unit and blower](#part-acfrontwork) |
 | Blower unit case | 87130-60373 | In front blower assembly. | [E065][catE065] · [87130][pnc87130] |
 | Evaporator drain hose | 88539-60080 | Front drain hose No.1. Rear drain No.2 is 88539-60160. | [E064][catE064] · [88539C][pnc88539C] [88539][pnc88539] · [Heater and cooler units](#part-acunit) |
@@ -175,8 +175,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Front blower motor | 87103-60250 | Motor with fan. | [E065][catE065] · [87103][pnc87103] |
 | Front cooler cover No.1 | 88891-60080 | U.S. Land Cruiser plate 87-14. Solid cover illustrated. Inspect before buying filters as an LX-style housing or replacement cover may be fitted. | [E064][catE064] · [88891S][pnc88891S] · [Heater and cooler units](#part-acunit) · [Front cooling unit and blower](#part-acfrontwork) |
 | Front cooling unit case | Check | The front cooler case splits into 88502-60090 No.1 and 88502-60100 No.2. Complete cooling unit 88510-6A100. | [E064][catE064] · [88502][pnc88502] [88510][pnc88510] · [Heater and cooler units](#part-acunit) |
-| Front evaporator | 88501-60190 | — | [E064][catE064] · [88501][pnc88501] |
-| Front expansion valve | 88515-60190 | — | [E064][catE064] · [88515][pnc88515] |
+| Front evaporator | 88501-60190 | - | [E064][catE064] · [88501][pnc88501] |
+| Front expansion valve | 88515-60190 | - | [E064][catE064] · [88515][pnc88515] |
 | Front expansion valve seals | Check | Four new seals at the two faces of the front valve. Match liquid and suction sizes to the evaporator and tube assembly. | [Front A/C plumbing](#part-acpipe) · [Front cooling unit and blower](#part-acfrontwork) |
 | Front heater aspirator | 88897-60130 | Aspirator at the front heater shown with its sampling hose to R7. Check included hardware. The plate also identifies hose 88669-60030 and clip 87616-35010. | [E065][catE065] [E087][catE087] · [88897R][pnc88897R] · [Heater core, packing and air controls](#part-heatercase06) |
 | Front heater unit case | 87150-60664 | In front heater assembly. Cold area trucks have 87150-60674. | [E065][catE065] · [87150][pnc87150] |
@@ -197,7 +197,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear A/C pipe protector | 88688-6A130 | Rear line protector at the right front wheel opening. Three nuts 90179-06161 in plate 877603. Match the fitted shield and studs. | [E012][catE012] [E019][catE019] [E021][catE021] [E036][catE036] [E063][catE063] [E066][catE066] [E087][catE087] · [Front A/C plumbing](#part-acpipe) · [Rear A/C plumbing](#part-acaux) · [Condenser and receiver](#part-accond) |
 | Rear A/C side register | 88570-60130-B0 | One per side in Stone trim 1#. Ivory 0# uses 88570-60130-A0. | [E062][catE062] · [88570B][pnc88570B] · [Air distribution](#part-acduct) |
 | Rear air mix damper | 87110-60221 | In rear heater assembly. | [E065][catE065] · [87120][pnc87120] |
-| Rear air mix servomotor | 87106-60140 | — | [E065][catE065] · [87106P][pnc87106P] |
+| Rear air mix servomotor | 87106-60140 | - | [E065][catE065] · [87106P][pnc87106P] |
 | Rear cooler air duct | 88566-60230 | Duct No.1 at the right rear pillar. Count three headliner set clips and five duct clips at removal. Check the eight 90467-08056-C0 positions on the parts drawing. | [E062][catE062] · [88566A][pnc88566A] · [Air distribution](#part-acduct) |
 | Rear cooler air duct, roof branch | LH 88566-60260 / RH 88566-60250 | No.4 LH and No.3 RH. Two outlet grilles 88570-60130-B0 in Stone or 88570-60130-A0 in Ivory. Four 90168-40108 screws per grille. | [E062][catE062] · [88566C][pnc88566C] [88566D][pnc88566D] [88570B][pnc88570B] · [Air distribution](#part-acduct) |
 | Rear cooler blower housing | 87030-60022 | In rear cooling unit. Scroll and outlet to the No.1 roof duct. Confirm a separate service part before replacing the whole assembly. | [E064][catE064] · [87030A][pnc87030A] · [Heater and cooler units](#part-acunit) · [Rear A/C plumbing](#part-acaux) · [Rear cooling unit](#part-acrearwork) |
@@ -211,12 +211,12 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear cooler relay | 88630-26040 | R17 on the rear cooler unit. Separate from the internal MG CLT relay in the engine junction block. | [E064][catE064] · [88630][pnc88630] · [Rear climate looms](#part-wireac) · [Climate relays](#part-mgclt) |
 | Rear cooler tube plate | Check | Single bolt and sliding retaining plate at the floor connection for both rear A/C tubes. Recover refrigerant before disconnecting. | [Heater and cooler units](#part-acunit) · [Rear A/C plumbing](#part-acaux) · [Rear cooling unit](#part-acrearwork) |
 | Rear cooling unit case | 87030-60022 | In rear cooling unit. | [E064][catE064] · [87030A][pnc87030A] |
-| Rear evaporator | 88501-60150 | — | [E064][catE064] · [88501R][pnc88501R] |
+| Rear evaporator | 88501-60150 | - | [E064][catE064] · [88501R][pnc88501R] |
 | Rear evaporator pipe seals | Check | Two new O-rings at the internal union connections. Match the pipes on the installed rear cooling unit. | [Heater and cooler units](#part-acunit) · [Rear A/C plumbing](#part-acaux) · [Rear cooling unit](#part-acrearwork) |
 | Rear evaporator pipes | 88710-60850 | 88710B tube pair, between the upper unions and the rear expansion valve. | [E064][catE064] · [88710B][pnc88710B] · [Heater and cooler units](#part-acunit) · [Rear A/C plumbing](#part-acaux) · [Rear cooling unit](#part-acrearwork) |
 | Rear evaporator temperature sensor | 88625-47011 | The front sensor has the same number. | [E064][catE064] · [88625A][pnc88625A] [88625][pnc88625] |
 | Rear expansion valve seals | Check | Four new O-rings, two on each mating face of the rear expansion valve. Use the specified compressor oil. | [Heater and cooler units](#part-acunit) · [Rear A/C plumbing](#part-acaux) · [Rear cooling unit](#part-acrearwork) |
-| Rear expansion valve with magnetic valve | 88515-60160 | — | [E064][catE064] · [88515B][pnc88515B] |
+| Rear expansion valve with magnetic valve | 88515-60160 | - | [E064][catE064] · [88515B][pnc88515B] |
 | Rear heater blower motor | 87104-60261 | The fan alone is 87105-26040. | [E065][catE065] · [87104R][pnc87104R] [87105R][pnc87105R] |
 | Rear heater duct | 87212-60122 | Rear floor duct No.1. | [E062][catE062] · [87212][pnc87212] · [Air distribution](#part-acduct) |
 | Rear heater hose, in | 87245-6A090 | Rear inlet C at the heater unit. The rear outlet A takes a second one. | [E066][catE066] · [87255C][pnc87255C] [87256A][pnc87256A] · [Heater plumbing](#part-heater) |
@@ -231,7 +231,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear heater pipe O-rings | Check | Two non-reusable O-rings at the heater core in RM0000018Q0000X. Check the installed rear heater for the correct service kit. | [Rear heater pipe extensions](#part-rearheatcore) · [Heater and cooler units](#part-acunit) |
 | Rear heater pipe supports | Check | Paired clamps. Toyota water piping plates 875687F and 872871C show 87124-60100 and 87124-60080 with different mountings. Match each support and fixing on the truck. Count, spacing and shape here are estimates. | [E066][catE066] · [Heater plumbing](#part-heater) · [Rear heater pipe extensions](#part-rearheatcore) |
 | Rear heater power transistor | 88750-60010 | The catalog calls it a resistor for the rear heater blower. | [E065][catE065] · [87138R][pnc87138R] |
-| Rear heater radiator | 87107-35040 | — | [E065][catE065] · [87107R][pnc87107R] |
+| Rear heater radiator | 87107-35040 | - | [E065][catE065] · [87107R][pnc87107R] |
 | Rear heater radiator pipes | Check | Two pipe extensions at the rear heater core, secured by two clamps. Check the installed unit and seals. A separate U.S. service number for this pair was not confirmed. | [Rear heater pipe extensions](#part-rearheatcore) · [Heater and cooler units](#part-acunit) |
 | Rear heater relay | 82720-60081 | In engine room junction block. RR HTR is internal. Toyota specifies the junction block and harness together. Verify the assembly before ordering. | [E082][catE082] · [82720][pnc82720] · [Engine bay relays](#part-bayfuse) · [Climate relays](#part-mgclt) |
 | Rear heater unit case | 87110-60221 | In rear heater assembly. | [E065][catE065] · [87120][pnc87120] |
@@ -246,8 +246,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
 | Air injection control valve, electric | 25710-50022 | Electric valve at A56. Toyota’s revised listing follows 25710-50020 and 25710-50021. | [E101][catE101] · [25710][pnc25710] · [Air injection bulletin](#part-tsb) |
-| Air injection hose No.1 | 17341-50180 | — | [E101][catE101] · [17341][pnc17341] |
-| Air injection hose No.2 | 17342-50180 | — | [E101][catE101] · [17342][pnc17342] |
+| Air injection hose No.1 | 17341-50180 | - | [E101][catE101] · [17341][pnc17341] |
+| Air injection hose No.2 | 17342-50180 | - | [E101][catE101] · [17342][pnc17342] |
 | Air injection pipe | LH 17363-50020 / RH 17304-50010 | The repair manual calls both No. 3. PNC 17304 is the RH tube and 17363Q is the other tube. Compare the flanges. | [E101][catE101] · [17304][pnc17304] [17363Q][pnc17363Q] · [Air injection pipes](#part-lexair) |
 | Air injection pump | 17600-0F010 | Pump assembly in T-SB-0230-12 Rev1. The catalog also shows a pump at 17610-0C010. Check the supplied bracket, isolators and connector before ordering. | [E101][catE101] · [17600C][pnc17600C] [17610C][pnc17610C] · [Air injection bulletin](#part-tsb) · [Air injection pipes](#part-lexair) |
 | Air injection vacuum hose | 17340-50020 | In vacuum switching valve hose assembly. 2005 build. Catalog replacement 17340-50030. Confirm the hose set contents and routing. | [E101][catE101] · [17340A][pnc17340A] |
@@ -314,7 +314,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | ACC cut relay | 90987-04004 | Passenger side cowl ACC CUT. EPC 85930K calls it ACC No. 2. Listed replacement 90084-98032. | [E056][catE056] [E082][catE082] · [28380][pnc28380] [85912][pnc85912] [85930K][pnc85930K] · [Cowl fuse locations](#part-cabfuse) · [Accessory relay](#part-acccut) |
 | ACC relay | 90987-02025 | Driver’s side cowl ACC, EPC 85930G. Listed replacement 90080-87024. ACC CUT is separate. | [E082][catE082] · [28300][pnc28300] [28371C][pnc28371C] [28371D][pnc28371D] [85930G][pnc85930G] · [Cowl fuse locations](#part-cabfuse) |
 | Automatic antenna relay | 85914-60070 | Motor antenna control relay A30. Check fitted radio and antenna configuration. | [E048][catE048] · [85914][pnc85914] · [Dash looms](#part-wiredash) · [Power antenna](#part-antenna) |
-| Body ECU | Check | At the left kick panel on the cowl junction block, B7–B9. Verify ECU and block labels. No separate body computer number established in this catalog. | [E082][catE082] · [82733A][pnc82733A] · [Cowl fuse locations](#part-cabfuse) · [Body computer](#part-lockecu) |
+| Body ECU | Check | At the left kick panel on the cowl junction block, B7 to B9. Verify ECU and block labels. No separate body computer number established in this catalog. | [E082][catE082] · [82733A][pnc82733A] · [Cowl fuse locations](#part-cabfuse) · [Body computer](#part-lockecu) |
 | Cowl side junction block, left | 82733-60142 | Driver’s side cowl block. Listed replacement 82733-60143. | [E082][catE082] · [82733A][pnc82733A] · [Cowl fuse locations](#part-cabfuse) |
 | Cowl side junction block, right | 82731-60061 | Passenger side cowl block. Listed replacement 82731-60062. | [E082][catE082] · [82731A][pnc82731A] · [Cowl fuse locations](#part-cabfuse) |
 | Defogger relay | 90987-04004 | Driver’s side cowl DEFOG. Listed replacement 90084-98032. | [E056][catE056] [E082][catE082] · [28380][pnc28380] [85912][pnc85912] [85930K][pnc85930K] · [Cowl fuse locations](#part-cabfuse) |
@@ -361,10 +361,10 @@ These additional entries use the same part numbers and fitment notes as the view
 | Fuse WIPER 25 A | 90982-09012 | 25 A mini blade. Listed replacement 90080-82033. Match the type and rating marked for the active slot. | [E082][catE082] · [82600F][pnc82600F] · [Cowl fuse locations](#part-cabfuse) · [Ratings and format](#part-fuses) |
 | Ignition relay No.2 | 90987-02025 | Driver’s side cowl IG1 No. 2. Listed replacement 90080-87024. | [E082][catE082] · [28300][pnc28300] [28371C][pnc28371C] [28371D][pnc28371D] [85930G][pnc85930G] · [Cowl fuse locations](#part-cabfuse) |
 | Ignition relay No.3 | 90987-02025 | Passenger side cowl IG1 No. 3. Listed replacement 90080-87024. | [E082][catE082] · [28300][pnc28300] [28371C][pnc28371C] [28371D][pnc28371D] [85930G][pnc85930G] · [Cowl fuse locations](#part-cabfuse) |
-| Junction block No.4 | Check | J/B No. 4 at the dash center. Match connectors 4A–4F on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
-| Junction block No.5 | Check | J/B No. 5 behind the combination meter. Match connectors 5A–5D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
-| Junction block No.6 | Check | J/B No. 6 behind the glove box. Match connectors 6A–6D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
-| Junction block No.7 | Check | J/B No. 7 behind the glove box. Match connectors 7A–7D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
+| Junction block No.4 | Check | J/B No. 4 at the dash center. Match connectors 4A to 4F on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
+| Junction block No.5 | Check | J/B No. 5 behind the combination meter. Match connectors 5A to 5D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
+| Junction block No.6 | Check | J/B No. 6 behind the glove box. Match connectors 6A to 6D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
+| Junction block No.7 | Check | J/B No. 7 behind the glove box. Match connectors 7A to 7D on the EWD. No independent block number confirmed. | [Cowl fuse locations](#part-cabfuse) |
 | Rear door courtesy switch | 84231-60070 | One switch on each side of the rear opening. The lamp in the door uses a separate two-pin connector. | [E082][catE082] · [84233][pnc84233] [84234][pnc84234] · [Door handles, seals and switches](#part-doortrim06) |
 
 <a id="part-group-06"></a>
@@ -381,10 +381,10 @@ These additional entries use the same part numbers and fitment notes as the view
 | Body mount seat 4 | Check | Welded floor support area. No stand-alone body-side pressing verified here. Frame brackets and rubber cushions have separate entries. | [Body structure](#part-shell) · [Frame](#part-frame) |
 | Body mount seat 5 | Check | Welded floor support area. No stand-alone body-side pressing verified here. Frame brackets and rubber cushions have separate entries. | [Body structure](#part-shell) · [Frame](#part-frame) |
 | Door opening frame | Check | The visible opening spans several stampings. Front outer pillars LH 61028-60250 and RH 61027-60320, center outers LH 61312-60160 and RH 61311-60110. Upper outer side panels LH 61114-60020 and RH 61113-60040. | [E039][catE039] · [61027A][pnc61027A] [61028A][pnc61028A] [61113A][pnc61113A] [61114B][pnc61114B] [61311B][pnc61311B] [61312B][pnc61312B] · [Body structure](#part-shell) |
-| Fuel filler door | 77350-60061 | — | [E021][catE021] · [77350][pnc77350] |
+| Fuel filler door | 77350-60061 | - | [E021][catE021] · [77350][pnc77350] |
 | Inner side panel | Check | Group of inner stampings. The inner roof rails with curtain airbags are LH 61232-60110 and RH 61231-60100. Without curtains use LH 61232-60081 and RH 61231-60081. | [E039][catE039] · [61231][pnc61231] [61232][pnc61232] · [Body structure](#part-shell) |
 | Rocker outer panel | Check | Most of the outer sill appears with the center body pillar, LH 61312-60160 or RH 61311-60110. Separate rocker reinforcements LH 61419-60030 and RH 61418-60040. Confirm repair section limits. | [E039][catE039] · [61027A][pnc61027A] [61028A][pnc61028A] [61311B][pnc61311B] [61312B][pnc61312B] [61418A][pnc61418A] [61419A][pnc61419A] · [Body structure](#part-shell) |
-| Roof panel | 63111-60461 | — | [E036][catE036] · [63111][pnc63111] |
+| Roof panel | 63111-60461 | - | [E036][catE036] · [63111][pnc63111] |
 | Side body outer panel | Check | Several welded panels. Quarter with swing glass and wide side molding LH 60162-60B20 or RH 60161-60B40. Without molding LH 60162-60B10 or RH 60161-60B30. | [E039][catE039] · [61611][pnc61611] [61612][pnc61612] · [Body structure](#part-shell) |
 | Wheel house | Check | Front and rear wheel houses share this view. Rear inners LH 61608-60290 and RH 61607-60230, RH now 61607-60240. Rear outers LH 61632-60051 and RH 61631-60051. | [E039][catE039] · [61607E][pnc61607E] [61608D][pnc61608D] [61631A][pnc61631A] [61632A][pnc61632A] · [Body structure](#part-shell) |
 
@@ -413,9 +413,9 @@ These additional entries use the same part numbers and fitment notes as the view
 | Brake tube, rear right | Check | Rear No.6 47326-60340 crosses the firewall to the RH junction. Match No.7 47327-60122 with AHC or 47327-60112 without AHC. Trace both ends and the frame-to-axle hose on the truck. | [E117][catE117] · [47326][pnc47326] [47327][pnc47327] [47391][pnc47391] · [Brake pipes](#part-brtube) |
 | Front brake bleeder cap | 31478-30010 | Dust cap common to front and rear calipers. Keep the nipple and cap clean. | [E124][catE124] [E136][catE136] · [31478B][pnc31478B] [31478C][pnc31478C] · [Caliper bleed screws](#part-bleed06) |
 | Front brake bleeder plug | 47547-60030 | PNC 47547B. Catalog lists 47547-60020 as replacement. Check the installed caliper. | [E124][catE124] · [47547B][pnc47547B] · [Caliper bleed screws](#part-bleed06) |
-| Front brake caliper | LH 47750-60090 / RH 47730-60090 | — | [E124][catE124] · [47730][pnc47730] [47750][pnc47750] |
+| Front brake caliper | LH 47750-60090 / RH 47730-60090 | - | [E124][catE124] · [47730][pnc47730] [47750][pnc47750] |
 | Front brake disc | 43512-60171 | U.S. listing changes in December 2005. This supersedes earlier 43512-60170. Verify the VIN and installed discs. | [E123][catE123] · [43512][pnc43512] |
-| Front brake dust cover | LH 47782-60110 / RH 47781-60110 | — | [E124][catE124] · [47781][pnc47781] [47782][pnc47782] |
+| Front brake dust cover | LH 47782-60110 / RH 47781-60110 | - | [E124][catE124] · [47781][pnc47781] [47782][pnc47782] |
 | Front brake flexible hose | LH 90947-02F29 / RH 90947-02F28 | Service hoses for 90947-02A27 LH and 90947-02A21 RH. Check the separate knuckle brackets 47352-60150 LH and 47351-60240 RH. Verify where the flex and clip are supported. | [E117][catE117] · [47313A][pnc47313A] [47352B][pnc47352B] [47354B][pnc47354B] · [Brake pipes](#part-brtube) |
 | Front brake hose bracket | LH 47352-60140 / RH 47351-60230 | Frame-side support for the front flexible hose. Check LH No.3 and RH No.1 against the installed shape. The attachment to the steering knuckle is separate. | [E117][catE117] · [47351B][pnc47351B] [47353B][pnc47353B] · [Brake pipes](#part-brtube) |
 | Front brake pads | 04465-60230 | Sumitomo PS534 in the 2006 U.S. listing. Verify actual caliper and hardware. | [E124][catE124] · [04465][pnc04465] |
@@ -440,20 +440,20 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear brake backing plate | LH 46504-60060 / RH 46503-60100 | The catalog calls it the parking brake plate. | [E130][catE130] · [46503][pnc46503] [46504][pnc46504] |
 | Rear brake bleeder cap | 31478-30010 | Dust cap common to front and rear calipers. Keep the nipple and cap clean. | [E124][catE124] [E136][catE136] · [31478B][pnc31478B] [31478C][pnc31478C] · [Caliper bleed screws](#part-bleed06) |
 | Rear brake bleeder plug | 47547-12030 | PNC 47547C. Check the rear cylinder and thread type before ordering. | [E136][catE136] · [47547C][pnc47547C] · [Caliper bleed screws](#part-bleed06) |
-| Rear brake caliper | LH 47750-60101 / RH 47730-60101 | — | [E136][catE136] · [47730B][pnc47730B] [47750A][pnc47750A] |
+| Rear brake caliper | LH 47750-60101 / RH 47730-60101 | - | [E136][catE136] · [47730B][pnc47730B] [47750A][pnc47750A] |
 | Rear brake disc | 42431-60281 | U.S. listing changes in December 2005. This supersedes earlier 42431-60280. Verify the VIN and installed discs. | [E135][catE135] · [42431][pnc42431] |
 | Rear brake flexible hose | Check | Frame-to-axle pair. Code 47316A hose 90947-02B59 is serviced by 90947-02F30. Code 47321B hose 90947-02B60 is serviced by 90947-02F31. Match fittings and routing at both ends. | [E117][catE117] · [47316A][pnc47316A] [47321B][pnc47321B] · [Brake pipes](#part-brtube) |
 | Rear brake hose bracket | Check | Match both two-hose supports on the frame and axle. Figure 473124B shows rear bracket 47351-60270 and bracket No.5 47355-60160. Confirm bend, hole pattern and clips on the truck. | [E117][catE117] · [47353][pnc47353] [47355A][pnc47355A] · [Brake pipes](#part-brtube) |
 | Rear brake pads | 04466-60070 | AK PA511 in the U.S. listing. Inspect and renew the correct shim set. | [E136][catE136] · [04466][pnc04466] |
-| Rear brake piston | 47731-60070 | — | [E136][catE136] · [47731B][pnc47731B] |
+| Rear brake piston | 47731-60070 | - | [E136][catE136] · [47731B][pnc47731B] |
 | Rear caliper hose | LH 90947-02A10 / RH 90947-02A09 | Caliper hoses on 2005 production. Service replacements LH 90947-02F26 and RH 90947-02F25. Renew both seals at each union bolt. | [E117][catE117] · [47318F][pnc47318F] [47319F][pnc47319F] · [Brake pipes](#part-brtube) |
 | Rear caliper hose bracket | Check | Clip at the wheel end of the rear axle tube. Check the integral axle tab and retaining clip 90468-08035, separately from the two central hose brackets. | [E117][catE117] · [Brake pipes](#part-brtube) |
 | Rear caliper sliding pins | 47715-60010 | Main pin. Sub pin 47715-60020. Keep track of each position. | [E136][catE136] · [47715C][pnc47715C] |
 | Rear caliper torque plate | 47721-60031 | The same number fits both sides. | [E136][catE136] · [47721C][pnc47721C] [47722A][pnc47722A] |
 | Rear pad shims and support plates | 04946-60031 | Anti-squeal shim set from May 2005. Fitting kit 04948-60010 is separate. Check all four support plates per side. | [E136][catE136] · [04946][pnc04946] [04948][pnc04948] |
-| Rear speed sensor | LH 89546-60030 / RH 89545-60030 | — | [E045][catE045] · [89545][pnc89545] [89546][pnc89546] |
+| Rear speed sensor | LH 89546-60030 / RH 89545-60030 | - | [E045][catE045] · [89545][pnc89545] [89546][pnc89546] |
 | Skid control ECU | 89540-60440 | U.S. catalog from May 2005. Confirm by VIN and ECU label. Earlier listings include 89540-60430. | [E045][catE045] · [89540][pnc89540] |
-| Translate ECU | 89630-60010 | — | [E045][catE045] · [89630][pnc89630] |
+| Translate ECU | 89630-60010 | - | [E045][catE045] · [89630][pnc89630] |
 | VSC warning buzzer | 86652-51010 | V8 under the left side of the instrument panel. Connector housing 90980-10906 per EM0011U. The case clips to the skid ECU. | [E045][catE045] · [86652A][pnc86652A] |
 | Yaw rate and deceleration sensor | 89180-60070 | The catalog calls it a yaw rate sensor. | [E045][catE045] · [89183A][pnc89183A] |
 
@@ -478,11 +478,11 @@ These additional entries use the same part numbers and fitment notes as the view
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
 | Alternator | 27060-50360 | U.S. 12 V, 130 A. Drive frame 27310-50310. The -84 listing 27060-50360-84 is a remanufactured assembly. Confirm the label and core terms. | [E089][catE089] · [27020][pnc27020] [27310][pnc27310] · [Generator](#part-alt) |
-| Alternator brush holder | 27370-58460 | — | [E089][catE089] · [27370][pnc27370] |
-| Alternator coil | 27360-50410 | — | [E089][catE089] · [27360][pnc27360] |
+| Alternator brush holder | 27370-58460 | - | [E089][catE089] · [27370][pnc27370] |
+| Alternator coil | 27360-50410 | - | [E089][catE089] · [27360][pnc27360] |
 | Alternator drive bearing | 90099-10142 | 2005 build. Catalog replacement 90068-10142. A different listing begins in December 2006. | [E089][catE089] · [27310B][pnc27310B] |
 | Alternator pulley | 27411-46080 | Catalog replacement 27411-0A050. | [E089][catE089] · [27411][pnc27411] |
-| Alternator rear end cover | 27039-50370 | — | [E089][catE089] · [27039][pnc27039] |
+| Alternator rear end cover | 27039-50370 | - | [E089][catE089] · [27039][pnc27039] |
 | Alternator rotor | 27330-33090 | Catalog replacement 27330-0A100. | [E089][catE089] · [27330][pnc27330] |
 | Battery | 28800-66021 | U.S. catalog battery designation 105D31L. Check tray dimensions, hold-down clearance, terminal orientation and capacity against the installed battery. | [E051][catE051] · [28800][pnc28800] · [Battery](#part-battery) · [Battery leads and protective cap](#part-terminals) |
 | Battery hold-down clamp | 74404-60130 | Battery clamp subassembly. Clamp bolt 74451-60070. Check tray and battery height. | [E006][catE006] · [74404B][pnc74404B] [74451B][pnc74451B] |
@@ -511,7 +511,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear console mounting bracket | 58085-60020 | Plate for the navigation console with changer supports. The rear mounting bracket beneath it is 58993-60030. Without navigation check plate 58919-60080 instead. | [E009][catE009] · [58919B][pnc58919B] [58993][pnc58993] · [Console storage and entertainment](#part-console06) · [Audio equipment](#part-audio) · [Console](#part-console) |
 | Shift lever | 33560-60020 | In automatic shift lock control unit. Position indicator housing 35970-60020, light guide 35953-60020, shift lock release button 33563-60080 and cover 33554-60130 are separate. The earlier lever guide housing 33661-60020 ends at the May 2005 change. | [E138][catE138] · [33554C][pnc33554C] [33560][pnc33560] [33563][pnc33563] [33661][pnc33661] [35953][pnc35953] [35970F][pnc35970F] · [Selector](#part-shift) |
 | Shift lever knob | 33504-60180-C0 | Black, trim 0# or 1#. Verify trim code. | [E138][catE138] · [33504F][pnc33504F] |
-| Transfer shift lever | 36360-60730 | — | [E148][catE148] · [36360G][pnc36360G] |
+| Transfer shift lever | 36360-60730 | - | [E148][catE148] · [36360G][pnc36360G] |
 | Transfer shift lever knob | 36303-60240-C0 | Black, trim 0# or 1#. Verify trim code. | [E148][catE148] · [36303][pnc36303] |
 
 <a id="part-group-11"></a>
@@ -524,11 +524,11 @@ These additional entries use the same part numbers and fitment notes as the view
 | Engine coolant temperature sensor | 89422-33030 | May 2005-on engine temperature sensor for the ECM. Confirm the connector. Seal 90430-12005 is listed separately. | [E056][catE056] [E100][catE100] · [89422][pnc89422] · [ECT sensor](#part-s55) |
 | Engine drain cock | 90910-09095 | 11415. Two fittings at the block. The plug itself is 90910-09087. | [E092][catE092] · [11415A][pnc11415A] [11415][pnc11415] · [Engine coolant drain fittings](#part-cooldrain) |
 | Engine drain plug | 90910-09087 | 11415A. Two cylinder block coolant drain plugs. The larger fitting, 90910-09095, remains on the block. | [E092][catE092] · [11415A][pnc11415A] [11415][pnc11415] · [Engine coolant drain fittings](#part-cooldrain) |
-| Engine oil cooler | 15710-50020 | — | [E094][catE094] · [15710][pnc15710] |
-| Fan | 16361-50170 | — | [E104][catE104] · [16361][pnc16361] |
+| Engine oil cooler | 15710-50020 | - | [E094][catE094] · [15710][pnc15710] |
+| Fan | 16361-50170 | - | [E104][catE104] · [16361][pnc16361] |
 | Fan bracket | 16307-50012 | Fan bracket assembly. Catalog replacement 16307-0F010. | [E112][catE112] · [16307A][pnc16307A] |
 | Fan pulley | 16371-50040 | Superseded by 16371-0F010. | [E112][catE112] · [16371][pnc16371] |
-| Fan shroud | 16711-50090 | — | [E104][catE104] · [16711][pnc16711] · [Vehicle detail](#part-cp06) |
+| Fan shroud | 16711-50090 | - | [E104][catE104] · [16711][pnc16711] · [Vehicle detail](#part-cp06) |
 | Fluid coupling | 16210-50102 | Service replacement for both 2005-build couplings. Production changes in August from 16210-50100 to 16210-50101. Confirm the VIN and label if matching an original unit. | [E112][catE112] · [16210][pnc16210] |
 | Front water bypass joint gaskets | 16341-50020 | Two at the front crossover, PNC 16355A. The rear joint takes another pair under PNC 16356A. | [E104][catE104] · [16355A][pnc16355A] [16356A][pnc16356A] · [Cooling system](#part-rad) |
 | Heater hose, core to outlet tee | 87245-6A181 | Short outlet A hose from the front heater core to the return tee. | [E066][catE066] · [87246A][pnc87246A] · [Heater plumbing](#part-heater) · [Heater tees](#part-tee) |
@@ -563,7 +563,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Radiator wire brackets | Check | Compare 88688-6A080 and 88688-6A090 with piping clamp 88718-60880 at each station. The two radiator bolts are 91651-40814, serviced as 90080-11228. Separate from the three fan shroud bolts. | [E063][catE063] · [Front A/C plumbing](#part-acpipe) · [Discharge pipe clamps and radiator wire brackets](#part-airclamp) |
 | Rear water bypass joint gaskets | 16341-50020 | Rear bypass joint to heads, two required. | [E104][catE104] · [16355A][pnc16355A] [16356A][pnc16356A] |
 | Thermostat | 90916-03100 | 2005 build, original 82 °C thermostat. The catalog lists 90916-03138 beginning in July 2006. Match the VIN and thermostat stamp. | [E104][catE104] · [16331A][pnc16331A] · [Thermostat](#part-therm) |
-| Thermostat gasket | 16346-50010 | — | [E104][catE104] · [16346][pnc16346] |
+| Thermostat gasket | 16346-50010 | - | [E104][catE104] · [16346][pnc16346] |
 | Throttle body water hose, joint | 16261-50140 | Water bypass hose from the joint to the throttle body, PNC 16261, from May 2005. | [E104][catE104] · [16261][pnc16261] · [Cooling system](#part-rad) · [Coolant branches](#part-oilcool) |
 | Throttle body water hose, pipe | 16295-50110 | No. 7 bypass hose to the cooler pipe branch, PNC 16295B. No. 8 belongs to earlier engines. | [E098][catE098] · [16295B][pnc16295B] · [Supply and return](#part-lexfi) · [Coolant branches](#part-oilcool) |
 | Water bypass joint, front | 16355-50110 | VVT-i crossover including the upper radiator hose outlet. Use two 16341-50020 gaskets. Check ECT and the hose stubs. | [E104][catE104] · [16355A][pnc16355A] [16355][pnc16355] [16356A][pnc16356A] · [Cooling system](#part-rad) |
@@ -592,13 +592,13 @@ These additional entries use the same part numbers and fitment notes as the view
 | Brake B3 | 35066-60030 | Second brake disc set for B3. Toyota groups it with the No.3 flange 35679-60010 in the parts drawing. Four friction discs. Confirm package contents. | [E118][catE118] · [35066][pnc35066] [35679B][pnc35679B] [35679C][pnc35679C] · [Transmission packs](#part-a750) |
 | Brake B4 | 35684-60010 | B4 uses eight friction discs, serviced by 35684-50010. Check the flange thickness and pack clearance. | [E115][catE115] · [35684][pnc35684] · [Transmission packs](#part-a750) |
 | Center carrier with rear ring gear | 35750-60010 | Center planetary assembly. Rear ring gear 35761-60040 is shown in general lists but the dated record ends in May 2005. Verify the ring gear separately by VIN. | [E131][catE131] · [35750][pnc35750] [35761][pnc35761] · [Transmission packs](#part-a750) |
-| Center differential case | 41301-60032 | — | [E147][catE147] · [41311M][pnc41311M] |
+| Center differential case | 41301-60032 | - | [E147][catE147] · [41311M][pnc41311M] |
 | Center differential lock motor | 36410-60061 | The catalog calls it a transfer shift actuator. | [E148][catE148] · [36410J][pnc36410J] |
 | Center differential lock relay | 89531-60050 | C5 at the passenger side cowl. The EPC calls this transmission control relay 89531A. Compare the 10-way plug and housing number. | [E082][catE082] · [89531A][pnc89531A] · [Transfer switch](#part-cdl) · [Cowl fuse locations](#part-cabfuse) |
 | Center differential lock sleeve | 36236-60060 | The catalog calls it the front drive clutch sleeve. | [E147][catE147] · [36236][pnc36236] |
 | Center differential pinion 1 | 41341-30011 | 2 needed. | [E147][catE147] · [41341A][pnc41341A] |
 | Center differential pinion 2 | 41341-30011 | 2 needed. | [E147][catE147] · [41341A][pnc41341A] |
-| Center differential pinion shaft | 41342-60030 | — | [E147][catE147] · [41342C][pnc41342C] |
+| Center differential pinion shaft | 41342-60030 | - | [E147][catE147] · [41342C][pnc41342C] |
 | Center differential side gear, front | 41331-60031 | 2 needed. | [E147][catE147] · [41331B][pnc41331B] |
 | Center differential side gear, rear | 41331-60031 | 2 needed. | [E147][catE147] · [41331B][pnc41331B] |
 | Center planet gear 1 | 35750-60010 | In center planetary gear assembly. | [E131][catE131] · [35750][pnc35750] |
@@ -640,16 +640,16 @@ These additional entries use the same part numbers and fitment notes as the view
 | Front propeller shaft flange yoke, rear | 37315-35070 | 2 needed. Both ends have the same number. | [E133][catE133] · [37315B][pnc37315B] |
 | Front propeller shaft spider, front | 04371-60060 | 2 needed. Sold as a kit. | [E133][catE133] · [04371G][pnc04371G] |
 | Front propeller shaft spider, rear | 04371-60060 | 2 needed. Sold as a kit. | [E133][catE133] · [04371G][pnc04371G] |
-| Front sun gear | 35719-60050 | — | [E131][catE131] · [35719B][pnc35719B] |
-| High and low clutch sleeve | 36235-60040 | — | [E147][catE147] · [36235][pnc36235] |
+| Front sun gear | 35719-60050 | - | [E131][catE131] · [35719B][pnc35719B] |
+| High and low clutch sleeve | 36235-60040 | - | [E147][catE147] · [36235][pnc36235] |
 | Input shaft and clutch drum | 35701-60080 | Input shaft. The clutch drum is 35601-50030. | [E113][catE113] · [35601][pnc35601] [35701][pnc35701] |
-| Intermediate shaft with center and rear sun gears | 35713-60050 | — | [E131][catE131] · [35713][pnc35713] |
+| Intermediate shaft with center and rear sun gears | 35713-60050 | - | [E131][catE131] · [35713][pnc35713] |
 | Lock-up clutch piston | 32000-60280 | In torque converter. | [E143][catE143] · [32000][pnc32000] |
 | One-way clutch F1 | 35790-50020 | One-way clutch F1 uses 18 sprags per Toyota NCF275U. | [E118][catE118] · [35790][pnc35790] · [Transmission packs](#part-a750) |
 | One-way clutch F2 | 35780-50040 | One-way clutch F2 uses 25 sprags per Toyota NCF275U. | [E118][catE118] · [35780B][pnc35780B] · [Transmission packs](#part-a750) |
 | One-way clutch F3 | 35770-50010 | One-way clutch F3 uses 26 sprags per Toyota NCF275U. | [E115][catE115] · [35770C][pnc35770C] · [Transmission packs](#part-a750) |
 | Parking lock pawl | 35557-60040 | Shaft 35556-60020, spring 90949-03123 and bracket 35595-60030. The same parking gear supplies the SP2 signal. | [E142][catE142] · [35556][pnc35556] [35557A][pnc35557A] [35557][pnc35557] [35595][pnc35595] |
-| Pattern select switch (PWR, 2nd) | 84720-60120 | — | [E073][catE073] · [84720][pnc84720] |
+| Pattern select switch (PWR, 2nd) | 84720-60120 | - | [E073][catE073] · [84720][pnc84720] |
 | Rear carrier and output shaft | 35760-60071 | This is the rear planetary gear assembly. The catalog lists no separate output shaft. | [E131][catE131] · [35760][pnc35760] |
 | Rear planet gear 1 | 35760-60071 | In rear planetary gear assembly. | [E131][catE131] · [35760][pnc35760] |
 | Rear planet gear 2 | 35760-60071 | In rear planetary gear assembly. | [E131][catE131] · [35760][pnc35760] |
@@ -660,7 +660,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear propeller shaft flange yoke, rear | 37315-35060 | 2 needed. Both ends have the same number. | [E133][catE133] · [37315C][pnc37315C] |
 | Rear propeller shaft spider, front | 04371-60070 | 2 needed. Sold as a kit. | [E133][catE133] · [04371H][pnc04371H] |
 | Rear propeller shaft spider, rear | 04371-60070 | 2 needed. Sold as a kit. | [E133][catE133] · [04371H][pnc04371H] |
-| Shift lock control ECU | 85933-60080 | — | [E082][catE082] · [85933][pnc85933] |
+| Shift lock control ECU | 85933-60080 | - | [E082][catE082] · [85933][pnc85933] |
 | Solenoid lock plate, SL1 and SLT | 35285-34010 | Two plates on the valve body. Check the solenoid pins and plate orientation against the component figure. | [E150][catE150] · [35285][pnc35285] |
 | Solenoid lock plate, SL2 and SLU | 35285-34010 | Two plates on the valve body. Check the solenoid pins and plate orientation against the component figure. | [E150][catE150] · [35285][pnc35285] |
 | Torque converter | 32000-60280 | Setting bolts at the drive plate have two catalog callouts. Verify color, grade and location against Toyota before replacing. | [E143][catE143] · [32000][pnc32000] |
@@ -672,14 +672,14 @@ These additional entries use the same part numbers and fitment notes as the view
 | Transfer drain plug | 90341-18057 | Lower plug. Use a new 90430-18008 gasket. | [E082][catE082] [E146][catE146] · [36114C][pnc36114C] [36114F][pnc36114F] [36114G][pnc36114G] |
 | Transfer filler plug | 90341-18006 | No. 1 plug, superseded by 90341-A0002. Use a new 90430-18008 gasket. Keep the smaller detent and access plugs in place. | [E082][catE082] [E134][catE134] [E146][catE146] · [36114B][pnc36114B] [36114C][pnc36114C] [36114G][pnc36114G] [42110A][pnc42110A] |
 | Transfer front extension housing | 36105-60010 | Front output oil seal 90311-50014. | [E146][catE146] · [36105A][pnc36105A] [36105][pnc36105] |
-| Transfer front output shaft | 36209-60020 | — | [E146][catE146] · [36209A][pnc36209A] |
+| Transfer front output shaft | 36209-60020 | - | [E146][catE146] · [36209A][pnc36209A] |
 | Transfer ground cable | Check | Body ground eye at the rear transfer extension. Verify the lead and both ends on the truck. Plate 824374 shows 82046-60100 with smaller fasteners in the engine compartment and does not establish a transfer fit. | [E087][catE087] · [82046A][pnc82046A] · [Transfer ground](#part-transferbond) |
-| Transfer high gear | 36203-60100 | — | [E147][catE147] · [36203][pnc36203] |
+| Transfer high gear | 36203-60100 | - | [E147][catE147] · [36203][pnc36203] |
 | Transfer idler clutch sleeve | 36235-60050 | Idler sleeve on range fork No. 1. It couples both idler gears in L. | [E147][catE147] · [36235A][pnc36235A] |
-| Transfer idler gear | 36221-60140 | — | [E147][catE147] · [36221][pnc36221] |
+| Transfer idler gear | 36221-60140 | - | [E147][catE147] · [36221][pnc36221] |
 | Transfer idler low gear | 36224-60020 | The catalog calls it the lower idler gear. Bearing 90364-38016. | [E147][catE147] · [36221J][pnc36221J] [36224][pnc36224] |
-| Transfer input shaft and gear | 36212-60120 | — | [E147][catE147] · [36212][pnc36212] |
-| Transfer low gear | 36242-60170 | — | [E147][catE147] · [36242][pnc36242] |
+| Transfer input shaft and gear | 36212-60120 | - | [E147][catE147] · [36212][pnc36212] |
+| Transfer low gear | 36242-60170 | - | [E147][catE147] · [36242][pnc36242] |
 | Transfer oil pump cover | 36182-60011 | Three 90149-60053 screws. Align the groove with the housing oil hole. Drive shaft 36184-60060, drive rotor 36185-60030, driven rotor 36186-60010. | [E146][catE146] · [36182A][pnc36182A] [36184B][pnc36184B] [36185B][pnc36185B] [36186A][pnc36186A] · [Transfer pump and relief valve](#part-transferpump) |
 | Transfer oil pump plate | 36183-60012 | Three 91611-60620 bolts hold the plate. The smaller pump cover and its screws are separate. | [E146][catE146] · [36183A][pnc36183A] · [Transfer pump and relief valve](#part-transferpump) |
 | Transfer oil pump relief plug | 90341-18039 | Transfer rear housing relief screw plug. Seat 33469-60020, ball 90360-10003, spring 90501-10127. Apply the specified sealer to the plug threads. The filler and drain use other plugs. | [E146][catE146] [E148][catE148] · [33469A][pnc33469A] [36111F][pnc36111F] [36275B][pnc36275B] · [Transfer pump and relief valve](#part-transferpump) |
@@ -695,7 +695,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Transmission drain plug | 90341-10011 | External hex. Use a new 35178-30010 gasket. | [E149][catE149] · [35106A][pnc35106A] [35106B][pnc35106B] |
 | Transmission inner wire | 82125-35150 | Inside the transmission. Includes both ATF temperature sensors. Case O-ring 90301-21009. Catalog replacement 82125-60651. | [E073][catE073] · [82125A][pnc82125A] [82125G][pnc82125G] |
 | Transmission mount | 12371-50180 | Rear engine mounting insulator. The mark faces rearward. Distinguish the four insulator bolts from the two crossmember nuts. | [E102][catE102] · [12371][pnc12371] |
-| Transmission oil cooler | 32910-60130 | — | [E129][catE129] · [32910][pnc32910] |
+| Transmission oil cooler | 32910-60130 | - | [E129][catE129] · [32910][pnc32910] |
 | Transmission oil cooler hose, from radiator | 32943-60210 | Hose No.1. Confirm by tracing both ends before ordering. | [E129][catE129] · [32943][pnc32943] |
 | Transmission oil cooler hose, return | 32942-60290 | Outlet hose, PNC 32922A. | [E129][catE129] · [32922A][pnc32922A] |
 | Transmission oil cooler hose, to radiator | 32941-60290 | Inlet hose at the lower tank, PNC 32921D. | [E129][catE129] · [32921D][pnc32921D] |
@@ -710,7 +710,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Transmission oil strainer | 35330-60050 | Fit a new 90301-31014 O-ring. | [E150][catE150] · [35330A][pnc35330A] [35330][pnc35330] |
 | Transmission overflow plug | 90341-10021 | Recessed hex over the standpipe. Use a new 35178-30010 gasket. | [E149][catE149] · [35106B][pnc35106B] [35106Q][pnc35106Q] |
 | Transmission refill plug | 90341-18059 | WS side refill plug in the extension housing, catalog callout 35015P. O-ring 90301-15004 (35015Q). | [E120][catE120] · [35015P][pnc35015P] [35015Q][pnc35015Q] |
-| Transmission shift control rod | 33702-60090 | — | [E138][catE138] · [33702B][pnc33702B] |
+| Transmission shift control rod | 33702-60090 | - | [E138][catE138] · [33702B][pnc33702B] |
 | Transmission solenoid S1 | 35240-60020 | Three-way S1 from the May 2005 change. Check the valve body and socket position. | [E150][catE150] · [35240][pnc35240] |
 | Transmission solenoid S2 | 35230-60010 | Three-way S2. Keep S1 and S2 identified by location. | [E150][catE150] · [35230][pnc35230] |
 | Transmission solenoid SL1 | 35210-50010 | SL1 and SL2 have the same number. | [E150][catE150] · [35210][pnc35210] [35220][pnc35220] |
@@ -759,10 +759,10 @@ These additional entries use the same part numbers and fitment notes as the view
 | Connecting rod 6 | 13201-50032 | 8 needed. | [E091][catE091] · [13201][pnc13201] |
 | Connecting rod 7 | 13201-50032 | 8 needed. | [E091][catE091] · [13201][pnc13201] |
 | Connecting rod 8 | 13201-50032 | 8 needed. | [E091][catE091] · [13201][pnc13201] |
-| Crankshaft | 13411-50070 | — | [E091][catE091] · [13411][pnc13411] |
+| Crankshaft | 13411-50070 | - | [E091][catE091] · [13411][pnc13411] |
 | Crankshaft pulley | 13407-50091 | Crankshaft damper. The catalog directs 13407-50091 to 13407-50090. Check the installed mark. | [E091][catE091] · [13471][pnc13471] |
 | Crankshaft timing pulley | 13521-50022 | Crankshaft timing pulley inside the belt covers. Catalog replacement 13521-0F010. The external crankshaft damper is separate. | [E091][catE091] · [13521P][pnc13521P] |
-| Cylinder block | 11401-59777 | — | [E092][catE092] · [11401][pnc11401] |
+| Cylinder block | 11401-59777 | - | [E092][catE092] · [11401][pnc11401] |
 | Cylinder head | LH 11102-59055 / RH 11101-59195 | VVT-i cylinder heads from May 2005. The earlier RH head 11101-59235 is outside this build. Verify bank, casting, service assembly and supplied caps. | [E093][catE093] · [11101][pnc11101] [11102][pnc11102] · [Cylinder heads](#part-heads) · [Head cross-check](#part-headus) |
 | Cylinder head bolt set | 90910-02132 | One head bolt, ten per bank. Listed replacement 90910-02181. Plate washer 90201-10133 is separate. | [E093][catE093] · [11101A][pnc11101A] [11101B][pnc11101B] |
 | Cylinder head cover | LH 11202-50041 / RH 11201-50031 | Before January 2006. The catalog lists 11201-50041 for RH and 11202-0F020 for LH as replacements. Compare the hose fittings and seal kit. | [E093][catE093] · [11201][pnc11201] [11202][pnc11202] · [Cylinder heads](#part-heads) |
@@ -778,8 +778,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Engine mount | 12361-50121 | Front bonded insulator. Two per truck. Match the bolt wings, threaded stud and locator on the truck before ordering. | [E102][catE102] · [12361][pnc12361] · [Vehicle detail](#part-cp06) · [Front engine mounting](#part-mount06) |
 | Engine mount bracket | 12311-50090 | Catalog 110979-B lists two under the RH description. Toyota’s repair instructions distinguish L and R marks. Confirm each side and the installed mark by VIN before ordering. | [E102][catE102] · [12311][pnc12311] · [Front engine mounting](#part-mount06) · [Vehicle detail](#part-cp06) |
 | Engine mount stabilizer | 12381-50100 | Two front rubber covers. Each fits over its insulator, below the engine bracket. | [E102][catE102] · [12381][pnc12381] · [Front engine mounting](#part-mount06) · [Vehicle detail](#part-cp06) |
-| Engine oil dipstick | 15301-50080 | — | [E092][catE092] · [15301][pnc15301] |
-| Engine oil drain plug gasket | 90430-12031 | — | [E092][catE092] · [12101B][pnc12101B] |
+| Engine oil dipstick | 15301-50080 | - | [E092][catE092] · [15301][pnc15301] |
+| Engine oil drain plug gasket | 90430-12031 | - | [E092][catE092] · [12101B][pnc12101B] |
 | Exhaust valves, cylinder 1 | 13715-50070 | Two per cylinder. Catalog replacement 13715-0F020. Confirm valve and seat dimensions on a rebuilt head. | [E090][catE090] · [13715][pnc13715] · [Cylinder heads](#part-heads) |
 | Exhaust valves, cylinder 2 | 13715-50070 | Two per cylinder. Catalog replacement 13715-0F020. Confirm valve and seat dimensions on a rebuilt head. | [E090][catE090] · [13715][pnc13715] · [Cylinder heads](#part-heads) |
 | Exhaust valves, cylinder 3 | 13715-50070 | Two per cylinder. Catalog replacement 13715-0F020. Confirm valve and seat dimensions on a rebuilt head. | [E090][catE090] · [13715][pnc13715] · [Cylinder heads](#part-heads) |
@@ -797,16 +797,16 @@ These additional entries use the same part numbers and fitment notes as the view
 | Intake valves, cylinder 6 | 13711-50060 | Two per cylinder. Catalog replacement 13711-0F010. Check stem seals separately. | [E090][catE090] · [13711A][pnc13711A] [13711][pnc13711] · [Cylinder heads](#part-heads) |
 | Intake valves, cylinder 7 | 13711-50060 | Two per cylinder. Catalog replacement 13711-0F010. Check stem seals separately. | [E090][catE090] · [13711A][pnc13711A] [13711][pnc13711] · [Cylinder heads](#part-heads) |
 | Intake valves, cylinder 8 | 13711-50060 | Two per cylinder. Catalog replacement 13711-0F010. Check stem seals separately. | [E090][catE090] · [13711A][pnc13711A] [13711][pnc13711] · [Cylinder heads](#part-heads) |
-| No.1 oil pan | 12111-50092 | — | [E092][catE092] · [12101][pnc12101] |
-| No.2 oil pan | 12102-50090 | — | [E092][catE092] · [12102A][pnc12102A] |
+| No.1 oil pan | 12111-50092 | - | [E092][catE092] · [12101][pnc12101] |
+| No.2 oil pan | 12102-50090 | - | [E092][catE092] · [12102A][pnc12102A] |
 | Oil control valve filter | 15678-46020 | One oil control valve filter per bank, two per engine. | [E093][catE093] · [15678A][pnc15678A] · [Cylinder heads](#part-heads) |
-| Oil dipstick guide | 11452-50121 | — | [E092][catE092] · [11452][pnc11452] |
-| Oil filler cap | 12180-50031 | — | [E093][catE093] · [12108][pnc12108] |
+| Oil dipstick guide | 11452-50121 | - | [E092][catE092] · [11452][pnc11452] |
+| Oil filler cap | 12180-50031 | - | [E093][catE093] · [12108][pnc12108] |
 | Oil filler cap housing | 12185-50020 | Install with a new 12196-50010 gasket and two nuts. The studs stay on the LH cylinder head cover. | [E093][catE093] · [12185A][pnc12185A] [12185][pnc12185] · [VVT-i engine cover and filler](#part-bank06) |
-| Oil filler housing gasket | 12196-50010 | — | [E093][catE093] · [12185A][pnc12185A] |
+| Oil filler housing gasket | 12196-50010 | - | [E093][catE093] · [12185A][pnc12185A] |
 | Oil filter | 90915-YZZD3 | Service filter replacing 90915-20004. Confirm the installed filter base and sealing surface. | [E103][catE103] · [15600][pnc15600] |
-| Oil filter bracket | 15609-50100 | — | [E103][catE103] · [15609][pnc15609] |
-| Oil pan baffle plate | 12121-50100 | — | [E092][catE092] · [12121][pnc12121] |
+| Oil filter bracket | 15609-50100 | - | [E103][catE103] · [15609][pnc15609] |
+| Oil pan baffle plate | 12121-50100 | - | [E092][catE092] · [12121][pnc12121] |
 | Oil pan drain plug | 90341-12023 | The gasket is 90430-12031. | [E092][catE092] · [12101A][pnc12101A] [12101B][pnc12101B] |
 | Oil pump | 15100-50040 | Oil pump for the May 2005-on engine. Check O-ring 96721-24025 and front seal 90311-43006 separately. | [E095][catE095] [E108][catE108] · [11381C][pnc11381C] [15100B][pnc15100B] [15100C][pnc15100C] [15100][pnc15100] |
 | Oil pump body cover | 15100-50040 | In engine oil pump. The pump body cover comes off for inspection. No separate cover number for this build. | [E095][catE095] · [15100][pnc15100] · [Oil pump](#part-oilpump) |
@@ -834,13 +834,13 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear timing belt plate | LH 11342-50021 / RH 11341-50020 | Main rear stamping from May 2005. One 91621-B0610 per side. RH stud 90109-06320 differs from the 90109-06321 on the LH pickup. | [E087][catE087] [E108][catE108] · [11341][pnc11341] [11342][pnc11342] · [Belt drives](#part-timing) · [Camshafts](#part-cams) · [Camshaft cross-check](#part-camsus) |
 | Spark plug tubes | Check | Plug tube gasket 11193-50010, four per bank. No separate tube number verified for this head. | [E093][catE093] · [11193A][pnc11193A] [11193][pnc11193] · [Cylinder heads](#part-heads) |
 | Timing belt | 13568-09070 | Replaces 13568-59095. | [E090][catE090] · [13568][pnc13568] |
-| Timing belt cover No.1 | 11302-50040 | — | [E108][catE108] · [11322A][pnc11322A] |
+| Timing belt cover No.1 | 11302-50040 | - | [E108][catE108] · [11322A][pnc11322A] |
 | Timing belt cover No.2 | 11303-50030 | Catalog replacement 11303-AC010. | [E108][catE108] · [11303B][pnc11303B] |
 | Timing belt cover No.3 | LH 11308-50030 / RH 11304-50020 | LH cover lists 11308-AC010 as replacement. Confirm the sensor and wire retainers. | [E108][catE108] · [11304C][pnc11304C] [11308C][pnc11308C] |
 | Timing belt cover No.3 gasket | Check | RM000000SLB004X steps 9 and 11 fit a gasket to each upper cover. No separate No.3 seal number verified on the VVT-i plate. Check supply with LH 11308-50030, now 11308-AC010, or RH 11304-50020. The catalog lists 11338-50010 under No.2. | [E108][catE108] · [11304C][pnc11304C] [11308C][pnc11308C] [11338][pnc11338] · [Timing cover seals](#part-tbseal) |
 | Timing belt idler No.1 | 13505-50030 | Pivoting timing belt roller. Catalog replacement 13505-0F010. The external drive belt has separate idlers. | [E090][catE090] · [13505][pnc13505] · [Belt drives](#part-timing) |
 | Timing belt idler No.2 | 13503-50011 | Fixed timing belt roller. Catalog replacement 13503-0F010. The external drive belt has separate idlers. | [E090][catE090] · [13502][pnc13502] · [Belt drives](#part-timing) |
-| Timing belt tensioner | 13540-50030 | — | [E090][catE090] · [13540E][pnc13540E] |
+| Timing belt tensioner | 13540-50030 | - | [E090][catE090] · [13540E][pnc13540E] |
 | V-bank cover | 11209-50210 | May 2005 on. US EPC 1104 figure 113628F shows two 91511-G0622 bolts at the front and two 90176-06023 nuts at the rear. The four brackets remain on the intake manifold. | [E093][catE093] [E108][catE108] · [11209][pnc11209] · [VVT-i engine cover and filler](#part-bank06) |
 | Valve springs, exhaust 1 | 90501-29059 | Pair for cylinder 1, exhaust side. Each valve uses one spring. 32 per engine. | [E090][catE090] · [13711B][pnc13711B] · [Camshafts](#part-cams) · [Camshaft cross-check](#part-camsus) |
 | Valve springs, exhaust 2 | 90501-29059 | Pair for cylinder 2, exhaust side. Each valve uses one spring. 32 per engine. | [E090][catE090] · [13711B][pnc13711B] · [Camshafts](#part-cams) · [Camshaft cross-check](#part-camsus) |
@@ -875,7 +875,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Crankshaft position sensor | 90919-05035 | Crank pickup on oil pump, catalog 15100R. Replaced by 90919-A5001. | [E095][catE095] · [15100R][pnc15100R] · [Cam position sensor bulletin](#part-camtsb) |
 | Crankshaft position sensor rotor | 19315-50020 | The catalog calls it a crank angle sensor plate. | [E091][catE091] · [19315][pnc19315] |
 | EFI relay | 85915-30050 | The catalog calls it the main relay. | [E056][catE056] · [85915A][pnc85915A] · [Circuit locations](#part-ewd) |
-| Engine ECU | 89661-60C62 | U.S. production in 2005 used 89661-60C60 in May–July, 89661-60C61 in August–October and 89661-60C62 from November. The catalog supersedes both earlier units to 89661-60C62. Verify the VIN, calibration, immobilizer and installed label. | [E056][catE056] · [89661][pnc89661] · [Engine computer](#part-ecm) |
+| Engine ECU | 89661-60C62 | U.S. production in 2005 used 89661-60C60 in May to July, 89661-60C61 in August to October and 89661-60C62 from November. The catalog supersedes both earlier units to 89661-60C62. Verify the VIN, calibration, immobilizer and installed label. | [E056][catE056] · [89661][pnc89661] · [Engine computer](#part-ecm) |
 | Engine room R/B cover | 82677-60051 | Upper junction block cover No. 2 from May 2005. Check the latch positions and printed fuse layout on the large LH engine compartment box. | [E082][catE082] · [82677][pnc82677] · [Engine bay relays](#part-bayfuse) |
 | Engine room R/B No.8 cover | Check | Cover for the auxiliary block at the left front tower. Match the case and clips. Separate cover supply has not been confirmed. | [E082][catE082] · [82740A][pnc82740A] · [Engine bay relays](#part-bayfuse) |
 | Engine room relay block (R/B) | 82720-60081 | Main LH engine room junction block, from May 2005. Compare the supplied sockets and cover. The small relay blocks have separate listings. | [E082][catE082] · [82720][pnc82720] [82740A][pnc82740A] [82740][pnc82740] · [Engine bay relays](#part-bayfuse) · [Engine junction block](#part-mainjb) |
@@ -931,7 +931,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
 | Air injection rail on exhaust manifold | LH 17105-50200 / RH 17104-50210 | In exhaust manifold. | [E100][catE100] · [17104][pnc17104] [17105][pnc17105] |
-| Air-fuel ratio sensor | LH 89467-71020 / RH 89467-60020 | Upstream air–fuel sensor 1. Threaded type on both banks. Check connector and VIN. | [E082][catE082] · [89467B][pnc89467B] · [Vehicle detail](#part-cp06) |
+| Air-fuel ratio sensor | LH 89467-71020 / RH 89467-60020 | Upstream air-fuel sensor 1. Threaded type on both banks. Check connector and VIN. | [E082][catE082] · [89467B][pnc89467B] · [Vehicle detail](#part-cp06) |
 | Converter core 1 | LH 17401-50240 / RH 17401-50230 | In catalyst and front pipe assembly. Internal ceramic section shown for identification. Verify bank, emissions label and VIN. | [E097][catE097] · [17410][pnc17410] · [Exhaust assemblies](#part-pipe) |
 | Converter core 2 | LH 17401-50240 / RH 17401-50230 | In catalyst and front pipe assembly. Internal ceramic section shown for identification. Verify bank, emissions label and VIN. | [E097][catE097] · [17410][pnc17410] · [Exhaust assemblies](#part-pipe) |
 | Exhaust catalytic converter | LH 17401-50240 / RH 17401-50230 | In front exhaust pipe. U.S. side-specific front assemblies. Verify emissions label and VIN before ordering. | [E097][catE097] · [17410][pnc17410] |
@@ -959,7 +959,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Exhaust pipe gasket, tail | 17451-50050 | Center to tail at the clamp. | [E097][catE097] · [17420X][pnc17420X] |
 | Exhaust resonator | 17405-50040 | In tail pipe. | [E097][catE097] · [17430][pnc17430] |
 | Exhaust support heat insulator | 17551-50091 | Heat shield at the damper and No.3 support. Floor shields are separate. | [E097][catE097] · [17551][pnc17551] · [Exhaust assemblies](#part-pipe) |
-| Exhaust tail pipe | 17405-50040 | — | [E097][catE097] · [17430][pnc17430] |
+| Exhaust tail pipe | 17405-50040 | - | [E097][catE097] · [17430][pnc17430] |
 | Muffler control valve | 17403-50151 | In center exhaust pipe. Center section with integral main muffler. Check the two inlets. | [E097][catE097] · [17420][pnc17420] |
 | Muffler inner pipes and walls | 17403-50151 | In center exhaust pipe. Center section with integral main muffler. Check the two inlets. | [E097][catE097] · [17420][pnc17420] |
 | Oxygen sensor, between catalyst bricks | LH 89465-60290 / RH 89465-60300 | Heated oxygen sensor No.2, after the front catalyst on each bank. Threaded type. Verify bank, connector and VIN. | [E082][catE082] · [89465][pnc89465] · [Vehicle detail](#part-cp06) · [Exhaust assemblies](#part-pipe) |
@@ -974,11 +974,11 @@ These additional entries use the same part numbers and fitment notes as the view
 | Driver heel pad | Check | The driver wear pad is represented with the floor carpet. The separate front floor mat pad 58517-60030 is drawn farther back. Confirm location before ordering. | [E013][catE013] · [58510D][pnc58510D] [58517C][pnc58517C] · [Floor carpet](#part-floor) |
 | Front door scuff plate | LH 67914-60032-B1 / RH 67913-60042-B1 | Stone replacements for LH 67914-60030-B1 and RH 67913-60040-B1. Ivory uses -A1. | [E024][catE024] · [67913B][pnc67913B] [67914B][pnc67914B] · [Interior trim](#part-trim) |
 | Front floor carpet | 58510-60Y10-B0 | Stone service carpet replaces 58510-6C153-B1. Ivory 58510-60Y10-A0 replaces 58510-6C153-A1. Verify anchor cutouts. | [E013][catE013] · [58510D][pnc58510D] · [Floor carpet](#part-floor) |
-| Front floor panel | 58111-6A531 | — | [E020][catE020] · [58111][pnc58111] |
+| Front floor panel | 58111-6A531 | - | [E020][catE020] · [58111][pnc58111] |
 | Instrument panel brace mounting bracket | 58193-60031 | Body-side bracket at the transmission tunnel. PNC 58193. The support ears are estimated. | [E020][catE020] · [58193][pnc58193] · [Instrument panel braces](#part-braces06) |
 | Navigation disc cover | Check | Rear access cover under the RH front seat, two retainers on the observed US navigation installation. Match trim and check the vehicle. A separate cover number has not been established. | [Navigation and camera](#part-avnav) · [Audio equipment](#part-audio) |
 | Rear door scuff plate | LH 67918-60141-B0 / RH 67917-60151-B0 | Stone service pair for LH 67918-60030-B1 and RH 67917-60040-B1. Ivory service pair uses -A0. The two-screw tread plate is separate. | [E024][catE024] · [67917C][pnc67917C] [67918B][pnc67918B] · [Interior trim](#part-trim) |
-| Rear floor panel | 58311-60460 | — | [E033][catE033] · [58311][pnc58311] |
+| Rear floor panel | 58311-60460 | - | [E033][catE033] · [58311][pnc58311] |
 | Rear No.1 seat floor striker | Check | Two second-row floor assemblies. LH 72607-60030 spans the two left-seat hooks. RH 72607-60020 matches the single right-seat hook. Two center openings share a surround. | [E038][catE038] · [72607B][pnc72607B] [72608A][pnc72608A] · [Second row](#part-row2) |
 | Rear step plate | LH 58626-60020-B1 / RH 58625-60020-B1 | Small two-screw plates at rear passenger footwells, Stone. Original Ivory -A1 now cross-lists to Stone. Distinct from the long scuff plates. | [E013][catE013] · [58625D][pnc58625D] [58626D][pnc58626D] · [Floor carpet](#part-floor) |
 
@@ -988,11 +988,11 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Body mount bracket 1 | LH 51701-60090 / RH 51701-60090 | — | [E014][catE014] · [51701][pnc51701] [51702][pnc51702] |
-| Body mount bracket 2 | LH 51704-60050 / RH 51703-60060 | — | [E014][catE014] · [51703][pnc51703] [51704][pnc51704] |
-| Body mount bracket 3 | LH 51731-60140 / RH 51731-60140 | — | [E014][catE014] · [51705B][pnc51705B] [51706B][pnc51706B] |
-| Body mount bracket 4 | LH 51708-60050 / RH 51707-60070 | — | [E014][catE014] · [51707C][pnc51707C] [51708A][pnc51708A] |
-| Body mount bracket 5 | LH 51709-60060 / RH 51709-60060 | — | [E014][catE014] · [51709C][pnc51709C] [51709D][pnc51709D] |
+| Body mount bracket 1 | LH 51701-60090 / RH 51701-60090 | - | [E014][catE014] · [51701][pnc51701] [51702][pnc51702] |
+| Body mount bracket 2 | LH 51704-60050 / RH 51703-60060 | - | [E014][catE014] · [51703][pnc51703] [51704][pnc51704] |
+| Body mount bracket 3 | LH 51731-60140 / RH 51731-60140 | - | [E014][catE014] · [51705B][pnc51705B] [51706B][pnc51706B] |
+| Body mount bracket 4 | LH 51708-60050 / RH 51707-60070 | - | [E014][catE014] · [51707C][pnc51707C] [51708A][pnc51708A] |
+| Body mount bracket 5 | LH 51709-60060 / RH 51709-60060 | - | [E014][catE014] · [51709C][pnc51709C] [51709D][pnc51709D] |
 | Body mount cushion 1 | 52201-60050 | No.1 front mount. Lower cushion 52202-60030, bolt 52217-60020, sleeve 90440-17040 and new nut 94184-01001. | [E007][catE007] · [52201A][pnc52201A] [52202B][pnc52202B] [52217][pnc52217] · [Body mounts](#part-mounts) |
 | Body mount cushion 2 | 52203-60060 | No.2 flanged cushion. Stopper 52216-60020, bolt 52217-60030 and new nut 94184-01001. Each flange has two bolts. | [E007][catE007] · [52203C][pnc52203C] [52217A][pnc52217A] · [Body mounts](#part-mounts) |
 | Body mount cushion 3 | 52205-60020 | No.3 upper cushion. Lower cushion 52206-60020, bolt 52217-60010, sleeve 90440-17034 and new nut 94184-01001. | [E007][catE007] · [52205D][pnc52205D] [52206A][pnc52206A] [52217B][pnc52217B] · [Body mounts](#part-mounts) |
@@ -1002,12 +1002,12 @@ These additional entries use the same part numbers and fitment notes as the view
 | Center crossmember | 51205-60140 | Frame crossmember No.5, catalog position 51205C. Verify the rail joints. | [E014][catE014] · [51205C][pnc51205C] · [Frame](#part-frame) |
 | Engine crossmember | 51202-60230 | Frame crossmember No.2 under the engine, catalog position 51203. Match the shape to the frame diagram. | [E014][catE014] · [51203][pnc51203] · [Frame](#part-frame) |
 | Frame side rail | 51001-6C590 | In frame (with AHC). AHC frame. U.S. conventional suspension frame 51001-6C121. Inspect front reinforcements and welded joints separately. | [E014][catE014] · [51100F][pnc51100F] [51143A][pnc51143A] [51144A][pnc51144A] · [Frame](#part-frame) |
-| Front crossmember | 51201-60140 | — | [E014][catE014] · [51201A][pnc51201A] |
+| Front crossmember | 51201-60140 | - | [E014][catE014] · [51201A][pnc51201A] |
 | Front shock tower | LH 51502-60020 / RH 51501-60010 | Suspension arm support at the upper front tower on each rail. Confirm which welded sections the supplier includes. | [E014][catE014] · [51501][pnc51501] [51502][pnc51502] · [Frame](#part-frame) |
 | Front suspension crossmember | 51230-60010 | Frame crossmember No.3, callout 51204. Verify the installed four-bolt attachment. | [E014][catE014] · [51204][pnc51204] · [Frame](#part-frame) |
 | Lower arm bracket, front | 51001-6C590 | In frame (with AHC). | [E014][catE014] · [51100F][pnc51100F] |
 | Lower arm bracket, rear | 51001-6C590 | In frame (with AHC). | [E014][catE014] · [51100F][pnc51100F] |
-| Rear crossmember | 51290-60010 | — | [E014][catE014] · [51291][pnc51291] |
+| Rear crossmember | 51290-60010 | - | [E014][catE014] · [51291][pnc51291] |
 | Rear lateral rod bracket | 51001-6C590 | In frame (with AHC). | [E014][catE014] · [51100F][pnc51100F] |
 | Rear lower link bracket | LH 51509-60020 / RH 51508-60020 | The catalog calls it the lower control link bracket. | [E014][catE014] · [51508C][pnc51508C] [51509C][pnc51509C] |
 | Rear spring seat | 51001-6C590 | In frame (with AHC). | [E014][catE014] · [51100F][pnc51100F] |
@@ -1026,7 +1026,7 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Cowl top panel | 55700-6A650 | — | [E010][catE010] · [55701][pnc55701] |
+| Cowl top panel | 55700-6A650 | - | [E010][catE010] · [55701][pnc55701] |
 | Cowl top ventilator louver | 55781-60110 | Right half. The left half is 55782-60030. Cold area trucks have 55781-60130 and 55782-60050. | [E010][catE010] · [55781D][pnc55781D] [55782D][pnc55782D] |
 | Dash panel (firewall) | 55101-60B00 | For trucks with AHC. | [E019][catE019] · [55101][pnc55101] |
 | Fender to hood bumper | 53384-35010 | Triangular rubber stop. Toyota 530604F, one on each fender. The screw-in hood cushions are separate. | [E022][catE022] · [53384A][pnc53384A] · [Hood fittings](#part-hood) |
@@ -1046,8 +1046,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Hood lock support | 53209-60091 | The catalog calls it the hood lock brace. | [E019][catE019] · [53209][pnc53209] |
 | Hood release cable | 53630-60110 | Toyota 530597D shows guard 53629-60040. The mounting tabs are schematic. The release lever depends on trim color. | [E023][catE023] · [53601][pnc53601] [53629][pnc53629] [53630][pnc53630] · [Hood fittings](#part-hood) |
 | Hood to cowl top seal | 53383-60031 | Toyota 550469-E. Ten 90467-08108 clips across the louver halves. | [E010][catE010] · [53383A][pnc53383A] [53383][pnc53383] · [Hood fittings](#part-hood) |
-| Horn, high | 86510-60240 | — | [E067][catE067] · [86510][pnc86510] |
-| Horn, low | 86520-60200 | — | [E067][catE067] · [86520][pnc86520] |
+| Horn, high | 86510-60240 | - | [E067][catE067] · [86510][pnc86510] |
+| Horn, low | 86520-60200 | - | [E067][catE067] · [86520][pnc86520] |
 | Radiator grille | 53101-60360 | May 2005 onward. Check the two lower retainers 90467-13075 in Toyota 530598C. The repair article calls out the three upper screws. Adhesive emblem 90975-02076 is separate. | [E011][catE011] [E028][catE028] · [53111][pnc53111] [75311][pnc75311] · [Grille and emblem](#part-grille) |
 | Radiator grille emblem | 90975-02076 | May 2005 onward. Toyota 75-51, code 75311. The replacement listing is 90975-C2007. Match the wide adhesive-backed emblem, about 170 mm across. | [E011][catE011] [E028][catE028] · [53111][pnc53111] [75311][pnc75311] · [Grille and emblem](#part-grille) |
 | Radiator support | 53201-60180 / LH 53203-60092 / RH 53202-60062 | Radiator support assembly and sided supports. Upper support 53205-60040. Confirm weld and repair boundaries. | [E019][catE019] · [53201][pnc53201] [53202][pnc53202] [53203][pnc53203] [53205][pnc53205] · [Body structure](#part-shell) |
@@ -1058,13 +1058,13 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Front door belt moulding | LH 75720-60061 / RH 75710-60061 | — | [E027][catE027] · [75710][pnc75710] [75720][pnc75720] |
+| Front door belt moulding | LH 75720-60061 / RH 75710-60061 | - | [E027][catE027] · [75710][pnc75710] [75720][pnc75720] |
 | Front door bezel cap | LH 69298-60010-B0 / RH 69297-60010-B0 | No. 2 handle bezel, Stone. Ivory LH 69298-60010-A0 and RH 69297-60010-A0. The cap hides one screw. | [E016][catE016] [E030][catE030] · [69297A][pnc69297A] [69297C][pnc69297C] [69298A][pnc69298A] [69298C][pnc69298C] · [Door handles, seals and switches](#part-doortrim06) |
 | Front door check | LH 68620-60080 / RH 68610-60090 | Complete check assembly. Separate check covers LH 68622-53010 and RH 68621-53010 now use LH 68622-0E010 and RH 68621-0E010. | [E017][catE017] [E031][catE031] · [68610B][pnc68610B] [68620][pnc68620] [68621A][pnc68621A] [68621C][pnc68621C] [68622A][pnc68622A] [68622C][pnc68622C] · [Side doors](#part-doors) |
 | Front door check bracket | LH 68620-60080 / RH 68610-60090 | In front door check assembly. Shown separately for motion. Match the pivot and guide together. | [E017][catE017] · [68610B][pnc68610B] [68620][pnc68620] [68621A][pnc68621A] [68622C][pnc68622C] · [Side doors](#part-doors) |
 | Front door check cover | LH 68622-0E010 / RH 68621-0E010 | Service covers replace LH 68622-53010 and RH 68621-53010. | [E017][catE017] [E031][catE031] · [68621A][pnc68621A] [68621C][pnc68621C] [68622A][pnc68622A] [68622C][pnc68622C] · [Side doors](#part-doors) |
 | Front door check guide | LH 68620-60080 / RH 68610-60090 | In front door check assembly. Shown separately for motion. Match the pivot and guide together. | [E017][catE017] · [68610B][pnc68610B] [68620][pnc68620] [68621A][pnc68621A] [68622C][pnc68622C] · [Side doors](#part-doors) |
-| Front door courtesy lamp | LH 81310-33010 / RH 81230-33010 | — | [E069][catE069] · [81230D][pnc81230D] [81230E][pnc81230E] [81230F][pnc81230F] [81230G][pnc81230G] |
+| Front door courtesy lamp | LH 81310-33010 / RH 81230-33010 | - | [E069][catE069] · [81230D][pnc81230D] [81230E][pnc81230E] [81230F][pnc81230F] [81230G][pnc81230G] |
 | Front door frame bracket garnish, lower | LH 67492-60070 / RH 67491-60070 | Inside sail trim at the mirror mounting. | [E017][catE017] · [67491A][pnc67491A] [67492A][pnc67492A] · [Side doors](#part-doors) |
 | Front door glass | LH 68102-60231 / RH 68101-60231 | 5 mm green front door glass. | [E017][catE017] · [68101][pnc68101] [68102][pnc68102] · [Side doors](#part-doors) |
 | Front door hinge leaf, lower | LH 68710-22081 / RH 68720-22071 | In front lower door hinge assembly. The moving leaf is shown separately for door motion. | [E018][catE018] · [68710][pnc68710] [68720][pnc68720] [68730][pnc68730] [68740][pnc68740] · [Side doors](#part-doors) |
@@ -1081,7 +1081,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Front door outside moulding | LH 75732-60120 / RH 75731-60120 | Add B1 LH or B0 RH for 056, 1D2, 1F7 or 4R3. Use B2 LH or B1 RH for 8R3 and D0 both sides for 1E9, 202 or 3Q2. | [E027][catE027] · [75731A][pnc75731A] [75732A][pnc75732A] · [Paint suffixes](#part-paint) |
 | Front door panel | LH 67002-60591 / RH 67001-60591 | For doors with side moulding. Without moulding the numbers are 67001-60581 (right) and 67002-60581 (left). | [E017][catE017] · [67001][pnc67001] [67002][pnc67002] |
 | Front door power window switch | LH 84040-60091 / RH 84030-60060 | The left one is the master switch at the driver. | [E082][catE082] · [84810][pnc84810] [84820][pnc84820] |
-| Front door service hole cover | LH 67802-60011 / RH 67801-60011 | — | [E017][catE017] · [67831][pnc67831] [67832][pnc67832] · [Side doors](#part-doors) |
+| Front door service hole cover | LH 67802-60011 / RH 67801-60011 | - | [E017][catE017] · [67831][pnc67831] [67832][pnc67832] · [Side doors](#part-doors) |
 | Front door trim board | LH 67660-60341-B1 / RH 67650-60321-B1 | Stone, replaces the -B0 pair. Ivory service pair LH 67660-60341-A1 and RH 67650-60321-A1. | [E017][catE017] · [67601][pnc67601] [67602][pnc67602] · [Side doors](#part-doors) |
 | Front door trim screw caps | 90950-01800 | Base number only. Match both colors. Trim 00 uses -A1 Ivory and -E5 Sandal Wood. Trim 10 uses -B9 Stone and -P0 Dark Gray. Verify the tag and match each cap. | [E017][catE017] · [67601G][pnc67601G] [67601N][pnc67601N] · [Door handles, seals and switches](#part-doortrim06) |
 | Front door unlock switch | LH 84903-60020 / RH 84903-60010 | EM0011U D18 LH and D19 RH. Toyota code 84903A identifies the switch on each front key cylinder. Back door 84903-60040 is separate. | [E082][catE082] · [84903A][pnc84903A] · [Side doors](#part-doors) · [Front door keys and switches](#part-doorbarrel) |
@@ -1154,9 +1154,9 @@ These additional entries use the same part numbers and fitment notes as the view
 | Front shock lower nut | 90179-14045 | Flange nut at the front shock eye. Match the 90119-14093 through-bolt. | [E122][catE122] [E126][catE126] · [Front suspension](#part-fshock) |
 | Front shock top nut | 90177-16001 | AHC front shock stem nut. Verify the tabbed cushion and upper stem before fitting. | [E126][catE126] [E137][catE137] · [Front suspension](#part-fshock) |
 | Front shock upper cushion | 90948-01076 | AHC cushion No.2 above the frame. Tabbed retainer 48597-60021 and retainer No.3 90948-02182 are separate. | [E126][catE126] · [48510P][pnc48510P] [48510Q][pnc48510Q] [48597][pnc48597] · [Front suspension](#part-fshock) |
-| Front stabilizer bar | 48811-60180 | — | [E126][catE126] · [48811][pnc48811] |
+| Front stabilizer bar | 48811-60180 | - | [E126][catE126] · [48811][pnc48811] |
 | Front stabilizer bar bracket | LH 48824-60110 / RH 48824-60100 | The rubber bushing is 48815-60111. | [E126][catE126] · [48815][pnc48815] [48824A][pnc48824A] [48829A][pnc48829A] |
-| Front stabilizer link | 48820-60032 | — | [E126][catE126] · [48810][pnc48810] [48820B][pnc48820B] |
+| Front stabilizer link | 48820-60032 | - | [E126][catE126] · [48810][pnc48810] [48820B][pnc48820B] |
 | Front upper ball joint dust cover | 43324-69035 | Use new dust cover and wire with the boot kit grease. | [E121][catE121] · [43324B][pnc43324B] [43324C][pnc43324C] · [Knuckle and arms](#part-fball) |
 | Front upper ball joint nut and cotter pin | 90171-14010 | Upper nut. Fit a new cotter pin 95381-03025. | [E121][catE121] · [43350A][pnc43350A] [43360A][pnc43360A] · [Knuckle and arms](#part-fball) |
 | Front upper ball joint stud | LH 48630-60010 / RH 48610-60030 | In upper suspension arm. Toyota supplies the joint with the arm. A replacement dust cover is listed separately. | [E121][catE121] · [48610][pnc48610] [48630][pnc48630] · [Knuckle and arms](#part-fball) |
@@ -1176,7 +1176,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Torsion bar anchor bushing | 48177-60010 | Two on the transverse 48680 support. Verify the installed support and bolt sizes. | [E126][catE126] · [48177][pnc48177] · [Torsion bars and arm pivots](#part-bar06) |
 | Torsion bar anchor swivel | 48169-60010 | Threaded rocker at the support above the anchor arm. Check the side grooves and orientation. | [E126][catE126] · [48169A][pnc48169A] [48169B][pnc48169B] · [Torsion bars and arm pivots](#part-bar06) |
 | Torsion bar spring | LH 48162-60040 / RH 48161-60040 | For trucks with AHC. Without AHC, the numbers are 48161-60030 and 48162-60030. | [E126][catE126] · [48161][pnc48161] [48162][pnc48162] |
-| Torsion bar torque arm | LH 48167-60020 / RH 48167-60010 | — | [E121][catE121] · [48167C][pnc48167C] [48167D][pnc48167D] |
+| Torsion bar torque arm | LH 48167-60020 / RH 48167-60010 | - | [E121][catE121] · [48167C][pnc48167C] [48167D][pnc48167D] |
 | Torsion bar torque arm bolt | 90105-16061 | Long through-bolt at the forward torque arm. The retained short bolt in the lower arm is 90105-16062. | [E121][catE121] · [Torsion bars and arm pivots](#part-bar06) |
 | Torsion bar torque arm nuts | 94130-01601 | Two per side on this model year. Check thread and bolt condition before loading the bar. | [E121][catE121] · [Torsion bars and arm pivots](#part-bar06) |
 
@@ -1186,7 +1186,7 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Canister air hose | Check | Short A–B hose on the canister assembly. No separate hose number confirmed. | [E021][catE021] · [77740][pnc77740] · [EVAP](#part-can) |
+| Canister air hose | Check | Short A to B hose on the canister assembly. No separate hose number confirmed. | [E021][catE021] · [77740][pnc77740] · [EVAP](#part-can) |
 | Canister filter | 77706-60030 | Filter subassembly with offset bracket and hoses in the diagram. Verify supplied tubes and end fittings. | [E021][catE021] · [77706][pnc77706] · [EVAP](#part-can) |
 | Canister pump module | Check | L5 combines the leak pump, valve and pressure sensor. Check the contents of canister 77740-60450. Earlier separate vapor sensor 89461-35010 is outside this build. | [E021][catE021] [E056][catE056] · [77740][pnc77740] [89460][pnc89460] · [EVAP](#part-can) |
 | Charcoal canister | 77740-60450 | From May 2005. Above the spare. Confirm pump module and hose contents before ordering. | [E021][catE021] · [77740][pnc77740] · [EVAP](#part-can) · [Vehicle detail](#part-cp06) |
@@ -1217,19 +1217,19 @@ These additional entries use the same part numbers and fitment notes as the view
 | Fuel pump O-ring | Check | Use a new pump O-ring. Confirm kit contents with 23220-50160. The tank plate gasket and damper seals are separate. | [E098][catE098] · [23220][pnc23220] · [Pump assembly](#part-pump) |
 | Fuel pump plate and sender gauge | 77024-60180 | Fuel suction plate. The sender gauge is 83320-60340. Install a new plate gasket 77169-33020. | [E021][catE021] [E082][catE082] · [77024A][pnc77024A] [77169A][pnc77169A] [83320][pnc83320] · [Pump assembly](#part-pump) |
 | Fuel pump relay (F/PUMP) | 90987-04004 | Fuel pump speed-select relay. Listed replacement 90084-98032. Distinguish the circuit opening relay. | [E056][catE056] [E082][catE082] · [28380][pnc28380] [85912][pnc85912] [85930K][pnc85930K] · [Engine bay relays](#part-bayfuse) |
-| Fuel pump resistor | 23080-50170 | — | [E082][catE082] · [28380A][pnc28380A] |
+| Fuel pump resistor | 23080-50170 | - | [E082][catE082] · [28380A][pnc28380A] |
 | Fuel return and EVAP hose clips | 90464-00817 | PNC 23271J. Two clips pair the 23273C return hose with the 77754 canister outlet hose on US plates 221766G and 771712-A. Their spacing is estimated. The quick connector has a separate clamp. | [E098][catE098] · [23271J][pnc23271J] · [Fuel and canister hose retainers](#part-evapclips06) |
 | Fuel return hose | 95337-08009 | Short hose between regulator and No. 3 pipe. Diagram 221766G shows 23271F No. 2 with two spring clips. Confirm the end sizes on the truck. | [E098][catE098] · [23271F][pnc23271F] [23273C][pnc23273C] · [Supply and return](#part-lexfi) · [Fuel pressure regulator](#part-reg) · [Fuel return hose](#part-fueljoint) |
 | Fuel return hose, to the frame | 23273-50050 | Quick-connect hose from the No. 3 return pipe down to the frame return tube. Diagram 771712-A identifies 23273C. The frame-side clamp is 23842-50010, replaced by 23842-0P030. | [E098][catE098] · [23273C][pnc23273C] [23842A][pnc23842A] · [Fuel return hose](#part-fueljoint) |
 | Fuel return pipe | 23803-50130 | Catalog No. 3 pipe, replaced by 23803-50131, listed by Toyota as the fuel return pipe. Verify the ends with the VIN. | [E098][catE098] · [23803B][pnc23803B] |
 | Fuel return pipe clamp | Check | Confirm the clamp at the upper connector of 23273C with the VIN and installed hose. The catalog identifies 23842A at the frame end of this hose. | [Fuel return hose](#part-fueljoint) |
 | Fuel return tube | 77255-6A060 | Return tube. The separate tank return tube is 77204-60030 from May 2005. | [E021][catE021] · [77204A][pnc77204A] [77255D][pnc77255D] |
-| Fuel tank | 77001-60720 | — | [E021][catE021] · [77100][pnc77100] |
+| Fuel tank | 77001-60720 | - | [E021][catE021] · [77100][pnc77100] |
 | Fuel tank vent assembly | Check | Service listings give vent tube 77018-60120. Confirm by VIN and match the hose ends. Older tube 77018-60110 ends in May 2005 in the historical catalog. | [E021][catE021] · [77018E][pnc77018E] · [Vent line](#part-ventus) · [U.S. tank](#part-tankus) |
-| Fuel tank vent tube set plate | 77168-33050 | — | [E021][catE021] · [77168A][pnc77168A] |
+| Fuel tank vent tube set plate | 77168-33050 | - | [E021][catE021] · [77168A][pnc77168A] |
 | Injector insulators | 23291-41010 | One lower insulator and one O-ring 90301-07024 per 23209-50080 injector on the 2005 build. The separate upper grommet 90480-13005 belongs to the earlier injector. | [E098][catE098] · [23250B][pnc23250B] [23250C][pnc23250C] [23250][pnc23250] [23291][pnc23291] · [Injector fittings](#part-injector) · [Injector seal comparison](#part-grom) |
 | Purge valve (VSV for EVAP) | 25860-50160 | No. 1 VSV from May 2005. Compare the perpendicular hose ports and V4 plug. The two air injection valves and ACIS valve are different parts. | [E110][catE110] · [17650][pnc17650] [25860][pnc25860] · [Vacuum plumbing](#part-lexvac) |
-| Rear floor service hole cover | 58329-60030 | — | [E033][catE033] · [58329F][pnc58329F] |
+| Rear floor service hole cover | 58329-60030 | - | [E033][catE033] · [58329F][pnc58329F] |
 | Refueling valve (ORVR) | Check | Shown with the canister. The fuel cut-off valves in the tank are separate. | [E021][catE021] · [77740][pnc77740] · [EVAP](#part-can) |
 
 <a id="part-group-24"></a>
@@ -1259,7 +1259,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Center back door garnish | 67939-60070-B0 | Upper hatch glass surround, Stone. Ivory 67939-60070-A0. Replaces 67939-60050-B1 or -A1. | [E005][catE005] · [67939B][pnc67939B] · [Back door](#part-hatch) |
 | Hatch assist grip | 74611-60010-B1 | Molded pull handle, Stone. Two screw plugs 74617-60020-B1. Original Ivory grip 74611-60010-A1 now cross-lists to Stone. Confirm finish. | [E002][catE002] · [74611B][pnc74611B] [74617C][pnc74617C] · [Back door](#part-hatch) · [Roof and pillar trim](#part-rooftrim) |
 | Hatch glass | 68131-60580 | Heated, dark gray, 4 mm. Match the defogger connections. | [E005][catE005] · [68131][pnc68131] · [Back door](#part-hatch) |
-| Hatch hinge | LH 68820-95J02 / RH 68810-95J02 | — | [E004][catE004] · [68810D][pnc68810D] [68820C][pnc68820C] |
+| Hatch hinge | LH 68820-95J02 / RH 68810-95J02 | - | [E004][catE004] · [68810D][pnc68810D] [68820C][pnc68820C] |
 | Hatch lower stopper | 67281-60030 | Two stops. Matching cushion 67293-60020 at each side. | [E005][catE005] · [67281B][pnc67281B] [67293][pnc67293] · [Back door](#part-hatch) |
 | Hatch panel | 67005-60A60 | Upper panel with rear camera and no spoiler. With camera and spoiler use 67005-60B10. Without camera use 67005-60B20 with spoiler or 67005-6B110 without. | [E005][catE005] · [67005][pnc67005] · [Back door](#part-hatch) |
 | Hatch support (damper stay) | LH 68960-69017 / RH 68950-69057 | Service replacements for 68960-69016 LH and 68950-69056 RH. Support the hatch independently. | [E004][catE004] · [68950C][pnc68950C] [68960][pnc68960] · [Back door](#part-hatch) |
@@ -1274,7 +1274,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear wiper motor and link | 85080-60170 | Motor and bracket. Link 85170-60090 and motor grommet 85143-60110 are separate. | [E078][catE078] · [85120R][pnc85120R] [85143R][pnc85143R] [85160R][pnc85160R] · [Back door](#part-hatch) |
 | Rear wiper relay | 85940-60110 | R31 rear wiper relay at the upper hatch. Match the six-position connector. | [E082][catE082] · [85940B][pnc85940B] · [Body looms](#part-wirebody) |
 | Television camera (rear) | 86790-60020 | Factory rear monitor camera with navigation. | [E052][catE052] · [86790][pnc86790] · [Back door](#part-hatch) |
-| V8 emblem | 75445-60010 | — | [E011][catE011] · [75442B][pnc75442B] · [Back door](#part-hatch) |
+| V8 emblem | 75445-60010 | - | [E011][catE011] · [75442B][pnc75442B] · [Back door](#part-hatch) |
 
 <a id="part-group-26"></a>
 
@@ -1282,22 +1282,22 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| AHC actuator cover, front | LH 89283-60010 / RH 89282-60010 | — | [E128][catE128] · [89282][pnc89282] [89283][pnc89283] |
-| AHC actuator cover, rear | LH 89286-60010 / RH 89285-60010 | — | [E128][catE128] · [89285][pnc89285] [89286][pnc89286] |
+| AHC actuator cover, front | LH 89283-60010 / RH 89282-60010 | - | [E128][catE128] · [89282][pnc89282] [89283][pnc89283] |
+| AHC actuator cover, rear | LH 89286-60010 / RH 89285-60010 | - | [E128][catE128] · [89285][pnc89285] [89286][pnc89286] |
 | AHC bleeder cap, accumulator | Check | Confirm the central bleeder cap by VIN and the fitted 48980-60021 accumulator. 49177-60010 is cataloged for the four corner actuators. | [E128][catE128] · [48980B][pnc48980B] [49177][pnc49177] · [Hydraulic suspension](#part-ahc) |
 | AHC bleeder cap, front | 49177-60010 | Tethered dust cap for the 49189-60010 actuator bleeder. One at each corner on AHC trucks. | [E128][catE128] · [49177][pnc49177] [49189][pnc49189] · [Hydraulic suspension](#part-ahc) |
 | AHC bleeder cap, rear | 49177-60010 | Tethered dust cap for the 49189-60010 actuator bleeder. One at each corner on AHC trucks. | [E128][catE128] · [49177][pnc49177] [49189][pnc49189] · [Hydraulic suspension](#part-ahc) |
 | AHC bleeder plug, accumulator | Check | Toyota identifies four loose bleeder plugs at the wheel accumulators. Confirm the central bleed fitting with height control accumulator 48980-60021 before ordering. | [E128][catE128] · [48980B][pnc48980B] [49189][pnc49189] · [Hydraulic suspension](#part-ahc) |
 | AHC bleeder plug, front | 49189-60010 | 4 needed. The rubber cap is 49177-60010. | [E128][catE128] · [49177][pnc49177] [49189][pnc49189] |
 | AHC bleeder plug, rear | 49189-60010 | 4 needed. The rubber cap is 49177-60010. | [E128][catE128] · [49177][pnc49177] [49189][pnc49189] |
-| AHC control unit (ECU) | 89290-60041 | — | [E057][catE057] · [89293][pnc89293] |
-| AHC control valve assembly | 48940-60010 | — | [E128][catE128] · [48940][pnc48940] |
+| AHC control unit (ECU) | 89290-60041 | - | [E057][catE057] · [89293][pnc89293] |
+| AHC control valve assembly | 48940-60010 | - | [E128][catE128] · [48940][pnc48940] |
 | AHC control valve cover | 48964-60010 | Height control case cover, PNC 48964. | [E128][catE128] · [48964][pnc48964] |
 | AHC control valve gasket | 48979-60020 | Height control packing, PNC 48979. Confirm fit against the installed valve. | [E128][catE128] · [48979][pnc48979] |
 | AHC damping actuator, front | LH 49042-60020 / RH 49041-60020 | Catalog lists a suspension control accumulator assembly. Confirm included components. Separate gas chambers have their own numbers. | [E128][catE128] · [49040A][pnc49040A] [49140][pnc49140] |
 | AHC damping actuator, rear | LH 49052-60020 / RH 49051-60020 | Catalog lists a suspension control accumulator assembly. Confirm included components. Separate gas chambers have their own numbers. | [E128][catE128] · [49050][pnc49050] [49150A][pnc49150A] |
-| AHC fluid pressure sensor | 89192-60020 | — | [E046][catE046] · [89192][pnc89192] |
-| AHC fluid reservoir | 48930-60010 | — | [E128][catE128] · [48930C][pnc48930C] |
+| AHC fluid pressure sensor | 89192-60020 | - | [E046][catE046] · [89192][pnc89192] |
+| AHC fluid reservoir | 48930-60010 | - | [E128][catE128] · [48930C][pnc48930C] |
 | AHC fluid temperature sensor | 89454-60010 | The catalog calls it a fuel temperature sensor, but lists it with the suspension parts. | [E046][catE046] · [89454A][pnc89454A] |
 | AHC globe backup ring, front | 49156-60030 | One new backup ring per gas chamber, EPC 49156. Check for preinstalled seals. | [E128][catE128] · [49156][pnc49156] |
 | AHC globe backup ring, rear | 49156-60030 | One new backup ring per gas chamber, EPC 49156. Check for preinstalled seals. | [E128][catE128] · [49156][pnc49156] |
@@ -1305,7 +1305,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | AHC globe O-ring, rear | 90301-19015 | One new O-ring per gas chamber, EPC 49141B. Check for preinstalled seals. | [E128][catE128] · [49141B][pnc49141B] |
 | AHC globe, front | 49141-60010 | Gas chamber alone, two per axle. Check both seals. | [E128][catE128] · [49141A][pnc49141A] |
 | AHC globe, rear | 49151-60010 | Gas chamber alone, two per axle. Check both seals. | [E128][catE128] · [49151][pnc49151] |
-| AHC height and damping switches | 89299-60020 | — | [E057][catE057] · [89299][pnc89299] |
+| AHC height and damping switches | 89299-60020 | - | [E057][catE057] · [89299][pnc89299] |
 | AHC height control accumulator | 48980-60021 | Replaces 48980-60020. | [E128][catE128] · [48980B][pnc48980B] |
 | AHC height sensor, front | LH 89406-60011 / RH 89405-60011 | Built in 2005. Catalog replacements RH 89405-60012 and LH 89406-60012. Links RH 48907-60030, LH 48907-60040 supersede to 48907-60031 and 48907-60041 respectively. | [E057][catE057] [E128][catE128] · [48907B][pnc48907B] [89405B][pnc89405B] [89406][pnc89406] |
 | AHC height sensor, rear | 89407-60010 | Rear link 48906-60010. | [E057][catE057] [E128][catE128] · [48906A][pnc48906A] [89408][pnc89408] |
@@ -1320,14 +1320,14 @@ These additional entries use the same part numbers and fitment notes as the view
 | AHC line, rear | LH 48995-60012 / RH 48994-60022 | Rear tubes No.1 RH and No.2 LH. Trace both ends against U.S. figure 482091 before ordering. | [E128][catE128] · [48994][pnc48994] [48995][pnc48995] · [Hydraulic suspension](#part-ahc) |
 | AHC pressure hose, front | LH 49162-60011 / RH 49161-60011 | No.1 RH and No.2 LH. Service replacements are RH 49161-60041 and LH 49162-60041. | [E128][catE128] · [49161C][pnc49161C] [49162B][pnc49162B] · [Hydraulic suspension](#part-ahc) |
 | AHC pressure hose, rear | LH 49164-60011 / RH 49163-60011 | No.3 RH and No.4 LH. Service replacements are RH 49163-60041 and LH 49164-60041. | [E128][catE128] · [49163B][pnc49163B] [49164B][pnc49164B] · [Hydraulic suspension](#part-ahc) |
-| AHC pump and motor | 48910-60012 | — | [E128][catE128] · [48910A][pnc48910A] |
+| AHC pump and motor | 48910-60012 | - | [E128][catE128] · [48910A][pnc48910A] |
 | AHC pump attenuator | 49130-60010 | Toyota calls this the suspension control pump accumulator. The height control accumulator is separate. | [E128][catE128] · [48980B][pnc48980B] [49130F][pnc49130F] · [Hydraulic suspension](#part-ahc) |
-| AHC pump bracket | 48970-60020 | — | [E128][catE128] · [48970][pnc48970] |
+| AHC pump bracket | 48970-60020 | - | [E128][catE128] · [48970][pnc48970] |
 | AHC relay | 88263-24020 | With AHC, in the engine room relay block. The AHC main relay is separate. | [E045][catE045] [E057][catE057] · [88263A][pnc88263A] [89293A][pnc89293A] · [Engine bay relays](#part-bayfuse) |
-| AHC reservoir bracket | 48935-60010 | — | [E128][catE128] · [48935A][pnc48935A] · [Hydraulic suspension](#part-ahc) |
+| AHC reservoir bracket | 48935-60010 | - | [E128][catE128] · [48935A][pnc48935A] · [Hydraulic suspension](#part-ahc) |
 | AHC reservoir cap and cover | 48908-60010 | Cap only. The cover is a separate part, 48933-60010. | [E128][catE128] · [48908D][pnc48908D] [48933C][pnc48933C] · [Hydraulic suspension](#part-ahc) |
 | AHC reservoir grommet | 47255-60010 | Renew the height control reservoir grommet when removed. | [E128][catE128] · [47255B][pnc47255B] · [Hydraulic suspension](#part-ahc) |
-| AHC reservoir strainer | 44363-36040 | — | [E128][catE128] · [48909B][pnc48909B] · [Hydraulic suspension](#part-ahc) |
+| AHC reservoir strainer | 44363-36040 | - | [E128][catE128] · [48909B][pnc48909B] · [Hydraulic suspension](#part-ahc) |
 | Fuse AHC 50 A | 90982-08285 | With AHC. 50 A red medium-current female cartridge. Match the terminals and rating to the original. | [E087][catE087] · [82210C][pnc82210C] · [Engine bay relays](#part-bayfuse) · [Ratings and format](#part-fuses) |
 
 <a id="part-group-27"></a>
@@ -1344,7 +1344,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Hood insulator | 53341-60180 | Toyota 530604F lists ten 90467-09050 clips from March 2005. Replacement clips may be listed as 90467-A0003. | [E022][catE022] · [53341B][pnc53341B] [53341C][pnc53341C] · [Hood fittings](#part-hood) |
 | Hood latch loop | 53301-60510 | In hood subassembly. Match the welded striker to the installed latch. Hood lock 53510-60210 is separate. | [E022][catE022] [E023][catE023] · [53301][pnc53301] [53510][pnc53510] |
 | Hood lock | 53510-60210 | From May 2005. Includes the hood courtesy switch. Toyota 530597D also shows a single lower nut 53578-50010 with cap 53579-50010 and a separate auxiliary catch 53550-60020. | [E023][catE023] · [53510][pnc53510] [53550][pnc53550] [53578][pnc53578] [53579][pnc53579] · [Hood fittings](#part-hood) |
-| Hood panel | 53301-60510 | — | [E022][catE022] · [53301][pnc53301] |
+| Hood panel | 53301-60510 | - | [E022][catE022] · [53301][pnc53301] |
 | Hood support | LH 53450-69025 / RH 53440-69025 | The rod and cylinder form one support. Toyota 530597D shows four ball bolts 68961-30020 per vehicle. Verify left and right against the VIN before ordering. | [E023][catE023] · [53440A][pnc53440A] [53440B][pnc53440B] [53450A][pnc53450A] · [Hood fittings](#part-hood) |
 | Hood support rod | LH 53450-69025 / RH 53440-69025 | In hood support assembly. The rod and cylinder form one support. Toyota 530597D shows four ball bolts 68961-30020 per vehicle. Verify left and right against the VIN before ordering. | [E023][catE023] · [53440A][pnc53440A] [53440B][pnc53440B] [53450A][pnc53450A] · [Hood fittings](#part-hood) |
 | Hood to radiator support seal | 53381-60041 | Inboard front strip. Toyota 530604F, eleven 90467-08011 clips. Compare to the separate leading strip before ordering. | [E022][catE022] · [53183M][pnc53183M] [53381A][pnc53381A] [53381][pnc53381] · [Hood fittings](#part-hood) |
@@ -1387,7 +1387,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Heater to register duct No.4 | 55846-60090 | Right center according to catalog 8715. The repair drawing reverses Nos.3 and 4. Check the molded number. | [E062][catE062] · [55846B][pnc55846B] · [Vent and defroster branches](#part-duct06) |
 | Heater to register duct No.5 | 55847-60111 | Passenger side branch from May 2005. | [E062][catE062] · [55847B][pnc55847B] · [Vent and defroster branches](#part-duct06) |
 | Instrument panel | 55401-60201-B0 | Dark gray service pad from December 2005. Replaces 55401-60200-B0 used through November. Sandal Wood service 55401-60201-E0 replaces 55401-60200-E0. Passenger airbag is separate. | [E025][catE025] · [55401E][pnc55401E] · [Dash panels](#part-dash) |
-| Instrument panel reinforcement | 55330-60142 | — | [E025][catE025] · [55330B][pnc55330B] |
+| Instrument panel reinforcement | 55330-60142 | - | [E025][catE025] · [55330B][pnc55330B] |
 | Instrument panel rheostat | 84119-60110 | Driver panel illumination control. | [E082][catE082] · [84119][pnc84119] · [Dash panels](#part-dash) |
 | Instrument panel to floor brace | 55309-60042 | Passenger side of the center stack. PNC 55309D. Also shown as No.2 brace on the front heater plate. | [E025][catE025] · [55309D][pnc55309D] · [Instrument panel braces](#part-braces06) |
 | Instrument panel under cover No.1 | 55606-60050 | Small removable cover retaining the passenger SRS connector, left inside the glove opening. | [E025][catE025] · [55606][pnc55606] · [Glove compartment](#part-glove) · [Dash panels](#part-dash) |
@@ -1418,12 +1418,12 @@ These additional entries use the same part numbers and fitment notes as the view
 | ACIS vacuum hose, to the actuator | Check | Vacuum switching valve to diaphragm. Match the actual bore, length and sleeve before replacement. | [E110][catE110] · [17650][pnc17650] · [Vacuum plumbing](#part-lexvac) · [ACIS valve](#part-acis) · [Engine looms](#part-wirebay) |
 | ACIS vacuum valve (VSV) | 25860-50170 | PNC 17650. Mounted below the manifold. V9 is on the separate upper support. Compare the lead with the fitted part. | [E110][catE110] · [17650][pnc17650] · [Vacuum plumbing](#part-lexvac) · [ACIS valve](#part-acis) · [Engine looms](#part-wirebay) |
 | ACIS VSV wire | Check | The short V9 lead is drawn separately on plate 3. Compare the lead and both plugs with the supplied valve (25860-50170). No separate wire number confirmed. | [E110][catE110] · [17650][pnc17650] · [ACIS valve](#part-acis) · [Vacuum plumbing](#part-lexvac) · [Engine looms](#part-wirebay) |
-| Air cleaner cap | 17705-50210 | — | [E088][catE088] · [17705][pnc17705] |
+| Air cleaner cap | 17705-50210 | - | [E088][catE088] · [17705][pnc17705] |
 | Air cleaner case | 17700-50310 | In air cleaner assembly. | [E088][catE088] · [17700][pnc17700] |
 | Air cleaner charcoal filter | 17705-50210 | In air cleaner cap. | [E088][catE088] · [17705][pnc17705] |
-| Air cleaner element | 17801-50040 | — | [E088][catE088] · [17801][pnc17801] |
+| Air cleaner element | 17801-50040 | - | [E088][catE088] · [17801][pnc17801] |
 | Air flow meter | 22204-75030 | From 05/2005. Catalog replacement 22204-0F030. | [E088][catE088] · [22204][pnc22204] |
-| Intake air connector | 17875-50330 | — | [E088][catE088] · [17875][pnc17875] |
+| Intake air connector | 17875-50330 | - | [E088][catE088] · [17875][pnc17875] |
 | Intake air control valve seats (ACIS) | 17120-50011 | In intake manifold. Built into the May 2005-on intake. The catalog lists 17120-50020 in place of 17120-50011. Verify the installed manifold. | [E100][catE100] · [17111][pnc17111] · [Intake manifold](#part-lexman) |
 | Intake air control valves (ACIS) | 17120-50011 | In intake manifold. Built into the May 2005-on intake. The catalog lists 17120-50020 in place of 17120-50011. Verify the installed manifold. | [E100][catE100] · [17111][pnc17111] · [Intake manifold](#part-lexman) |
 | Intake manifold | 17120-50011 | VVT-i manifold assembly for a 2005 build. Catalog replacement 17120-50020. The separately listed upper plenum 17102-50021 belongs to the previous design. | [E100][catE100] · [17102][pnc17102] [17111][pnc17111] · [Intake manifold](#part-lexman) |
@@ -1462,10 +1462,10 @@ These additional entries use the same part numbers and fitment notes as the view
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
 | Brake pedal | 47110-60070 | In brake pedal support assembly. Pedal pad 47121-14010 is serviced by 47121-AC010. Stop switch cushion 90541-06063 is separate. | [E116][catE116] · [47110][pnc47110] [47121][pnc47121] [47131][pnc47131] · [Brake linkage](#part-pedals) |
-| Brake pedal bracket | 47110-60070 | — | [E116][catE116] · [47110][pnc47110] |
+| Brake pedal bracket | 47110-60070 | - | [E116][catE116] · [47110][pnc47110] |
 | Brake pedal lever and link | 47110-60070 | In brake pedal support assembly. For 2005 production, pushrod pin 90240-06023 with clip 90468-07027. VSC return spring 90507-26011. | [E116][catE116] · [47101A][pnc47101A] [47110][pnc47110] [47264A][pnc47264A] · [Brake linkage](#part-pedals) |
-| Foot rest | 58190-60120 | — | [E020][catE020] · [58191][pnc58191] |
-| Stop light switch | 84340-47020 | — | [E082][catE082] · [84340][pnc84340] |
+| Foot rest | 58190-60120 | - | [E020][catE020] · [58191][pnc58191] |
+| Stop light switch | 84340-47020 | - | [E082][catE082] · [84340][pnc84340] |
 
 <a id="part-group-33"></a>
 
@@ -1484,8 +1484,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear No.1 seat leg cover | LH 71692-60020-B1 / RH 71691-60020-B1 | Upper hinge covers, two per seat section, Stone. Ivory -A1. Match the leg profile. | [E038][catE038] · [71691D][pnc71691D] [71692D][pnc71692D] · [Second row](#part-row2) |
 | Rear No.1 seat lock | Check | Wide LH section uses one 72660-60100 and one 72650-60110. Narrow RH section uses one 72650-60110. These three second-row latches engage two striker assemblies. | [E038][catE038] · [72607B][pnc72607B] [72608A][pnc72608A] [72650F][pnc72650F] [72660F][pnc72660F] · [Second row](#part-row2) |
 | Rear No.1 seat lock cover | LH 71695-60030-B1 / RH 71696-60050-B1 | Floor surrounds, Stone. LH marks the single left outer opening. RH marks the paired middle openings shared by the two seat sections. Ivory -A1. Movable caps 72615-60040-B1 are separate. | [E038][catE038] · [71695C][pnc71695C] [71696][pnc71696] [72615C][pnc72615C] · [Second row](#part-row2) |
-| Rear No.1 seat lower anchor cover | Check | Illustrated at the wide left second-row seat. Match the installed trim and factory lower anchor locations per OM60B63U pp. 94–97. No separate part or retrofit verified. | [Child restraints](#part-tether) |
-| Rear No.1 seat lower anchors | Check | Factory lower anchor points illustrated at the wide left second-row seat. Confirm the permitted seating position and restraint instructions in OM60B63U pp. 94–97. No retrofit or separate part is implied. | [Child restraints](#part-tether) |
+| Rear No.1 seat lower anchor cover | Check | Illustrated at the wide left second-row seat. Match the installed trim and factory lower anchor locations per OM60B63U pp. 94 to 97. No separate part or retrofit verified. | [Child restraints](#part-tether) |
+| Rear No.1 seat lower anchors | Check | Factory lower anchor points illustrated at the wide left second-row seat. Confirm the permitted seating position and restraint instructions in OM60B63U pp. 94 to 97. No retrofit or separate part is implied. | [Child restraints](#part-tether) |
 
 <a id="part-group-34"></a>
 
@@ -1511,7 +1511,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Rear bumper cover | 52159-60907 | Rear bumper cover, serviced by 52159-6A914. Match finish, holes and fitted accessories. | [E029][catE029] · [52159][pnc52159] |
 | Rear bumper reinforcement | Check | Rear reinforcement changes in October 2005. Earlier 52171-60010 and later 52171-60070. Use the production date and VIN to distinguish them. | [E029][catE029] · [52171A][pnc52171A] |
-| Rear reflex reflector | LH 81920-60050 / RH 81910-60110 | — | [E079][catE079] · [81910][pnc81910] [81920][pnc81920] |
+| Rear reflex reflector | LH 81920-60050 / RH 81910-60110 | - | [E079][catE079] · [81910][pnc81910] [81920][pnc81920] |
 | Spare tire | 42611-60540 | Wheel only. U.S. 18 × 8JJ Type H, serviced by 4261A-60160. Reference tire P275/60R18 111H. Match wheel casting and vehicle tire placard. The catalog also lists 17-inch F and G wheels. | [E119][catE119] · [42601A][pnc42601A] [42601F][pnc42601F] [42601R][pnc42601R] · [Wheel trim](#part-wheels) |
 | Tow hitch receiver | Check | Accessory example. Confirm the receiver and its fasteners on the installed hitch. Do not infer a load rating from the model. | [Hitch](#part-tow) |
 
@@ -1521,13 +1521,13 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Rear door belt moulding | LH 75740-60041 / RH 75730-60041 | — | [E027][catE027] · [75730][pnc75730] [75740][pnc75740] |
+| Rear door belt moulding | LH 75740-60041 / RH 75730-60041 | - | [E027][catE027] · [75730][pnc75730] [75740][pnc75740] |
 | Rear door bezel cap | LH 69298-60010-B0 / RH 69297-60010-B0 | No. 2 handle bezel, Stone. Ivory LH 69298-60010-A0 and RH 69297-60010-A0. The cap hides one screw. | [E016][catE016] [E030][catE030] · [69297A][pnc69297A] [69297C][pnc69297C] [69298A][pnc69298A] [69298C][pnc69298C] · [Door handles, seals and switches](#part-doortrim06) |
 | Rear door check | LH 68640-60081 / RH 68630-60091 | Complete check assembly. Separate check covers LH 68622-53010 and RH 68621-53010 now use LH 68622-0E010 and RH 68621-0E010. | [E017][catE017] [E031][catE031] · [68621A][pnc68621A] [68621C][pnc68621C] [68622A][pnc68622A] [68622C][pnc68622C] [68630D][pnc68630D] [68640A][pnc68640A] · [Side doors](#part-doors) |
 | Rear door check bracket | LH 68640-60081 / RH 68630-60091 | In rear door check assembly. Shown separately for motion. Match the pivot and guide together. | [E031][catE031] · [68621C][pnc68621C] [68622A][pnc68622A] [68630D][pnc68630D] [68640A][pnc68640A] · [Side doors](#part-doors) |
 | Rear door check cover | LH 68622-0E010 / RH 68621-0E010 | Service covers replace LH 68622-53010 and RH 68621-53010. | [E017][catE017] [E031][catE031] · [68621A][pnc68621A] [68621C][pnc68621C] [68622A][pnc68622A] [68622C][pnc68622C] · [Side doors](#part-doors) |
 | Rear door check guide | LH 68640-60081 / RH 68630-60091 | In rear door check assembly. Shown separately for motion. Match the pivot and guide together. | [E031][catE031] · [68621C][pnc68621C] [68622A][pnc68622A] [68630D][pnc68630D] [68640A][pnc68640A] · [Side doors](#part-doors) |
-| Rear door courtesy lamp | LH 81310-33010 / RH 81230-33010 | — | [E069][catE069] · [81230D][pnc81230D] [81230E][pnc81230E] [81230F][pnc81230F] [81230G][pnc81230G] |
+| Rear door courtesy lamp | LH 81310-33010 / RH 81230-33010 | - | [E069][catE069] · [81230D][pnc81230D] [81230E][pnc81230E] [81230F][pnc81230F] [81230G][pnc81230G] |
 | Rear door glass | LH 68114-60280 / RH 68113-60280 | 4 mm dark gray roll-down pane. | [E031][catE031] · [68103][pnc68103] [68104][pnc68104] · [Side doors](#part-doors) |
 | Rear door glass channel | LH 69906-60040 / RH 69905-60050 | Channel clamped to moving glass. Filler 69975-60040 now 69975-22030. | [E032][catE032] · [69905B][pnc69905B] [69906B][pnc69906B] [69975A][pnc69975A] · [Side doors](#part-doors) |
 | Rear door hinge leaf, lower | LH 68780-60031 / RH 68770-60031 | In rear lower door hinge assembly. The moving leaf is shown separately for door motion. | [E032][catE032] · [68770][pnc68770] [68780][pnc68780] · [Side doors](#part-doors) |
@@ -1544,7 +1544,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear door panel | LH 67004-60400 / RH 67003-60400 | For doors with side moulding. Without moulding the numbers are 67003-60380 (right) and 67004-60380 (left). | [E031][catE031] · [67003][pnc67003] [67004][pnc67004] |
 | Rear door power window switch | 84030-60060 | The same number fits both sides. | [E082][catE082] · [84810][pnc84810] |
 | Rear door quarter window | LH 68124-60270 / RH 68123-60270 | Fixed quarter pane of rear door, 4 mm dark gray. | [E031][catE031] · [68123B][pnc68123B] [68124B][pnc68124B] · [Side doors](#part-doors) |
-| Rear door service hole cover | LH 67842-60040 / RH 67841-60090 | — | [E031][catE031] · [67841E][pnc67841E] [67842E][pnc67842E] · [Side doors](#part-doors) |
+| Rear door service hole cover | LH 67842-60040 / RH 67841-60090 | - | [E031][catE031] · [67841E][pnc67841E] [67842E][pnc67842E] · [Side doors](#part-doors) |
 | Rear door trim board | LH 67640-60A70-B0 / RH 67630-60A70-B0 | Stone, replaces LH 67640-60551-B1 and RH 67630-60551-B1. Ivory service pair LH 67640-60A70-A0 and RH 67630-60A70-A0. | [E031][catE031] · [67603][pnc67603] [67604][pnc67604] · [Side doors](#part-doors) |
 | Rear door weatherstrip | LH 67872-60080 / RH 67871-60080 | Door-mounted perimeter seal. The body opening trim, glass run and belt moulding are separate parts. | [E031][catE031] · [67871][pnc67871] [67872][pnc67872] · [Door handles, seals and switches](#part-doortrim06) |
 | Rear door window regulator | LH 69804-60060 / RH 69803-60060 | Regulator. Motors reverse the apparent left and right number sequence. Rear LH 85710-60120, RH 85720-60120. | [E032][catE032] [E055][catE055] · [69803][pnc69803] [69804][pnc69804] [85710B][pnc85710B] [85720B][pnc85720B] · [Side doors](#part-doors) |
@@ -1557,7 +1557,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Rear axle housing | 42110-60731 | One housing for both sides. | [E134][catE134] · [42110][pnc42110] |
 | Rear axle shaft | LH 42302-60901 / RH 42301-60901 | Axle shaft with wheel flange. Bearing and ABS rotor are pressed onto it. Verify side. | [E135][catE135] · [42311L][pnc42311L] [42312][pnc42312] |
-| Rear bump stopper | 48306-60140 | — | [E137][catE137] · [48306][pnc48306] |
+| Rear bump stopper | 48306-60140 | - | [E137][catE137] · [48306][pnc48306] |
 | Rear coil spring | LH 48231-6A780 / RH 48231-6A770 | AHC RH purple and LH brown. Without AHC use RH 48231-6A680 green/green and LH 48231-6A690 green/pink. Confirm paint marks and installed height control equipment. | [E137][catE137] · [48231A][pnc48231A] [48231B][pnc48231B] · [Rear suspension](#part-rshock) |
 | Rear differential carrier | 41101-60180 | Housing only. For 2005 production the complete carrier is 41110-60871, superseded by 41110-60A21. Gasket 42181-60060, pinion oil seal 90311-41009. | [E122][catE122] [E134][catE134] · [41101D][pnc41101D] [41101][pnc41101] [41110][pnc41110] [41201C][pnc41201C] [42181][pnc42181] |
 | Rear differential drain plug | 90341-18040 | Use a new 12157-10010 gasket. | [E122][catE122] [E134][catE134] · [41110N][pnc41110N] [41110Q][pnc41110Q] [42110B][pnc42110B] [42110D][pnc42110D] [42110E][pnc42110E] |
@@ -1572,7 +1572,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear differential side gear, right | 41331-60060 | 2 needed. | [E134][catE134] · [41331][pnc41331] |
 | Rear differential spider | 41371-36011 | For 2005 production, before the September 2006 change. Four pinions. | [E134][catE134] · [41371][pnc41371] |
 | Rear follow spring | 48313-60050 | For trucks with AHC. The catalog calls it a hollow spring. | [E137][catE137] · [48313][pnc48313] |
-| Rear lateral control rod | 48740-60080 | — | [E137][catE137] · [48740][pnc48740] |
+| Rear lateral control rod | 48740-60080 | - | [E137][catE137] · [48740][pnc48740] |
 | Rear lower control arm | 48720-60040 | The same number fits both sides. | [E137][catE137] · [48720][pnc48720] [48730][pnc48730] |
 | Rear shock absorber | 48530-69145 | AHC, both sides, mark 48530-60042. Lower eye bush 90385-19010. New top nut 90177-16001 and lower bolt 90901-19052 serviced by 90119-A0018. | [E126][catE126] [E137][catE137] · [48530A][pnc48530A] [48530][pnc48530] [48540][pnc48540] · [Rear suspension](#part-rshock) |
 | Rear shock lower bolt | 90901-19052 | Replaced by 90119-A0018. Fit a new bolt with washer on the axle mount. | [E137][catE137] · [Rear suspension](#part-rshock) |
@@ -1583,9 +1583,9 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear spring insulator | 48257-60020 | Upper insulator. The lower one is 48258-60030. | [E137][catE137] · [48257A][pnc48257A] [48257C][pnc48257C] [48259A][pnc48259A] |
 | Rear stabilizer bar | 48805-60090 | For trucks with AHC. | [E137][catE137] · [48805][pnc48805] |
 | Rear stabilizer bar bracket | 48824-26210 | Bracket serviced by 48824-06020. AHC rubber bushing 48815-26250. Confirm bar diameter. | [E137][catE137] · [48815R][pnc48815R] [48824R][pnc48824R] · [Rear suspension](#part-rshock) |
-| Rear stabilizer link | 48802-60090 | — | [E137][catE137] · [48802][pnc48802] |
+| Rear stabilizer link | 48802-60090 | - | [E137][catE137] · [48802][pnc48802] |
 | Rear stabilizer link bracket | LH 48826-60010 / RH 48825-60050 | Upper link bracket. Toyota calls the LH item a protector and the RH item an end bracket. Two 90119-08667 bolts per side. | [E014][catE014] [E041][catE041] [E137][catE137] · [48825A][pnc48825A] [48826B][pnc48826B] · [Rear suspension](#part-rshock) |
-| Rear upper control arm | LH 48710-60080 / RH 48710-60070 | — | [E137][catE137] · [48710][pnc48710] |
+| Rear upper control arm | LH 48710-60080 / RH 48710-60070 | - | [E137][catE137] · [48710][pnc48710] |
 
 <a id="part-group-38"></a>
 
@@ -1595,12 +1595,12 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Roof carrier seal | 63437-60010 | No.2 seal under the center carrier leg. One per side. Inspect for water entry. | [E036][catE036] · [63437A][pnc63437A] · [Factory roof rack](#part-roof) |
 | Roof rack cross bars | 63409-60051 | One factory crossbar. Two fitted. July 2005 change, replaces 63409-60050. Confirm the rail and end clamps. | [E036][catE036] · [63409A][pnc63409A] · [Factory roof rack](#part-roof) |
-| Roof rack leg cover, center | LH 63496-60040 / RH 63495-60040 | — | [E036][catE036] · [63495A][pnc63495A] [63496][pnc63496] · [Factory roof rack](#part-roof) |
-| Roof rack leg cover, front | LH 63492-60060 / RH 63491-60080 | — | [E036][catE036] · [63491][pnc63491] [63492][pnc63492] · [Factory roof rack](#part-roof) |
-| Roof rack leg cover, rear | LH 63494-60060 / RH 63493-60070 | — | [E036][catE036] · [63493][pnc63493] [63494][pnc63494] · [Factory roof rack](#part-roof) |
-| Roof rack leg cushion, center | LH 63485-60070 / RH 63484-60060 | — | [E036][catE036] · [63484A][pnc63484A] [63485A][pnc63485A] · [Factory roof rack](#part-roof) |
-| Roof rack leg cushion, front | LH 63487-60070 / RH 63486-60090 | — | [E036][catE036] · [63486A][pnc63486A] [63487A][pnc63487A] · [Factory roof rack](#part-roof) |
-| Roof rack leg cushion, rear | LH 63489-60060 / RH 63488-60070 | — | [E036][catE036] · [63488][pnc63488] [63489][pnc63489] · [Factory roof rack](#part-roof) |
+| Roof rack leg cover, center | LH 63496-60040 / RH 63495-60040 | - | [E036][catE036] · [63495A][pnc63495A] [63496][pnc63496] · [Factory roof rack](#part-roof) |
+| Roof rack leg cover, front | LH 63492-60060 / RH 63491-60080 | - | [E036][catE036] · [63491][pnc63491] [63492][pnc63492] · [Factory roof rack](#part-roof) |
+| Roof rack leg cover, rear | LH 63494-60060 / RH 63493-60070 | - | [E036][catE036] · [63493][pnc63493] [63494][pnc63494] · [Factory roof rack](#part-roof) |
+| Roof rack leg cushion, center | LH 63485-60070 / RH 63484-60060 | - | [E036][catE036] · [63484A][pnc63484A] [63485A][pnc63485A] · [Factory roof rack](#part-roof) |
+| Roof rack leg cushion, front | LH 63487-60070 / RH 63486-60090 | - | [E036][catE036] · [63486A][pnc63486A] [63487A][pnc63487A] · [Factory roof rack](#part-roof) |
+| Roof rack leg cushion, rear | LH 63489-60060 / RH 63488-60070 | - | [E036][catE036] · [63488][pnc63488] [63489][pnc63489] · [Factory roof rack](#part-roof) |
 | Roof rack mounting bolts | 90119-08B34 | Flanged bolt with washer, five per side on the illustrated factory rails. Crossbar hardware is separate. | [E036][catE036] · [Factory roof rack](#part-roof) |
 | Roof rack reinforcement, front | 63452-60021 | Two No.2 reinforcements at the leading feet of the factory rails. Check the mounting position before selecting. | [E036][catE036] · [63452B][pnc63452B] · [Factory roof rack](#part-roof) |
 | Roof rack reinforcements, center and rear | 63451-60031 | Four in the roof-rail parts listing, callout 63453B. Match the position against the drawing. A separate No.1 moonroof listing uses 63451-60040. | [E036][catE036] · 63451B [63453B][pnc63453B] · [Factory roof rack](#part-roof) |
@@ -1620,7 +1620,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Double visor | LH 74330-60021-B3 / RH 74330-60011-B3 | Secondary visors in Stone. Ivory -A3. Toyota calls these center visors. | [E002][catE002] · [74330A][pnc74330A] · [Roof and pillar trim](#part-rooftrim) |
 | Front personal lamp | 81260-60080-B0 | Front map lamp F11 in Stone. Ivory 81260-60080-A0. Separate from the complete overhead plate and the center room lamp. | [E069][catE069] · [81260A][pnc81260A] · [Overhead console and microphone](#part-roofmic06) · [Roof and pillar trim](#part-rooftrim) |
 | Inner rear view mirror | 87810-60170-B1 | Auto-dimming compass mirror, Stone. Original Ivory 87810-60170-A1. Without compass 87810-60210-B0 in Stone or -A0 in Ivory. Verify the connector. | [E071][catE071] · [87810][pnc87810] · [Mirrors and TPMS](#part-tpmirror) |
-| Moon roof switch | Check | May–September 2005 original 84862-60020-B1 Stone or 84862-60020-A1 Ivory. From October 2005 use 84862-60021-B1 or 84862-60021-A1 respectively. The service listing 84862-60021-B0 needs a color and VIN check. | [E082][catE082] · [84862][pnc84862] · [Sliding roof switch, drive and housing](#part-roofdrive06) · [Roof and pillar trim](#part-rooftrim) |
+| Moon roof switch | Check | May to September 2005 original 84862-60020-B1 Stone or 84862-60020-A1 Ivory. From October 2005 use 84862-60021-B1 or 84862-60021-A1 respectively. The service listing 84862-60021-B0 needs a color and VIN check. | [E082][catE082] · [84862][pnc84862] · [Sliding roof switch, drive and housing](#part-roofdrive06) · [Roof and pillar trim](#part-rooftrim) |
 | Overhead console | 63670-60232-B0 | Complete overhead map lamp plate assembly in Stone. Bare plate 63607-60201-B0 and map lamp 81260-60080-B0. Ivory parts use -A0. Verify included switchgear. | [E035][catE035] [E069][catE069] · [63607A][pnc63607A] [63670C][pnc63670C] [81260A][pnc81260A] · [Roof and pillar trim](#part-rooftrim) · [Overhead console and microphone](#part-roofmic06) |
 | Overhead junction block | Check | In Overhead console. O5 on the overhead assembly. Verify whether the junction, wiring and garage-door equipment are supplied with the plate. | [Overhead console and microphone](#part-roofmic06) · [Roof and pillar trim](#part-rooftrim) |
 | Rear room lamp bulb | 90981-14004 | One 12 V 8 W bulb at cargo fixture R27, PNC 81240E. | [E069][catE069] · [81240B][pnc81240B] [81240E][pnc81240E] · [Room lamps and lenses](#part-lamp06) · [Roof and pillar trim](#part-rooftrim) |
@@ -1653,7 +1653,7 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Child restraint tether bracket | 73709-60040 | One top tether bracket behind the second row, three per vehicle. Use the specified seat position and instructions in the owner’s manual, pp. 94–97. | [E037][catE037] · [73709][pnc73709] · [Child restraints](#part-tether) |
+| Child restraint tether bracket | 73709-60040 | One top tether bracket behind the second row, three per vehicle. Use the specified seat position and instructions in the owner’s manual, pp. 94 to 97. | [E037][catE037] · [73709][pnc73709] · [Child restraints](#part-tether) |
 | Child restraint tether bracket cover | 73717-50011-C0 | Black cover for the floor tether anchor, both trim families. One per bracket. | [E037][catE037] · [73717][pnc73717] · [Child restraints](#part-tether) |
 | Front seat inner belt | LH 73230-60460-B0 / RH 73240-60390-B0 | Front buckles for a 2005 build, Stone. Original Ivory -A0 now cross-lists to -B0. January 2006 changes both buckles and the restraint system. Verify connector and VIN. | [E037][catE037] · [73230][pnc73230] [73240][pnc73240] · [Seat belts](#part-belts) · [Restraint equipment](#part-srs) |
 | Front seat outer belt | LH 73220-60323-B1 / RH 73210-60453-B1 | Gray pretensioner assemblies, 2005 build. Ivory -A1. RH changes in January 2006. Match the original restraint system and verify VIN campaigns. | [E037][catE037] · [73210][pnc73210] [73220][pnc73220] · [Seat belts](#part-belts) · [Restraint equipment](#part-srs) |
@@ -1674,8 +1674,8 @@ These additional entries use the same part numbers and fitment notes as the view
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
 | Fuse STARTER 30 A | 90982-08283 | 30 A pink medium-current female cartridge. Match the terminals and rating to the original. | [E087][catE087] · [82210C][pnc82210C] · [Engine bay relays](#part-bayfuse) · [Ratings and format](#part-fuses) |
-| Starter armature | 28160-75120 | — | [E107][catE107] · [28160][pnc28160] |
-| Starter brush holder | 28140-54380 | — | [E107][catE107] · [28140][pnc28140] |
+| Starter armature | 28160-75120 | - | [E107][catE107] · [28160][pnc28160] |
+| Starter brush holder | 28140-54380 | - | [E107][catE107] · [28140][pnc28140] |
 | Starter drive housing | Check | Verify the housing and O-ring by starter label. The drive housing is distinct from the clutch. | [E107][catE107] · [28011][pnc28011] [28100][pnc28100] [28120][pnc28120] · [Starter](#part-starter) |
 | Starter end cover | Check | Separate end cover number unverified. The yoke assembly is 28120-50070. | [E107][catE107] · [28011][pnc28011] [28100][pnc28100] [28120][pnc28120] · [Starter](#part-starter) |
 | Starter idler gear | Check | Separate idler gear number unverified. Check the exact starter and service kit. | [E107][catE107] · [28011][pnc28011] [28100][pnc28100] [28120][pnc28120] · [Starter](#part-starter) |
@@ -1693,11 +1693,11 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Combination switch | 84310-60C30 | Turn signal switch. The light switch is 84140-33020 and the wiper switch is 84652-35522. | [E082][catE082] · [84140][pnc84140] [84310][pnc84310] [84650][pnc84650] |
 | Cruise control switch | 84632-34011 | Cruise control main stalk. Service replacement 84632-08021. | [E054][catE054] · [84632][pnc84632] |
-| Headlight dimmer switch | 84140-33020 | — | [E082][catE082] · [84140][pnc84140] |
+| Headlight dimmer switch | 84140-33020 | - | [E082][catE082] · [84140][pnc84140] |
 | Power steering air control valve | 17630-16040 | Air control valve in the pressure feed tube fitting. Check whether supplied with the replacement tube. | [E110][catE110] · [17630][pnc17630] |
 | Power steering flow control valve | Check | Flow control spool in vane pump 44310-60390. Verify stamp, bore and service availability against the pump. A gasket kit covers seals only. | [E151][catE151] · [44310][pnc44310] · [Steering pump](#part-ps) |
 | Power steering idle-up hoses | 17030-50150 | Paired No.1 idle-up hoses from 05/2005. No.1 hose clip 96132-51000. Match lengths and port order on the vehicle. | [E110][catE110] [E149][catE149] · [17341D][pnc17341D] [17341E][pnc17341E] |
-| Power steering oil cooler | 44402-60012 | — | [E132][catE132] · [44402][pnc44402] |
+| Power steering oil cooler | 44402-60012 | - | [E132][catE132] · [44402][pnc44402] |
 | Power steering oil cooler return hose | 44412-60280 | Molded hose between cooler and reservoir. Toyota Parts Express confirms the two ends. | [E132][catE132] · [44412D][pnc44412D] |
 | Power steering port O-ring | Check | Pressure union O-ring. Verify contents of pump gasket kit 04446-60200, which replaces 04446-60120 at the October 2005 split. Separate 90301-15025 seals the suction union. | [E151][catE151] · [04446][pnc04446] [44337A][pnc44337A] · [Steering pump](#part-ps) |
 | Power steering pressure hose | 44410-60593 | Pressure feed tube assembly. Match fittings and included return section by VIN. Rack gasket 44327-30030 is pictured on a late U.S. installation. Pump and gear fittings differ. The catalog also lists 44327-30040 and union bolt 90401-16034. | [E132][catE132] · [44327A][pnc44327A] [44331A][pnc44331A] [44410][pnc44410] [44411C][pnc44411C] [44411D][pnc44411D] · [Steering pump](#part-ps) |
@@ -1709,7 +1709,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Power steering pump rotor and vanes | 44303-60010 | In shaft assembly. No-mark shaft with rotor. Catalog replacement 44303-0C050. Check the markings and included plates. | [E151][catE151] · [44303][pnc44303] |
 | Power steering pump shaft seal | Check | Confirm the shaft seal in pump gasket kit 04446-60200. Replaces 04446-60120 at the October 2005 split. Verify the pump and shaft diameter. | [E151][catE151] · [04446][pnc04446] · [Steering pump](#part-ps) |
 | Power steering pump side plate | 44310-60390 | In vane pump. Confirm whether supplied separately. The U.S. listing changes seal kit at 10/2005 from 04446-60120 to 04446-60200 and lists the latter as replacement. Confirm installed pump and VIN. | [E151][catE151] · [04446][pnc04446] [44310][pnc44310] |
-| Power steering reservoir | 44360-60210 | — | [E151][catE151] · [44360][pnc44360] |
+| Power steering reservoir | 44360-60210 | - | [E151][catE151] · [44360][pnc44360] |
 | Power steering reservoir cap | 44305-32020 | U.S. catalog replacement 44305-32040. | [E151][catE151] · [44305][pnc44305] |
 | Power steering return hose | Check | Rack-to-cooler section. Check the pressure and return tube assembly 44410-60593 for this bundled return and fittings. No separate rack section verified. | [E132][catE132] · [44410][pnc44410] |
 | Power steering suction hose | 44348-60320 | Reservoir to pump. | [E132][catE132] · [44348A][pnc44348A] |
@@ -1729,13 +1729,13 @@ These additional entries use the same part numbers and fitment notes as the view
 | Steering intermediate shaft | 45203-60090 | No.2, between the sliding yoke and valve shaft. 45220-60110 is a different intermediate assembly higher on the column. | [E140][catE140] · [45203A][pnc45203A] [45220][pnc45220] |
 | Steering lock and ignition switch | 84450-12200 | Electrical ignition switch only. Cylinder and steering lock are separate. Confirm key code and immobilizer compatibility. Two lock bolts 45897-12020. | [E082][catE082] [E140][catE140] · [45897][pnc45897] [84450][pnc84450] |
 | Steering lower joint cross | 45203-60090 | In No.2 intermediate shaft assembly. At the control valve shaft. The cross illustrates the joint and has no individual service listing in plate 455044A. | [E140][catE140] · [45203A][pnc45203A] · [Steering column and wheel hardware](#part-steershaft06) |
-| Steering main shaft | 45210-60101 | — | [E140][catE140] · [45210][pnc45210] |
+| Steering main shaft | 45210-60101 | - | [E140][catE140] · [45210][pnc45210] |
 | Steering rack | 44200-60100 | In steering gear. | [E127][catE127] · [44200][pnc44200] |
 | Steering rack boot | 45535-60010 | Both sides. New inner clamp 90460-62006. Outer clip 96134-52600. Verify protector RH 45543-60010 or LH 45544-60010. | [E043][catE043] [E127][catE127] · [45535B][pnc45535B] [45535D][pnc45535D] [45535][pnc45535] [45536A][pnc45536A] [45536][pnc45536] [45543D][pnc45543D] [45544B][pnc45544B] |
 | Steering rack end | 45503-69025 | Both sides. Install and stake a fresh 90214-27002 claw washer. | [E127][catE127] · [45503B][pnc45503B] [45503][pnc45503] |
 | Steering rack guide | 44200-60100 | In steering gear. | [E127][catE127] · [44200][pnc44200] |
 | Steering shaft lower joint | 45203-60090 | In No.2 intermediate shaft. Identify the steering gear end by the valve-shaft pinch bolt. The higher joint and sliding yoke have separate catalog callouts. | [E140][catE140] · [45203A][pnc45203A] [45219][pnc45219] [45230B][pnc45230B] · [Steering column](#part-column) |
-| Steering sliding yoke | 45219-60080 | — | [E140][catE140] · [45219][pnc45219] |
+| Steering sliding yoke | 45219-60080 | - | [E140][catE140] · [45219][pnc45219] |
 | Steering telescopic motor | 89232-60021 | Telescopic motor. Service replacement 89232-60022 after the 2005 build. | [E140][catE140] · [89232][pnc89232] |
 | Steering tilt motor | 89231-60021 | Tilt motor. Service replacement 89231-60022 after the 2005 build. | [E140][catE140] · [89231A][pnc89231A] |
 | Steering turn pressure tubes | 44200-60100 | In steering gear. | [E127][catE127] · [44200][pnc44200] |
@@ -1747,7 +1747,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Steering wheel nut | 90179-12071 | Steering wheel set nut. Separate from the two captive pad screws. | [E141][catE141] · [45201P][pnc45201P] · [Steering column and wheel hardware](#part-steershaft06) |
 | Steering wheel pad screw | 45188-60010 | Two captive T30 pad screws, 18 mm long. Sold individually. Follow SRS precautions. | [E141][catE141] · [45188][pnc45188] · [Steering column and wheel hardware](#part-steershaft06) |
 | Tie rod end | LH 45047-69115 / RH 45046-69205 | Castle nut 90171-16006 and new cotter pin 90252-04003 at the tie-rod end. Check side and thread. | [E127][catE127] · [45046A][pnc45046A] [45046][pnc45046] [45047][pnc45047] · [Steering gear](#part-rack) |
-| Tilt and telescopic ECU | 89227-60060 | — | [E082][catE082] · [89227][pnc89227] |
+| Tilt and telescopic ECU | 89227-60060 | - | [E082][catE082] · [89227][pnc89227] |
 | Tilt and telescopic switch | 89235-60010 | Column-mounted power tilt and telescope switch. | [E082][catE082] · [89235][pnc89235] · [Steering column](#part-column) |
 | Upper steering column cover | 45286-60340-B1 | Upper cover dark gray 1#. Original sandal wood 0# 45286-60340-E1 is listed as replaced by the dark gray cover. Confirm color before ordering. | [E140][catE140] · [45286B][pnc45286B] |
 | Wiper and washer switch | 84652-35522 | Windshield wiper switch with control relay. Confirm the connector and stalk functions. | [E082][catE082] · [84650][pnc84650] · [Steering column](#part-column) |
@@ -1760,14 +1760,14 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Rear combination light, tail gate | LH 81590-60160 / RH 81580-60130 | Inner lamps in the lower tail gate from May 2005. The outer body lamps are separate. | [E075][catE075] · [81580D][pnc81580D] [81590A][pnc81590A] · [Back door](#part-hatch) · [Exterior lighting](#part-lighting) |
 | Rear license plate and holder | Check | The plate is registration-specific. No separate rear holder is established here. Check the lower gate for the installed bracket and fasteners. | [E005][catE005] · [65061][pnc65061] · [Back door](#part-hatch) |
-| Tail gate hinge | LH 66120-60010 / RH 66110-60020 | — | [E004][catE004] · [66110H][pnc66110H] [66120G][pnc66120G] |
+| Tail gate hinge | LH 66120-60010 / RH 66110-60020 | - | [E004][catE004] · [66110H][pnc66110H] [66120G][pnc66120G] |
 | Tail gate inside handle | 69212-60030-C0 | Black lever on the top edge of the lower gate, RH of center. One screw and spacer. The upper hatch release is separate. | [E004][catE004] · [69212B][pnc69212B] · [Back door](#part-hatch) |
 | Tail gate key cylinder | 69055-60280 | Back door cylinder and key set. Match the key code and verify switch supply before ordering. The B3 connection is electrical. The two latch cables connect to the lower handle control. | [E026][catE026] · [69055B][pnc69055B] · [Back door](#part-hatch) |
 | Tail gate lock | LH 69390-60040 / RH 69380-60040 | Lower gate side latches. | [E004][catE004] · [69380A][pnc69380A] [69390A][pnc69390A] · [Back door](#part-hatch) |
 | Tail gate lock cable | LH 69390-60040 / RH 69380-60040 | In lower side latch assembly. Verify cable supply with the latch. Control 69690-60030 is separate. | [E004][catE004] · [69380A][pnc69380A] [69390A][pnc69390A] [69690][pnc69690] · [Back door](#part-hatch) |
 | Tail gate lock control | 69690-60030 | Lower gate remote release control. | [E004][catE004] · [69690][pnc69690] · [Back door](#part-hatch) |
 | Tail gate lower torsion bar | 68870-60010 | Torsion bar assembly. Guide 68846-60010. | [E004][catE004] · [68846B][pnc68846B] [68870][pnc68870] · [Back door](#part-hatch) |
-| Tail gate panel | 65061-60231 | — | [E005][catE005] · [65061][pnc65061] |
+| Tail gate panel | 65061-60231 | - | [E005][catE005] · [65061][pnc65061] |
 | Tail gate service hole cover | LH 67848-60030 / RH 67847-60050 | Inside the lower gate at the rear lamps. | [E005][catE005] · [67847][pnc67847] [67848][pnc67848] · [Back door](#part-hatch) |
 | Tail gate stay | 65706-60021 | Same part on both sides. The stays support the open gate. The two internal release cables belong to the latch system. | [E004][catE004] · [65706A][pnc65706A] [65707A][pnc65707A] · [Back door](#part-hatch) |
 | Tail gate trim panel | 64780-60250-B0 | Inner panel of the lower tail gate from May 2005, Stone. Ivory 64780-60250-A0. | [E005][catE005] · [64780A][pnc64780A] · [Back door](#part-hatch) |
@@ -1789,7 +1789,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Cowl side trim | LH 62112-60112-B1 / RH 62111-60073-B1 | Service replacements for LH 62112-60110-B1 and RH 62111-60071-B1 in Stone. Original Ivory used -A1 and now cross-lists to Stone. Confirm color. | [E024][catE024] · [62111C][pnc62111C] [62112][pnc62112] · [Interior trim](#part-trim) |
 | Front door opening trim (seal) | LH 62312-60131-B1 / RH 62311-60131-B1 | Stone service seals for both production versions. Original LH/RH stems end in 60120 through September 2005 and 60121 from October, with -B0 for Stone. Ivory service LH 62312-60121-A0 and RH 62311-60121-A0. | [E024][catE024] · [62311B][pnc62311B] [62312B][pnc62312B] · [Interior trim](#part-trim) |
 | Front fender outside moulding | LH 75612-60120 / RH 75611-60120 | Add B0 for 056, 1D2, 1F7 or 4R3. Use B1 for 8R3 and D0 for 1E9, 202 or 3Q2. | [E027][catE027] · [75611C][pnc75611C] [75612C][pnc75612C] · [Paint suffixes](#part-paint) |
-| Front mud guard | LH 76622-60060 / RH 76621-60070 | — | [E022][catE022] · [76603][pnc76603] [76604][pnc76604] |
+| Front mud guard | LH 76622-60060 / RH 76621-60070 | - | [E022][catE022] · [76603][pnc76603] [76604][pnc76604] |
 | Front pillar garnish | LH 62220-60131-B0 / RH 62210-60131-B0 | Stone service pair for LH 62220-60090-B1 and RH 62210-60090-B1. Ivory service pair uses -A0. | [E024][catE024] · [62211][pnc62211] [62212][pnc62212] · [Interior trim](#part-trim) |
 | Fuel lid release lever | 77051-30060-B4 | Stone interior. Ivory 77051-30060-A1 now cross-lists to -C0. Verify shade. | [E021][catE021] · [77051][pnc77051] |
 | Hood lock release lever | 53601-20060-B6 | Stone interior. Ivory 53601-20060-A1 now cross-lists to -C0. Cable 53630-60110. | [E023][catE023] · [53601][pnc53601] [53630][pnc53630] |
@@ -1800,11 +1800,11 @@ These additional entries use the same part numbers and fitment notes as the view
 | Quarter storage lid, right | 64974-60020-B1 | Long deck trim pocket cover in the RH panel, Stone. Ivory 64974-60020-A1. Smaller access cover 64716-60040-B1 is separate. | [E024][catE024] · [64716D][pnc64716D] [64974][pnc64974] · [Interior trim](#part-trim) |
 | Quarter trim panel | LH 62504-60050-B0 / RH 62503-60080-B0 | Quarter trim panel assemblies, Stone. Ivory -A0. Separable LH lower board 62603-60040-B1 now 62603-60061-B0. Verify cutouts, pockets and A/C grille. | [E024][catE024] · [62510P][pnc62510P] [62520P][pnc62520P] [62671][pnc62671] · [Interior trim](#part-trim) |
 | Quarter trim panel, upper | LH 62480-60141-B2 / RH 62470-60211-B2 | Upper inner roof side garnishes with curtain airbags, Stone. Ivory -A2. Without curtains LH 62480-60280-B1 and RH 62470-60400-B1 or -A1 for Ivory. | [E024][catE024] · [62471A][pnc62471A] [62472A][pnc62472A] · [Interior trim](#part-trim) |
-| Quarter vent louver | LH 62906-60050 / RH 62905-60050 | — | [E034][catE034] · [62905A][pnc62905A] [62906][pnc62906] |
+| Quarter vent louver | LH 62906-60050 / RH 62905-60050 | - | [E034][catE034] · [62905A][pnc62905A] [62906][pnc62906] |
 | Rear cooler intake grille | Check | The RH quarter trim panel drawing incorporates the rear cooler inlet grille. No separate grille verified. Check 62503-60080-B0 for Stone or 62503-60080-A0 for Ivory. | [E024][catE024] · [62510P][pnc62510P] · [Interior trim](#part-trim) |
 | Rear cup holder | LH 66990-60010-B1 / RH 66991-60010-B1 | Third-row quarter trim cup holders, Stone. Original Ivory LH 66990-60010-A1 and RH 66991-60010-A1. The LH Ivory listing points to Stone for service. | [E024][catE024] · [66991A][pnc66991A] [66991][pnc66991] · [Interior trim](#part-trim) |
 | Rear door opening trim (seal) | LH 62332-60071-B1 / RH 62331-60071-B1 | Stone service seals for both production versions. Original LH/RH stems end in 60060 through September 2005 and 60061 from October, with -B0 for Stone. Ivory service LH 62332-60061-A0 and RH 62331-60061-A0. | [E024][catE024] · [62331A][pnc62331A] [62332A][pnc62332A] · [Interior trim](#part-trim) |
-| Rear mud guard | LH 76626-60150 / RH 76625-60150 | — | [E039][catE039] · [76607][pnc76607] [76608][pnc76608] |
+| Rear mud guard | LH 76626-60150 / RH 76625-60150 | - | [E039][catE039] · [76607][pnc76607] [76608][pnc76608] |
 | Rear power outlet | 85530-60010 | Rear No.1 cargo power socket only. Match its connector and surround. | [E082][catE082] · [85530B][pnc85530B] [85530C][pnc85530C] |
 | Roof drip moulding clips | 75562-60020 | No.2 clips. Eight per side. Replace after removal. Inspect the three center covers on trucks without factory rails. | [E027][catE027] · [75562][pnc75562] · [Factory roof rack](#part-roof) |
 | Roof drip side finish moulding | LH 75552-60101 / RH 75551-60101 | With rails, service pair for 75552-60100 LH and 75551-60100 RH. Without rails, check 75506-60020 LH and 75505-60020 RH, including the three closure pieces on each side. | [E027][catE027] · [75551][pnc75551] [75552][pnc75552] [75562][pnc75562] · [Factory roof rack](#part-roof) |
@@ -1816,15 +1816,15 @@ These additional entries use the same part numbers and fitment notes as the view
 
 | Viewer label | Toyota number or assembly | What to verify | Sources |
 | --- | --- | --- | --- |
-| Engine under cover | 51410-60020 | — | [E043][catE043] · [51441][pnc51441] |
-| Engine under cover No.2 | 51420-60010 | — | [E043][catE043] · [51442][pnc51442] |
-| Engine under cover No.3 | 51443-60170 | — | [E043][catE043] · [51407A][pnc51407A] |
+| Engine under cover | 51410-60020 | - | [E043][catE043] · [51441][pnc51441] |
+| Engine under cover No.2 | 51420-60010 | - | [E043][catE043] · [51442][pnc51442] |
+| Engine under cover No.3 | 51443-60170 | - | [E043][catE043] · [51407A][pnc51407A] |
 | Fuel tank band, aft | Check | The two bands have different bends. Compare 77601-60210 (RH) and 77602-60080 (LH) with the installed parts before ordering. | [E021][catE021] · [77601B][pnc77601B] [77602B][pnc77602B] · [U.S. tank](#part-tankus) |
 | Fuel tank band, forward | Check | The two bands have different bends. Compare 77601-60210 (RH) and 77602-60080 (LH) with the installed parts before ordering. | [E021][catE021] · [77601B][pnc77601B] [77602B][pnc77602B] · [U.S. tank](#part-tankus) |
 | Fuel tank protector | Check | U.S. brochure p. 9 shows a tank skid. Dealer listings and owners report 77606-60120. The production catalog marks this entry Mexico. Confirm the shield and mounting pattern against the VIN. | [E021][catE021] · [77606][pnc77606] · [Tank shield](#part-skid) · [U.S. tank](#part-tankus) |
-| Oil filter service cover | 51456-60060 | — | [E043][catE043] · [51456A][pnc51456A] |
+| Oil filter service cover | 51456-60060 | - | [E043][catE043] · [51456A][pnc51456A] |
 | Parking brake cable bracket at fuel tank | Check | Verify the band-mounted clip against cable support 46451-60190. The hand lever bracket 46452-60090 and cable clamps 90949-01B47 have different locations. | [E130][catE130] · [46420A][pnc46420A] [46451B][pnc46451B] [46451][pnc46451] · [Parking brake support](#part-brcable) |
-| Transfer case protector | 51447-60050 | — | [E043][catE043] · [51447C][pnc51447C] |
+| Transfer case protector | 51447-60050 | - | [E043][catE043] · [51447C][pnc51447C] |
 
 <a id="part-group-46"></a>
 
@@ -1839,7 +1839,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Rear washer nozzle | 85391-60090 | Grommet 85373-32020 is serviced by 85373-28070. | [E077][catE077] · [85345R][pnc85345R] [85372T][pnc85372T] · [Washers](#part-wash) |
 | Washer jar filler | 85301-60070 | Washer inlet neck. Cap 85386-60070 and packing 85336-30160 are separate. | [E084][catE084] · [85301][pnc85301] [85332][pnc85332] [85336D][pnc85336D] · [Washers](#part-wash) |
 | Washer jar filter | 85333-12470 | Filter serviced by 85333-03010. | [E084][catE084] · [85333][pnc85333] · [Washers](#part-wash) |
-| Washer jar protector | 85336-60280 | — | [E084][catE084] · [85336J][pnc85336J] · [Washers](#part-wash) |
+| Washer jar protector | 85336-60280 | - | [E084][catE084] · [85336J][pnc85336J] · [Washers](#part-wash) |
 | Washer nozzles | 85382-60050 | 2 needed. | [E084][catE084] · [85345][pnc85345] |
 | Washer wiring (W1) | 85327-60100 | Short washer harness linking the two pumps to the body harness. | [E084][catE084] · [85317][pnc85317] · [Washers](#part-wash) · [Circuit locations](#part-ewd) |
 | Windshield washer hose, hood | 90099-33080 | Bulk hose. Two 160 mm nozzle legs and a 560 mm branch at 85373. Joint lengths vary. Match the old runs before cutting. | [E077][catE077] [E084][catE084] · [85371][pnc85371] [85372B][pnc85372B] [85372N][pnc85372N] [85372R][pnc85372R] [85373][pnc85373] · [Washers](#part-wash) |
@@ -1884,7 +1884,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | --- | --- | --- | --- |
 | Front wiper, driver | 85221-60210 | Driver arm. Blade 85222-60211. Refill 85214-50100. | [E085][catE085] · [85214B][pnc85214B] [85221B][pnc85221B] [85222A][pnc85222A] |
 | Front wiper, passenger | 85211-60200 | Passenger arm. Blade 85212-60171. Refill 85214-48010 serviced by 85214-0E020. | [E085][catE085] · [85211B][pnc85211B] [85212A][pnc85212A] [85214A][pnc85214A] |
-| Windshield wiper link | 85150-60240 | — | [E085][catE085] · [85160][pnc85160] |
+| Windshield wiper link | 85150-60240 | - | [E085][catE085] · [85160][pnc85160] |
 | Windshield wiper motor | Check | Two motors are listed, 85110-60300 (mark 5) and 85110-60290 (mark 4). Read the mark on the old motor. | [E085][catE085] · [85110][pnc85110] |
 
 <a id="part-group-49"></a>
@@ -1900,84 +1900,84 @@ These additional entries use the same part numbers and fitment notes as the view
 | Back door lower wire, body section | 82189-60023 | In lower tailgate wire. The model divides the harness at the hinge. Verify its BQ2 end. | [E087][catE087] · [82189A][pnc82189A] · [Body looms](#part-wirebody) |
 | Back door upper wire | 82188-60070 | Upper hatch loom for navigation and multi-vision. The standard version is 82188-60052. Match camera and BH1/BH2 connectors. | [E087][catE087] · [82188B][pnc82188B] · [Body looms](#part-wirebody) |
 | CAN junction connector | Check | At the right kick panel, J29 through J32 each use EWD housing ID 90980-12355. The two-way connector ID applies to the plugs only. Confirm the joint separately. | [CAN junction](#part-canewd) · [Connector housings](#part-conn) |
-| Check connector | 90980-11195 | D1 underhood diagnostic housing with 23 numbered positions. Check terminal sizes and occupied cavities on the truck. Distinct from D7 inside. RM1022E D–22 and E–35. The 23 positions take two terminal sizes. | [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Check connector | 90980-11195 | D1 underhood diagnostic housing with 23 numbered positions. Check terminal sizes and occupied cavities on the truck. Distinct from D7 inside. RM1022E D to 22 and E to 35. The 23 positions take two terminal sizes. | [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Check connector cover | Check | Hinged lid on underhood connector D1. Verify the cap, retention and pin legend with the housing. No separate lid number established. | [Connector housings](#part-conn) · [Circuit locations](#part-ewd) |
 | Column wire | 82128-60054 | Steering column wire for AHC. Standard suspension lists 82128-60163. | [E087][catE087] · [82128][pnc82128] |
 | Connector A18 | 90980-11919 | White two-way A/C solar sensor plug. Both leads are sky blue. Confirm terminal style and housing key. | Cavities · [Dash sensors and connectors](#part-dashsense06) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) |
 | Connector A31 | 90980-12056 | Black six-position automatic light sensor plug. ALC uses cavities 3, 4 and 6. Check housing before ordering. | Cavities · [Dash sensors and connectors](#part-dashsense06) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) |
-| Connector Ba1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Seat No.2 ↔ Front Seat RH, Rear Side Under the Front Passenger's Seat. RM1022E E–24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BA3 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Rear Door LH ↔ Floor No.1, Left Side of Center Pillar. RM1022E E–46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BA4 | Check | The 14-way connection has two housings. EWD identifiers 90980-11911 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Rear Door LH ↔ Floor No.1, Left Side of Center Pillar. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector Bb1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Frame No.2 ↔ Frame, Near the Left Rear Suspension Support. RM1022E E–32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BB1 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Fuel Tank, Near the Fuel Tank. RM1022E E–26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector Bb2 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Frame No.2 ↔ Frame, Near the Left Rear Suspension Support. RM1022E E–29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector Bc1 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Frame No.3 ↔ Frame, Near the Right Rear Suspension Support. RM1022E E–26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector Bc2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Frame No.3 ↔ Frame, Near the Right Rear Suspension Support. RM1022E E–48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BC3 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Rear Door RH ↔ Floor No.2, Right Side of Center Pillar. RM1022E E–46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BC4 | Check | The 14-way connection has two housings. EWD identifiers 90980-11911 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Rear Door RH ↔ Floor No.2, Right Side of Center Pillar. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BD2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BD3 | Check | The 24-way connection has two housings. EWD identifiers 90980-12200 female and 90980-12193 male. Both are marked X for supply in RM1022E. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–62. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BD4 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BF2 | Check | The 8-way connection has two housings. EWD identifiers 90980-10897 female and 90980-10896 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E–26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BF3 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E–32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BF4 | Check | The 11-way connection has two housings. EWD identifiers 90980-11240 female and 90980-11239 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E–37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BH1 | Check | The 10-way connection has two housings. EWD identifiers 90980-11923 female and 90980-11922 male. RM1022E marks the male side X for supply. Check current availability. Pillar No.1 ↔ Back Door Upper, Left Side of Back Door. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BH2 | Check | The 8-way connection has two housings. EWD identifiers 90980-10799 female and 90980-10798 male. Match the damaged half and terminal size. Check current availability. Pillar No.1 ↔ Back Door Upper, Left Side of Back Door. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BI1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Roof No.2 ↔ Floor No.2, Right Side Rear Quarter Panel. RM1022E E–24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BL1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E–32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BL3 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E–29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BL4 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E–26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BL5 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E–28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BM2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Front Seat LH, Front Side Under the Driver's Seat. RM1022E E–48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BM3 | Check | The 10-way connection has two housings. EWD identifiers 90980-10801 female and 90980-10800 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Front Seat LH, Front Side Under the Driver's Seat. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BN1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Seat No.2 ↔ Front Seat LH, Rear Side Under the Driver's Seat. RM1022E E–24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BO2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Front Seat RH, Front Side Under the Front Passenger's Seat. RM1022E E–48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BO3 | Check | The 10-way connection has two housings. EWD identifiers 90980-10801 female and 90980-10800 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Front Seat RH, Front Side Under the Front Passenger's Seat. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BP3 | Check | The 8-way connection has two housings. EWD identifiers 90980-10799 female and 90980-10798 male. Match the damaged half and terminal size. Check current availability. Pillar No.1 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BP4 | Check | The 11-way connection has two housings. EWD identifiers 90980-12003 female and 90980-12002 male. Both are marked X for supply in RM1022E. Check current availability. Pillar No.1 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BQ2 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Back Door Lower ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E–46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BR1 | Check | The 11-way connection has two housings. EWD identifiers 90980-12003 female and 90980-12002 male. Both are marked X for supply in RM1022E. Check current availability. Roof No.3 ↔ Roof No.1, Front Side of Roof. RM1022E E–57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector BW1 | Check | The 10-way connection has two housings. EWD identifiers 90980-11527 female and 90980-11596 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ A/C Sub, Right Side Rear Quarter Panel. RM1022E E–46 and E–48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector Ba1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Seat No.2 ↔ Front Seat RH, Rear Side Under the Front Passenger's Seat. RM1022E E to 24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BA3 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Rear Door LH ↔ Floor No.1, Left Side of Center Pillar. RM1022E E to 46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BA4 | Check | The 14-way connection has two housings. EWD identifiers 90980-11911 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Rear Door LH ↔ Floor No.1, Left Side of Center Pillar. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector Bb1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Frame No.2 ↔ Frame, Near the Left Rear Suspension Support. RM1022E E to 32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BB1 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Fuel Tank, Near the Fuel Tank. RM1022E E to 26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector Bb2 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Frame No.2 ↔ Frame, Near the Left Rear Suspension Support. RM1022E E to 29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector Bc1 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Frame No.3 ↔ Frame, Near the Right Rear Suspension Support. RM1022E E to 26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector Bc2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Frame No.3 ↔ Frame, Near the Right Rear Suspension Support. RM1022E E to 48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BC3 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Rear Door RH ↔ Floor No.2, Right Side of Center Pillar. RM1022E E to 46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BC4 | Check | The 14-way connection has two housings. EWD identifiers 90980-11911 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Rear Door RH ↔ Floor No.2, Right Side of Center Pillar. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BD2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BD3 | Check | The 24-way connection has two housings. EWD identifiers 90980-12200 female and 90980-12193 male. Both are marked X for supply in RM1022E. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 62. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BD4 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Floor No.3 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BF2 | Check | The 8-way connection has two housings. EWD identifiers 90980-10897 female and 90980-10896 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E to 26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BF3 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E to 32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BF4 | Check | The 11-way connection has two housings. EWD identifiers 90980-11240 female and 90980-11239 male. Match the damaged half and terminal size. Check current availability. Frame ↔ Floor No.3, Left Side of Rear Floor Crossmember. RM1022E E to 37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BH1 | Check | The 10-way connection has two housings. EWD identifiers 90980-11923 female and 90980-11922 male. RM1022E marks the male side X for supply. Check current availability. Pillar No.1 ↔ Back Door Upper, Left Side of Back Door. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BH2 | Check | The 8-way connection has two housings. EWD identifiers 90980-10799 female and 90980-10798 male. Match the damaged half and terminal size. Check current availability. Pillar No.1 ↔ Back Door Upper, Left Side of Back Door. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BI1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Roof No.2 ↔ Floor No.2, Right Side Rear Quarter Panel. RM1022E E to 24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BL1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E to 32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BL3 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E to 29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BL4 | Check | The 8-way connection has two housings. EWD identifiers 90980-10891 female and 90980-10890 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E to 26. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BL5 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Floor No.3, Right Side of Rear Floor Crossmember. RM1022E E to 28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BM2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Front Seat LH, Front Side Under the Driver's Seat. RM1022E E to 48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BM3 | Check | The 10-way connection has two housings. EWD identifiers 90980-10801 female and 90980-10800 male. Match the damaged half and terminal size. Check current availability. Floor No.1 ↔ Front Seat LH, Front Side Under the Driver's Seat. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BN1 | Check | The 2-way connection has two housings. EWD identifiers 90980-10825 female and 90980-10824 male. Match the damaged half and terminal size. Check current availability. Seat No.2 ↔ Front Seat LH, Rear Side Under the Driver's Seat. RM1022E E to 24. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BO2 | Check | The 5-way connection has two housings. EWD identifiers 90980-11599 female and 90980-11598 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Front Seat RH, Front Side Under the Front Passenger's Seat. RM1022E E to 48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BO3 | Check | The 10-way connection has two housings. EWD identifiers 90980-10801 female and 90980-10800 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ Front Seat RH, Front Side Under the Front Passenger's Seat. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BP3 | Check | The 8-way connection has two housings. EWD identifiers 90980-10799 female and 90980-10798 male. Match the damaged half and terminal size. Check current availability. Pillar No.1 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BP4 | Check | The 11-way connection has two housings. EWD identifiers 90980-12003 female and 90980-12002 male. Both are marked X for supply in RM1022E. Check current availability. Pillar No.1 ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BQ2 | Check | The 10-way connection has two housings. EWD identifiers 90980-11537 female and 90980-11536 male. Match the damaged half and terminal size. Check current availability. Back Door Lower ↔ Floor No.1, Left Rear Side Quarter Panel. RM1022E E to 46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BR1 | Check | The 11-way connection has two housings. EWD identifiers 90980-12003 female and 90980-12002 male. Both are marked X for supply in RM1022E. Check current availability. Roof No.3 ↔ Roof No.1, Front Side of Roof. RM1022E E to 57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector BW1 | Check | The 10-way connection has two housings. EWD identifiers 90980-11527 female and 90980-11596 male. Match the damaged half and terminal size. Check current availability. Floor No.2 ↔ A/C Sub, Right Side Rear Quarter Panel. RM1022E E to 46 and E to 48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector BY1 | Check | White four-position Pillar No.1 to Floor No.3 link at the LH rear quarter, rear camera. EM0011U drawings 90980-11950 and 90980-12123. RM1022E marks both halves X for supply. Match the housing and screen termination on the original loom. | Cavities · [Connector housings](#part-conn) · [Body looms](#part-wirebody) · [Rear harness plugs](#part-rearjc) |
 | Connector BZ1 | Check | Dark gray four-position Floor No.3 to Floor No.2 link at the RH rear crossmember, rear camera. EM0011U identifies 90980-11028 female and 90980-11027 male. Match the affected half and terminal size. | Cavities · [Connector housings](#part-conn) · [Body looms](#part-wirebody) · [Rear harness plugs](#part-rearjc) |
-| Connector EA1 | Check | RH front impact sensor junction. EWD 90980-11856 female and 90980-11865 male. RM1022E marks the male half X for supply. These are SRS identifiers. Use Toyota SRS replacement instructions for any damage. Engine Room Main ↔ Engine Room No.2, Engine Compartment Right. RM1022E E–54. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Restraint equipment](#part-srs) |
-| Connector EA2 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Engine Room No.2, Engine Compartment Right. RM1022E E–29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EB1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E–32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EB2 | Check | The 11-way connection has two housings. EWD identifiers 90980-11612 female and 90980-11609 male. Both are marked X for supply in RM1022E. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E–49 and E–48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EB3 | Check | The 11-way connection has two housings. EWD identifiers 90980-11240 female and 90980-11239 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E–37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EC1 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine, Rear Side of Cylinder Head. RM1022E E–29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EC2 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine, Rear Side of Cylinder Head. RM1022E E–28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector ED2 | Check | The 5-way connection has two housings. EWD identifiers 90980-10946 female and 90980-10945 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine Room No.2, Near the Engine Room J/B. RM1022E E–28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EE2 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Alternator, Near the Battery. RM1022E E–28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EF1 | Check | LH front impact sensor junction. EWD 90980-11856 female and 90980-11865 male. RM1022E marks the male half X for supply. These are SRS identifiers. Use Toyota SRS replacement instructions for any damage. Engine Room No.2 ↔ Engine Room Main, Under the Engine Room J/B. RM1022E E–54. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Restraint equipment](#part-srs) |
-| Connector EG1 | Check | The 8-way connection has two housings. EWD identifiers 90980-11242 female and 90980-11241 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Engine Room R/B Assembly, Near the Front Left Suspension Tower. RM1022E E–37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector EH1 | Check | The 3-way connection has two housings. EWD identifiers 90980-11349 female and 90980-11348 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Engine Room No.4, Hood Lock Brace. RM1022E E–40. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector IA2 | Check | The 18-way connection has two housings. EWD identifiers 90980-11973 and 82824-30240. Match both halves to the truck. Check current availability. Engine Room No.2 ↔ Floor No.1, Left Kick Panel. RM1022E E–57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
+| Connector EA1 | Check | RH front impact sensor junction. EWD 90980-11856 female and 90980-11865 male. RM1022E marks the male half X for supply. These are SRS identifiers. Use Toyota SRS replacement instructions for any damage. Engine Room Main ↔ Engine Room No.2, Engine Compartment Right. RM1022E E to 54. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Restraint equipment](#part-srs) |
+| Connector EA2 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Engine Room No.2, Engine Compartment Right. RM1022E E to 29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EB1 | Check | The 12-way connection has two housings. EWD identifiers 90980-11087 female and 90980-11086 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E to 32. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EB2 | Check | The 11-way connection has two housings. EWD identifiers 90980-11612 female and 90980-11609 male. Both are marked X for supply in RM1022E. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E to 49 and E to 48. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EB3 | Check | The 11-way connection has two housings. EWD identifiers 90980-11240 female and 90980-11239 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Transmission, On the Transmission. RM1022E E to 37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EC1 | Check | The 6-way connection has two housings. EWD identifiers 90980-10988 female and 90980-10987 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine, Rear Side of Cylinder Head. RM1022E E to 29. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EC2 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine, Rear Side of Cylinder Head. RM1022E E to 28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector ED2 | Check | The 5-way connection has two housings. EWD identifiers 90980-10946 female and 90980-10945 male. Match the damaged half and terminal size. Check current availability. Engine No.2 ↔ Engine Room No.2, Near the Engine Room J/B. RM1022E E to 28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EE2 | Check | The 4-way connection has two housings. EWD identifiers 90980-10942 female and 90980-10941 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Alternator, Near the Battery. RM1022E E to 28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EF1 | Check | LH front impact sensor junction. EWD 90980-11856 female and 90980-11865 male. RM1022E marks the male half X for supply. These are SRS identifiers. Use Toyota SRS replacement instructions for any damage. Engine Room No.2 ↔ Engine Room Main, Under the Engine Room J/B. RM1022E E to 54. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Restraint equipment](#part-srs) |
+| Connector EG1 | Check | The 8-way connection has two housings. EWD identifiers 90980-11242 female and 90980-11241 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Engine Room R/B Assembly, Near the Front Left Suspension Tower. RM1022E E to 37. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector EH1 | Check | The 3-way connection has two housings. EWD identifiers 90980-11349 female and 90980-11348 male. Match the damaged half and terminal size. Check current availability. Engine Room Main ↔ Engine Room No.4, Hood Lock Brace. RM1022E E to 40. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IA2 | Check | The 18-way connection has two housings. EWD identifiers 90980-11973 and 82824-30240. Match both halves to the truck. Check current availability. Engine Room No.2 ↔ Floor No.1, Left Kick Panel. RM1022E E to 57. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
 | Connector Ia3 | Check | White 10-position Dash wire joint at the LH dash. EM0011U identifies 90980-11924 female and 90980-11922 male. RM1022E marks the male half X for supply. Check the exact half and terminal style. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector Ia4 | Check | White 10-position Dash wire joint at the LH dash. EM0011U identifies 90980-10801 female and 90980-10800 male. Check the exact half and terminal style. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector Ic2 | Check | White 5-position Dash wire joint at the LH center brace. EM0011U identifies 90980-11909 female and 90980-11920 male. Check the exact half and terminal style. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
-| Connector IC2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Front Door LH ↔ Dash, Left Kick Panel. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IC2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Front Door LH ↔ Dash, Left Kick Panel. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector Id1 | Check | White 5-position Dash wire joint at the RH dash. EM0011U identifies 90980-10789 female and 90980-11085 male. Check the exact half and terminal style. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector Id3 | Check | White 10-position Dash wire joint at the RH dash. EM0011U identifies 90980-11923 female and 90980-11922 male. RM1022E marks the male half X for supply. Check the exact half and terminal style. Preserve the lowercase d. ID3 is a different plug. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
-| Connector ID3 | Check | The 9-way connection has two housings. EWD identifiers 90980-11535 female and 90980-11534 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Floor No.1, Left Kick Panel. RM1022E E–46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
+| Connector ID3 | Check | The 9-way connection has two housings. EWD identifiers 90980-11535 female and 90980-11534 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Floor No.1, Left Kick Panel. RM1022E E to 46. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
 | Connector Id4 | Check | Dash wire joint for both tire pressure switches at the right of the instrument panel. Preserve the lowercase d. ID4 is a separate plug. EM0011U identifies the 2-way pair as 90980-11918 and 90980-11917. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
 | Connector ID4 | Check | The 42-way connection has two housings. EWD identifiers 82824-60240 and 82824-60260. Match both halves to the truck. Check current availability. Dash ↔ Floor No.1, Left Kick Panel. EWD only. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
-| Connector ID5 | Check | The 22-way connection has two housings. EWD identifiers 90980-11927 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Floor No.1, Left Kick Panel. RM1022E E–56 and E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
-| Connector IE2 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Roof No.1, Left Kick Panel. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector ID5 | Check | The 22-way connection has two housings. EWD identifiers 90980-11927 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Floor No.1, Left Kick Panel. RM1022E E to 56 and E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) · [Dash looms](#part-wiredash) · [Cowl connectors](#part-kickpair) |
+| Connector IE2 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Dash ↔ Roof No.1, Left Kick Panel. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector If1 | Check | Behind the glove box, engine wire to engine wire. EM0011U identifies the 14-way pair as 90980-11911 and 90980-11910. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
 | Connector IF2 | Check | Left instrument panel, integration wire to instrument panel wire. EM0011U identifies the 22-way pair as 90980-11927 and 90980-11926. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) · [TPMS controls](#part-tpswitch) |
 | Connector Ig1 | Check | Gray 42-way junction of the dash and Floor No.2 harnesses beside the front console. EWD drawings 82824-60240 and 82824-60260. Check both housing halves and terminal keys. Uppercase IG1 is a different connection by the steering column. | Cavities · [Connector housings](#part-conn) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) |
-| Connector IG1 | Check | The 16-way connection has two housings. EWD identifiers 90980-10809 female and 90980-10808 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector IG4 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector IG5 | Check | The 2-way connection has two housings. EWD identifiers 90980-10903 female and 90980-10958 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E–26 and E–28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
-| Connector IH2 | Check | The 10-way connection has two housings. EWD identifiers 90980-11924 female and 90980-11922 male. RM1022E marks the male side X for supply. Check current availability. Instrument Panel Integration ↔ Column, Near the Ignition SW. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IG1 | Check | The 16-way connection has two housings. EWD identifiers 90980-10809 female and 90980-10808 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IG4 | Check | The 22-way connection has two housings. EWD identifiers 90980-11915 female and 90980-11926 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IG5 | Check | The 2-way connection has two housings. EWD identifiers 90980-10903 female and 90980-10958 male. Match the damaged half and terminal size. Check current availability. Engine Room No.2 ↔ Dash, Behind the Combination Meter. RM1022E E to 26 and E to 28. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IH2 | Check | The 10-way connection has two housings. EWD identifiers 90980-11924 female and 90980-11922 male. RM1022E marks the male side X for supply. Check current availability. Instrument Panel Integration ↔ Column, Near the Ignition SW. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector Ii1 | Check | LH tire pressure monitor wire at the left kick panel. EM0011U identifies the 1-way pair as 90980-50004 and 90980-50002. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) · [Mirrors and TPMS](#part-tpmirror) |
 | Connector II3 | Check | The 42-way connection has two housings. EWD identifiers 82824-60240 and 82824-60260. Match both halves to the truck. Check current availability. Dash ↔ Column, Near the Ignition SW. EWD only. | Cavities · [Connector housings](#part-conn) |
 | Connector II4 | Check | Yellow four-way SRS connection by the ignition switch. EM0011U drawings 90980-12160 and 90980-12159 are for identification only. Follow Toyota SRS procedures. Do not probe, jumper or repair this circuit from the illustration. | Cavities · [Connector housings](#part-conn) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) |
-| Connector II5 | Check | The 14-way connection has two housings. EWD identifiers 90980-11925 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Dash ↔ Column, Near the Ignition SW. RM1022E E–55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector II5 | Check | The 14-way connection has two housings. EWD identifiers 90980-11925 female and 90980-11910 male. RM1022E marks the male side X for supply. Check current availability. Dash ↔ Column, Near the Ignition SW. RM1022E E to 55. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector Ij1 | Check | RH tire pressure monitor wire at the right kick panel. EM0011U identifies the 1-way pair as 90980-50004 and 90980-50002. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) · [Mirrors and TPMS](#part-tpmirror) |
 | Connector IM2 | Check | Five-way white pair between the integration wire and instrument panel No.3 wire. EM0011U lists 90980-11921 and 90980-11920. Match the required half. | Cavities · [Dash sensors and connectors](#part-dashsense06) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) |
-| Connector IN2 | Check | The 14-way connection has two housings. EWD identifiers 90980-10807 female and 90980-10806 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Dash, Behind the Glove Box. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IN2 | Check | The 14-way connection has two housings. EWD identifiers 90980-10807 female and 90980-10806 male. Match the damaged half and terminal size. Check current availability. Engine ↔ Dash, Behind the Glove Box. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector IP3 | Check | White 18-way junction of rear console and dash harnesses at the right side of the console. EWD drawings 90980-11913 and 90980-11912. Match the damaged half before ordering. | Cavities · [Connector housings](#part-conn) · [Paired and joint connectors](#part-dashjc) · [Dash looms](#part-wiredash) · [Console storage and entertainment](#part-console06) |
 | Connector IQ2 | Check | Glove box lamp loom, also serving the MAIN/2nd selector. EM0011U identifies the 5-way pair as 90980-11921 and 90980-11920. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) · [TPMS controls](#part-tpswitch) · [Glove compartment](#part-glove) |
 | Connector IU1 | Check | Dash wire to integration wire behind the glove box. EM0011U identifies the 22-way pair as 90980-11927 and 90980-11926. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
@@ -1989,7 +1989,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Connector IW3 | Check | Engine room No.2 wire to dash wire behind the glove box. EM0011U identifies the 13-way pair as 90980-10805 and 90980-10804. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
 | Connector IX1 | Check | Engine wire to integration wire behind the glove box. EM0011U identifies the 18-way pair as 90980-11914 and 90980-11912. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
 | Connector IX2 | Check | Engine wire to integration wire behind the glove box. EM0011U identifies the 10-way pair as 90980-11924 and 90980-11922. Match the original half and terminal style. Check service availability. | Cavities · [Dash looms](#part-wiredash) |
-| Connector IY2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Front Door RH ↔ Dash, Right Kick Panel. RM1022E E–23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Connector IY2 | Check | The 20-way connection has two housings. EWD identifiers 90980-10811 female and 90980-10810 male. Match the damaged half and terminal size. Check current availability. Front Door RH ↔ Dash, Right Kick Panel. RM1022E E to 23. | Cavities · [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Connector J1 | Check | Black 4-position junction at the LH cowl, ground group A. EM0011U drawing 90980-11398-1. RM1022E marks this housing X for supply. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector J3 | Check | Black 4-position junction below the meter, ground group A. EM0011U drawing 90980-11398-1. RM1022E marks this housing X for supply. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector J4 | Check | Black 4-position junction at the column side of the dash, ignition feed A. EM0011U drawing 90980-11398-1. RM1022E marks this housing X for supply. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
@@ -2003,13 +2003,13 @@ These additional entries use the same part numbers and fitment notes as the view
 | Connector J19 | Check | Gray 12-position junction at the lower center stack, coupled to J18. EM0011U drawing 90980-11661-3. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector J20 | Check | White 12-position junction at the lower center stack, coupled to J21. EM0011U drawing 90980-11661-3. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector J21 | Check | White 12-position junction at the lower center stack, coupled to J20. EM0011U drawing 90980-11661-3. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
-| Connector J22 | Check | The 22-position junction behind the left second-row seat has groups A–F. EM0011U drawing 90980-11915-2 shares a housing family with J17. Match bridges and loom by VIN. Do not order using the drawing suffix. | Cavities · [Body looms](#part-wirebody) · [Rear climate looms](#part-wireac) |
+| Connector J22 | Check | The 22-position junction behind the left second-row seat has groups A to F. EM0011U drawing 90980-11915-2 shares a housing family with J17. Match bridges and loom by VIN. Do not order using the drawing suffix. | Cavities · [Body looms](#part-wirebody) · [Rear climate looms](#part-wireac) |
 | Connector J25 | Check | White 22-position junction at the RH rear quarter on the navigation version. EM0011U drawing 90980-11915-3. Match the cap and internal bridges. The drawing suffix is not an order code. J23 is the alternative without navigation. | Cavities · [Connector housings](#part-conn) · [Body looms](#part-wirebody) · [Rear harness plugs](#part-rearjc) |
 | Connector J26 | Check | White 22-position joint coupled to J25 on the navigation version. EM0011U drawing 90980-11915-3. Match the shorting arrangement and housing on the RH rear quarter loom. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Body looms](#part-wirebody) · [Rear harness plugs](#part-rearjc) |
 | Connector J27 | Check | Black 4-position junction near the ECM, coil supply. EM0011U drawing 90980-11398-1. RM1022E marks this housing X for supply. Match the cap and internal bridges. The drawing suffix is not an order code. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
 | Connector J28 | Check | J28 is a 100-position junction at the passenger dash, ten numbered rows. EM0011U identifies 90980-12585. Confirm the terminal layout and bridges on the original unit. Check service availability. | Cavities · [Connector housings](#part-conn) · [Dash looms](#part-wiredash) · [Paired and joint connectors](#part-dashjc) |
-| Dash wire | 82136-60564 | With navigation, May–December 2005. Without navigation use 82136-60057. Both change in January 2006. The display groups adjacent branches here, including the instrument panel wire at IF2 and the separate tire pressure monitor leads. Confirm outer looms independently. | [E087][catE087] · [82136][pnc82136] · [Dash looms](#part-wiredash) · [TPMS controls](#part-tpswitch) |
-| Diagnostic connector (DLC3) | 90980-11665 | D7 under-dash DLC3. Female housing with 16 positions. Confirm terminal population on the truck. RM1022E D–74 and E–50. | [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
+| Dash wire | 82136-60564 | With navigation, May to December 2005. Without navigation use 82136-60057. Both change in January 2006. The display groups adjacent branches here, including the instrument panel wire at IF2 and the separate tire pressure monitor leads. Confirm outer looms independently. | [E087][catE087] · [82136][pnc82136] · [Dash looms](#part-wiredash) · [TPMS controls](#part-tpswitch) |
+| Diagnostic connector (DLC3) | 90980-11665 | D7 under-dash DLC3. Female housing with 16 positions. Confirm terminal population on the truck. RM1022E D to 74 and E to 50. | [Connector housings](#part-conn) · [Terminal reference](#part-rmwire) |
 | Engine No.2 wire | 82122-60480 | Early harness between ED2, EC1 and EC2 with valley branches. Match the S1 starter plug, both knock sensors and air injection. Recheck production changes in February and October 2006. | [E087][catE087] · [82122][pnc82122] · [Engine looms](#part-wirebay) |
 | Engine room main wire | 82111-60896 | Main engine compartment loom from May 2005. Check the separate No. 2 and No. 4 harnesses. | [E087][catE087] · [82111][pnc82111] · [Engine looms](#part-wirebay) |
 | Engine room No.2 wire, left | 82112-60552 | Two modeled sections of one harness. Listed replacement 82112-60650 entered production in March 2006. | [E087][catE087] · [82112][pnc82112] · [Engine looms](#part-wirebay) |
@@ -2057,7 +2057,7 @@ These additional entries use the same part numbers and fitment notes as the view
 | Roof No.3 wire | 82173-60090 | BR1 at the front of the roof connects Roof No.1 to center lamp F10 and cargo lamp R27. | [E087][catE087] · [82173][pnc82173] · [Body looms](#part-wirebody) · [Room lamps and lenses](#part-lamp06) · [Roof and pillar trim](#part-rooftrim) |
 | Seat No.2 wire | 82167-60121 | Short seat lead. The EWD calls this Seat No. 2. The catalog labels the short lead Seat No. 1, one per front seat. Confirm BN1 or Ba1 at the rear of the seat. | [E087][catE087] · [82167][pnc82167] · [Seat looms](#part-wireseat) |
 | Transfer wire | 82125-60580 | In external transmission wire. Model branch to D5, D6, C2 and V2 via EB1. D4 connects directly to the engine wire. | [E087][catE087] · [82125][pnc82125] · [Engine looms](#part-wirebay) · [Transfer switch](#part-cdl) |
-| Transmission wire | 82125-60580 | External transmission and transfer loom from May 2005. Check EB1–EB3 for T17, E1 and H6. The internal solenoid wire has a separate number. | [E087][catE087] · [82125][pnc82125] · [Engine looms](#part-wirebay) |
+| Transmission wire | 82125-60580 | External transmission and transfer loom from May 2005. Check EB1 to EB3 for T17, E1 and H6. The internal solenoid wire has a separate number. | [E087][catE087] · [82125][pnc82125] · [Engine looms](#part-wirebay) |
 
 ## Source notes
 
@@ -2087,7 +2087,7 @@ Verify the location, outlet set and mounting panel. The rear cooler, rear heater
 
 #### Air injection bulletin
 
-[Toyota T-SB-0230-12 Rev1, parts and applicability](https://static.nhtsa.gov/odi/tsbs/2012/SB-10061665-2280.pdf) covers affected U.S. 2006–07 Land Cruisers. The revised driver and valves depend on the finding. Check the codes, installed label, bank and bulletin before ordering. RM0000018C2000X · RM0000018KG000X
+[Toyota T-SB-0230-12 Rev1, parts and applicability](https://static.nhtsa.gov/odi/tsbs/2012/SB-10061665-2280.pdf) covers affected U.S. 2006 to 07 Land Cruisers. The revised driver and valves depend on the finding. Check the codes, installed label, bank and bulletin before ordering. RM0000018C2000X · RM0000018KG000X
 
 <a id="part-lexair"></a>
 
@@ -2123,7 +2123,7 @@ Confirm post positions, hold-down, venting and required rating on the truck. The
 
 #### Battery leads and protective cap
 
-OM pp. 330–331 cover battery safety. Trace the starter lead and the separate feed to the fusible links. The [positive terminal](https://www.toyotapartsdeal.com/oem/toyota~terminal~battery~positive~82675-60020.html), [fusible-link block photo](https://www.toyotapartsdeal.com/oem/toyota~block~assy~fusible~link~82620-60030.html) and [IH8MUD cap discussion](https://forum.ih8mud.com/threads/what-is-the-part-number-of-this-battery-terminal-cap.1280156/) help distinguish the hinged positive cap from the separately listed [negative cover](https://www.toyotapartsdeal.com/oem/toyota~cover~connector~for~battery~terminal~negative~82821-60070.html). Confirm supply with the block. SS PS RM00000188L000X · RM00000188I000X · RM00000188V000X
+OM pp. 330 to 331 cover battery safety. Trace the starter lead and the separate feed to the fusible links. The [positive terminal](https://www.toyotapartsdeal.com/oem/toyota~terminal~battery~positive~82675-60020.html), [fusible-link block photo](https://www.toyotapartsdeal.com/oem/toyota~block~assy~fusible~link~82620-60030.html) and [IH8MUD cap discussion](https://forum.ih8mud.com/threads/what-is-the-part-number-of-this-battery-terminal-cap.1280156/) help distinguish the hinged positive cap from the separately listed [negative cover](https://www.toyotapartsdeal.com/oem/toyota~cover~connector~for~battery~terminal~negative~82821-60070.html). Confirm supply with the block. SS PS RM00000188L000X · RM00000188I000X · RM00000188V000X
 
 <a id="part-timing"></a>
 
@@ -2177,7 +2177,7 @@ Both dust caps share a listing. Front and rear bleed plugs have different part n
 
 #### Cam position sensor bulletin
 
-Toyota EG052-06 covers 2005–06 Land Cruiser P0335 or P1340 with intermittent hot restart trouble. Verify the symptom and follow the bulletin’s waveform branch. The vehicle has one powered C31 cam sensor on the LH timing drive, two C34 and C35 VVT pickups and a separate C3 crank pickup on the pump. The [Toyota service number](https://autoparts.toyota.com/products/product/sensor-assy-cam-position-1930050011) cross-references 19300-50010 and the bulletin part 19300-50030. Compare the [U.S. listing](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-camshaft_position_sensor.html) with the VIN and installed connector. ECS RM000000TCW00GX · RM000000YE1005X · RM000000TMH005X · RM0000018KC000X · RM0000017FQ001X · RM0000017FN001X · RM0000018KE000X · RM0000017FU001X · RM0000017FR001X
+Toyota EG052-06 covers 2005 to 06 Land Cruiser P0335 or P1340 with intermittent hot restart trouble. Verify the symptom and follow the bulletin’s waveform branch. The vehicle has one powered C31 cam sensor on the LH timing drive, two C34 and C35 VVT pickups and a separate C3 crank pickup on the pump. The [Toyota service number](https://autoparts.toyota.com/products/product/sensor-assy-cam-position-1930050011) cross-references 19300-50010 and the bulletin part 19300-50030. Compare the [U.S. listing](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-camshaft_position_sensor.html) with the VIN and installed connector. ECS RM000000TCW00GX · RM000000YE1005X · RM000000TMH005X · RM0000018KC000X · RM0000017FQ001X · RM0000017FN001X · RM0000018KE000X · RM0000017FU001X · RM0000017FR001X
 
 <a id="part-camsus"></a>
 
@@ -2195,13 +2195,13 @@ Separate the timing tube, pulley, drive gear and individual camshaft. Match side
 
 #### CAN junction
 
-J29–J32 plug into the CAN junction near the right kick panel. The gateway ECU is a separate unit. MPX-CAN JC-RH JC-RH-Inn
+J29 to J32 plug into the CAN junction near the right kick panel. The gateway ECU is a separate unit. MPX-CAN JC-RH JC-RH-Inn
 
 <a id="part-tether"></a>
 
 #### Child restraints
 
-Use OM pp. 94–97 for permitted seating positions, anchor selection and installation. Three tether brackets are shown. The lower anchors on the wide second-row seat have a different function. The diagram gives no retrofit authorization. RM000001904001X
+Use OM pp. 94 to 97 for permitted seating positions, anchor selection and installation. Three tether brackets are shown. The lower anchors on the wide second-row seat have a different function. The diagram gives no retrofit authorization. RM000001904001X
 
 <a id="part-ewd"></a>
 
@@ -2297,7 +2297,7 @@ The floor leads enter each cowl block directly at 2K or 3K. The white IA2 pair i
 
 #### Cowl fuse locations
 
-Check the left and right cowl covers, OM pp. 345–347 and CJB-LH CJB-RH.
+Check the left and right cowl covers, OM pp. 345 to 347 and CJB-LH CJB-RH.
 
 <a id="part-heads"></a>
 
@@ -2345,7 +2345,7 @@ Use the sensor on the front water bypass joint. Install with a new 90430-12005 s
 
 #### Engine bay relays
 
-Match the installed engine room block, auxiliary relay box and relay cavity. The equipped AHC circuit appears in the EWD at position 3 even though OM pp. 345–347 calls the slot unused. EJB EJB-Inn ERBNO.8 AHCS
+Match the installed engine room block, auxiliary relay box and relay cavity. The equipped AHC circuit appears in the EWD at position 3 even though OM pp. 345 to 347 calls the slot unused. EJB EJB-Inn ERBNO.8 AHCS
 
 <a id="part-ecm"></a>
 
@@ -2387,7 +2387,7 @@ Verify bank, emissions label, support and converter position. Each front pipe co
 
 #### Exterior lighting
 
-Match front and rear bulb positions to OM pp. 334–336 and the installed lamp. HL FFL TL BL SL [8101 813268B](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8101&pic_code=813268B&) · [8102 813236B](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8102&pic_code=813236B&) · [8111 813263A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8111&pic_code=813263A&)
+Match front and rear bulb positions to OM pp. 334 to 336 and the installed lamp. HL FFL TL BL SL [8101 813268B](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8101&pic_code=813268B&) · [8102 813236B](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8102&pic_code=813236B&) · [8111 813263A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8111&pic_code=813263A&)
 
 <a id="part-roof"></a>
 
@@ -2735,7 +2735,7 @@ Check the pickup, sender and plate as fitted. Confirm what comes with the pump b
 
 #### Pump fit
 
-[IH8MUD comparison of the 2006–07 pickup and strainer](https://forum.ih8mud.com/threads/2006-2007-fuel-pump-denso-950-0210-instead-of-23220-50160.1100698/) helps identify the black cage and sock on 23220-50160. Separate listings for 23217-74021 and 23229-16010 belong to the earlier range. RM0000018Y5000X · [2211 221860](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=2211&pic_code=221860&)
+[IH8MUD comparison of the 2006 to 07 pickup and strainer](https://forum.ih8mud.com/threads/2006-2007-fuel-pump-denso-950-0210-instead-of-23220-50160.1100698/) helps identify the black cage and sock on 23220-50160. Separate listings for 23217-74021 and 23229-16010 belong to the earlier range. RM0000018Y5000X · [2211 221860](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=2211&pic_code=221860&)
 
 <a id="part-radus"></a>
 
@@ -2813,7 +2813,7 @@ Match the early 2005-built truck to the original restraint equipment and recall 
 
 #### Roof and pillar trim
 
-The overhead, center-pillar and hatch grips are different pieces. Confirm curtain airbags and trim code. See OM pp. 2–6. RM000001CM3000X · RM000001CM4000X · RM000001CM2000X · [7451 740467J](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7451&pic_code=740467J&) · [6452 641669](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=6452&pic_code=641669&) · [8121 812254A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8121&pic_code=812254A&)
+The overhead, center-pillar and hatch grips are different pieces. Confirm curtain airbags and trim code. See OM pp. 2 to 6. RM000001CM3000X · RM000001CM4000X · RM000001CM2000X · [7451 740467J](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7451&pic_code=740467J&) · [6452 641669](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=6452&pic_code=641669&) · [8121 812254A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=8121&pic_code=812254A&)
 
 <a id="part-lamp06"></a>
 
@@ -2861,13 +2861,13 @@ Check the regulator style and door side. The model separates the check mechanism
 
 #### Sliding roof housing and drains
 
-The [glass and drain plates 613161–2](https://msk1.japancars.ru/index.php?area=US&blk_id=6153&cat=791450&pn=6320060151&route=catalog%2Ftoyota) distinguish the four glass nuts, the housing fasteners and four drain hoses. The hose numbers change in June 2005. [Cassette photos](https://forum.ih8mud.com/threads/sunroof-disassembly.771200/) and [trim removal photos](https://forum.ih8mud.com/threads/sunroof-cable-replacement.1055524/) show the assembly. Confirm actual outlet holes on the body. Lower paths in the model are estimates. RM000001BG5001X · RM000001BG6001X · RM000001BG7001X · RM000001BG3001X · RM000001BG8001X · RM000001BG4001X
+The [glass and drain plates 613161 to 2](https://msk1.japancars.ru/index.php?area=US&blk_id=6153&cat=791450&pn=6320060151&route=catalog%2Ftoyota) distinguish the four glass nuts, the housing fasteners and four drain hoses. The hose numbers change in June 2005. [Cassette photos](https://forum.ih8mud.com/threads/sunroof-disassembly.771200/) and [trim removal photos](https://forum.ih8mud.com/threads/sunroof-cable-replacement.1055524/) show the assembly. Confirm actual outlet holes on the body. Lower paths in the model are estimates. RM000001BG5001X · RM000001BG6001X · RM000001BG7001X · RM000001BG3001X · RM000001BG8001X · RM000001BG4001X
 
 <a id="part-roofdrive06"></a>
 
 #### Sliding roof switch, drive and housing
 
-Confirm trim and production date. May–September 2005 uses switch 84862-60020, October onward 84862-60021, with suffixes for interior finish. Preserve fully closed timing when servicing the drive. Check whether the housing includes the parts you need. MR RM000001BG5001X · RM000001BG9001X · RM000001BG6001X · RM000001BG7001X · RM000001BG3001X
+Confirm trim and production date. May to September 2005 uses switch 84862-60020, October onward 84862-60021, with suffixes for interior finish. Preserve fully closed timing when servicing the drive. Check whether the housing includes the parts you need. MR RM000001BG5001X · RM000001BG9001X · RM000001BG6001X · RM000001BG7001X · RM000001BG3001X
 
 <a id="part-starter"></a>
 
@@ -2933,7 +2933,7 @@ Compare the original temperature stamp and verify which inlet and seal are insta
 
 #### Third row
 
-Rear No.2 means the third row. OM pp. 45–47 covers seat handling. Compare locks, leg assemblies and covers on both sides. RM000001BSE000X · RM000001BSF000X · RM000001BSG000X · [7151 712463](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=712463&) · [7151 711002S](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=711002S&) · [7151 712378A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=712378A&)
+Rear No.2 means the third row. OM pp. 45 to 47 covers seat handling. Compare locks, leg assemblies and covers on both sides. RM000001BSE000X · RM000001BSF000X · RM000001BSG000X · [7151 712463](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=712463&) · [7151 711002S](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=711002S&) · [7151 712378A](https://www.toylex.org/Figure_NextPage.php?catalog=US&catalog_code=791450&model_code=UZJ100L-GNAEKA&sysopt=&compl_code=002&part_group=7151&pic_code=712378A&)
 
 <a id="part-tbseal"></a>
 
@@ -2945,7 +2945,7 @@ Installation steps 9 and 11 identify sealing details. No separate No.3 gasket nu
 
 #### Tire pressure sensors
 
-OM p. 149 excludes the spare. OM pp. 125 and 150–151, NCF275U pp. 114–115, the RM five-ID routine and [IH8MUD scan results](https://forum.ih8mud.com/threads/another-tpms-thread-sorry.1323935/) support five IDs on the illustrated system. Compare the fitted valves and selected set. TPWS RM0000018KW000X · RM0000018LG000X · RM0000018L8000X · RM0000018KZ000X · RM000001BJ9000X
+OM p. 149 excludes the spare. OM pp. 125 and 150 to 151, NCF275U pp. 114 to 115, the RM five-ID routine and [IH8MUD scan results](https://forum.ih8mud.com/threads/another-tpms-thread-sorry.1323935/) support five IDs on the illustrated system. Compare the fitted valves and selected set. TPWS RM0000018KW000X · RM0000018LG000X · RM0000018L8000X · RM0000018KZ000X · RM000001BJ9000X
 
 <a id="part-bar06"></a>
 

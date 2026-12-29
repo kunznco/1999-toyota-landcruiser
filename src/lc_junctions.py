@@ -1,7 +1,7 @@
 """Interior distribution, US 2006 UZJ100.
 
-EM0011U F pp 20, 28–32, 40–45, 52, 56, 60 and 64. Slot positions
-cross-checked with OM60B63U pp 345–347. The wiring package is stored
+EM0011U F pp 20, 28 to 32, 40 to 45, 52, 56, 60 and 64. Slot positions
+cross-checked with OM60B63U pp 345 to 347. The wiring package is stored
 under EM0010U. Layouts are from the US diagrams. Dimensions, molded
 contours, lead grouping, colors, mounting angles and distances are estimates.
 """

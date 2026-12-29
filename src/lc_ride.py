@@ -172,7 +172,7 @@ def chamber(name,o,d,R,L):
              [(69.07,12.2),(70.31,12.2),(70.31,15.42),(69.07,15.42)]]
              for a in np.linspace(-.3,TAU-.345,46)],RING,G,mirror=True)
     with part('AHC globe, '+name,A,'estimated',100,out=d):
-        # IH8MUD thread 442040, posts 19–20. The rear sample shows a
+        # IH8MUD thread 442040, posts 19 to 20. The rear sample shows a
         # 26.5 mm neck, 24 mm collar and an apparent M22 x 1.5 thread.
         # Keep as visual estimates. Toyota specifies SST for removal.
         dark=mat('AHC chamber neck',(50,54,58),.71,.44)

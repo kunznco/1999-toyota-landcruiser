@@ -3,7 +3,7 @@
 RM0010U RM0000018DU000X / 8DO000X / 8DZ000X / 9ZC000X / 8DH000X
 component plates, 2006 parts listings and EWD EM0011U. Nominal disc thickness,
 pad lining, drum ID and pedal setup from RM0010U. Disc OD and section informed
-by Toyota NCF pp.175–179 and Brembo 09.9143 / 09.9086. Estimated late front
+by Toyota NCF pp.175 to 179 and Brembo 09.9143 / 09.9086. Estimated late front
 piston diameters follow 47732-60010 and 47731-60030, rear 47731-60070.
 The larger pair is uppermost. Hub planes follow the wheel offset. Cable topology
 follows 46-01, with complementary rear branches and a shared equalizer.

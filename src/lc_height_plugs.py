@@ -1,4 +1,4 @@
-"""H13–15 height sensor connectors. EM0011U AHCS 3, US trucks with AHC.
+"""H13 to 15 height sensor connectors. EM0011U AHCS 3, US trucks with AHC.
 
 The front plugs are triangular, the single rear plug has a straight
 row. Pin assignment follows each connector, including the signal and

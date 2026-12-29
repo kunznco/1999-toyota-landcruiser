@@ -1,7 +1,7 @@
 """Secondary air injection on the 2006 U.S. 2UZ-FE.
 
 Toyota RM0010U, air pump component plates and removal/installation,
-NCF275U pp. 70–73, EM0011U EC 4–7 and the IH8MUD UZJ100 valley photos
+NCF275U pp. 70 to 73, EM0011U EC 4 to 7 and the IH8MUD UZJ100 valley photos
 in the model notes. Dimensions, fittings hidden by the castings and
 tube bends are estimates. X points aft and Y points to vehicle left.
 """

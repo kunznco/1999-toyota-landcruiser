@@ -52,7 +52,7 @@ def ring_y(k, x, y, z, radius, degrees, size):
         return [k, round(x+radius*math.cos(a),2), y, round(z+radius*math.sin(a),2), *Y, size]
     return [one(t) for t in degrees]
 
-# OM60B63U pp. 280–285. Wheel torque is for nuts on the studs only.
+# OM60B63U pp. 280 to 285. Wheel torque is for nuts on the studs only.
 for end, cx, track in [('Front',0,1620), ('Rear',2850,1615)]:
     alias(end+' wheel and tire', end+' hub nuts')
     fixed(end+' hub nuts',ring_y(2,cx,track/2+99.5,382,75,range(90,450,72),16))
@@ -194,7 +194,7 @@ select(booster_brackets,5,take=[
        src(booster_brackets,1,x=[535,568],z=[914,927]),
        src(booster_brackets,1,z=[1012,1022])])
 select('Brake booster pump wire',4,3)
-# RM0000019ZE000X steps 2–3. Exclude the separate level-switch clamp bolt.
+# RM0000019ZE000X steps 2 to 3. Exclude the separate level-switch clamp bolt.
 select('Brake fluid reservoir',3,3)
 
 # Engine. Reject service covers, installation studs and wiring clips.
@@ -293,7 +293,7 @@ select('Seat belt lap anchor cover',none=1)
 select('Seat belt shoulder cover',none=1)
 select('Center pillar garnish, upper',none=1)
 select('Front seat outer belt',none=1,note='Use the Toyota illustration for the separate anchor and retractor torques. Never disturb the pretensioner.')
-# 2006 RM0000018YC000X, steps 1–5. Each pair of flange bolts
+# 2006 RM0000018YC000X, steps 1 to 5. Each pair of flange bolts
 # travels with the downstream assembly in the pipe removal sequence.
 select('Exhaust manifold heat insulator',4,1)
 select('Exhaust front pipe',3,2,note='The three marks are the manifold nuts. The outlet hardware moves with No.2 on the left and the center pipe on the right.')
@@ -471,7 +471,7 @@ select('Power steering pressure hose',2,1,
              src('Power steering pressure hose',1, y=[140,320])])
 
 # U.S. washer plate 850440F. Bolt positions and access are estimated
-# from the original assembly in IH8MUD thread 1338764, posts 33–35.
+# from the original assembly in IH8MUD thread 1338764, posts 33 to 35.
 select('Washer jar bolts',3,1,
        note='Three shared bolts. One lies above the long channel in the bottom of the shield.')
 for p in ('Windshield washer jar','Washer jar protector'):
@@ -553,7 +553,7 @@ select('Front wiper, driver',1,2)
 select('Front wiper, passenger',1,2)
 
 
-# US RM000001BLG000X plates 1–3 and RM000001BLH000X steps 10–25.
+# US RM000001BLG000X plates 1 to 3 and RM000001BLH000X steps 10 to 25.
 select('Back door inside handle',2,1)
 select('Back door lock control',3,1)
 select('Back door outside handle',3,1)

@@ -67,7 +67,7 @@ def post_clamp(x,y,z,positive):
         for i in range(4):
             lathe_v('rolled thread',(-274,y,z+21.6+i*1.06),
                     [(3.8,0),(4.14,.34),(3.8,.72)],TIN,G,18)
-        # Narrow ring and crimp above the branch to F15–F19.
+        # Narrow ring and crimp above the branch to F15 to F19.
         lathe_v('lead eyelet',(-274,y,z+11.5),
                 [(4.1,0),(8.5,0),(8.5,2.23),(4.1,2.23),(4.1,0)],TIN,G,20)
         plate('terminal strap',(-264,y,z+12.6),(11,11,2.2),TIN,.72)

@@ -1,7 +1,7 @@
 """US 2006 washer tank and its LH front apron attachments.
 
 Toyota 850440F and W1 on EM0011U FWW, RWW and 2UZFEL-P2.
-Compare IH8MUD 1338764, posts 33–35 (stock configuration before
+Compare IH8MUD 1338764, posts 33 to 35 (stock configuration before
 modification) and the loose 85336-60280 shield. Shell, mount and
 hose geometry is estimated. These are not drilling locations.
 """

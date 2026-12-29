@@ -1,6 +1,6 @@
 # Exhaust
 
-Each bank feeds a front pipe with a catalyst. The left pipe continues through No.2, the flexible crossover. Both sides enter the center assembly, which includes the main muffler. A new clamp and gasket join the tailpipe with its rear resonator. A manifold air–fuel ratio sensor reads mixture on each bank. A heated oxygen sensor between the two catalyst sections helps the ECM monitor conversion.
+Each bank feeds a front pipe with a catalyst. The left pipe continues through No.2, the flexible crossover. Both sides enter the center assembly, which includes the main muffler. A new clamp and gasket join the tailpipe with its rear resonator. A manifold air-fuel ratio sensor reads mixture on each bank. A heated oxygen sensor between the two catalyst sections helps the ECM monitor conversion.
 
 > Exhaust gas contains carbon monoxide. If fumes enter the cabin, stop safely, shut off, get everyone into fresh air and arrange a tow. Let all pipes cool before contact. For lifting, turn AHC off and stop the engine. Chock the wheels and use Toyota’s support points with a locked lift or rated stands. Never work under a jack alone.
 
@@ -8,7 +8,7 @@ Each bank feeds a front pipe with a catalyst. The left pipe continues through No
 
 Sources and limits
 2006 US RM0010U. Exhaust components, removal and installation in RM0000018YD000X, RM0000018YE000X and RM0000018YC000X. Manifolds and insulators in RM000000SMR003X. Sensor service in RM0000017SR001X and RM0000017SF001X. For P0420 and P0430 use RM000000WC000CX.
-The muffler cutaway uses the earlier NCF147E, pp. 80–81. The 2006 pipe procedure treats the muffler as an assembly and does not verify the internal valve. The internal flow, shapes and lengths here are illustrative. Use the vehicle and parts catalog for physical fit.
+The muffler cutaway uses the earlier NCF147E, pp. 80 to 81. The 2006 pipe procedure treats the muffler as an assembly and does not verify the internal valve. The internal flow, shapes and lengths here are illustrative. Use the vehicle and parts catalog for physical fit.
 
 ## Operation
 
@@ -60,7 +60,7 @@ Unload it on firm level ground. Switch height control off and stop the engine be
 Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height. [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. With the engine off and exhaust cool, inspect both manifolds, their gaskets, the front pipe joints and the sensor seats. Look for cracks, loose hardware, black deposits and severe corrosion. Do not check for escaping gas with your hands. · RM0000018UR000X Step 6(a) • visual inspection. Soot is a clue only
-2. Follow both front pipe assemblies. Inspect the left crossover and flex section, both center inlets and the muffler seam. Inspect the clamp, tailpipe and all six hanger rings. Soot can help locate a leak but its absence does not rule one out. · RM0000018YD000X Plates 1–2 • pipe, flex joint and ring locations
+2. Follow both front pipe assemblies. Inspect the left crossover and flex section, both center inlets and the muffler seam. Inspect the clamp, tailpipe and all six hanger rings. Soot can help locate a leak but its absence does not rule one out. · RM0000018YD000X Plates 1 to 2 • pipe, flex joint and ring locations
 3. Replace damaged parts or failed joints using the relevant repair. If the leak is hidden, have a shop locate it. Recheck after repair. A leak can skew sensor readings, so resolve leakage before evaluating a catalyst code. · RM0000018YC000X Step 8 • leak check and repair
 
 #### Scope and references
@@ -92,15 +92,15 @@ Record codes, freeze-frame data and settings first. When a step calls for discon
 Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height. [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. The main muffler comes with the center section. The rear resonator comes with the tailpipe. Confirm parts and replacement hardware. Save codes and settings. Switch off, isolate the negative battery cable and wait at least 90 seconds. Wear gloves and eye protection. Support the exhaust independently. · RM0000017SH001X Step 1 • battery precaution for heated sensor removal
-2. Disconnect the heated oxygen sensor on the right, bank 2 sensor 2. Remove it using SST 09224-00010. Repeat for the left, bank 1 sensor 2. Keep the two sensors and connectors identified and protect them from dirt. · RM0000018YE000X Steps 1–2 • both heated sensors in the full sequence
+2. Disconnect the heated oxygen sensor on the right, bank 2 sensor 2. Remove it using SST 09224-00010. Repeat for the left, bank 1 sensor 2. Keep the two sensors and connectors identified and protect them from dirt. · RM0000018YE000X Steps 1 to 2 • both heated sensors in the full sequence
 3. Support the tailpipe and resonator together. Remove the clamp bolt and discard the clamp at the back of the center assembly. · RM0000018YE000X Step 3(a) • tailpipe clamp
-4. Free both tailpipe hanger rings, separate the joint and remove the tailpipe. Discard the joint gasket. For tailpipe-only work, leave the center assembly in place and skip the center removal and refit steps. · RM0000018YE000X Step 3(a–b) • tailpipe. Partial service stops here
-5. For center section or front pipe work, support the center section with the muffler. Remove the four bolts and four nuts at its two inlet flanges. Release the three hanger rings and lower the assembly. Discard both gaskets and the nuts. · RM0000018YE000X Step 4(a–b) • center pipe only
+4. Free both tailpipe hanger rings, separate the joint and remove the tailpipe. Discard the joint gasket. For tailpipe-only work, leave the center assembly in place and skip the center removal and refit steps. · RM0000018YE000X Step 3(a to b) • tailpipe. Partial service stops here
+5. For center section or front pipe work, support the center section with the muffler. Remove the four bolts and four nuts at its two inlet flanges. Release the three hanger rings and lower the assembly. Discard both gaskets and the nuts. · RM0000018YE000X Step 4(a to b) • center pipe only
 6. Inspect the support rings for cracks and the mating surfaces for corrosion. Replace damaged pieces. On tailpipe-only work, continue at the tailpipe step. · RM0000018YD000X Plate 1 • ring and joint locations. Inspection is supplemental
-7. Hang the center pipe with the main muffler on three rings. Fit two new inlet gaskets. Connect it to the right front pipe and the No.2 crossover using four bolts and four new nuts. Tighten to 40 N·m (30 ft·lbf). · RM0000018YC000X Step 4(a–c) • center pipe
-8. Hang the tailpipe and resonator on two rings. Install a new joint gasket and new clamp in the orientation shown in RM0000018YC000X, step 5. Tighten the clamp bolt to 35 N·m (26 ft·lbf). Check pipe clearance and support. · RM0000018YC000X Step 5(a–c) and clamp orientation drawing
-9. Refit the heated oxygen sensors, right then left. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) using SST 09224-00010 with a 30 cm torque wrench in Toyota’s illustrated setup. Reconnect and secure the leads clear of heat and moving parts. · RM0000018YC000X Steps 6–7 • heated sensors in the pipe sequence
-10. With tools and people clear, reconnect the negative cable, lower the truck safely and restore normal AHC operation on the ground. Complete initialization. Check for leaks with exhaust extraction or outdoors. Shut down and let everything cool before correcting a leak. Recheck and confirm the original fault is gone. · RM0000018YC000X Step 8 • leak check. See heated sensor refit 3–4 for power
+7. Hang the center pipe with the main muffler on three rings. Fit two new inlet gaskets. Connect it to the right front pipe and the No.2 crossover using four bolts and four new nuts. Tighten to 40 N·m (30 ft·lbf). · RM0000018YC000X Step 4(a to c) • center pipe
+8. Hang the tailpipe and resonator on two rings. Install a new joint gasket and new clamp in the orientation shown in RM0000018YC000X, step 5. Tighten the clamp bolt to 35 N·m (26 ft·lbf). Check pipe clearance and support. · RM0000018YC000X Step 5(a to c) and clamp orientation drawing
+9. Refit the heated oxygen sensors, right then left. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) using SST 09224-00010 with a 30 cm torque wrench in Toyota’s illustrated setup. Reconnect and secure the leads clear of heat and moving parts. · RM0000018YC000X Steps 6 to 7 • heated sensors in the pipe sequence
+10. With tools and people clear, reconnect the negative cable, lower the truck safely and restore normal AHC operation on the ground. Complete initialization. Check for leaks with exhaust extraction or outdoors. Shut down and let everything cool before correcting a leak. Recheck and confirm the original fault is gone. · RM0000018YC000X Step 8 • leak check. See heated sensor refit 3 to 4 for power
 
 #### Scope and references
 
@@ -132,21 +132,21 @@ Record codes, freeze-frame data and settings first. When a step calls for discon
 **Engine running**  
 Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height. [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
-1. Record codes and freeze-frame data. P0420 concerns bank 1, left. P0430 concerns bank 2, right. Follow the cited SFI tests for other faults, sensor response and leaks first. A code alone does not identify a failed converter. Match the replacement to the emissions label and VIN. · RM000000WC000CX Diagnostic steps 1–4 • DTC and leak checks
+1. Record codes and freeze-frame data. P0420 concerns bank 1, left. P0430 concerns bank 2, right. Follow the cited SFI tests for other faults, sensor response and leaks first. A code alone does not identify a failed converter. Match the replacement to the emissions label and VIN. · RM000000WC000CX Diagnostic steps 1 to 4 • DTC and leak checks
 2. Toyota illustrates complete removal from the rear forward. Let parts cool, use gloves and eye protection, save settings and turn ignition and lights off. Disconnect the negative cable and wait at least 90 seconds. Support the exhaust independently. · RM0000017SH001X Step 1 • battery precaution for heated sensor removal
-3. Disconnect the heated oxygen sensor on the right, bank 2 sensor 2. Remove it using SST 09224-00010. Repeat for the left, bank 1 sensor 2. Keep the two sensors and connectors identified and protect them from dirt. · RM0000018YE000X Steps 1–2 • both heated sensors in the full sequence
+3. Disconnect the heated oxygen sensor on the right, bank 2 sensor 2. Remove it using SST 09224-00010. Repeat for the left, bank 1 sensor 2. Keep the two sensors and connectors identified and protect them from dirt. · RM0000018YE000X Steps 1 to 2 • both heated sensors in the full sequence
 4. Support the tailpipe and resonator together. Remove the clamp bolt and discard the clamp at the back of the center assembly. · RM0000018YE000X Step 3(a) • tailpipe clamp
-5. Free both tailpipe hanger rings, separate the joint and remove the tailpipe. Discard the joint gasket. · RM0000018YE000X Step 3(a–b) • rings, gasket and pipe
-6. For center section or front pipe work, support the center section with the muffler. Remove the four bolts and four nuts at its two inlet flanges. Release the three hanger rings and lower the assembly. Discard both gaskets and the nuts. · RM0000018YE000X Step 4(a–b) • center pipe only
-7. Support No.2, the left crossover. Undo its two bolts and two nuts at the left front pipe. Remove its gasket, free its one hanger ring and take down No.2. Discard the nuts and gasket. · RM0000018YE000X Step 5(a–b) • No. 2 crossover
-8. Keep both upstream air–fuel ratio sensors on the manifolds. Locate and protect their leads as you separate the three-nut joints. Only the heated oxygen sensors come out for this pipe procedure. · RM0000018C6000X Component plate • upstream probes stay in the manifolds
-9. Support the affected assembly. Toyota covers right removal in step 6 and left in step 7. Remove the three nuts at the manifold, then lower the pipe with its converter and remove the gasket. Discard these nuts and gasket. The animation shows the left assembly. · RM0000018YE000X Steps 6–7 • RH then LH. Left illustrated
-10. Reinstall the front assembly with a new gasket and three new nuts at the manifold. Tighten to 62 N·m (46 ft·lbf). For both sides together, install the right first. Take care not to strike the converter. · RM0000018YC000X Steps 1–2 • manifold joints and new hardware
-11. Hang No.2 on its single ring. Fit a new gasket at the left front pipe and reinstall the two bolts with two new nuts at 40 N·m (30 ft·lbf). · RM0000018YC000X Step 3(a–c) • No. 2 crossover
-12. Hang the center pipe with the main muffler on three rings. Fit two new inlet gaskets. Connect it to the right front pipe and the No.2 crossover using four bolts and four new nuts. Tighten to 40 N·m (30 ft·lbf). · RM0000018YC000X Step 4(a–c) • center pipe
-13. Hang the tailpipe and resonator on two rings. Install a new joint gasket and new clamp in the orientation shown in RM0000018YC000X, step 5. Tighten the clamp bolt to 35 N·m (26 ft·lbf). Check pipe clearance and support. · RM0000018YC000X Step 5(a–c) and clamp orientation drawing
-14. Refit the heated oxygen sensors, right then left. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) using SST 09224-00010 with a 30 cm torque wrench in Toyota’s illustrated setup. Reconnect and secure the leads clear of heat and moving parts. · RM0000018YC000X Steps 6–7 • heated sensors in the pipe sequence
-15. With tools and people clear, reconnect the negative cable, lower the truck safely and restore normal AHC operation on the ground. Complete initialization. Check for leaks with exhaust extraction or outdoors. Shut down and let everything cool before correcting a leak. Recheck and confirm the original fault is gone. · RM0000018YC000X Step 8 • leak check. See heated sensor refit 3–4 for power
+5. Free both tailpipe hanger rings, separate the joint and remove the tailpipe. Discard the joint gasket. · RM0000018YE000X Step 3(a to b) • rings, gasket and pipe
+6. For center section or front pipe work, support the center section with the muffler. Remove the four bolts and four nuts at its two inlet flanges. Release the three hanger rings and lower the assembly. Discard both gaskets and the nuts. · RM0000018YE000X Step 4(a to b) • center pipe only
+7. Support No.2, the left crossover. Undo its two bolts and two nuts at the left front pipe. Remove its gasket, free its one hanger ring and take down No.2. Discard the nuts and gasket. · RM0000018YE000X Step 5(a to b) • No. 2 crossover
+8. Keep both upstream air-fuel ratio sensors on the manifolds. Locate and protect their leads as you separate the three-nut joints. Only the heated oxygen sensors come out for this pipe procedure. · RM0000018C6000X Component plate • upstream probes stay in the manifolds
+9. Support the affected assembly. Toyota covers right removal in step 6 and left in step 7. Remove the three nuts at the manifold, then lower the pipe with its converter and remove the gasket. Discard these nuts and gasket. The animation shows the left assembly. · RM0000018YE000X Steps 6 to 7 • RH then LH. Left illustrated
+10. Reinstall the front assembly with a new gasket and three new nuts at the manifold. Tighten to 62 N·m (46 ft·lbf). For both sides together, install the right first. Take care not to strike the converter. · RM0000018YC000X Steps 1 to 2 • manifold joints and new hardware
+11. Hang No.2 on its single ring. Fit a new gasket at the left front pipe and reinstall the two bolts with two new nuts at 40 N·m (30 ft·lbf). · RM0000018YC000X Step 3(a to c) • No. 2 crossover
+12. Hang the center pipe with the main muffler on three rings. Fit two new inlet gaskets. Connect it to the right front pipe and the No.2 crossover using four bolts and four new nuts. Tighten to 40 N·m (30 ft·lbf). · RM0000018YC000X Step 4(a to c) • center pipe
+13. Hang the tailpipe and resonator on two rings. Install a new joint gasket and new clamp in the orientation shown in RM0000018YC000X, step 5. Tighten the clamp bolt to 35 N·m (26 ft·lbf). Check pipe clearance and support. · RM0000018YC000X Step 5(a to c) and clamp orientation drawing
+14. Refit the heated oxygen sensors, right then left. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) using SST 09224-00010 with a 30 cm torque wrench in Toyota’s illustrated setup. Reconnect and secure the leads clear of heat and moving parts. · RM0000018YC000X Steps 6 to 7 • heated sensors in the pipe sequence
+15. With tools and people clear, reconnect the negative cable, lower the truck safely and restore normal AHC operation on the ground. Complete initialization. Check for leaks with exhaust extraction or outdoors. Shut down and let everything cool before correcting a leak. Recheck and confirm the original fault is gone. · RM0000018YC000X Step 8 • leak check. See heated sensor refit 3 to 4 for power
 
 #### Scope and references
 
@@ -162,13 +162,13 @@ Compared all removal and installation steps against the two plates. Corrected No
 - RM0000018C6000X · AIR Fuel Ratio Sensor • Components
 - RM000000WC000CX · SFI • P0420, P0430 • Catalyst efficiency
 - [MUD-exhaust](<https://forum.ih8mud.com/threads/help-catalytic-converter-gasket-part-s.1270037/>) · Field notes • manifold and two-bolt flange gaskets
-- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998–05 and 2006–07 sensor locations
+- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998 to 05 and 2006 to 07 sensor locations
 
-### Check or replace an air–fuel ratio sensor
+### Check or replace an air-fuel ratio sensor
 
 **A · 2006 U.S. Toyota reference**
 
-RM0010U · Air–fuel ratio sensor
+RM0010U · Air-fuel ratio sensor
 
 Use the relevant side only. The examples move the left probe. See the connector drawing and illustrated SST setup.
 
@@ -183,19 +183,19 @@ Record codes, freeze-frame data and settings first. When a step calls for discon
 **Engine running**  
 Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height. [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
-1. Sensor 1 is the upstream air–fuel ratio probe in each manifold, above the front pipe flange. Identify A50 on bank 1, left or A51 on bank 2, right. Record DTCs and freeze-frame data before disconnecting the battery. Follow the applicable SFI diagnosis. A catalyst code alone does not identify a bad sensor. · RM0000018C6000X Component plate • bank and sensor locations
+1. Sensor 1 is the upstream air-fuel ratio probe in each manifold, above the front pipe flange. Identify A50 on bank 1, left or A51 on bank 2, right. Record DTCs and freeze-frame data before disconnecting the battery. Follow the applicable SFI diagnosis. A catalyst code alone does not identify a bad sensor. · RM0000018C6000X Component plate • bank and sensor locations
 2. Wait until the entire exhaust is cold. Save settings, switch off and isolate the negative battery cable. Wait at least 90 seconds. Use a locked lift or correctly placed stands and wear gloves and eye protection. · RM0000017ST001X Step 1 • battery and 90-second wait
 3. For access remove the rear engine under cover, shown as No.2. Support it while releasing its bolts. Use the component plate to identify the guard. · RM0000017ST001X Step 2 • rear engine under cover
-4. Label and unplug the sensor. Use the connector face and cavity numbers. At 20 °C (68 °F), measure between 1 (HT) and 2 (+B) on the disconnected sensor. Expect 1.8–3.4 Ω. Replace if out of range. A passing heater check does not establish signal performance. · RM0000017SU001X Step 1(a–b) and connector drawing • heater resistance
-5. If only testing, reconnect and skip replacement. For replacement, free the lead from its retainers. Use SST 09224-00010 as shown, with the lead free to turn. Keep dirt out of the opening and protect the probe. Left side shown. · RM0000017ST001X Steps 3–4 • sensor removal by bank
+4. Label and unplug the sensor. Use the connector face and cavity numbers. At 20 °C (68 °F), measure between 1 (HT) and 2 (+B) on the disconnected sensor. Expect 1.8 to 3.4 Ω. Replace if out of range. A passing heater check does not establish signal performance. · RM0000017SU001X Step 1(a to b) and connector drawing • heater resistance
+5. If only testing, reconnect and skip replacement. For replacement, free the lead from its retainers. Use SST 09224-00010 as shown, with the lead free to turn. Keep dirt out of the opening and protect the probe. Left side shown. · RM0000017ST001X Steps 3 to 4 • sensor removal by bank
 6. Use the correct sensor for that position. Start it by hand. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) with SST 09224-00010 on a 30 cm fulcrum-length torque wrench as illustrated. Do not substitute another offset or lever length. · RM0000017SR001X Steps 1(a) and 2(a) • torque and SST geometry
 7. Restore the original routing and retainers with the lead clear of hot and moving parts. Reconnect to the matching plug. For work on both banks, service bank 1 first, then bank 2. · RM0000017SR001X Steps 1(b) and 2(b) • reconnect by bank
 8. Fit the rear engine under cover and tighten its mounting bolts to 29 N·m (21 ft·lbf). · RM0000018C6000X Component plate • rear under-cover bolt torque
-9. Clear tools and personnel. Reconnect the battery, lower the vehicle safely, restore normal AHC operation on the ground and carry out initialization. Check the sensor seats for leaks outdoors or with proper extraction. Follow the DTC confirmation procedure and verify the repair. · RM0000017SR001X Steps 4–5 • reconnection and initialization
+9. Clear tools and personnel. Reconnect the battery, lower the vehicle safely, restore normal AHC operation on the ground and carry out initialization. Check the sensor seats for leaks outdoors or with proper extraction. Follow the DTC confirmation procedure and verify the repair. · RM0000017SR001X Steps 4 to 5 • reconnection and initialization
 
 #### Scope and references
 
-Sensor 1 threads into the manifold. Rear engine under cover required. Heater 1.8–3.4 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.
+Sensor 1 threads into the manifold. Rear engine under cover required. Heater 1.8 to 3.4 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.
 
 - RM0000018C6000X · AIR Fuel Ratio Sensor • Components
 - RM0000017SU001X · AIR Fuel Ratio Sensor • ON-Vehicle Inspection
@@ -204,7 +204,7 @@ Sensor 1 threads into the manifold. Rear engine under cover required. Heater 1.8
 - RM000000PXQ002X · OIL Pump • Components
 - RM0000019V4000X · 2UZ-FE Emission Control • Torque Specifications
 - RM000000WC000CX · SFI • P0420, P0430 • Catalyst efficiency
-- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998–05 and 2006–07 sensor locations
+- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998 to 05 and 2006 to 07 sensor locations
 
 ### Check or replace a heated oxygen sensor
 
@@ -227,15 +227,15 @@ Work outdoors away from doors, windows and vents, or use professional exhaust ex
 
 1. Sensor 2 is threaded into the front pipe’s converter shell, between the two catalyst sections. Identify H6 on bank 1, left or H12 on bank 2, right. Record DTCs and freeze-frame data before disconnecting the battery. Follow the applicable SFI diagnosis. A catalyst code alone does not identify a bad sensor. · RM0000018C7000X Component plate • bank and sensor locations
 2. Wait until the entire exhaust is cold. Save settings, switch off and isolate the negative battery cable. Wait at least 90 seconds. Use a locked lift or correctly placed stands and wear gloves and eye protection. · RM0000017SH001X Step 1 • battery and 90-second wait
-3. Label and unplug the sensor. Use the connector face and cavity numbers. At 20 °C (68 °F), measure between 1 (HT) and 2 (+B) on the disconnected sensor. Expect 11–16 Ω. Replace if out of range. A passing heater check does not establish signal performance. · RM0000017SI001X Step 1(a–b) and connector drawing • heater resistance
-4. If only testing, reconnect and skip replacement. For replacement, free the lead from its retainers. Use SST 09224-00010 as shown, with the lead free to turn. Keep dirt out of the opening and protect the probe. Left side shown. · RM0000017SH001X Steps 2–3 • sensor-only removal by bank
+3. Label and unplug the sensor. Use the connector face and cavity numbers. At 20 °C (68 °F), measure between 1 (HT) and 2 (+B) on the disconnected sensor. Expect 11 to 16 Ω. Replace if out of range. A passing heater check does not establish signal performance. · RM0000017SI001X Step 1(a to b) and connector drawing • heater resistance
+4. If only testing, reconnect and skip replacement. For replacement, free the lead from its retainers. Use SST 09224-00010 as shown, with the lead free to turn. Keep dirt out of the opening and protect the probe. Left side shown. · RM0000017SH001X Steps 2 to 3 • sensor-only removal by bank
 5. Use the correct sensor for that position. Start it by hand. Tighten to 44 N·m (32 ft·lbf) without SST, or 40 N·m (30 ft·lbf) with SST 09224-00010 on a 30 cm fulcrum-length torque wrench as illustrated. Do not substitute another offset or lever length. · RM0000017SF001X Steps 1(a) and 2(a) • torque and SST geometry
 6. Restore the original routing and retainers with the lead clear of hot and moving parts. Reconnect to the matching plug. For work on both banks, service bank 1 first, then bank 2. · RM0000017SF001X Steps 1(b) and 2(b) • sensor-only reconnection
-7. Clear tools and personnel. Reconnect the battery, lower the vehicle safely, restore normal AHC operation on the ground and carry out initialization. Check the sensor seats for leaks outdoors or with proper extraction. Follow the DTC confirmation procedure and verify the repair. · RM0000017SF001X Steps 3–4 • reconnection and initialization
+7. Clear tools and personnel. Reconnect the battery, lower the vehicle safely, restore normal AHC operation on the ground and carry out initialization. Check the sensor seats for leaks outdoors or with proper extraction. Follow the DTC confirmation procedure and verify the repair. · RM0000017SF001X Steps 3 to 4 • reconnection and initialization
 
 #### Scope and references
 
-Sensor 2 is in the converter shell. The dedicated exhaust table, sensor plates, exhaust pipe removal and owner report agree. The emission control torque summary repeats the manifold location in error. Heater 11–16 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.
+Sensor 2 is in the converter shell. The dedicated exhaust table, sensor plates, exhaust pipe removal and owner report agree. The emission control torque summary repeats the manifold location in error. Heater 11 to 16 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.
 
 - RM0000018C7000X · Heated Oxygen Sensor • Components
 - RM0000017SI001X · Heated Oxygen Sensor • ON-Vehicle Inspection
@@ -244,7 +244,7 @@ Sensor 2 is in the converter shell. The dedicated exhaust table, sensor plates, 
 - RM0000018YD000X · Exhaust Pipe • Components
 - RM000001FG6000X · 2UZ-FE Exhaust • Torque Specifications
 - RM000000WC000CX · SFI • P0420, P0430 • Catalyst efficiency
-- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998–05 and 2006–07 sensor locations
+- [MUD-2006probes](<https://forum.ih8mud.com/threads/catalytic-converter-opinion-worst-exhaust-work-ive-ever-seen.1361852/>) · Owner comparison of 1998 to 05 and 2006 to 07 sensor locations
 
 ## Symptoms
 
@@ -282,7 +282,7 @@ See the [wiring guide](../WIRING.md) for connector views, color changes, product
 
 ### Exhaust sensors, left bank
 
-Bank 1 is left. The upstream A/F heater uses its own relay and the downstream oxygen heater uses EFI No. 2. Cool the exhaust before unplugging connectors. Compare live response on a tester. The fixed A/F biases alone cannot establish sensor or catalyst condition. EM0011U ECS 2, 4, 6–9 · RM0010U RM0000019V3000X, RM000000SXP005X, RM000000WC100EX, RM000000PFA00EX, RM000000WBY00BX, RM000000WC000CX, RM0000017SU001X, RM0000017SI001X.
+Bank 1 is left. The upstream A/F heater uses its own relay and the downstream oxygen heater uses EFI No. 2. Cool the exhaust before unplugging connectors. Compare live response on a tester. The fixed A/F biases alone cannot establish sensor or catalyst condition. EM0011U ECS 2, 4, 6 to 9 · RM0010U RM0000019V3000X, RM000000SXP005X, RM000000WC100EX, RM000000PFA00EX, RM000000WBY00BX, RM000000WC000CX, RM0000017SU001X, RM0000017SI001X.
 
 From | signal | color | through | to
 
@@ -300,18 +300,18 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A50 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 1.8–3.4 Ω
-- H6 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 11–16 Ω
+- A50 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 1.8 to 3.4 Ω
+- H6 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 11 to 16 Ω
 - A50 or H6, 1 to 4 | Sensor unplugged, insulation check | At least 10 kΩ
 - E6-22 and E6-30 to E7-1 E1 | Ignition ON, A/F sensor bias | 3.3 V and 3.0 V
-- E6-2 to E6-7 E04 | Connected, ignition on, upstream heater DTC test | 9–14 V
+- E6-2 to E6-7 E04 | Connected, ignition on, upstream heater DTC test | 9 to 14 V
 - E6-2 to E6-7 E04 | Shop scope at idle, ECM waveform 12 | Duty pulses
-- E5-1 to E7-1 E1 | Ignition ON, engine stopped / idling | 9–14 V / below 3.0 V
+- E5-1 to E7-1 E1 | Ignition ON, engine stopped / idling | 9 to 14 V / below 3.0 V
 - E5-18 to E7-1 E1 | Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes. | Pulse signal. Waveform 10 labels the OX1B reference E2. Confirm the test reference first.
 
 ### Exhaust sensors, right bank
 
-Bank 2 is right. The upstream A/F heater uses its own relay and the downstream oxygen heater uses EFI No. 2. Cool the exhaust before unplugging connectors. Compare live response on a tester. The fixed A/F biases alone cannot establish sensor or catalyst condition. EM0011U ECS 2, 4, 6–9 · RM0010U RM0000019V3000X, RM000000SXP005X, RM000000WC100EX, RM000000PFA00EX, RM000000WBY00BX, RM000000WC000CX, RM0000017SU001X, RM0000017SI001X.
+Bank 2 is right. The upstream A/F heater uses its own relay and the downstream oxygen heater uses EFI No. 2. Cool the exhaust before unplugging connectors. Compare live response on a tester. The fixed A/F biases alone cannot establish sensor or catalyst condition. EM0011U ECS 2, 4, 6 to 9 · RM0010U RM0000019V3000X, RM000000SXP005X, RM000000WC100EX, RM000000PFA00EX, RM000000WBY00BX, RM000000WC000CX, RM0000017SU001X, RM0000017SI001X.
 
 From | signal | color | through | to
 
@@ -329,11 +329,11 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A51 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 1.8–3.4 Ω
-- H12 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 11–16 Ω
+- A51 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 1.8 to 3.4 Ω
+- H12 heater, 1 to 2 | Unplugged sensor at 20 °C (68 °F) | 11 to 16 Ω
 - A51 or H12, 1 to 4 | Sensor unplugged, insulation check | At least 10 kΩ
 - E6-23 and E6-31 to E7-1 E1 | Ignition ON, A/F sensor bias | 3.3 V and 3.0 V
-- E6-1 to E6-7 E04 | Connected, ignition on, upstream heater DTC test | 9–14 V
+- E6-1 to E6-7 E04 | Connected, ignition on, upstream heater DTC test | 9 to 14 V
 - E6-1 to E6-7 E04 | Shop scope at idle, ECM waveform 12 | Duty pulses. The HA2A terminal row lists ignition on. Use the dedicated heater chart for static testing.
-- E6-5 to E7-1 E1 | Ignition ON, engine stopped / idling | 9–14 V / below 3.0 V
+- E6-5 to E7-1 E1 | Ignition ON, engine stopped / idling | 9 to 14 V / below 3.0 V
 - E6-33 to E7-1 E1 | Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes. | Pulse signal. Use the bank 2 terminal pair.

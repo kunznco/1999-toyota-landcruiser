@@ -1,5 +1,5 @@
 """Second row back boards, third-row folding hardware and load floor.
-RM0010U rear seats 1 & 2, A8N / A8S / BSE. OM60B63U pp. 44–48.
+RM0010U rear seats 1 & 2, A8N / A8S / BSE. OM60B63U pp. 44 to 48.
 Profiles, lever dimensions and fold datums are visual estimates. Match
 the inspection-only transforms in page/third.txt when moving a pivot.
 """

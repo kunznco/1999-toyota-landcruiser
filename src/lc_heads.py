@@ -1,6 +1,6 @@
 """2UZ-FE VVT-i head and valve-cover detail.
 
-2006 RM0010U SMU003X plates 14–15, SMV003X, SMR003X figures for
+2006 RM0010U SMU003X plates 14 to 15, SMV003X, SMR003X figures for
 both heads, bearing saddles, the two cover patterns and filler neck.
 Uses the same staggered bank coordinates as the cams and piston bores.
 Fastener patterns, gasket edges, waterways, decks and the ports are

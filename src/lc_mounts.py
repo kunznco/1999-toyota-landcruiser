@@ -335,7 +335,7 @@ def tower_ears(q,w):
         trim(p,tube('pivot bore',[(x+t-2,y,z),(x+t+8,y,z)],8.5,BLACK,G,22,True))
 
 # Hidden lower face and clearances are estimated. The upper surface
-# follows BRM080E DI-14–17 and the two pivot eyes stay at DI-9 I.
+# follows BRM080E DI-14 to 17 and the two pivot eyes stay at DI-9 I.
 LINK_PAD=555.5
 def link_member(st):
     from lc_frame import rrect,sect,XF,K,hy,pchip

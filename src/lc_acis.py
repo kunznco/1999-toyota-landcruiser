@@ -1,6 +1,6 @@
 """2006 US 2UZ-FE acoustic control induction system.
 
-NCF275U pp.68–69, RM0010U 8IV–8IX, EM0011U ECS 4/6 (V9).
+NCF275U pp.68 to 69, RM0010U 8IV to 8IX, EM0011U ECS 4/6 (V9).
 An illustrative linkage fitted to this model. Travel, stroke, wire length
 and the exact route under the plenum are not service measurements.
 """
@@ -237,7 +237,7 @@ def solenoid():
         collar(f,'socket neck',8.79,12.9,14.75,12,2,COIL)
         case=collar(f,'socket',12.6,18.94,16.67,14.87,2.,SKIN)
         cut(collar(f,'socket pocket',13.12,20.45,13.6,12,1.72,BLACK),[case])
-        # RM0010U inspection drawings 2–4. Two recessed blades and the
+        # RM0010U inspection drawings 2 to 4. Two recessed blades and the
         # keyed detachable plug. Use the published view for polarity.
         for sign in (-1,1):
             a=C+Y*(sign*3.4-7)

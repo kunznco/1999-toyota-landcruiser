@@ -1,6 +1,6 @@
 """US MY06 center console and rear floor harness separations.
 
-EM0011U routing InpaneL-W2 pp.1,4 and BodyL-W1 pp.1–4, plus
+EM0011U routing InpaneL-W2 pp.1,4 and BodyL-W1 pp.1 to 4, plus
 NS, AS-NS, AC-REA, ABS, AHCS, ECS, GP, TT, TL, TSHWL, BL, SL,
 DLC and MPX-BEA. Each connector is a pair. Cavity locations and
 wire color follow the corresponding diagrams. Spacing, clip positions,

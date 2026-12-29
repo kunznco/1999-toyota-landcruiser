@@ -7,7 +7,7 @@ The HF2A is a full-time transfer case with high range, neutral and low range. Th
 ## Where the values come from
 
 Sources and limits
-U.S. 2006 Land Cruiser. Open each repair for individual 2006 RM0010U articles and illustrated setup checks. The owner’s manual covers H and L, center lock, AHC and lubricants on pp. 141–143, 161–162 and 342. It allows unlocked L. The EM0011U circuit shows no automatic L input to the U.S. relay. The transfer inspection (RM0000018CQ000X) describes a different lock response. Verify any modified controls.
+U.S. 2006 Land Cruiser. Open each repair for individual 2006 RM0010U articles and illustrated setup checks. The owner’s manual covers H and L, center lock, AHC and lubricants on pp. 141 to 143, 161 to 162 and 342. It allows unlocked L. The EM0011U circuit shows no automatic L input to the U.S. relay. The transfer inspection (RM0000018CQ000X) describes a different lock response. Verify any modified controls.
 Diagnostic sources include the Toyota tables for transfer (RM0000018CP000X), propeller shafts (RM0000018Q9000X), CV shafts (RM0000018R2000X), differentials (RM000001ADF000X) and axles (RM0000018RO000X), plus owner and workshop checks. Use the P0818 (RM0000012UV002X) and P2772 (RM0000012ZS002X) articles for the switch tests. The P2772 narrative and table disagree on the lower speed threshold. Use scan data and the full monitor conditions. Never try to trigger a fault while driving.
 The center gear plate (RM0000018D6000X), idler gear plate (RM0000018D3000X) and transfer catalog show two H/L sleeves. NCF275U and the front and rear catalogs support 41/10 axles. The HDJ101 homologation sheet supplies example counts for the HF2A cutaway. The two reductions, 39/33 and 40/19, yield 2.488 in L. See also this U.S. 2006 shaft photo and IH8MUD comparison for rear sliding-joint orientation.
 The front shaft drawings (RM0000018RG000X) identify four different rings. Use the bench disassembly (RM0000018RI000X) and reassembly figures (RM0000018RJ000X) for cage direction, press support, clamp gaps and shaft dimension A. The model retains its estimated installed length, even on the bench. IH8MUD photos show an earlier 100 Series six-ball joint. Confirm the joint and kit on this truck before starting.
@@ -66,12 +66,12 @@ Both differentials | API GL-5 hypoid. SAE 90 above −18 °C (0 °F), 80W or 80W
 Propeller shaft runout | 0.8 mm (0.031 in) maximum. No axial play at any spider bearing.
 Propeller shaft nuts | Front 80 N·m (59 ft·lbf), rear 106 N·m (78 ft·lbf). Same at both ends of each shaft.
 Front hub axial play and face deviation | 0.05 mm (0.0020 in) maximum each. Check both with a dial indicator.
-Front hub spindle nuts | Seat the adjusting nut at 59 N·m. Turn the hub, loosen to hand-turnable and reset to 4.3–6.5 N·m. Use 64 N·m on the outer lock nut. Follow the full preload sequence.
-Front hub starting pull at a wheel stud | 42–67 N (9.5–15.0 lbf) with brake caliper and drive flange off. Check again after the lock nut.
-Outer CV joint and boot | 368–378 g of the specified kit grease. Both pinched band gaps 0.8 mm per 8RJ step 3(h).
-Inner CV joint and boot | 293–303 g of the specified kit grease. Set shaft dimension A to 573.9 ± 5.0 mm per 8RJ step 5(l) before locking the inner bands.
+Front hub spindle nuts | Seat the adjusting nut at 59 N·m. Turn the hub, loosen to hand-turnable and reset to 4.3 to 6.5 N·m. Use 64 N·m on the outer lock nut. Follow the full preload sequence.
+Front hub starting pull at a wheel stud | 42 to 67 N (9.5 to 15.0 lbf) with brake caliper and drive flange off. Check again after the lock nut.
+Outer CV joint and boot | 368 to 378 g of the specified kit grease. Both pinched band gaps 0.8 mm per 8RJ step 3(h).
+Inner CV joint and boot | 293 to 303 g of the specified kit grease. Set shaft dimension A to 573.9 ± 5.0 mm per 8RJ step 5(l) before locking the inner bands.
 Front axle outer snap ring | Clearance less than 0.2 mm (0.008 in). Select a new ring by measurement.
-Center lock motor C2, unplugged | Pins 1 to 5, 0.3–100 Ω. Each to body ground, over 0.5 MΩ.
+Center lock motor C2, unplugged | Pins 1 to 5, 0.3 to 100 Ω. Each to body ground, over 0.5 MΩ.
 
 ## Repairs
 
@@ -87,20 +87,20 @@ Use API GL-4 or GL-5, SAE 75W-90. Fill gradually and wait about five minutes. Th
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Transfer oil, steps 1–2. Unit removal, steps 3–4. Compare transmission installation step 7. Chassis, step 5. Owner’s manual p. 342. The forum photos identify the openings.
+Transfer oil, steps 1 to 2. Unit removal, steps 3 to 4. Compare transmission installation step 7. Chassis, step 5. Owner’s manual p. 342. The forum photos identify the openings.
 
 **Lifting a truck with AHC**  
 Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162. RM0000018UP000X · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. Work unloaded on firm level ground. Chock the wheels in both directions. Set AHC to normal height, wait for motion to stop, switch height control OFF and verify its lamp. Stop the engine and take the key. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 162 · height control
-2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Let the case, exhaust and oil cool enough to handle. Wear eye protection. · RM0000018UP000X Steps 1–3
+2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Let the case, exhaust and oil cool enough to handle. Wear eye protection. · RM0000018UP000X Steps 1 to 3
 3. Support the transfer case protector and remove its three bolts. Leave the crossmember and transmission mount secured. · RM0000018CW000X Step 3
 4. Clean both openings. The filler is on the right side above the drain. Check the tool fit, usually a 24 mm six-point socket on the original plugs. Set a catch pan below. · RM0000018HG000X Step 1
 5. Open the filler first. Stop if the plug will not release. Discard the old gasket. If the oil is low, find the leak. · RM0000018HG000X Step 1(a)
 6. Remove the lower drain plug and its gasket. Collect the oil, inspect it for water or debris and clean the plug and sealing face. Investigate chips or significant contamination before continuing. · RM0000018CW000X Step 4
 7. Fit the drain plug with a new gasket. Start by hand and torque to 37 N·m (27 ft·lbf). · RM000001EZC000X Transfer plugs
 8. Use SAE 75W-90 gear oil, API GL-4 or GL-5. Add it slowly through the upper opening in small amounts. Wait several minutes between additions. Nominal capacity is 1.3 L (1.4 US qt). · RM000001FD2000X Grade and quantity
-9. With the truck level, aim for the lower lip of the fill opening. After about five minutes check again. The level must stabilize 0–5 mm (0–0.20 in) below the lip. Correct underfill or overfill. · RM0000018HG000X Steps 2(b)–(c)
+9. With the truck level, aim for the lower lip of the fill opening. After about five minutes check again. The level must stabilize 0 to 5 mm (0 to 0.20 in) below the lip. Correct underfill or overfill. · RM0000018HG000X Steps 2(b) to (c)
 10. Install the filler with a new gasket and torque to 37 N·m (27 ft·lbf). Clean the case and check both seals for leaks. · RM0000018HG000X Step 2(d)
 11. Install the protector. Tighten its three bolts to 28 N·m (21 ft·lbf) per the transfer chapter. Lower safely if raised. Restore AHC on the ground with everyone clear. · RM0000018CW000X Step 3 · installation torque
 12. After a short drive, park level, secure the truck again and let the oil cool to a safe temperature. Toyota requires a second level check. Repeat the same access and filler steps, including a fresh gasket and final torque. Check for leaks and recycle the used oil. · RM0000018HG000X Step 1
@@ -138,7 +138,7 @@ Chassis, step 6. Differential lubricant and torque tables. Front seal replacemen
 Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162. RM0000018UP000X · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. Work unloaded on firm level ground. Chock the wheels in both directions. Set AHC to normal height, wait for motion to stop, switch height control OFF and verify its lamp. Stop the engine and take the key. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 162 · height control
-2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Let hot parts cool and protect your eyes. Keep dirt out and provide separate catch pans if comparing the oils. · RM0000018UP000X Steps 1–3
+2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Let hot parts cool and protect your eyes. Keep dirt out and provide separate catch pans if comparing the oils. · RM0000018UP000X Steps 1 to 3
 3. Use API GL-5 hypoid gear oil. Toyota lists SAE 90 above −18 °C (0 °F) and SAE 80W or 80W-90 below. Verify any nonstandard differential before selecting oil. These quantities apply to the original open axles. · RM000001EGT000X Grade and quantity
 4. Clean the rear filler on the back of the axle housing. Open it first with a snug six-point socket, usually 24 mm. Remove its gasket. If it is stuck, stop before draining. · RM0000018UU000X Step 6
 5. Drain through the lower plug. Discard the gasket. Clean the plug and sealing face. Water, metal pieces or unusual wear call for diagnosis. · RM000001ACW000X Step 2
@@ -192,7 +192,7 @@ Chassis, step 9. Both reassembly figures at step 5 show the port positions viewe
 Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162. RM0000018UP000X · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. Work unloaded on firm level ground. Chock the wheels in both directions. Set AHC to normal height, wait for motion to stop, switch height control OFF and verify its lamp. Stop the engine and take the key. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 162 · height control
-2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Keep the shafts stationary. Let the exhaust cool. Use a clean hand grease gun and eye protection. · RM0000018UP000X Steps 1–3
+2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Keep the shafts stationary. Let the exhaust cool. Use a clean hand grease gun and eye protection. · RM0000018UP000X Steps 1 to 3
 3. If a fitting or nut is inaccessible, get everyone and all tools clear. Reposition the truck from the driver’s seat only with all shafts secured. Shut down, chock and verify support again before approaching. Clean all six fittings. Inspect the cups, seals, tube and sliding yokes for damage or leakage. · RM0000018UP000X Step 1
 4. The front shaft has a grease fitting in each universal joint. Feed lithium-base NLGI No. 2 chassis grease to each spider slowly. Wipe away expelled grease. Stop for a blocked fitting, binding or unusual resistance. Never use a finger to find a pressure leak. · RM0000018UU000X Step 9
 5. The third fitting on this shaft is on the sliding yoke near the front differential. Use NLGI No. 2 lithium chassis grease or the molybdenum disulfide lithium type Toyota allows here. Use small additions. Never force the shaft to extend with grease. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 342 · grease
@@ -230,7 +230,7 @@ Choose the front or rear sequence. Support the shaft and matchmark both flanges.
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Use both component plates. Follow front removal steps 1–4 and installation step 1, or rear removal steps 1–3 and installation step 1. The separate press and snap-ring procedures apply only when rebuilding a joint.
+Use both component plates. Follow front removal steps 1 to 4 and installation step 1, or rear removal steps 1 to 3 and installation step 1. The separate press and snap-ring procedures apply only when rebuilding a joint.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -239,12 +239,12 @@ The steps describe the service sequence. Read the cited instructions for tool se
 Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162. RM0000018UP000X · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
 1. Work unloaded on firm level ground. Chock the wheels in both directions. Set AHC to normal height, wait for motion to stop, switch height control OFF and verify its lamp. Stop the engine and take the key. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 162 · height control
-2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Support the shaft separately. A disconnected propeller shaft can defeat Park. Never move or start the truck with a shaft disconnected. · RM0000018UP000X Steps 1–3
+2. If lifting, follow Toyota’s lift diagram and gear and brake settings for that method. Secure the truck level on rated stands or a locked lift. After securing it, keep the transfer in H, selector in P and parking brake applied. Support the shaft separately. A disconnected propeller shaft can defeat Park. Never move or start the truck with a shaft disconnected. · RM0000018UP000X Steps 1 to 3
 3. Use suitable flange holding tools. Do not run the driveline to reach a bolt. The front sequence starts next. For the rear shaft alone continue at step 15. · RM0000018QR000X Front shaft
 4. For the front shaft, support and remove the No. 2 engine under cover. Keep its small service door attached. · RM0000018QS000X Step 1
 5. Support the front shaft at both ends. Paint an index line across each mating flange before unbolting. Photograph the fasteners and the sleeve direction. The slipping end faces the front axle. · RM0000018QS000X Step 2
-6. Start at the transfer front output. Hold the shaft and remove four nuts and washers. Retain the hardware for this end. Leave any captive bolts in place. · RM0000018QS000X Steps 2(a)–(b)
-7. At the front differential, remove the four nuts, washers and any loose bolts. Leave the companion flange and its center nut in place. Keep the matching hardware together. · RM0000018QS000X Steps 2(c)–(d)
+6. Start at the transfer front output. Hold the shaft and remove four nuts and washers. Retain the hardware for this end. Leave any captive bolts in place. · RM0000018QS000X Steps 2(a) to (b)
+7. At the front differential, remove the four nuts, washers and any loose bolts. Leave the companion flange and its center nut in place. Keep the matching hardware together. · RM0000018QS000X Steps 2(c) to (d)
 8. Move the slip joint only enough to free the flange pilots. Lower the front shaft under control. Keep the halves together and protect the bearing seals. · RM0000018QS000X Step 2
 9. Support the removed shaft as shown in the runout figure. Use a dial indicator and turn the shaft by hand for a full revolution. Replace the shaft if runout exceeds 0.8 mm (0.031 in). Preserve every balance weight. · RM0000018QS000X Step 3
 10. Hold the shaft securely without crushing the tube. Move each yoke through its range and check the bearing cups for wear, sticking or axial movement. Axial play must be zero. Replace a defective spider by the separate press procedure. · RM0000018QS000X Step 4
@@ -253,8 +253,8 @@ Unload it on firm level ground. Switch height control off and stop the engine be
 13. Tighten the four front differential flange nuts evenly to 80 N·m (59 ft·lbf). Secure the transfer end the same way, four nuts at 80 N·m. Recheck the marks. · RM0000018QQ000X Step 1
 14. Refit any removed No. 2 main guard with its service door in place. The component plate gives 29 N·m and transmission step 24 gives 28 N·m, both 21 ft·lbf. This is the main guard torque only. For a front-only job continue at step 24. · RM0000018ZB000X Step 24
 15. For the rear shaft, support both ends and mark both flanges across their mating faces. Record which end carries the sliding yoke. This 2006 layout puts it toward the transfer. Preserve the actual indexing. · RM000001AMB000X Step 1
-16. At the transfer rear output, hold the shaft and remove four nuts and washers. Keep the hardware by end and leave captive bolts in place. · RM000001AMB000X Steps 1(a)–(b)
-17. At the rear differential, remove four nuts, washers and bolts. Do not loosen the pinion flange center nut. That nut controls bearing preload. · RM000001AMB000X Steps 1(c)–(d)
+16. At the transfer rear output, hold the shaft and remove four nuts and washers. Keep the hardware by end and leave captive bolts in place. · RM000001AMB000X Steps 1(a) to (b)
+17. At the rear differential, remove four nuts, washers and bolts. Do not loosen the pinion flange center nut. That nut controls bearing preload. · RM000001AMB000X Steps 1(c) to (d)
 18. Collapse the sliding joint only as needed to clear the flange pilots. Lower the supported rear shaft without separating its halves or letting it hang from a joint. · RM000001AMB000X Step 1
 19. Support the removed shaft as shown in the runout figure. Use a dial indicator and turn the shaft by hand for a full revolution. Replace the shaft if runout exceeds 0.8 mm (0.031 in). Preserve every balance weight. · RM000001AMB000X Step 2
 20. Hold the shaft securely without crushing the tube. Move each yoke through its range and check the bearing cups for wear, sticking or axial movement. Axial play must be zero. Replace a defective spider by the separate press procedure. · RM000001AMB000X Step 3
@@ -305,7 +305,7 @@ Choose the side. Support the loaded lower arm separately and use the specified s
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Drive shaft removal steps 1–9, including installation notes. Knuckle installation step 1. Hub installation step 4. Side seal replacement step 3 only if needed. Use the VSC operation check for the speed sensor. The separate shaft rebuild figures apply to a bench overhaul.
+Drive shaft removal steps 1 to 9, including installation notes. Knuckle installation step 1. Hub installation step 4. Side seal replacement step 3 only if needed. Use the VSC operation check for the speed sensor. The separate shaft rebuild figures apply to a bench overhaul.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -328,14 +328,14 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 5. Prepare a complete replacement CV shaft for the verified VIN. Have a new inner retaining ring, selectable outer ring, grease cap, fresh cotter pins and the specified separator ready. Keep the suspension hydraulics connected. The torsion bar still loads the arm. · RM0000018RG000X Components and renewal marks
 6. Clean both front axle plugs and confirm the filler can be opened. Provide a catch pan for oil escaping when the inner joint comes out. If draining the axle first, use the differential job and close its drain with a new gasket at 49 N·m. · RM000001EH2000X Front plugs
 7. Remove the hose bracket bolt at the steering knuckle. Leave the hydraulic connection sealed. Keep the hose free of tension and do not press the brake pedal while the caliper is off. · RM0000018RH000X Step 2(a)
-8. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RH000X Steps 2(b)–(c)
+8. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RH000X Steps 2(b) to (c)
 9. Protect your eyes. Work the metal grease cap off the drive flange with a screwdriver and light hammer taps. Avoid scoring the flange. Discard the old cap. · RM0000018RH000X Step 3(a)
 10. Use external snap-ring pliers to remove the outer shaft ring. Keep it for a thickness comparison only. Inspect the groove, shaft splines and flange for wear. · RM0000018RH000X Step 3(b)
 11. Remove the ABS speed sensor bolt A and wire fasteners B and C. Free the sensor and lead together and support them clear. Protect the sensor tip and toothed rotor. Never pull the wire. · RM0000018RH000X Step 4
 12. Remove the two bolts securing the steering knuckle arm. Support the arm with its tie rod still attached. Keep the steering linkage and boots free of strain. · RM0000018RH000X Step 5
 13. Restrain the knuckle and support the lower arm separately. Remove the lower cotter pin and nut. Use SST 09628-62011 to release the taper. Keep clear of the tool under load and protect the boot. · RM0000018RH000X Step 6
-14. Reinstall the lower nut temporarily, without a pin. Keep the lower arm supported with a jack while the frame stays on stands. The model groups the nut and pin together. · RM0000018RH000X Steps 7(a)–(b)
-15. Remove the upper cotter pin and nut. Use SST 09628-62011 to release the upper taper. Keep the lower arm supported and restrain the heavy knuckle and hub. · RM0000018RH000X Steps 7(c)–(d)
+14. Reinstall the lower nut temporarily, without a pin. Keep the lower arm supported with a jack while the frame stays on stands. The model groups the nut and pin together. · RM0000018RH000X Steps 7(a) to (b)
+15. Remove the upper cotter pin and nut. Use SST 09628-62011 to release the upper taper. Keep the lower arm supported and restrain the heavy knuckle and hub. · RM0000018RH000X Steps 7(c) to (d)
 16. With the knuckle and hub held securely, remove the temporary lower nut. Keep the suspension arm supported. · RM0000018RH000X Step 7(e)
 17. Guide the complete hub and knuckle off the shaft. Protect the splines, seals and ABS rotor. Support the shaft and avoid pulling its joints apart. · RM0000018RH000X Step 7(e)
 18. Use the brass drift and hammer at the inboard joint housing as shown. Tap the shaft outward without bearing against the seal or striking the boot, dust cover or alloy housing. Support both ends and catch escaping oil. · RM0000018RH000X Step 8(a)
@@ -347,17 +347,17 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 24. At the steering knuckle, repack the bushing and grease its mating shaft surface with synthetic-oil, lithium-soap NLGI No. 1 chassis grease. · RM0000018RX000X Step 1(a)
 25. Fit a new differential setting ring to the replacement stub. Face the gap downward and verify that the ring is seated in the groove. · RM0000018RH000X Step 8 · ring direction
 26. Guide the shaft straight through the seal and engage the splines. Seat the inner joint and verify retention by pulling on the housing by hand. If it pulls out, stop. Check the ring and full engagement. · RM0000018RH000X Step 8 · retention check
-27. Guide the hub and knuckle onto the drive shaft. Protect the seal and sensor rotor. Connect the supported lower arm and install its nut temporarily without a pin. Keep the arm under control with the jack. · RM0000018RX000X Steps 1(b)–(c)
+27. Guide the hub and knuckle onto the drive shaft. Protect the seal and sensor rotor. Connect the supported lower arm and install its nut temporarily without a pin. Keep the arm under control with the jack. · RM0000018RX000X Steps 1(b) to (c)
 28. Raise the lower arm only enough to seat the upper joint. Torque the upper nut to 110 N·m (81 ft·lbf). If needed, tighten up to 60° farther to align the holes. Install a new cotter pin. Never back off to align. · RM0000018RH000X Step 7(c) · installation
 29. Torque the lower nut to 159 N·m (117 ft·lbf). Drive shaft removal step 6 permits up to 60° more to align. Fit a new cotter pin. Verify both joints are secure before easing the support load. · RM0000018RH000X Step 6(a) · installation
 30. Clean and dry the two knuckle arm bolt threads and threaded holes using an approved residue-free method. Apply Toyota Genuine Adhesive 1324, ThreeBond 1324 or equivalent to both bolts. Install and torque to 147 N·m (108 ft·lbf). · RM0000018RH000X Step 5 · sealant
-31. Clean the sensor seat and route its lead in the original clips. Torque A at the sensor to 8.0 N·m (71 in·lbf), B at the knuckle arm to 13 N·m (10 ft·lbf) and C at the knuckle bracket to 28 N·m (21 ft·lbf). Verify routing against the figure. · RM0000018RH000X Steps 4 · bolts A–C
+31. Clean the sensor seat and route its lead in the original clips. Torque A at the sensor to 8.0 N·m (71 in·lbf), B at the knuckle arm to 13 N·m (10 ft·lbf) and C at the knuckle bracket to 28 N·m (21 ft·lbf). Verify routing against the figure. · RM0000018RH000X Steps 4 · bolts A to C
 32. With the flange seated, pull the CV shaft outward as shown in the hub figure. Measure between the flange face and the outer snap-ring seating face. Choose a ring that seats fully with less than 0.2 mm (0.008 in) remaining clearance. · RM0000018RP000X Step 4(d)
-33. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d)–(e)
+33. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d) to (e)
 34. Seat a new grease cap evenly on the drive flange. Keep the cap clear of the shaft end. · RM0000018RP000X Step 4(f)
 35. Position the caliper over the disc without twisting the hose. Install the two mounting bolts with both washers and torque to 123 N·m (91 ft·lbf). Verify the pad retaining hardware. · RM0000018RH000X Step 2(b)
 36. Return the brake hose bracket to the knuckle. Tighten its bolt to 28 N·m (21 ft·lbf). Check the hose route and verify that it cannot rub or stretch. · RM0000018RH000X Step 2(a)
-37. Clean the wheel and hub mating surfaces. Seat the wheel, hand-start clean, dry wheel nuts and snug them evenly in a star pattern. Check the brake hose and ABS harness through the steering range. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Pages 283–285 · clean faces and dry threads. Check the hose and lead per the shaft procedure
+37. Clean the wheel and hub mating surfaces. Seat the wheel, hand-start clean, dry wheel nuts and snug them evenly in a star pattern. Check the brake hose and ABS harness through the steering range. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Pages 283 to 285 · clean faces and dry threads. Check the hose and lead per the shaft procedure
 38. Clear people and tools. Lower using Toyota’s lift instructions with the rear wheels chocked. Tighten the wheel nuts progressively in a star pattern to 131 N·m (97 ft·lbf) with a torque wrench. · RM0000018RH000X Step 1
 39. With AHC still off, secure the truck level and chock it. If lifting again for access, follow Toyota’s lift and stand instructions. Restore the front differential level using GL-5 hypoid oil and the differential job. Fill to within 5 mm of the lower lip. Fit a new gasket and torque the filler to 49 N·m. Check the drain, shaft seal and filler for leaks. · RM000001AD8000X Step 5
 40. Reinstall the wheel cap. Restore AHC on level ground with everyone clear. Before moving, verify pedal feel, brake function, steering, no leaks and normal warning-light checks. Stop for any problem. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) p. 162 · height control
@@ -407,7 +407,7 @@ Bench procedure for a removed front drive shaft. Wear eye protection. Use the co
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Front drive shaft components, both plates. Removal steps 8–9 for the differential setting ring and inspection. Disassembly steps 1–7 and reassembly 1–6. Use the reassembly figures for the press, tools, cage orientation and measurement points. Hub installation step 4 covers the separate outer retaining ring.
+Front drive shaft components, both plates. Removal steps 8 to 9 for the differential setting ring and inspection. Disassembly steps 1 to 7 and reassembly 1 to 6. Use the reassembly figures for the press, tools, cage orientation and measurement points. Hub installation step 4 covers the separate outer retaining ring.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -436,23 +436,23 @@ The steps describe the service sequence. Read the cited instructions for tool se
 20. Clean the reusable parts and inspect the splines, grooves, clamp seats and dust shield lands. Stop if there is wear, impact damage or embedded grit. Recover all six balls and check your matchmarks before assembly. · RM0000018RG000X Joint plate
 21. Press a new hub dust seal onto the outer joint shaft. Use SST 09950-00020. Match the support and seal direction in the step 1 press drawing in 8RJ. Keep the assembly square and protect the seal. · RM0000018RJ000X Step 1 · press setup
 22. Press on the new drive shaft dust cover using SST 09316-20011 and a steel plate. Match the support and orientation in 8RJ step 2. Keep the folded edge intact. · RM0000018RJ000X Step 2 · press setup
-23. Put two new bands loosely on the new outboard boot. Cover the free shaft splines with vinyl tape. Feed the boot over the protected end toward the fixed outer joint with the large mouth facing the joint. Remove the tape. · RM0000018RJ000X Steps 3(a)–(b)
-24. Set the small outboard boot band on the shaft end of the boot. Pinch it with SST 09521-24010. Avoid overtightening the tool. · RM0000018RJ000X Steps 3(c)–(d)
-25. Pack the outer joint and its boot with the grease supplied for this end. Use 368–378 g (13.0–13.3 oz) total. Keep the seating grooves free of contamination. · RM0000018RJ000X Step 3(e)
-26. Seat the large end of the outer boot on the housing and position the second band. Pinch with SST 09521-24010. Avoid overtightening. · RM0000018RJ000X Steps 3(f)–(g)
+23. Put two new bands loosely on the new outboard boot. Cover the free shaft splines with vinyl tape. Feed the boot over the protected end toward the fixed outer joint with the large mouth facing the joint. Remove the tape. · RM0000018RJ000X Steps 3(a) to (b)
+24. Set the small outboard boot band on the shaft end of the boot. Pinch it with SST 09521-24010. Avoid overtightening the tool. · RM0000018RJ000X Steps 3(c) to (d)
+25. Pack the outer joint and its boot with the grease supplied for this end. Use 368 to 378 g (13.0 to 13.3 oz) total. Keep the seating grooves free of contamination. · RM0000018RJ000X Step 3(e)
+26. Seat the large end of the outer boot on the housing and position the second band. Pinch with SST 09521-24010. Avoid overtightening. · RM0000018RJ000X Steps 3(f) to (g)
 27. Use SST 09240-00020 to set both outboard band clearances to 0.8 mm (0.031 in). Locate the gap on the pinched ear in the 8RJ step 3(h) figure. Measure on the actual bands. This setting applies only to the outboard clamps. · RM0000018RJ000X Step 3(h) · clamp gap
 28. Put the two new inboard bands and new boot on the shaft temporarily, with the large opening facing the tulip. Protect the boot from the splines and remove any protective tape. Leave both bands loose. · RM0000018RJ000X Step 4
 29. Slide the empty cage on first. Its smaller inner diameter must face the fixed outer joint. Check the two bores against the orientation figure in 8RJ step 5(a). · RM0000018RJ000X Step 5(a) · cage direction
-30. Align the original marks and install the inner race on the shaft. Keep the cage back toward the outer joint while fitting the ring. · RM0000018RJ000X Steps 5(b)–(c)
+30. Align the original marks and install the inner race on the shaft. Keep the cage back toward the outer joint while fitting the ring. · RM0000018RJ000X Steps 5(b) to (c)
 31. Use a snap-ring expander to fit a new small retaining ring at the inner race. Verify full seating in the shaft groove. · RM0000018RJ000X Step 5(d)
 32. Line up the cage and race matchmarks and return the cage over the inner race. Recheck which way the small bore faces. · RM0000018RJ000X Step 5(e)
 33. Install all six balls in their original positions. Use a little of the specified inboard grease to keep them in place. Count all six before fitting the tulip. · RM0000018RJ000X Step 5(f)
-34. Pack the inboard joint tulip and boot with the grease supplied for this end. Use 293–303 g (10.3–10.7 oz) total, including grease on the balls. Keep the two grease supplies separate. · RM0000018RJ000X Step 5(g)
+34. Pack the inboard joint tulip and boot with the grease supplied for this end. Use 293 to 303 g (10.3 to 10.7 oz) total, including grease on the balls. Keep the two grease supplies separate. · RM0000018RJ000X Step 5(g)
 35. Align the paint marks and slide the tulip over the ball assembly. Guide the balls into their tracks. Stop if there is binding or a displaced ball. · RM0000018RJ000X Step 5(h)
 36. Seat a new large ring in the tulip mouth. Verify full engagement around the bore before covering it with the boot. · RM0000018RJ000X Step 5(i)
-37. Fit the boot on the tulip temporarily. Verify that the small end sits in the shaft groove and the large end is seated squarely. Leave the bands unlocked. · RM0000018RJ000X Steps 5(j)–(k)
+37. Fit the boot on the tulip temporarily. Verify that the small end sits in the shaft groove and the large end is seated squarely. Leave the bands unlocked. · RM0000018RJ000X Steps 5(j) to (k)
 38. Set dimension A on the bench to 573.9 ± 5.0 mm (22.594 ± 0.197 in). Use the inboard tip and outboard joint shoulder marked in figure C115641E01 in 8RJ. Exclude the outer stub. The view retains installed spacing and cannot set this dimension. · RM0000018RJ000X Step 5(l) · dimension A
-39. With A set and the shaft straight, check both boots for stretching, compression and twisting. Correct the seating before securing the inner boot. Use the screwdriver to bend and lock both inboard bands. · RM0000018RJ000X Steps 5(l)–(m)
+39. With A set and the shaft straight, check both boots for stretching, compression and twisting. Correct the seating before securing the inner boot. Use the screwdriver to bend and lock both inboard bands. · RM0000018RJ000X Steps 5(l) to (m)
 40. Check the boot seats, all four bands, both dust parts and the ABS rotor. Check for smooth plunge, no excessive radial play at the inner joint and no excessive play at the outer joint. Stop for any binding, damage or leakage. · RM0000018RH000X Step 9
 41. Return to Replace a front drive shaft at the side seal inspection. Fit a new differential setting ring with its opening down at installation. Confirm retention. Complete all refitting, selective outer ring, oil level, brake and ABS signal checks before driving. · RM0000018RH000X Step 8 · installation
 
@@ -486,7 +486,7 @@ For a sound assembled hub. Remove the caliper and drive flange. Measure starting
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Hub removal steps 1–4 through lock washer removal, then installation steps 2–7. For damaged parts see separate disassembly and reassembly. Use the VSC operation check after reassembly.
+Hub removal steps 1 to 4 through lock washer removal, then installation steps 2 to 7. For damaged parts see separate disassembly and reassembly. Use the VSC operation check after reassembly.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -506,29 +506,29 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 2. Chock both sides of both rear tires. Remove the cosmetic wheel center cap without damaging its clips. Loosen the wheel nuts slightly before lifting. · RM0000018UP000X Step 3
 3. Use the workshop jack and stand diagram. Follow its transmission N and parking brake release instructions only for the jacking phase, with chocks secured. Support the frame at the specified points. Verify stability and secure against movement before work. · RM0000018UP000X Step 3
 4. Remove the wheel nuts and the wheel. Protect the tire pressure valve. Keep the nuts clean and dry. · RM0000018RR000X Step 1
-5. Use this adjustment only on a serviceable hub. If the hub is loose, noisy or overheated, inspect the bearings and measure play before adjusting anything. Use the replacement job for a damaged or contaminated set. · RM0000018RU000X Step 1(d)–(e) · dial indicator limits before adjustment
+5. Use this adjustment only on a serviceable hub. If the hub is loose, noisy or overheated, inspect the bearings and measure play before adjusting anything. Use the replacement job for a damaged or contaminated set. · RM0000018RU000X Step 1(d) to (e) · dial indicator limits before adjustment
 6. Remove the hose bracket bolt at the steering knuckle. Leave the hydraulic connection sealed. Keep the hose free of tension and do not press the brake pedal while the caliper is off. · RM0000018RR000X Step 2(a)
-7. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RR000X Steps 2(b)–(c)
+7. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RR000X Steps 2(b) to (c)
 8. Protect your eyes. Work the metal grease cap off the drive flange with a screwdriver and light hammer taps. Avoid scoring the flange. Discard the old cap. · RM0000018RR000X Step 3(a)
 9. Use external snap-ring pliers to remove the outer shaft ring. Keep it for a thickness comparison only. Inspect the groove, shaft splines and flange for wear. · RM0000018RR000X Step 3(b)
-10. Remove the six drive flange nuts and flat washers. Temporarily reinstall the nuts to protect the stud threads. Wear eye protection and keep clear of the tapered washers as they release. · RM0000018RR000X Steps 3(c)–(d)
-11. Use a brass bar and light hammer taps on the protected stud ends as shown. Remove the six nuts and six cone washers. Lift the flange straight off both dowels. Discard its gasket and leave the hub and disc together. · RM0000018RR000X Steps 3(e)–(f)
+10. Remove the six drive flange nuts and flat washers. Temporarily reinstall the nuts to protect the stud threads. Wear eye protection and keep clear of the tapered washers as they release. · RM0000018RR000X Steps 3(c) to (d)
+11. Use a brass bar and light hammer taps on the protected stud ends as shown. Remove the six nuts and six cone washers. Lift the flange straight off both dowels. Discard its gasket and leave the hub and disc together. · RM0000018RR000X Steps 3(e) to (f)
 12. Use a screwdriver to ease the locking tabs off both spindle nuts. Keep the blade off the threads. The model shows the tabs in their final bent position throughout. · RM0000018RR000X Step 4(a)
 13. Use SST 09607-60020 to remove the outer lock nut. Have a new nut ready. The knuckle drawing marks it for renewal even though the separate hub drawing omits this mark. · RM0000018RR000X Step 4(b)
 14. Lift off the lock washer and discard it. The keyed claw washer sits farther inboard behind the adjusting nut. · RM0000018RR000X Step 4(c)
 15. Leave the adjusting nut in place. Stop for bearing or seal damage, rough rotation, contaminated grease or play over 0.05 mm. Use the replacement job for internal inspection, damaged parts or packing work. · RM0000018RU000X Step 1(d) · backlash at the hub center
 16. With the bearing and keyed claw washer seated, use SST 09607-60020 to torque the adjusting nut to 59 N·m (43 ft·lbf). This first tightening seats the bearings. · RM0000018RP000X Step 2(a)
-17. Turn the hub several times to settle the rollers. Loosen the adjusting nut with the socket only until it can turn by hand. · RM0000018RP000X Steps 2(b)–(c)
-18. Use a low-range torque wrench with the hub socket. Retighten the adjusting nut to 4.3–6.5 N·m (38–57 in·lbf). Verify there is no looseness. Keep the brake caliper and drive flange off. · RM0000018RP000X Step 2(d)
-19. Hook a spring tension gauge to a wheel stud. Pull smoothly in the plane of rotation, perpendicular to the line from the hub center to the stud. The force just as the hub starts turning must be 42–67 N (9.5–15.0 lbf). · RM0000018RP000X Step 2(e) · first pull
+17. Turn the hub several times to settle the rollers. Loosen the adjusting nut with the socket only until it can turn by hand. · RM0000018RP000X Steps 2(b) to (c)
+18. Use a low-range torque wrench with the hub socket. Retighten the adjusting nut to 4.3 to 6.5 N·m (38 to 57 in·lbf). Verify there is no looseness. Keep the brake caliper and drive flange off. · RM0000018RP000X Step 2(d)
+19. Hook a spring tension gauge to a wheel stud. Pull smoothly in the plane of rotation, perpendicular to the line from the hub center to the stud. The force just as the hub starts turning must be 42 to 67 N (9.5 to 15.0 lbf). · RM0000018RP000X Step 2(e) · first pull
 20. If the force or play is wrong, reset the adjusting nut and repeat within the specified torque range. Stop if the checks cannot both pass. Inspect bearing fit, grease, seal and washers before continuing. · RM0000018RP000X Step 2
 21. Engage a new lock washer in the spindle slot. Keep its teeth flat until both pull tests pass. · RM0000018RP000X Step 3(a)
 22. Install a new outer lock nut. Hold the adjustment and torque the lock nut to 64 N·m (47 ft·lbf) with SST 09607-60020. · RM0000018RP000X Step 3(b)
-23. Check for smooth rotation and no looseness. Repeat the tangential starting pull at the same stud. It must still be 42–67 N. If it fails, release the lock nut and reset the adjusting nut. Repeat both checks before locking the tabs. · RM0000018RP000X Steps 3(c)–(d) · repeat pull
+23. Check for smooth rotation and no looseness. Repeat the tangential starting pull at the same stud. It must still be 42 to 67 N. If it fails, release the lock nut and reset the adjusting nut. Repeat both checks before locking the tabs. · RM0000018RP000X Steps 3(c) to (d) · repeat pull
 24. After both checks pass, bend a lock washer tooth inward against a flat of the adjusting nut and another outward against a flat of the lock nut. Verify both nuts are positively retained. · RM0000018RP000X Step 3(e)
-25. Fit a new drive flange gasket and seat the flange over both locating dowels. Install all six cone washers, six flat washers and six new nuts. Tighten evenly to 33 N·m (24 ft·lbf). · RM0000018RP000X Steps 4(a)–(c)
+25. Fit a new drive flange gasket and seat the flange over both locating dowels. Install all six cone washers, six flat washers and six new nuts. Tighten evenly to 33 N·m (24 ft·lbf). · RM0000018RP000X Steps 4(a) to (c)
 26. With the flange seated, pull the CV shaft outward as shown in the hub figure. Measure between the flange face and the outer snap-ring seating face. Choose a ring that seats fully with less than 0.2 mm (0.008 in) remaining clearance. · RM0000018RP000X Step 4(d)
-27. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d)–(e)
+27. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d) to (e)
 28. Seat a new grease cap evenly on the drive flange. Keep the cap clear of the shaft end. · RM0000018RP000X Step 4(f)
 29. Position the caliper over the disc without twisting the hose. Install the two mounting bolts with both washers and torque to 123 N·m (91 ft·lbf). Verify the pad retaining hardware. · RM0000018RP000X Step 5(a)
 30. Return the brake hose bracket to the knuckle. Tighten its bolt to 28 N·m (21 ft·lbf). Check the hose route and verify that it cannot rub or stretch. · RM0000018RP000X Step 5(b)
@@ -544,7 +544,7 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 
 #### Scope and references
 
-Kept the seating torque, low-range adjustment and lock-nut torque distinct. Verified both 42–67 N checks and the scale direction. The on-vehicle inspection text calls for disc removal while its drawing still shows the disc. The hub removal and installation articles keep hub and disc together for adjustment. Forum preferences do not set preload. The knuckle plate 8RY marks both spindle nuts and the claw washer for renewal. The hub plate 8RQ omits those marks. Use new parts when removed. Both specify a new lock washer.
+Kept the seating torque, low-range adjustment and lock-nut torque distinct. Verified both 42 to 67 N checks and the scale direction. The on-vehicle inspection text calls for disc removal while its drawing still shows the disc. The hub removal and installation articles keep hub and disc together for adjustment. Forum preferences do not set preload. The knuckle plate 8RY marks both spindle nuts and the claw washer for renewal. The hub plate 8RQ omits those marks. Use new parts when removed. Both specify a new lock washer.
 
 - RM0000018RQ000X · Front Axle HUB • Components
 - RM0000018RR000X · Front Axle HUB • Removal
@@ -575,7 +575,7 @@ With the wheel and caliper off, take the hub and disc to a clean bench. Keep the
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Front axle hub removal 1–4, disassembly 1–4, reassembly 1–6 and installation 1–7. Compare components plates 8RQ and 8RY. See 8RU for the separate dial indicator inspection and the VSC operation check for the final speed signal test.
+Front axle hub removal 1 to 4, disassembly 1 to 4, reassembly 1 to 6 and installation 1 to 7. Compare components plates 8RQ and 8RY. See 8RU for the separate dial indicator inspection and the VSC operation check for the final speed signal test.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -597,11 +597,11 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 4. Remove the wheel nuts and the wheel. Protect the tire pressure valve. Keep the nuts clean and dry. · RM0000018RR000X Step 1
 5. Prepare both matched bearing sets, inner seal, multipurpose bearing grease and the drivers listed in hub reassembly. Set up a clean bench, soft jaws, eye protection, a hub socket and a spring gauge. Keep the two sides separate. · RM0000018RQ000X Hub plate
 6. Remove the hose bracket bolt at the steering knuckle. Leave the hydraulic connection sealed. Keep the hose free of tension and do not press the brake pedal while the caliper is off. · RM0000018RR000X Step 2(a)
-7. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RR000X Steps 2(b)–(c)
+7. Remove both caliper mounting bolts and their washers. Hang the caliper securely. Keep dirt and grease off pads and disc. The hose stays connected and slack. It is hidden here for clarity. · RM0000018RR000X Steps 2(b) to (c)
 8. Protect your eyes. Work the metal grease cap off the drive flange with a screwdriver and light hammer taps. Avoid scoring the flange. Discard the old cap. · RM0000018RR000X Step 3(a)
 9. Use external snap-ring pliers to remove the outer shaft ring. Keep it for a thickness comparison only. Inspect the groove, shaft splines and flange for wear. · RM0000018RR000X Step 3(b)
-10. Remove the six drive flange nuts and flat washers. Temporarily reinstall the nuts to protect the stud threads. Wear eye protection and keep clear of the tapered washers as they release. · RM0000018RR000X Steps 3(c)–(d)
-11. Use a brass bar and light hammer taps on the protected stud ends as shown. Remove the six nuts and six cone washers. Lift the flange straight off both dowels. Discard its gasket and leave the hub and disc together. · RM0000018RR000X Steps 3(e)–(f)
+10. Remove the six drive flange nuts and flat washers. Temporarily reinstall the nuts to protect the stud threads. Wear eye protection and keep clear of the tapered washers as they release. · RM0000018RR000X Steps 3(c) to (d)
+11. Use a brass bar and light hammer taps on the protected stud ends as shown. Remove the six nuts and six cone washers. Lift the flange straight off both dowels. Discard its gasket and leave the hub and disc together. · RM0000018RR000X Steps 3(e) to (f)
 12. Use a screwdriver to ease the locking tabs off both spindle nuts. Keep the blade off the threads. The model shows the tabs in their final bent position throughout. · RM0000018RR000X Step 4(a)
 13. Use SST 09607-60020 to remove the outer lock nut. Have a new nut ready. The knuckle drawing marks it for renewal even though the separate hub drawing omits this mark. · RM0000018RR000X Step 4(b)
 14. Lift off the lock washer and discard it. The keyed claw washer sits farther inboard behind the adjusting nut. · RM0000018RR000X Step 4(c)
@@ -613,29 +613,29 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 20. Support the hub. From the opposite side, use a brass bar and hammer to tap the smaller outer bearing cup out toward the wheel. Work around its edge to avoid cocking or scoring the hub. · RM0000018RS000X Step 2(a)
 21. Turn the work over and tap the larger inner cup out toward the back. Keep the brass bar off the shoulder and other finished surfaces. · RM0000018RS000X Step 2(b)
 22. Clean and inspect both sets for wear, pitting, roughness and overheating. Check the hub shoulders and spindle for damage or loose fits. Stop for damaged seats. Install new bearings with their own new cups. · RM0000018RS000X Step 3
-23. Grip the disc in soft jaws only enough to hold it. Matchmark the hub and disc before loosening the five bolts on the inboard face. Keep the friction faces clean. · RM0000018RS000X Steps 4(a)–(b)
+23. Grip the disc in soft jaws only enough to hold it. Matchmark the hub and disc before loosening the five bolts on the inboard face. Keep the friction faces clean. · RM0000018RS000X Steps 4(a) to (b)
 24. Remove the five bolts and separate the hub from the disc. Clean the mating faces and bolt holes. Keep the wheel studs in the hub. · RM0000018RS000X Step 4(c)
 25. Hold the disc lightly in the soft jaws. Align the matchmarks and reinstall all five disc bolts. Tighten to 74 N·m (54 ft·lbf). Remove the assembly from the vise. · RM0000018RT000X Step 1
 26. Fit the smaller new outer cup at the wheel face. Use SST 09950-60020 with 09951-00730 and handle 09950-70010 with 09951-07100. Tap squarely on the cup to seat it against its shoulder. · RM0000018RT000X Step 2(a)
 27. Fit the larger new inner cup from the back. Change the driver to 09951-00890 with the same SST sets. Tap it evenly home. Verify both cups are fully seated. · RM0000018RT000X Step 2(b)
 28. Use fresh multipurpose grease suitable for wheel bearings. Work it through each new cone and roller set until it emerges on the opposite side. Continue all the way around both sets. · RM0000018RT000X Step 3
-29. Coat the inside of the clean hub with the same grease. Set the packed inner cone into its cup from the back, large end facing out of the bearing seat. · RM0000018RT000X Steps 4–5
+29. Coat the inside of the clean hub with the same grease. Set the packed inner cone into its cup from the back, large end facing out of the bearing seat. · RM0000018RT000X Steps 4 to 5
 30. Tap in a new hub oil seal squarely with SST 09950-60020 and 09951-01030, using handle 09950-70010 with 09951-07100. Coat the seal lip with multipurpose grease. · RM0000018RT000X Step 6
 31. Guide the hub and disc straight onto the clean spindle. Protect the new lip and the ABS rotor. Hold the assembly in place. · RM0000018RP000X Step 1(a)
 32. Fit the packed outer cone into its cup from the wheel side. Keep the hub supported and the rollers clean. · RM0000018RP000X Step 1(b)
 33. Seat a new claw washer flat against the outer cone with its tang engaged in the spindle slot. Start the new adjusting nut by hand. · RM0000018RP000X Step 1(c)
 34. With the bearing and keyed claw washer seated, use SST 09607-60020 to torque the adjusting nut to 59 N·m (43 ft·lbf). This first tightening seats the bearings. · RM0000018RP000X Step 2(a)
-35. Turn the hub several times to settle the rollers. Loosen the adjusting nut with the socket only until it can turn by hand. · RM0000018RP000X Steps 2(b)–(c)
-36. Use a low-range torque wrench with the hub socket. Retighten the adjusting nut to 4.3–6.5 N·m (38–57 in·lbf). Verify there is no looseness. Keep the brake caliper and drive flange off. · RM0000018RP000X Step 2(d)
-37. Hook a spring tension gauge to a wheel stud. Pull smoothly in the plane of rotation, perpendicular to the line from the hub center to the stud. The force just as the hub starts turning must be 42–67 N (9.5–15.0 lbf). · RM0000018RP000X Step 2(e) · first pull
+35. Turn the hub several times to settle the rollers. Loosen the adjusting nut with the socket only until it can turn by hand. · RM0000018RP000X Steps 2(b) to (c)
+36. Use a low-range torque wrench with the hub socket. Retighten the adjusting nut to 4.3 to 6.5 N·m (38 to 57 in·lbf). Verify there is no looseness. Keep the brake caliper and drive flange off. · RM0000018RP000X Step 2(d)
+37. Hook a spring tension gauge to a wheel stud. Pull smoothly in the plane of rotation, perpendicular to the line from the hub center to the stud. The force just as the hub starts turning must be 42 to 67 N (9.5 to 15.0 lbf). · RM0000018RP000X Step 2(e) · first pull
 38. If the force or play is wrong, reset the adjusting nut and repeat within the specified torque range. Stop if the checks cannot both pass. Inspect bearing fit, grease, seal and washers before continuing. · RM0000018RP000X Step 2
 39. Engage a new lock washer in the spindle slot. Keep its teeth flat until both pull tests pass. · RM0000018RP000X Step 3(a)
 40. Install a new outer lock nut. Hold the adjustment and torque the lock nut to 64 N·m (47 ft·lbf) with SST 09607-60020. · RM0000018RP000X Step 3(b)
-41. Check for smooth rotation and no looseness. Repeat the tangential starting pull at the same stud. It must still be 42–67 N. If it fails, release the lock nut and reset the adjusting nut. Repeat both checks before locking the tabs. · RM0000018RP000X Steps 3(c)–(d) · repeat pull
+41. Check for smooth rotation and no looseness. Repeat the tangential starting pull at the same stud. It must still be 42 to 67 N. If it fails, release the lock nut and reset the adjusting nut. Repeat both checks before locking the tabs. · RM0000018RP000X Steps 3(c) to (d) · repeat pull
 42. After both checks pass, bend a lock washer tooth inward against a flat of the adjusting nut and another outward against a flat of the lock nut. Verify both nuts are positively retained. · RM0000018RP000X Step 3(e)
-43. Fit a new drive flange gasket and seat the flange over both locating dowels. Install all six cone washers, six flat washers and six new nuts. Tighten evenly to 33 N·m (24 ft·lbf). · RM0000018RP000X Steps 4(a)–(c)
+43. Fit a new drive flange gasket and seat the flange over both locating dowels. Install all six cone washers, six flat washers and six new nuts. Tighten evenly to 33 N·m (24 ft·lbf). · RM0000018RP000X Steps 4(a) to (c)
 44. With the flange seated, pull the CV shaft outward as shown in the hub figure. Measure between the flange face and the outer snap-ring seating face. Choose a ring that seats fully with less than 0.2 mm (0.008 in) remaining clearance. · RM0000018RP000X Step 4(d)
-45. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d)–(e)
+45. Available thicknesses are 1.8 through 2.8 mm in 0.2 mm steps. Install a new ring with pliers. Verify full groove engagement and clearance with the shaft pulled out. If none fits, inspect the groove, flange and shaft seating. · RM0000018RP000X Steps 4(d) to (e)
 46. Seat a new grease cap evenly on the drive flange. Keep the cap clear of the shaft end. · RM0000018RP000X Step 4(f)
 47. Position the caliper over the disc without twisting the hose. Install the two mounting bolts with both washers and torque to 123 N·m (91 ft·lbf). Verify the pad retaining hardware. · RM0000018RP000X Step 5(a)
 48. Return the brake hose bracket to the knuckle. Tighten its bolt to 28 N·m (21 ft·lbf). Check the hose route and verify that it cannot rub or stretch. · RM0000018RP000X Step 5(b)
@@ -652,7 +652,7 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 
 #### Scope and references
 
-Verified the inner and outer cup drivers, seal driver, grease packing, soft jaws, matchmarks, five disc bolts and both tangential 42–67 N checks. The hub plate identifies new bearing sets. The knuckle plate additionally marks the claw washer and both spindle nuts for renewal. Replace all three when removed. The forum guide illustrates the loose cone. Use Toyota’s preload sequence and values.
+Verified the inner and outer cup drivers, seal driver, grease packing, soft jaws, matchmarks, five disc bolts and both tangential 42 to 67 N checks. The hub plate identifies new bearing sets. The knuckle plate additionally marks the claw washer and both spindle nuts for renewal. Replace all three when removed. The forum guide illustrates the loose cone. Use Toyota’s preload sequence and values.
 
 - RM0000018RQ000X · Front Axle HUB • Components
 - RM0000018RR000X · Front Axle HUB • Removal
@@ -683,7 +683,7 @@ The dashboard button requests lock in either H or L. On this U.S. truck, selecti
 
 > Secure the truck independently of Park. Transfer N or a disconnected shaft can let it roll. Disable height control before lifting. Work on level ground with rated supports. Keep clear of moving parts and never power the wheels on stands.
 
-Owner’s manual pp. 141–143 and CDL pp. 1–3 control the behavior. Use only step 1 of on-vehicle inspection for this button check. Isolated component tests use their own connector faces. Confirm navigation equipment before reading the panel pins.
+Owner’s manual pp. 141 to 143 and CDL pp. 1 to 3 control the behavior. Use only step 1 of on-vehicle inspection for this button check. Isolated component tests use their own connector faces. Confirm navigation equipment before reading the panel pins.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -697,19 +697,19 @@ Follow the specified connector face, meter range, key position and disconnection
 **Lifting a truck with AHC**  
 Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162. RM0000018UP000X · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>)
 
-1. Use a clear, level area with a straight path and loose surface. Keep people away from the truck. Confirm matching tires, normal brakes and no wheelspin. Leave cruise control off. Start with the transfer fully in H and the lock button out. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141–143
+1. Use a clear, level area with a straight path and loose surface. Keep people away from the truck. Confirm matching tires, normal brakes and no wheelspin. Leave cruise control off. Start with the transfer fully in H and the lock button out. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141 to 143
 2. From the driver’s seat, hold the service brake and start the engine outdoors. With the wheels straight and stopped, push the center lock button in. The VSC OFF light comes on when the request is made. · RM0000018CQ000X Step 1
-3. Wait for the center lock indicator to stay on. Blinking means the change is incomplete. VSC OFF alone does not prove engagement. If cruise was set and switching takes over five seconds, cancel cruise. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141–143
+3. Wait for the center lock indicator to stay on. Blinking means the change is incomplete. VSC OFF alone does not prove engagement. If cruise was set and switching takes over five seconds, cancel cruise. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141 to 143
 4. The relay drives the actuator. Fork No. 2 slides the lock sleeve to connect the front output to the center case. If it will not engage, do not force it, spin wheels or make a test turn on firm ground. · RM0000018CZ000X Step 19
-5. Release the button. Check that the center lock and VSC OFF lights both extinguish. If the lock light stays on, use the clear loose area to move straight ahead gently on and off the throttle, or reverse slowly after stopping. Confirm release before normal driving. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141–143
-6. To check L, stop fully with the service brake held. Select N on the automatic and move the transfer lever fully to L. Never shift with a wheel spinning. The 2006 U.S. owner’s manual permits L unlocked. The automatic lock assumption in transfer check 8CQ step 2 conflicts with U.S. wiring. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141–143
-7. With the wheels straight and stationary, the same button requests lock and release in L. Confirm both lamps. Stop fully with the brake held, select transmission N and return to H. Confirm positive engagement before selecting P and setting the parking brake. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141–143
-8. If both modes work and the lights go out, the check is complete. A persistent blink, binding or uncertain range calls for diagnosis before normal use. Stop the engine, chock the truck and keep clear of the driveline. · RM0000018CP000X Tight corner braking row · see owner’s manual pp. 141–143
+5. Release the button. Check that the center lock and VSC OFF lights both extinguish. If the lock light stays on, use the clear loose area to move straight ahead gently on and off the throttle, or reverse slowly after stopping. Confirm release before normal driving. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141 to 143
+6. To check L, stop fully with the service brake held. Select N on the automatic and move the transfer lever fully to L. Never shift with a wheel spinning. The 2006 U.S. owner’s manual permits L unlocked. The automatic lock assumption in transfer check 8CQ step 2 conflicts with U.S. wiring. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141 to 143
+7. With the wheels straight and stationary, the same button requests lock and release in L. Confirm both lamps. Stop fully with the brake held, select transmission N and return to H. Confirm positive engagement before selecting P and setting the parking brake. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) pp. 141 to 143
+8. If both modes work and the lights go out, the check is complete. A persistent blink, binding or uncertain range calls for diagnosis before normal use. Stop the engine, chock the truck and keep clear of the driveline. · RM0000018CP000X Tight corner braking row · see owner’s manual pp. 141 to 143
 9. For a failure, first inspect DIFF 20 A and GAUGE1 10 A using the fuse and wiring views. Check connectors, damaged leads and grounds. Diagnose any short before replacing a fuse. Never increase the rating. · EM0011U-CDL06 Fuse and feed
 10. On a navigation truck the center panel C28 receives GAUGE1 at pin 2. Pin 1 requests release at relay C5-9. Pin 13 requests lock at C5-6. A truck without navigation uses A45. Verify the panel before testing. · EM0011U-CDL06 Panel and relay
-11. Only if the separate three-terminal switch matches Toyota’s inspection figure, unplug and isolate it with ignition OFF. Pins 1–2 close only with the button out, 2–3 only with the button in. Pins 1–3 stay open. These are not C28 connector numbers. · RM000001EUJ000X Step 1 · separate switch
-12. Before going underneath, disable height control and secure the truck per Toyota’s lift instructions. Use the connector face shown for the relevant component. Turn ignition OFF and disconnect power before resistance tests. Never jumper the actuator or relay. · RM0000018UP000X Steps 1–3
-13. Unplug the C2 actuator. Measure resistance across motor pins 1 and 5 on the component. Toyota gives 0.3–100 Ω. Check each motor pin to body ground for more than 0.5 MΩ. These checks alone cannot prove the fork moves. · RM000001EUI000X Step 1
+11. Only if the separate three-terminal switch matches Toyota’s inspection figure, unplug and isolate it with ignition OFF. Pins 1 to 2 close only with the button out, 2 to 3 only with the button in. Pins 1 to 3 stay open. These are not C28 connector numbers. · RM000001EUJ000X Step 1 · separate switch
+12. Before going underneath, disable height control and secure the truck per Toyota’s lift instructions. Use the connector face shown for the relevant component. Turn ignition OFF and disconnect power before resistance tests. Never jumper the actuator or relay. · RM0000018UP000X Steps 1 to 3
+13. Unplug the C2 actuator. Measure resistance across motor pins 1 and 5 on the component. Toyota gives 0.3 to 100 Ω. Check each motor pin to body ground for more than 0.5 MΩ. These checks alone cannot prove the fork moves. · RM000001EUI000X Step 1
 14. Trace the two motor leads from C5-1 to C2-5 and C5-4 to C2-1. Check the two travel-contact circuits at C2-3 and C2-2 and the C2-4 return. The relay bench chart refers to a pin 7 absent from the U.S. vehicle diagram. Stop before powered bench tests. · EM0011U-CDL06 Motor and relay
 15. If the mechanism operates but indication is wrong, check MET 7.5 A, the meter circuit and D4. D4 grounds the signal when locked. Its two terminals have continuity with the ball depressed in the separate bench check. Do not confuse D4 with the range switches. · RM000001DTS000X Step 1
 16. Leave the actuator installed for these checks. Removal requires correct fork position and resealing. If the D4 switch was removed separately, fit a new gasket and torque it to 37 N·m (27 ft·lbf). Restore all connectors, secure the leads and check transfer oil level and leaks. · RM0000018CZ000X Step 21
@@ -720,7 +720,7 @@ Unload it on firm level ground. Switch height control off and stop the engine be
 Resolved a source conflict. Transfer inspection step 2 assumes automatic lock in L. The 2006 U.S. owner’s manual permits L unlocked and the U.S. circuit shows no low-range input to the relay. The bench chart also references a terminal 7 absent from the C5 vehicle diagram. Omitted that powered test and the external-relay shaft test. Corrected P1782 to P2772.
 
 - [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) · 2006 Land Cruiser owner’s manual • OM60B63U
-- EM0011U-CDL06 · EM0011U • Center differential lock, pp. 1–3. Archive folder labeled EM0010U.
+- EM0011U-CDL06 · EM0011U • Center differential lock, pp. 1 to 3. Archive folder labeled EM0010U.
 - RM0000018CO000X · Transfer System • Parts Location
 - RM0000018CP000X · Transfer System • Problem Symptoms Table
 - RM0000018CQ000X · Transfer System • ON-Vehicle Inspection
@@ -811,13 +811,13 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - C5-3 and C5-2 | Ignition ON, circuit connected | DIFF supply at 3. Ground II at 2.
-- C2 pins 5 and 1 | Ignition OFF, isolated motor | 0.3–100 Ω
+- C2 pins 5 and 1 | Ignition OFF, isolated motor | 0.3 to 100 Ω
 - C2-5 and C2-1 to body ground | Ignition OFF, isolated motor | More than 0.5 MΩ each
 - C2-4 harness return | Power OFF, trace wiring | Shares EO via EB1-5 with transfer neutral switch.
 
 ### Center differential lock switch
 
-Navigation uses the C28 center panel. Without navigation use A45 pins 27, 25 and 26 in place of C28 pins 2, 1 and 13. The 2WD and 4WD terminal names mean unlock and lock on this full-time 4WD truck. In H and L the button selects center lock per OM60B63U pp. 142–143, despite a contrary transfer inspection step. EM0011U CDL 2–3 · AC-FRO 1, 7 · RM0010U RM0000018CQ000X, RM000001EUJ000X, RM0000018T3000X.
+Navigation uses the C28 center panel. Without navigation use A45 pins 27, 25 and 26 in place of C28 pins 2, 1 and 13. The 2WD and 4WD terminal names mean unlock and lock on this full-time 4WD truck. In H and L the button selects center lock per OM60B63U pp. 142 to 143, despite a contrary transfer inspection step. EM0011U CDL 2 to 3 · AC-FRO 1, 7 · RM0010U RM0000018CQ000X, RM000001EUJ000X, RM0000018T3000X.
 
 From | signal | color | through | to
 
@@ -849,13 +849,13 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - D4 pins 1 to 2 | Power OFF, isolated indicator switch. Ball depressed then released. | Below 1 Ω depressed. At least 10 kΩ released.
-- S20-18 to body ground | Connected, ignition ON, confirmed engagement then release | Below 1.5 V locked. 9–14 V unlocked.
-- A43-3 to A41-6 | Connected, ignition ON, engagement then release | Below 1.5 V locked. 10–14 V unlocked.
+- S20-18 to body ground | Connected, ignition ON, confirmed engagement then release | Below 1.5 V locked. 9 to 14 V unlocked.
+- A43-3 to A41-6 | Connected, ignition ON, engagement then release | Below 1.5 V locked. 10 to 14 V unlocked.
 - AHC data list | Ignition ON, center lock request changes | ON after locking. OFF after release.
 
 ### Transfer L and N switches
 
-D6 grounds TFN in neutral. D5 switches GAUGE2 power in low. ECM E7-13 and AHC S21-12 voltage tables reverse the L4 polarity shown in the wiring diagram. Use the isolated switch, scan status and skid input. Chock the truck and apply the parking brake before changing transfer range. EM0011U ECT 4 · CDL 1–2 · RM0010U RM000000W7400FX, RM0000012UV002X, RM0000012ZS002X, RM000001CTI000X, RM000001CUB000X, RM000001A5F000X, RM000001A6U000X.
+D6 grounds TFN in neutral. D5 switches GAUGE2 power in low. ECM E7-13 and AHC S21-12 voltage tables reverse the L4 polarity shown in the wiring diagram. Use the isolated switch, scan status and skid input. Chock the truck and apply the parking brake before changing transfer range. EM0011U ECT 4 · CDL 1 to 2 · RM0010U RM000000W7400FX, RM0000012UV002X, RM0000012ZS002X, RM000001CTI000X, RM000001CUB000X, RM000001A5F000X, RM000001A6U000X.
 
 From | signal | color | through | to
 
@@ -870,5 +870,5 @@ Measure at | condition | correct value
 
 - D5 pins 1 to 2 and D6 pins 1 to 2 | Ignition OFF, isolated switches. P2772 and P0818 tests. | Below 1 Ω with ball pushed. At least 10 kΩ released.
 - L4 scan status | Secured truck, ignition ON | ON in L, OFF in H
-- A43-2 to body ground | Connected, ignition ON, transfer in L | 10–14 V per C1268 test
-- E6-25 to E7-1, TFN | Connected, ignition ON. Chock wheels and hold brake. Park cannot hold in transfer N. | Below 1.5 V in transfer N. 9–14 V in H or L.
+- A43-2 to body ground | Connected, ignition ON, transfer in L | 10 to 14 V per C1268 test
+- E6-25 to E7-1, TFN | Connected, ignition ON. Chock wheels and hold brake. Park cannot hold in transfer N. | Below 1.5 V in transfer N. 9 to 14 V in H or L.

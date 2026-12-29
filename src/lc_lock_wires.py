@@ -251,7 +251,7 @@ SEG.extend([
 ])
 
 
-# EM0011U Combination Meter pp.2–6. Four upright 20-way plugs in
+# EM0011U Combination Meter pp.2 to 6. Four upright 20-way plugs in
 # alternating gray and white, in pairs around two service recesses.
 # Only the documented US lead population is drawn. The CM schedule
 # takes precedence here for topology; see meter warning re RM A4U/ACC.
@@ -326,7 +326,7 @@ def meter_plug(code,q,r):
     tube('meter loom',span,r,plugs.TAPE,G,12,transport=True)
     return True
 
-"""Door circuits on the closed vehicle, EM0011U DLC 1–6 and WDLC 6.
+"""Door circuits on the closed vehicle, EM0011U DLC 1 to 6 and WDLC 6.
 
 The moving harnesses and their sleeves belong to each door in the
 model. The cowl leads fan out from the same sleeve. Add the individual

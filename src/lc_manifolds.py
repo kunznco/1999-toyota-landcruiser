@@ -1,6 +1,6 @@
 """2UZ-FE VVT-i intake seals and exhaust attachment.
 
-2006 RM000000SMR003X steps 1–4. Separate manifold flange, metal
+2006 RM000000SMR003X steps 1 to 4. Separate manifold flange, metal
 port gasket with a heat deflector, eight studs in each head, four
 insulator fasteners per bank. Shapes estimated from Toyota's figures
 and 17198-50010, 17173-50030 and 17171-50030. Never infer a fastener

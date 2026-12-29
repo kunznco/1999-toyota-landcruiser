@@ -1,6 +1,6 @@
 """2006 US fuel delivery and evaporative emissions, built in 2005.
 
-RM0010U fuel and emissions, Toyota NCF275U pp. 75–86 and EM0011U
+RM0010U fuel and emissions, Toyota NCF275U pp. 75 to 86 and EM0011U
 engine control. See lc_filter, lc_evap, lc_filler, lc_pump and lc_rails.
 Coordinates use the installed tank height. The hand-fitted bends in
 lc_fuel_lines.json drive both the meshes and the viewer paths.

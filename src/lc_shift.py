@@ -1,7 +1,7 @@
 """A750F selector and HF2A transfer lever service joints.
 
 2006 U.S. Land Cruiser RM0010U RM0000018Z7000X plate 1,
-RM0000018Z6000X steps 1–2, RM0000018ZD000X steps 10–11 and
+RM0000018Z6000X steps 1 to 2, RM0000018ZD000X steps 10 to 11 and
 the transfer lever and retainer plate. The selectors are shown in
 their installed positions. Shell contours, motion envelopes, pivot
 diameters, seals, cable clearances and fastener locations are estimates.

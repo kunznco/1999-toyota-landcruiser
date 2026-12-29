@@ -1,6 +1,6 @@
 """Contoured seat pads, welt seams and power rails.
 Visual profile from the US 2006 beige leather interior. The service parts
-follow RM0010U Interior, PDF pp. 400–406. No occupant classification
+follow RM0010U Interior, PDF pp. 400 to 406. No occupant classification
 sensors, side inflators, or SRS pinouts are inferred from upholstery.
 """
 import math

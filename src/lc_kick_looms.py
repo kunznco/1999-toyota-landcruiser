@@ -26,8 +26,8 @@ BANK={
 CON=[(code,p,(l,w,h),('left' if p[1]>0 else 'right')+' kick panel')
      for code,(p,l,w,h,_)in BANK.items()]
 
-# EM0011U AHCS, ABS, AC-REA, ECS, SH, PS, AS-NS 3–4, NS 2,
-# DLC 1–6, WDLC 6, IL 4 and GP 1, 3–4.
+# EM0011U AHCS, ABS, AC-REA, ECS, SH, PS, AS-NS 3 to 4, NS 2,
+# DLC 1 to 6, WDLC 6, IL 4 and GP 1, 3 to 4.
 # The navigation audio branch uses IV3-3 and -4 at the RH
 # kick panel even for the two front LH speaker leads.
 WIRE={
@@ -125,8 +125,8 @@ def fanout(code,f,w,h,start,end,which=0):
 # as each hinge boot. This does not splice the separate door harnesses
 # into Dash wire. The IC2/IY2 pairs, cowl block plugs and Ii1/Ij1
 # antenna leads are parallel connections shown on different sheets.
-# EM0011U DLC 1–6, PW 1–4, IL 2–5, MH 1, RCM 1, AS-NS 3–4,
-# MPX-BEA 2, 9, 11–15 and the two cowl block faces F28/F40.
+# EM0011U DLC 1 to 6, PW 1 to 4, IL 2 to 5, MH 1, RCM 1, AS-NS 3 to 4,
+# MPX-BEA 2, 9, 11 to 15 and the two cowl block faces F28/F40.
 WIRE.update({
     'IC2':{1:'V',2:'P',11:'B',12:'G-W',13:'L-B'},
     'IY2':{1:'L',2:'LG',4:'L-O',11:'W',12:'G-B',14:'R-W'},

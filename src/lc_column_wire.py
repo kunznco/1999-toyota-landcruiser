@@ -19,8 +19,8 @@ import lc_srs as srs
 X,Y,Z=np.eye(3)
 G='Wiring'
 COL='Column wire'
-# EM0011U ABS 6, AHCS 4, PTPT 1, MPX-BEA 5–6, AS 1, FWW and
-# RWW 1, TSHWL 2, CC 1. II3 pins 16–18 change colors at the joint.
+# EM0011U ABS 6, AHCS 4, PTPT 1, MPX-BEA 5 to 6, AS 1, FWW and
+# RWW 1, TSHWL 2, CC 1. II3 pins 16 to 18 change colors at the joint.
 II3={1:'G-B',2:'G-Y',3:'W-B',4:'L-O',5:'L-Y',7:'L-W',8:'R',9:'G-W',
      15:'B',16:'R',17:'W',18:'G',23:'B-R',24:'W-R',25:'BR',26:'G',
      27:'W',28:'L-R',29:'L',31:'L-Y',32:'L-R',33:'L',34:'L-B',35:'L-W',36:'P'}

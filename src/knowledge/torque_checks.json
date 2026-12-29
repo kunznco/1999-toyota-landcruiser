@@ -1400,9 +1400,9 @@
    ]
   },
   "Camshaft bearing caps": {
-   "torque": "bolts 1–20 16, bolts 21 and 22 7.5",
+   "torque": "bolts 1 to 20 16, bolts 21 and 22 7.5",
    "source": "RM0010U RM000000SMR003X",
-   "attachment": "22 bolts per head. Four new seal washers at positions 1–4. Use the illustrated sequence and lubrication instructions.",
+   "attachment": "22 bolts per head. Four new seal washers at positions 1 to 4. Use the illustrated sequence and lubrication instructions.",
    "points": [
     [
      "RM000000SMR003X",
@@ -3074,9 +3074,9 @@
    ]
   },
   "Front hub adjusting nut": {
-   "torque": "seat 59, reset 4.3–6.5",
+   "torque": "seat 59, reset 4.3 to 6.5",
    "source": "RM0010U RM0000018RP000X · RM0000018RY000X",
-   "attachment": "Use SST 09607-60020. Seat, rotate the hub, loosen to hand-turnable and reset. Verify no play and 42–67 N tangential starting pull at a wheel stud. Repeat after the lock nut. Renew if removed per the knuckle plate.",
+   "attachment": "Use SST 09607-60020. Seat, rotate the hub, loosen to hand-turnable and reset. Verify no play and 42 to 67 N tangential starting pull at a wheel stud. Repeat after the lock nut. Renew if removed per the knuckle plate.",
    "points": [
     [
      "RM0000018RP000X",
@@ -3093,7 +3093,7 @@
   "Front hub lock nut": {
    "torque": "64",
    "source": "RM0010U RM0000018RP000X · RM0000018RY000X",
-   "attachment": "Use a new outer nut per the knuckle plate. Torque over a new tab washer. Check free rotation, no play and 42–67 N starting pull again before securing the tabs.",
+   "attachment": "Use a new outer nut per the knuckle plate. Torque over a new tab washer. Check free rotation, no play and 42 to 67 N starting pull again before securing the tabs.",
    "points": [
     [
      "RM0000018RP000X",
@@ -3608,7 +3608,7 @@
   "Front wiper, driver": {
    "torque": "20",
    "source": "RM0010U RM0000019ZZ000X · RM000001A01000X",
-   "attachment": "One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16–26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.",
+   "attachment": "One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16 to 26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.",
    "points": [
     [
      "RM0000019ZZ000X",
@@ -3623,7 +3623,7 @@
   "Front wiper, passenger": {
    "torque": "20",
    "source": "RM0010U RM0000019ZZ000X · RM000001A01000X",
-   "attachment": "One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16–26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.",
+   "attachment": "One arm nut. Keep clear of the mechanism and confirm motor park before fitting arms. Use the step 6 diagram for A (about 40 mm) and B (16 to 26 mm). Resolve the power sequence first. The article lists reconnection after the powered check.",
    "points": [
     [
      "RM0000019ZZ000X",
@@ -4628,7 +4628,7 @@
     [
      "RM000001A8U001X",
      "step",
-     "Step 15(a–b)",
+     "Step 15(a to b)",
      [
       "42"
      ]
@@ -5534,7 +5534,7 @@
   "Rear oil seal retainer": {
    "torque": "8.0",
    "source": "RM0010U RM000000SMJ003X · RM000000SMI004X",
-   "attachment": "Seven bolts at engine reassembly step 13(d). New O-ring. On dry faces follow the illustrated 1207B bead, 3–4.5 mm. Assemble within three minutes and wait at least an hour before starting.",
+   "attachment": "Seven bolts at engine reassembly step 13(d). New O-ring. On dry faces follow the illustrated 1207B bead, 3 to 4.5 mm. Assemble within three minutes and wait at least an hour before starting.",
    "points": [
     [
      "RM000000SMJ003X",
@@ -6671,7 +6671,7 @@
   "Timing belt idler No.1": {
    "torque": "34.5",
    "source": "RM0010U RM000000SMJ003X",
-   "attachment": "10 mm hex pivot bolt and plate washer. Adhesive 1344 on 2–3 threads. Check bracket travel.",
+   "attachment": "10 mm hex pivot bolt and plate washer. Adhesive 1344 on 2 to 3 threads. Check bracket travel.",
    "points": [
     [
      "RM000000SMJ003X",
@@ -7034,7 +7034,7 @@
   "Transfer rear extension housing": {
    "torque": "37",
    "source": "RM0010U RM0000018CX000X · RM0000018CZ000X",
-   "attachment": "9 bolts. On the bench select the rear idler and output taper bearing shims by the two separate Toyota measurements before applying Toyota or Three Bond 1281 seal packing. Follow Transfer Assembly steps 15–17. The exploded view only illustrates access.",
+   "attachment": "9 bolts. On the bench select the rear idler and output taper bearing shims by the two separate Toyota measurements before applying Toyota or Three Bond 1281 seal packing. Follow Transfer Assembly steps 15 to 17. The exploded view only illustrates access.",
    "points": [
     [
      "RM0000018CZ000X",

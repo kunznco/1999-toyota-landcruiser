@@ -2,7 +2,7 @@
 
 Card outline, elbow pad, map pocket, saddle and return profiles traced
 visually from the inside and jamb views of a 10/05 UZJ100L. Dimensions
-are illustrative. Service split and counts follow RM0010U 8PC–8PH.
+are illustrative. Service split and counts follow RM0010U 8PC to 8PH.
 See lc_doors for the hardware behind the trim.
 """
 import math
