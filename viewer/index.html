@@ -6,6 +6,9 @@
 <meta name="claude:search" content="1999 edition of an interactive 3D manual for the US Toyota Land Cruiser 100 series. Each system and repair shows whether it fits a 1999 truck. The 3D model and most values come from the 2006 truck, with 2124 named parts. One search box finds parts, part numbers, repairs, symptoms, trouble codes and plug pins. Each system has Learn, Repair, Diagnose and Wiring tabs, and a repair mode shows one step at a time with its fasteners. Pick a part to see its source, tolerance, fasteners and torque. Raise and lower the truck between Lo, N and Hi, and see the suspension joints move. An AHC height control view explains the hydraulic suspension: fluid circuit, globe and reservoir pressures, a pressure and globe check, repair steps, symptoms and trouble codes. A brakes view does the same for the hydraulic booster, ABS, traction and stability control, parking brake, pad and disc checks, and brake repairs. A power steering view turns the wheels in 3D and explains the pump, the control valve and the rack, with repairs, checks, symptoms and codes. A cooling view shows the coolant circuit cold, warm and hot, with thermostat, pump, radiator cap, heater and reserve tank, and the steps to change coolant, thermostat and water pump. A fuel view shows the tank, pump, filter, injectors, regulator and the vapor system. An ignition and engine control view shows the sensors, the engine ECU, the coils and the throttle, with spark plug steps and engine codes. A starting and charging view explains the starter, the relay and the alternator. An engine view turns the crankshaft with pistons, camshafts and valves, shows the oil circuit, and gives the steps for the timing belt, the oil change and the compression test. A VVT-i view shows how oil turns the intake camshafts and how the two path intake manifold works. An air injection view explains the pump, valves and driver, with codes from a Toyota bulletin. A transmission view turns the planetary gears of the A750F in each gear and shows which clutches, brakes and solenoids are on, with fluid level, strainer, solenoid and removal steps. A 4WD view shows the transfer case, center differential lock, propeller shafts, differentials and axles, with oil, grease, drive shaft and wheel bearing steps. An air conditioning and heater view shows the refrigerant circuit front and rear, the compressor, a gauge check, repairs and self test codes. An exhaust view shows the gas path, converters and the muffler valve. Wiring diagrams for the height control, the brakes, the steering column, the engine control, the fuel pump, the starter and the alternator show each wire with its color, pins, plugs, fuses, relays and grounds, in the truck and in a diagram, with multimeter tests. A label shows the name and Toyota part number of the picked part. Open the doors, hood and hatch, step through a part removal, show measured points, measure distances, and pin comments to a spot on a part.">
 <meta name="description" content="Interactive 3D manual for the 1999 US Land Cruiser 100: systems, repair steps, wiring and part numbers, each marked for how it fits a 1999 truck. Independent project, not connected with Toyota.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#15181a">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#eef0f1,#15181a);--panel:light-dark(#fff,#1e2224);--ink:light-dark(#1b2023,#e9ecee);--soft:light-dark(#566066,#a3adb3);--line:light-dark(#d3d9dc,#363d41);--btn:light-dark(#f3f5f6,#292f32);--act:light-dark(#7a3f1c,#e0a47c);--acton:light-dark(#fff,#201208);--stage:light-dark(#cfd5d8,#2a3033)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -194,7 +197,8 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 #svcbody{padding:4px 16px 16px;font-size:.9375rem}#svcbody h2{margin:18px 0 6px}#svcbody h3{margin:12px 0 4px;font-size:.9375rem;color:var(--soft)}#svcbody p{margin:0 0 8px;max-width:68ch}#svcbody a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}
 .svf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 8px}.svf label{display:grid;gap:4px;font-weight:600}.svf input,.svf select{font-weight:400}
 .svs ul{list-style:none;margin:0;padding:0}.svs li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}.svs li>span{font-weight:600}.svs li small{grid-column:1;color:var(--soft)}.svs li button{grid-column:2;grid-row:1/span 3;min-height:36px;padding:2px 10px;font-size:.875rem}.svs li .fit{justify-self:start;margin:0}
-#svcbody table{width:100%;border-collapse:collapse}#svcbody th,#svcbody td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#svcbody th{border-top:0;color:var(--soft);font-weight:400}#svcbody details ul{margin:0 0 8px;padding-inline-start:18px}#svch{margin:10px 0 0 8px}
+#svcbody table{width:100%;border-collapse:collapse}#svcbody th,#svcbody td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#svcbody th{border-top:0;color:var(--soft);font-weight:400}#svcbody details ul{margin:0 0 8px;padding-inline-start:18px}#svch{margin:10px 0 0 8px}#offs,#offnew{margin:10px 0 0;font-size:.875rem}#offnewb{min-height:36px;padding:2px 10px;font-size:.875rem;margin-inline-start:6px}
+.svs li .svd{grid-column:1;justify-self:start;display:flex;align-items:center;gap:6px;min-height:32px;font-size:.875rem;color:var(--soft);cursor:pointer}.svs li .svd input{width:18px;height:18px;margin:0}.svs li.done>span{text-decoration:line-through;color:var(--soft)}#svck{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}#svck button{min-height:36px;padding:2px 10px;font-size:.875rem}
 @media (max-width:520px){.svf{grid-template-columns:1fr}.svs li{grid-template-columns:1fr}.svs li button{grid-column:1;grid-row:auto;justify-self:start;margin-top:4px}#svch{margin-inline-start:0}}
 @media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}#y99w{display:none}}
 </style>
@@ -495,6 +499,8 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     <p class="soft" id="y99say"></p>
     <button id="y99h" type="button" aria-haspopup="dialog">What differs on a 1999</button>
     <button id="svch" type="button" aria-haspopup="dialog">Service plan</button>
+    <p class="soft" id="offs" role="status" hidden></p>
+    <p id="offnew" hidden>A newer copy of the manual is ready. <button id="offnewb" type="button">Load it</button></p>
   </section>
   <section class="truck" id="homeslot">
     <div id="br">
@@ -19039,7 +19045,7 @@ const SVC = {
  "warn": "The repair steps that this plan opens are 2006 steps. The mark on each repair says how it fits a 1999.",
  "after": "Toyota's guide stops at 120,000 miles. Past that, this plan repeats the same pattern. That is common practice, and it is not from the guide.",
  "months": "Toyota also gives a time for each stop, at 1,250 miles for each month. Use the miles or the months, whichever comes first.",
- "private": "The page does not keep or send the miles that you type.",
+ "private": "The page keeps your miles and your done marks in this browser only. It sends nothing.",
  "offroad": "After deep sand, mud or water: grease the propeller shafts that day, and look at the brake lines, the brake pads, the engine air filter, the oil of the differentials, the transfer case and the transmission, the steering linkage and the wheel bearings.",
  "airbag": "Toyota asks for an airbag inspection when the truck is 10 years old. Each 1999 truck is past that age.",
  "use": {
@@ -19096,23 +19102,43 @@ const SVC = {
 }
 , svcNum = n => n.toLocaleString('en-US');
 const svcDue = (it, stop, use) => !!it[use] && stop % it[use] === 0 && !(it.from && stop < it.from) && !(it.skip && stop % it.skip === 0);
+// the reader's truck: the miles, the use and the done marks stay in this browser only (localStorage). The page sends nothing
+const SVK = 'lc100.service', svcDone = new Set();
+function svcMem() {                                                      // what the browser holds, checked, or null
+  try { const d = JSON.parse(localStorage.getItem(SVK)); if (!d || typeof d !== 'object') return null;
+    return {miles: Number.isFinite(d.miles) && d.miles >= 0 ? Math.min(2e6, Math.round(d.miles)) : null, use: SVC.use[d.use] ? d.use : 'n', done: Array.isArray(d.done) ? d.done.filter(k => typeof k === 'string').slice(0, 600) : [], at: typeof d.at === 'string' ? d.at.slice(0, 10) : ''}; } catch { return null; }
+}
+function svcKeep() {                                                     // write the form and the done marks, or remove the entry when both are empty
+  const raw = $('svcm').value.trim(), miles = raw !== '' && isFinite(+raw) ? Math.min(2e6, Math.max(0, Math.round(+raw))) : null;
+  try { if (miles === null && !svcDone.size) localStorage.removeItem(SVK); else localStorage.setItem(SVK, JSON.stringify({miles, use: $('svcu').value, done: [...svcDone].slice(-600), at: new Date().toISOString().slice(0, 10)})); } catch {}
+  svcKept();
+}
+function svcKept() {                                                     // the line that says what is kept, with the button that removes it
+  const d = svcMem(), P = $('svck'); if (!d) return P.replaceChildren(MK('span', SVC.private));
+  const b = MK('button', 'Forget my truck'); b.type = 'button';
+  b.onclick = () => { try { localStorage.removeItem(SVK); } catch {} svcDone.clear(); $('svcm').value = ''; $('svcu').value = 'n'; svcShow(); svcKept(); $('svcm').focus(); };
+  const day = /^\d{4}-\d\d-\d\d$/.test(d.at) ? new Date(d.at+'T12:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'short', day: 'numeric'}) : '';
+  P.replaceChildren(MK('span', 'Kept in this browser only'+(d.miles !== null ? ': '+svcNum(d.miles)+' miles' : '')+(d.done.length ? `, ${d.done.length} done` : '')+(day ? ', saved '+day : '')+'.'), b);
+}
 const svcStops = (miles, use, count) => { const e = SVC.use[use].every, first = Math.max(1, Math.ceil(miles/e)); return Array.from({length: count}, (_, i) => (first+i)*e); };
 function svcGo(it) {                                                     // open the repair, or the system if the plan names no repair
   $('svc').close(); leaveBrowse(); jump = true;
   if (it.job) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
 }
-function svcItem(it) {
-  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job); li.append(MK('span', it.t));
+function svcItem(it, stop) {
+  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job), k = stop+'|'+it.t, box = MK('input'), lab = MK('label', '', 'svd'); li.append(MK('span', it.t));
+  box.type = 'checkbox'; box.checked = svcDone.has(k); li.classList.toggle('done', box.checked); lab.append(box, 'Done at this stop');
+  box.onchange = () => { box.checked ? svcDone.add(k) : svcDone.delete(k); li.classList.toggle('done', box.checked); svcKeep(); };
   if (tag) li.append(' ', tag);
   for (const k of ['spec', 'note']) if (it[k]) li.append(MK('small', it[k]));
   if (it.sys && VW[it.sys]) { const b = MK('button', it.job ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
-  return li;
+  li.append(lab); return li;
 }
 function svcStop(stop, use) {                                            // the two lists of one stop
   const box = MK('div', '', 'svs');
   for (const [kind, name] of [['do', 'Replace and service'], ['look', 'Inspect']]) {
     const l = SVC.items.filter(it => it.kind === kind && svcDue(it, stop, use)); if (!l.length) continue;
-    const u = MK('ul'); u.append(...l.map(svcItem)); box.append(MK('h3', name), u);
+    const u = MK('ul'); u.append(...l.map(it => svcItem(it, stop))); box.append(MK('h3', name), u);
   }
   return box;
 }
@@ -19147,10 +19173,13 @@ function svcOpen() {
   if (!B.firstChild) {
     const open = MK('ul'); open.append(...SVC.open.map(t => MK('li', t)));
     const f = MK('div', '', 'svf'), lm = MK('label', 'Miles on the truck'), m = MK('input'), lu = MK('label', 'How you use the truck'), u = MK('select'), out = MK('div');
-    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = svcShow; lm.append(m);
-    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = svcShow; lu.append(u); f.append(lm, lu);
+    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = () => { svcShow(); svcKeep(); }; lm.append(m);
+    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = () => { svcShow(); svcKeep(); }; lu.append(u); f.append(lm, lu);
     out.id = 'svco'; out.setAttribute('aria-live', 'polite');
-    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, MK('p', SVC.private, 'soft'), out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+    const kept = MK('p', '', 'soft'), mem = svcMem(); kept.id = 'svck';
+    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, kept, out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+    if (mem) { if (mem.miles !== null) m.value = mem.miles; u.value = mem.use; mem.done.forEach(k => svcDone.add(k)); }
+    svcKept();
   }
   svcShow(); if (!$('svc').open) $('svc').showModal(); $('svc').scrollTop = 0;
 }
@@ -19199,6 +19228,23 @@ function sheetClose() {
 function sheetInit() {
   $('jsb').onclick = sheetOpen; $('sheetx').onclick = sheetClose; $('sheetp').onclick = () => print();
   addEventListener('keydown', e => { if (e.key === 'Escape' && !$('sheet').hidden) sheetClose(); });
+}
+// ---- the copy on the device: viewer/sw.js keeps the page and the model, so the manual opens with no network
+// the copy starts only on the web (https), or with ?offline in the address for a test on this computer
+const offOn = 'serviceWorker' in navigator && (location.protocol === 'https:' || new URLSearchParams(location.search).has('offline'));
+function offSay(d) {
+  const p = $('offs'); p.hidden = false;
+  p.textContent = d.ready ? 'Saved on this device. The manual opens with no network.' : d.failed ? 'The manual is not saved on this device yet. The page tries again at the next visit.' : `Saving the manual on this device: ${d.saved} of ${d.of} files.`;
+}
+function offInit() {
+  if (!offOn) return;
+  const sw = navigator.serviceWorker, had = !!sw.controller;
+  sw.addEventListener('message', e => { if (e.data && e.data.lc100 === 'copy') offSay(e.data); });
+  sw.addEventListener('controllerchange', () => { if (had) $('offnew').hidden = false; });        // a newer build took over while this page was open
+  $('offnewb').onclick = () => location.reload();
+  // ask for the rest of the files after the page has its model, so no file comes twice at the same time
+  const fill = n => MODEL.every(m => (m.got || 0) >= m.n) || n > 90 ? sw.ready.then(r => r.active.postMessage('lc100-fill')) : setTimeout(fill, 2000, n+1);
+  sw.register('sw.js').then(() => fill(0)).catch(() => {});
 }
 // ---- views of one system: every view fills the same panel. VW[key] holds its text, diagram, states, repairs, symptoms and codes
 const VW = {ahc: {
@@ -27068,7 +27114,7 @@ function trailUI() {
   $('browse').addEventListener('close', () => { if (!$('browse').open) $('homeslot').append($('br')); }); $('brs').onclick = () => browseTab(false); $('bra').onclick = () => browseTab(true);
   if (!('closedBy' in HTMLDialogElement.prototype)) { const out = e => { const r = $('browse').getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; }; let at = false; $('browse').addEventListener('pointerdown', e => { at = out(e); }); $('browse').addEventListener('pointerup', e => { if (at && out(e)) leaveBrowse(); }); }
   $('midp').addEventListener('toggle', e => { if (e.newState !== 'open') return; const r = $('crumbs').querySelector('.more').getBoundingClientRect(); $('midp').style.top = r.bottom+4+'px'; $('midp').style.left = Math.max(8, Math.min(r.left, innerWidth-$('midp').offsetWidth-8))+'px'; });
-  fitInit(); svcInit(); sheetInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
+  fitInit(); svcInit(); sheetInit(); offInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
   $('ar').append(...AREAS.map(a => {
     const d = MK('details'); d.name = 'area'; d.dataset.id = a.id; d.append(MK('summary', a.name));
     d.append(...a.groups.map(g => { const e = MK('details'), s = MK('summary', g.n); e.name = 'g-'+a.id; e.dataset.id = g.n; s.append(MK('span', String(g.l.length))); e.append(s, viewList(g.l.map(v => v.k), '')); return e; })); return d;

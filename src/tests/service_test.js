@@ -3,6 +3,7 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
   const $ = i => document.getElementById(i), R = RES, bad = m => { if (R.err.length < 60) R.err.push(m); }, c = k => { R.n[k] = (R.n[k] || 0)+1; }, tick = () => new Promise(r => setTimeout(r));
   addEventListener('error', e => bad('error '+e.message)); addEventListener('unhandledrejection', e => bad('reject '+e.reason));
   try {
+    localStorage.clear();
     const S = T.SVC, at = (stop, use) => S.items.filter(it => T.svcDue(it, stop, use)).map(it => it.t), set = (m, u) => { $('svcm').value = m; $('svcu').value = u; $('svcm').oninput(); };
     for (const it of S.items) {
       c('items'); if (!it.t || !['do', 'look'].includes(it.kind)) bad('item '+JSON.stringify(it));
@@ -31,7 +32,16 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
     const go = [...$('svco').querySelectorAll('.svs li')].find(li => li.textContent.includes('timing belt')).querySelector('button'); go.click(); await tick(); await tick();
     if ($('svc').open) bad('plan did not close'); if (T.SY !== 'eng') bad('did not open the engine'); c('opens a repair');
     $('svch').click(); await tick(); if ($('svcm').value !== '90000') bad('the form lost the miles'); $('svcx').click(); if ($('svc').open) bad('close button'); T.wholeTruck();
-    for (const k of ['localStorage', 'sessionStorage']) if (window[k].length) bad(k+' is in use');
+    // the reader's truck stays in this browser: one entry, and a button that removes it
+    $('svch').click(); await tick(); let mem = T.svcMem(); if (!mem || mem.miles !== 90000 || mem.use !== 'h' || mem.done.length) bad('kept '+JSON.stringify(mem));
+    const li = $('svco').querySelector('.svs li'), box = li.querySelector('.svd input'); box.click(); await tick(); mem = T.svcMem();
+    if (mem.done.length !== 1 || !mem.done[0].startsWith('90000|') || !li.classList.contains('done')) bad('done mark'); if (!$('svck').textContent.includes('90,000 miles, 1 done')) bad('kept line: '+$('svck').textContent); c('keeps the truck');
+    set('90000', 'h'); await tick(); if (!$('svco').querySelector('.svs li .svd input').checked) bad('the done mark did not stay');
+    if (localStorage.length !== 1 || sessionStorage.length) bad('more than one entry in the browser'); if (/[^\x20-\x7e]/.test(localStorage.getItem(T.SVK)) || Object.keys(JSON.parse(localStorage.getItem(T.SVK))).sort().join() !== 'at,done,miles,use') bad('the entry holds other things');
+    localStorage.setItem(T.SVK, '{"miles":"x","use":"zz","done":7,"at":5}'); mem = T.svcMem(); if (mem.miles !== null || mem.use !== 'n' || mem.done.length || mem.at) bad('a bad entry is not made safe'); localStorage.setItem(T.SVK, 'not json'); if (T.svcMem() !== null) bad('a broken entry');
+    set('90000', 'h'); await tick(); $('svck').querySelector('button').click(); await tick();
+    if (localStorage.length || $('svcm').value !== '' || $('svcu').value !== 'n' || $('svck').textContent !== S.private || $('svco').querySelector('.svd input').checked) bad('forget did not remove all'); c('forgets the truck');
+    $('svcx').click(); T.wholeTruck();
   } catch (e) { bad('stopped: '+e.message); }
   R.done = true;
 })();

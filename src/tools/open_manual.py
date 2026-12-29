@@ -8,7 +8,7 @@ class Viewer(http.server.SimpleHTTPRequestHandler):
     def send_head(self):
         path=unquote(urlsplit(self.path).path)
         # Serve only the viewer assets, never the manuals or application source.
-        allow=path in ('/','/index.html','/outside.glb.gz','/inside.glb.gz','/inside2.glb.gz') or path.startswith('/vendor/three/')
+        allow=path in ('/','/index.html','/outside.glb.gz','/inside.glb.gz','/inside2.glb.gz','/sw.js','/manifest.webmanifest','/icon-180.png','/icon-192.png','/icon-512.png') or path.startswith('/vendor/three/')
         if getattr(self.server,'allow_tests',False): allow |= path in ('/_t.html','/_test.js','/_status.html')
         try:
             candidate=pathlib.Path(self.translate_path(path)).resolve()

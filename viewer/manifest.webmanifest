@@ -1,0 +1,15 @@
+{
+  "name": "1999 Land Cruiser 100 manual",
+  "short_name": "LC100 1999",
+  "description": "Interactive 3D manual for the 1999 US Land Cruiser 100. Independent project, not connected with Toyota.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#15181a",
+  "theme_color": "#15181a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
