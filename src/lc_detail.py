@@ -299,13 +299,20 @@ def front():
     top = [(507,1073),(640,1074),(785,1074)]; lam = FRW.inv(resample(np.array(top, float), 9, False), (1, 2), (0, FRW.uk[7]))
     lampT = [(66,233),(80,234.5),(95,237),(104,242),(107,248),(105.5,255),(97,265),(80,282),(66,296),(59,300)]; sd = s_poly(FRW, lampT, 0, (FRW.uk[5], FRW.uk[14]), close=False)
     bot = FRW.inv(resample(np.array([(853,858),(700,857),(468,857)], float), 9, False), (1, 2), (0, FRW.uk[9])); lens = offset(resample(ccw(np.vstack([lam, sd, bot])), 8), 2)
-    panel('Headlamp lens', FRW, [lens], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3); body = offset(lens, 3)
+    # 1999 lamps, from Toyota's press photo of the 1999 truck: a clear rectangular headlamp and an amber corner lamp with a joint between them. YD is the place of the joint, an estimate.
+    YD = 742 if Y99 else 785; inv = lambda pts, k: FRW.inv(resample(np.array(pts, float), 9, False), (1, 2), (0, FRW.uk[k]))
+    if Y99:
+        clear = offset(resample(ccw(np.vstack([inv([(507,1073),(640,1074),(YD,1074)], 7), inv([(YD,1066),(YD+3,868)], 9), inv([(YD+3,858),(600,857),(468,857)], 9)])), 8), 2)
+        amber = offset(resample(ccw(np.vstack([inv([(YD+2,1074),(785,1074)], 7), sd, inv([(853,858),(YD+5,858)], 9), inv([(YD+5,868),(YD+2,1066)], 9)])), 8), 2)
+        panel('Headlamp lens', FRW, [clear], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3); panel('Headlamp lens corner', FRW, [amber], AMBER, 'Lights', off=1, spacing=18, hem=8, crown=3)
+    else: panel('Headlamp lens', FRW, [lens], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3)
+    body = offset(lens, 3)
     # Lamp wells and connector clearances are part of the rear molding.
     k = len(body); rim = resample(body, 4); g = np.exp(-np.linspace(-2, 2, 25)**2/2); g /= g.sum(); nr = FRW.normal(rim); nr = np.stack([np.convolve(np.r_[nr[-12:, c], nr[:, c], nr[:12, c]], g, 'valid') for c in range(3)], 1); nr /= np.linalg.norm(nr, axis=1, keepdims=True); A=FRW(rim)-6*nr
     import lc_lamps
     lc_lamps.rear(A)
-    tu = FRW.inv([(785,1066),(788,868)], (1, 2), (0, FRW.uk[9])); strip('Headlamp divider', FRW, tu, 7, SATIN, 'Lights', -5)
-    o = offset(resample(ccw(np.vstack([FRW.inv(resample(np.array([(796,870),(796,1062)], float), 9, False), (1, 2), (0, FRW.uk[9])), sd+[-8, 0]])), 8), 7)
+    tu = FRW.inv([(YD,1066),(YD+3,868)], (1, 2), (0, FRW.uk[9])); strip('Headlamp divider', FRW, tu, 7, SATIN, 'Lights', -5)
+    o = offset(resample(ccw(np.vstack([FRW.inv(resample(np.array([(YD+11,870),(YD+11,1062)], float), 9, False), (1, 2), (0, FRW.uk[9])), sd+[-8, 0]])), 8), 7)
     lc_lamps.details(A,sd,o)
     # bumper: intake, fog lamps, number plate plinth
     X = lambda y: np.interp(np.abs(y), [p[1] for p in FPLAN], [p[0] for p in FPLAN])
