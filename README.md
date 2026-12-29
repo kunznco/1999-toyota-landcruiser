@@ -10,6 +10,7 @@ This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](h
 - Each mark on a system has a note and its sources.
 - [What differs on a 1999](knowledge/1999-DIFFERENCES.md) lists them all, with the facts of a 1999 truck at a glance.
 - The [service plan for a 1999](knowledge/1999-SERVICE.md) says what Toyota asks for at each mileage. Type the miles on the truck, and the page shows the next stop and opens each repair.
+- Each repair has a job sheet: all its steps, fasteners and precautions on one plain page, with a box to tick at each step. Read it on a phone in the garage, or print it.
 
 | Contents | Amount |
 |---|---|
@@ -43,6 +44,7 @@ The manual opens in your browser. Keep the terminal window open while you use it
 | Part | State |
 |---|---|
 | The page, with the 1999 marks and notes | Done |
+| Job sheet for each repair, to read on a phone or to print | Done |
 | Service plan from Toyota's 1999 maintenance guide | Done. See the [service plan](knowledge/1999-SERVICE.md) |
 | Facts of a 1999 truck, with sources | Started. See [What differs on a 1999](knowledge/1999-DIFFERENCES.md) |
 | Repair steps, torques and part numbers from a 1999 source | Not started. They are 2006 values |

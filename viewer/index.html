@@ -183,6 +183,13 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
 #y99body .ys{list-style:none;margin:0;padding:0}#y99body .ys>li{padding:10px 0;border-top:1px solid var(--line);scroll-margin-top:72px}#y99body .ys li li+li{margin-top:4px}#y99body .ys .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#y99body .ys .hd button{min-height:36px;padding:2px 10px;font-weight:600}#y99body .ys p{margin:6px 0 0}#y99body .ys ul{margin:6px 0 0;padding-inline-start:18px}
+#sheet{max-width:820px;margin:0 auto;padding:12px 16px 32px}html.sheet body>*:not(#sheet){display:none!important}html.sheet body{background:var(--panel)}
+#sheet .bar{display:flex;gap:8px;position:sticky;top:0;z-index:1;padding:8px 0;background:var(--panel);border-bottom:1px solid var(--line)}#sheet h1{margin:4px 0 10px;font-size:1.5rem}#sheet h2{margin:22px 0 6px}#sheet h3{margin:12px 0 2px;font-size:1rem}#sheet p{margin:0 0 8px}
+#sheet .box{margin:0 0 10px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--md);border-radius:6px}#sheet .box p{margin:4px 0 0}#sheet .doc{color:var(--soft);font-size:.875rem}#sheet small{color:var(--soft)}
+#sheet .steps{list-style:none;margin:0;padding:0;counter-reset:s}#sheet .steps>li{counter-increment:s;display:grid;grid-template-columns:2em minmax(0,1fr) 22px;gap:0 8px;padding:10px 0;border-top:1px solid var(--line);break-inside:avoid}#sheet .steps>li::before{content:counter(s);font-weight:600;color:var(--soft)}#sheet .steps p:last-child{margin:0}#sheet .steps ul{margin:0 0 8px;padding-inline-start:18px}
+#sheet .tick{width:20px;height:20px;border:1.5px solid var(--soft);border-radius:3px}#sheet table{width:100%;border-collapse:collapse}#sheet th,#sheet td{padding:6px 8px 6px 0;border-top:1px solid var(--line);text-align:start;vertical-align:top}#sheet th{border-top:0;color:var(--soft);font-weight:400}#sheet tr{break-inside:avoid}
+#jsb{min-height:36px;padding:2px 10px;font-size:.875rem;margin-inline-start:auto}
+@media print{html.sheet{color-scheme:light}html.sheet body{background:#fff}#sheet{max-width:none;padding:0;font-size:11pt}#sheet .bar{display:none}#sheet h2{break-after:avoid}}
 #svc{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#svc::backdrop{background:rgba(14,22,27,.5)}#svc .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #svcbody{padding:4px 16px 16px;font-size:.9375rem}#svcbody h2{margin:18px 0 6px}#svcbody h3{margin:12px 0 4px;font-size:.9375rem;color:var(--soft)}#svcbody p{margin:0 0 8px;max-width:68ch}#svcbody a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}
 .svf{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0 8px}.svf label{display:grid;gap:4px;font-weight:600}.svf input,.svf select{font-weight:400}
@@ -235,6 +242,10 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
   <div class="th"><h1 id="y99t">What differs on a 1999</h1><button id="y99x" type="button">Close</button></div>
   <div id="y99body"></div>
 </dialog>
+<div id="sheet" hidden>
+  <div class="bar"><button id="sheetx" type="button">Back to the repair</button><button id="sheetp" type="button">Print</button></div>
+  <article id="sheetb"></article>
+</div>
 <dialog id="svc" aria-labelledby="svct" closedby="any">
   <div class="th"><h1 id="svct">Service plan for a 1999</h1><button id="svcx" type="button">Close</button></div>
   <div id="svcbody"></div>
@@ -316,7 +327,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 </div>
 <aside aria-label="Details">
   <section id="play" aria-label="Repair steps">
-    <div class="th"><div><h2 id="pt"></h2><p class="soft" id="pc"></p></div><button id="je" type="button">Close</button></div>
+    <div class="th"><div><h2 id="pt"></h2><p class="soft" id="pc"></p></div><button id="jsb" type="button">Job sheet</button><button id="je" type="button">Close</button></div>
     <progress id="pb" max="1" value="0" aria-label="Progress"></progress>
     <div id="jcb"><label for="jc">Wheel</label><select id="jc"></select></div>
     <p class="warn" id="pw"></p>
@@ -19147,6 +19158,48 @@ function svcInit() {
   $('svch').onclick = svcOpen; $('svcx').onclick = () => $('svc').close();
   if (!('closedBy' in HTMLDialogElement.prototype)) $('svc').addEventListener('click', e => { if (e.target === $('svc')) $('svc').close(); });   // a click outside closes it in older browsers
 }
+// ---- job sheet: one repair as a plain page, to read on a phone or to print
+// the rows come from the step panel itself, so a sheet always shows what the screen shows
+function sheetRows() {
+  const at = ji, rows = job.map((s, i) => {
+    step(i);
+    const f = [...$('jf').querySelectorAll('li')].map(li => { const b = li.querySelector('b'), sm = li.querySelector('small'); return [b.textContent, b.parentNode.textContent.slice(b.textContent.length).trim(), sm ? sm.textContent.trim() : '']; });
+    return {t: $('jt').textContent, f, none: [...$('jf').querySelectorAll('p')].map(e => e.textContent).find(t => t.startsWith('No fastener details')) || '', doc: ($('jo').querySelector('.stepdoc') || {}).textContent || ''};
+  });
+  step(at); return rows;
+}
+function sheetOpen() {
+  if (!job) return;
+  const D = VW[SY], [grade, label, note, data = {}] = (PROC[SY] || {})[jobN] || [], f = fitOf(SY, jobN), F = FIT[f.fit] || FIT.check, side = $('jc').options.length > 1 ? ', '+$('jc').selectedOptions[0].textContent.toLowerCase() : '';
+  const rows = sheetRows(), warn = (D.jobWarn || {})[jobN] || D.warn || '', B = $('sheetb'), fit = MK('div', '', 'box'), ol = MK('ol', '', 'steps'), all = new Map(), kids = [];
+  fit.append(MK('b', F[0]), MK('p', f.note || fitOf(SY).note || Y99.edition.unchecked));
+  rows.forEach(r => {
+    const li = MK('li'), d = MK('div'); d.append(MK('p', r.t));
+    if (r.f.length) { const u = MK('ul'); u.append(...r.f.map(([n, t, s]) => { const x = MK('li'); x.append(MK('b', n), ' '+t); if (s) x.append(' ', MK('small', s)); all.set(n+'|'+t, [n, t]); return x; })); d.append(u); }
+    if (r.none) d.append(MK('p', r.none, 'soft')); if (r.doc) d.append(MK('p', r.doc, 'doc'));
+    li.append(d, MK('span', '', 'tick')); ol.append(li);
+  });
+  kids.push(MK('p', '1999 Land Cruiser 100 · '+D.n, 'soft'), MK('h1', jobN+side), fit);
+  if (warn) kids.push(MK('p', warn, 'warn'));
+  if (note) kids.push(MK('p', note));
+  kids.push(MK('h2', `Steps (${rows.length})`), ol);
+  if (all.size) { const t = MK('table'), hd = MK('tr'); hd.append(MK('th', 'Fastener'), MK('th', 'Value on file')); t.append(hd, ...[...all.values()].map(([n, v]) => { const r = MK('tr'); r.append(MK('td', n), MK('td', v)); return r; })); kids.push(MK('h2', 'Fasteners in this repair'), t); }
+  const safe = (data.safety || []).map(k => safetyNotes[k]).filter(Boolean);
+  if (safe.length) kids.push(MK('h2', 'Precautions'), ...safe.flatMap(([h, t]) => [MK('h3', h), MK('p', t)]));
+  kids.push(MK('h2', 'Where this comes from'));
+  if (grade) kids.push(MK('p', trustName([grade])+'. '+(label || '')));
+  kids.push(MK('p', 'The steps and the values are for the 2006 US Land Cruiser, from the Toyota repair manual RM0010U. A number that starts with RM is an article of that manual. Before you work on a 1999 truck, compare each step and each torque with the Toyota repair manual for 1999 (RM661U).'), MK('p', 'From '+location.host+location.pathname, 'soft'));
+  B.replaceChildren(...kids); sheetY = scrollY; document.documentElement.classList.add('sheet'); $('sheet').hidden = false; scrollTo(0, 0); $('sheetx').focus({preventScroll: true});
+}
+let sheetY = 0;
+function sheetClose() {
+  if ($('sheet').hidden) return;
+  document.documentElement.classList.remove('sheet'); $('sheet').hidden = true; scrollTo(0, sheetY); dispatchEvent(new Event('resize')); if (job) $('jsb').focus({preventScroll: true});
+}
+function sheetInit() {
+  $('jsb').onclick = sheetOpen; $('sheetx').onclick = sheetClose; $('sheetp').onclick = () => print();
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !$('sheet').hidden) sheetClose(); });
+}
 // ---- views of one system: every view fills the same panel. VW[key] holds its text, diagram, states, repairs, symptoms and codes
 const VW = {ahc: {
   n: 'AHC height control', h: 'How AHC works', i: 'AHC (active height control) lifts and lowers the truck with fluid. At each wheel, a spring and the fluid carry the weight together. Gas in four globes makes the fluid springy, so the globes set how soft the ride is.',
@@ -27015,7 +27068,7 @@ function trailUI() {
   $('browse').addEventListener('close', () => { if (!$('browse').open) $('homeslot').append($('br')); }); $('brs').onclick = () => browseTab(false); $('bra').onclick = () => browseTab(true);
   if (!('closedBy' in HTMLDialogElement.prototype)) { const out = e => { const r = $('browse').getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; }; let at = false; $('browse').addEventListener('pointerdown', e => { at = out(e); }); $('browse').addEventListener('pointerup', e => { if (at && out(e)) leaveBrowse(); }); }
   $('midp').addEventListener('toggle', e => { if (e.newState !== 'open') return; const r = $('crumbs').querySelector('.more').getBoundingClientRect(); $('midp').style.top = r.bottom+4+'px'; $('midp').style.left = Math.max(8, Math.min(r.left, innerWidth-$('midp').offsetWidth-8))+'px'; });
-  fitInit(); svcInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
+  fitInit(); svcInit(); sheetInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
   $('ar').append(...AREAS.map(a => {
     const d = MK('details'); d.name = 'area'; d.dataset.id = a.id; d.append(MK('summary', a.name));
     d.append(...a.groups.map(g => { const e = MK('details'), s = MK('summary', g.n); e.name = 'g-'+a.id; e.dataset.id = g.n; s.append(MK('span', String(g.l.length))); e.append(s, viewList(g.l.map(v => v.k), '')); return e; })); return d;
