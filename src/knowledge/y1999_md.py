@@ -4,7 +4,7 @@ import csv, json, os
 
 D = os.path.dirname(os.path.abspath(__file__))
 Y = json.load(open(D + '/../page/y1999.json', encoding='utf-8'))
-NAMES = {}
+NAMES = {'sus': 'Suspension view'}   # a view of the page, with no repairs of its own
 for r in csv.DictReader(open(D + '/../../knowledge/procedures.csv', encoding='utf-8-sig')):
     NAMES[r['system_id']] = r['system']
 FIT = {'same': 'Same on a 1999', 'check': '2006 data, not checked for 1999', 'differs': 'Differs on a 1999',
@@ -25,6 +25,8 @@ order = sorted(NAMES, key=lambda k: Y['systems'].get(k, {}).get('fit') == 'absen
 for k in order:
     S = Y['systems'].get(k, {'fit': 'check'})
     out += [f'### {NAMES[k]}', '', f"**{FIT[S['fit']]}.** {S.get('note') or E['unchecked']}", '']
+    if S.get('all'):
+        out += [f"Each repair of this system: {FIT[S['all']]}.", '']
     for n, r in (S.get('repairs') or {}).items():
         out.append(f"- **{n}.** {FIT[r['fit']]}. {r.get('note', '')}")
     if S.get('repairs'):

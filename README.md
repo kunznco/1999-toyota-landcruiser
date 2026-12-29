@@ -6,8 +6,8 @@ A 3D manual for the 1999 US Toyota Land Cruiser 100 (UZJ100). It shows the syste
 
 This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](https://github.com/guthriealexander/land-cruiser-100), which describes a 2006 truck. The 3D model, the repair steps, the torques and the wiring in this edition still come from that 2006 work. This edition adds the 1999 layer on top:
 
-- Each system and each repair has a mark: same on a 1999, differs on a 1999, not on a 1999, only with an option, or not checked yet.
-- Each mark has a note and a source.
+- A mark shows how a system or a repair fits a 1999: same on a 1999, differs on a 1999, not on a 1999, or only with an option. With no mark, nobody compared the 2006 data with a 1999 source yet.
+- Each mark on a system has a note and its sources.
 - [What differs on a 1999](knowledge/1999-DIFFERENCES.md) lists them all, with the facts of a 1999 truck at a glance.
 
 | Contents | Amount |
@@ -41,7 +41,7 @@ The manual opens in your browser. Keep the terminal window open while you use it
 
 | Part | State |
 |---|---|
-| The page, with a 1999 mark on each system and repair | Done |
+| The page, with the 1999 marks and notes | Done |
 | Facts of a 1999 truck, with sources | Started. See [What differs on a 1999](knowledge/1999-DIFFERENCES.md) |
 | Repair steps, torques and part numbers from a 1999 source | Not started. They are 2006 values |
 | Wiring from the 1999 wiring book | Not started. It is the 2006 wiring |

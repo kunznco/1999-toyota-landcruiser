@@ -176,14 +176,14 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 @media(max-width:520px){.pinQuery{grid-template-columns:1fr;gap:4px}.pinInner{padding:0 12px 14px}}
 #jo .stepdoc{display:block;margin:.42rem 0 .52rem;line-height:1.42;text-underline-offset:.13em}
 /* 1999 edition: fit tags and notes */
-.fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--md)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
+.fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
-.y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
+.y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
 #y99h{margin-top:10px}#y99w{flex:none;margin-inline-start:auto}#y99b{min-height:36px;padding:2px 10px;font-size:.875rem}#y99w+#repo{margin-inline-start:0}
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
 #y99body .ys{list-style:none;margin:0;padding:0}#y99body .ys>li{padding:10px 0;border-top:1px solid var(--line);scroll-margin-top:72px}#y99body .ys li li+li{margin-top:4px}#y99body .ys .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#y99body .ys .hd button{min-height:36px;padding:2px 10px;font-weight:600}#y99body .ys p{margin:6px 0 0}#y99body .ys ul{margin:6px 0 0;padding-inline-start:18px}
-@media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}}
+@media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}#y99w{display:none}}
 </style>
 <script>
 {
@@ -448,6 +448,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
   </div>
   </div>
   <section class="su">
+    <div id="y99sus" class="y99n" hidden></div>
     <h2>Suspension</h2>
     <p>Lo, N and Hi raise and lower the truck. The dashed line shows the normal height, and the orange line moves with the body. A real truck takes up to 15 seconds to rise from N to Hi.</p>
     <p>Every joint stays connected while the truck moves.</p>
@@ -18435,11 +18436,12 @@ const CPA = {
 // fit: same = checked and the same, check = 2006 data that nobody compared yet, differs = a 1999 has it but it is different,
 // option = only trucks with the option have it, absent = a US 1999 truck does not have it
 // "all" on a system gives its fit to each repair that has no entry of its own
+// the key "sus" is the Suspension view, which is not a system and has no repairs
 const Y99 = {
  "edition": {
   "year": 1999,
   "checked": "2026-12-29",
-  "short": "The 3D model, the repair steps, the torques and the wiring come from the 2006 truck. Each system and each repair has a mark that says how it fits a 1999.",
+  "short": "The 3D model, the repair steps, the torques and the wiring come from the 2006 truck. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
   "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
@@ -18534,7 +18536,7 @@ const Y99 = {
   {
    "k": "Not on a 1999",
    "v": "VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags.",
-   "note": "The 3D model still shows these parts."
+   "note": "The 1999 owner's manual (OM60850U) names none of them. The 3D model still shows these parts."
   },
   {
    "k": "Toyota books",
@@ -18548,9 +18550,19 @@ const Y99 = {
   }
  ],
  "systems": {
+  "sus": {
+   "fit": "differs",
+   "note": "The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Nobody compared the arms, the ball joints or the shock absorbers here with a 1999 source yet.",
+   "src": [
+   [
+    "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+    "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+   ]
+   ]
+  },
   "ahc": {
    "fit": "absent",
-   "note": "Toyota did not offer AHC on the US Land Cruiser in 1999. The 1999 owner's manual shows the AHC fuses as \"No circuit\", and AHC first appears in the 2006 owner's manual. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.",
+   "note": "A 1999 US Land Cruiser has no AHC. The 1999 owner's manual shows the AHC fuses as \"No circuit\" and names no height control. The 2006 owner's manual describes AHC. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -18969,20 +18981,20 @@ const Y99 = {
 , FIT = {same: ['Same on a 1999', 'ok'], check: ['2006 data, not checked for 1999', ''], differs: ['Differs on a 1999', 'df'], option: ['Only with the option', 'df'], absent: ['Not on a 1999', 'no']};
 const fitOf = (k, n) => { const S = Y99.systems[k] || {fit: 'check'}, r = n && S.repairs && S.repairs[n]; return r ? {src: S.src, ...r} : n ? {fit: S.fit === 'absent' ? 'absent' : S.all || 'check'} : S; };
 const fitLast = k => fitOf(k).fit === 'absent' ? 1 : 0;                  // in the lists, the systems that a 1999 has come first
-function fitTag(k, n) { const f = fitOf(k, n); return f.fit && f.fit !== 'check' ? MK('span', FIT[f.fit][0], 'fit '+FIT[f.fit][1]) : null; }
+function fitTag(k, n) { const F = FIT[fitOf(k, n).fit]; return F && F !== FIT.check ? MK('span', F[0], 'fit '+F[1]) : null; }   // an unknown fit word gets no tag
 function fitSources(l) {                                                 // [label] or [label, link]. A book is named by its number, with no link
-  const u = MK('ul'); u.append(...(l || []).map(([t, h]) => { const li = MK('li'); if (h) { const a = MK('a', t); a.href = h; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); } else li.textContent = t; return li; })); return u;
+  const u = MK('ul'); u.append(...(l || []).map(([t, h]) => { const li = MK('li'); if (/^https:\/\//.test(h || '')) { const a = MK('a', t); a.href = h; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); } else li.textContent = t; return li; })); return u;
 }
 function fitBox(e, k) {                                                  // the note above a system
   const f = fitOf(k), [t, c] = FIT[f.fit] || FIT.check, more = MK('button', 'All 1999 notes'); more.type = 'button'; more.onclick = () => fitOpen(k);
-  e.className = 'y99n '+c; e.replaceChildren(MK('b', t), MK('p', f.note || Y99.edition.unchecked)); if (f.src && f.src.length) e.append(fitSources(f.src)); e.append(more); e.hidden = false;
+  e.className = 'y99n '+c; e.replaceChildren(MK('b', t), MK('p', f.note || Y99.edition.unchecked)); if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); e.append(d); } e.append(more); e.hidden = false;
 }
 function fitNote(k) { for (const id of ['y99sys', 'y99fix']) fitBox($(id), k); }
 function fitOpen(k) {
   const B = $('y99body'), E = Y99.edition, glance = MK('dl'), sys = MK('ul', '', 'ys'), open = MK('ul');
   for (const g of Y99.glance) { const d = MK('dd', g.v); if (g.note) d.append(document.createElement('br'), MK('small', g.note)); glance.append(MK('dt', g.k), d); }
-  for (const s of Object.keys(VW).sort((a, b) => fitLast(a)-fitLast(b))) {
-    const f = fitOf(s), li = MK('li'), hd = MK('div', '', 'hd'), b = MK('button', VW[s].n), tag = MK('span', (FIT[f.fit] || FIT.check)[0], 'fit '+(FIT[f.fit] || FIT.check)[1]); tag.style.marginInlineStart = '0';
+  for (const s of ['sus', ...Object.keys(VW)].sort((a, b) => fitLast(a)-fitLast(b))) {
+    const f = fitOf(s), li = MK('li'), hd = MK('div', '', 'hd'), b = MK('button', sysName(s)), tag = MK('span', (FIT[f.fit] || FIT.check)[0], 'fit '+(FIT[f.fit] || FIT.check)[1]); tag.style.marginInlineStart = '0';
     b.type = 'button'; b.onclick = () => { $('y99').close(); leaveBrowse(); jump = true; sysHome(s); }; hd.append(b, tag); li.id = 'y99-'+s; li.append(hd, MK('p', f.note || E.unchecked));
     const R = Object.entries(f.repairs || {}); if (R.length) { const u = MK('ul'); u.append(...R.map(([n, r]) => { const l = MK('li'); l.append(MK('b', n+'. '), (FIT[r.fit] || FIT.check)[0]+'. '+(r.note || '')); return l; })); li.append(u); }
     if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); li.append(d); }
@@ -18992,7 +19004,11 @@ function fitOpen(k) {
   B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
-function fitInit() { $('y99say').textContent = Y99.edition.short; for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close(); }
+function fitInit() {
+  $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
+  if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
+  for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close();
+}
 // ---- views of one system: every view fills the same panel. VW[key] holds its text, diagram, states, repairs, symptoms and codes
 const VW = {ahc: {
   n: 'AHC height control', h: 'How AHC works', i: 'AHC (active height control) lifts and lowers the truck with fluid. At each wheel, a spring and the fluid carry the weight together. Gas in four globes makes the fluid springy, so the globes set how soft the ride is.',
@@ -26860,7 +26876,7 @@ function trailUI() {
   $('browse').addEventListener('close', () => { if (!$('browse').open) $('homeslot').append($('br')); }); $('brs').onclick = () => browseTab(false); $('bra').onclick = () => browseTab(true);
   if (!('closedBy' in HTMLDialogElement.prototype)) { const out = e => { const r = $('browse').getBoundingClientRect(); return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom; }; let at = false; $('browse').addEventListener('pointerdown', e => { at = out(e); }); $('browse').addEventListener('pointerup', e => { if (at && out(e)) leaveBrowse(); }); }
   $('midp').addEventListener('toggle', e => { if (e.newState !== 'open') return; const r = $('crumbs').querySelector('.more').getBoundingClientRect(); $('midp').style.top = r.bottom+4+'px'; $('midp').style.left = Math.max(8, Math.min(r.left, innerWidth-$('midp').offsetWidth-8))+'px'; });
-  fitInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = k !== 'sus' && fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
+  fitInit(); $('go').append(...[['sus', 0], ...Object.entries(VW).map(([k, d]) => [k, Object.keys(d.J).length]).sort((a, b) => fitLast(a[0])-fitLast(b[0]))].map(([k, c]) => { const l = MK('li'), b = MK('button', sysName(k)), tag = fitTag(k); b.type = 'button'; if (tag) { b.append(tag); b.classList.toggle('gone', !!fitLast(k)); } if (c) b.append(MK('span', c+' repairs')); b.onclick = () => { leaveBrowse(); jump = true; sysHome(k); }; l.append(b); return l; }));
   $('ar').append(...AREAS.map(a => {
     const d = MK('details'); d.name = 'area'; d.dataset.id = a.id; d.append(MK('summary', a.name));
     d.append(...a.groups.map(g => { const e = MK('details'), s = MK('summary', g.n); e.name = 'g-'+a.id; e.dataset.id = g.n; s.append(MK('span', String(g.l.length))); e.append(s, viewList(g.l.map(v => v.k), '')); return e; })); return d;

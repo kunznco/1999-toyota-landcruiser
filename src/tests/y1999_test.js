@@ -5,8 +5,8 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
   try {
     const Y = T.Y99, kinds = Object.keys(T.FIT);
     for (const k in Y.systems) {
-      const S = Y.systems[k]; c('systems in the data'); if (!T.VW[k]) { bad('unknown system '+k); continue; } if (!kinds.includes(S.fit)) bad(k+' fit '+S.fit); if (S.fit !== 'check' && !S.note) bad(k+' has no note'); if (S.fit !== 'check' && !(S.src || []).length) bad(k+' has no source'); if (S.all && !kinds.includes(S.all)) bad(k+' all '+S.all);
-      for (const n in S.repairs || {}) { c('repairs in the data'); if (!T.VW[k].J[n]) bad(k+' unknown repair '+n); if (!kinds.includes(S.repairs[n].fit)) bad(k+' '+n+' fit'); if (!S.repairs[n].note) bad(k+' '+n+' has no note'); }
+      const S = Y.systems[k]; c('systems in the data'); if (!T.VW[k] && k !== 'sus') { bad('unknown system '+k); continue; } if (!kinds.includes(S.fit)) bad(k+' fit '+S.fit); if (S.fit !== 'check' && !S.note) bad(k+' has no note'); if (S.fit !== 'check' && !(S.src || []).length) bad(k+' has no source'); if (S.all && !kinds.includes(S.all)) bad(k+' all '+S.all);
+      for (const n in S.repairs || {}) { c('repairs in the data'); if (!T.VW[k] || !T.VW[k].J[n]) bad(k+' unknown repair '+n); if (!kinds.includes(S.repairs[n].fit)) bad(k+' '+n+' fit'); if (!S.repairs[n].note) bad(k+' '+n+' has no note'); }
       for (const s of S.src || []) if (!s[0] || (s[1] && !/^https:\/\//.test(s[1]))) bad(k+' source '+s);
     }
     for (const g of Y.glance) { c('facts'); if (!g.k || !g.v) bad('fact '+JSON.stringify(g)); }
@@ -18,9 +18,9 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
       const tags = [...$('jb').querySelectorAll('.fit')].length, want = Object.keys(T.VW[k].J).filter(n => T.fitOf(k, n).fit !== 'check').length; if (tags !== want) bad(`${k} repair tags ${tags} of ${want}`); c('repair lists');
       if (document.documentElement.scrollWidth > innerWidth+1) bad('too wide: '+k);
     }
-    T.wholeTruck(); await tick(); if (!$('y99sys').hidden) bad('note stays on the whole truck');
-    $('y99b').click(); await tick(); if (!$('y99').open) bad('notes did not open'); if ($('y99body').querySelectorAll('.ys > li').length !== Object.keys(T.VW).length) bad('notes list'); c('dialog');
-    const first = $('y99body').querySelector('.ys button'); first.click(); await tick(); if ($('y99').open) bad('notes did not close'); if (!T.SY) bad('notes did not go to a system');
+    T.wholeTruck(); await tick(); if (!$('y99sys').hidden) bad('note stays on the whole truck'); if ($('y99sus').hidden || !$('y99sus').textContent.includes(T.FIT[T.fitOf('sus').fit][0])) bad('suspension note'); if (!rows[0].querySelector('.fit')) bad('suspension tag');
+    $('y99b').click(); await tick(); if (!$('y99').open) bad('notes did not open'); if ($('y99body').querySelectorAll('.ys > li').length !== Object.keys(T.VW).length+1) bad('notes list'); c('dialog');
+    const first = $('y99body').querySelector('.ys button'); first.click(); await tick(); if ($('y99').open) bad('notes did not close'); if (!document.body.classList.contains('sus')) bad('notes did not go to the suspension view');
     T.fitOpen('trn'); await tick(); if (!$('y99').open || !$('y99-trn')) bad('notes for one system'); $('y99x').click(); if ($('y99').open) bad('close button'); T.wholeTruck();
   } catch (e) { bad('stopped: '+e.message); }
   R.done = true;

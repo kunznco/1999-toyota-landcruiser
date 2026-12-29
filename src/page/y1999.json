@@ -2,7 +2,7 @@
  "edition": {
   "year": 1999,
   "checked": "2026-12-29",
-  "short": "The 3D model, the repair steps, the torques and the wiring come from the 2006 truck. Each system and each repair has a mark that says how it fits a 1999.",
+  "short": "The 3D model, the repair steps, the torques and the wiring come from the 2006 truck. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
   "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
@@ -97,7 +97,7 @@
   {
    "k": "Not on a 1999",
    "v": "VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags.",
-   "note": "The 3D model still shows these parts."
+   "note": "The 1999 owner's manual (OM60850U) names none of them. The 3D model still shows these parts."
   },
   {
    "k": "Toyota books",
@@ -111,9 +111,19 @@
   }
  ],
  "systems": {
+  "sus": {
+   "fit": "differs",
+   "note": "The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Nobody compared the arms, the ball joints or the shock absorbers here with a 1999 source yet.",
+   "src": [
+   [
+    "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+    "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+   ]
+   ]
+  },
   "ahc": {
    "fit": "absent",
-   "note": "Toyota did not offer AHC on the US Land Cruiser in 1999. The 1999 owner's manual shows the AHC fuses as \"No circuit\", and AHC first appears in the 2006 owner's manual. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.",
+   "note": "A 1999 US Land Cruiser has no AHC. The 1999 owner's manual shows the AHC fuses as \"No circuit\" and names no height control. The 2006 owner's manual describes AHC. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",

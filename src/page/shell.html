@@ -176,14 +176,14 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 @media(max-width:520px){.pinQuery{grid-template-columns:1fr;gap:4px}.pinInner{padding:0 12px 14px}}
 #jo .stepdoc{display:block;margin:.42rem 0 .52rem;line-height:1.42;text-underline-offset:.13em}
 /* 1999 edition: fit tags and notes */
-.fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--md)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
+.fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
-.y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
+.y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
 #y99h{margin-top:10px}#y99w{flex:none;margin-inline-start:auto}#y99b{min-height:36px;padding:2px 10px;font-size:.875rem}#y99w+#repo{margin-inline-start:0}
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
 #y99body .ys{list-style:none;margin:0;padding:0}#y99body .ys>li{padding:10px 0;border-top:1px solid var(--line);scroll-margin-top:72px}#y99body .ys li li+li{margin-top:4px}#y99body .ys .hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#y99body .ys .hd button{min-height:36px;padding:2px 10px;font-weight:600}#y99body .ys p{margin:6px 0 0}#y99body .ys ul{margin:6px 0 0;padding-inline-start:18px}
-@media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}}
+@media (max-width:520px){#y99body dl{grid-template-columns:1fr;gap:0}#y99body dd{margin:0 0 8px}#y99w{display:none}}
 </style>
 <script>
 {
@@ -448,6 +448,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
   </div>
   </div>
   <section class="su">
+    <div id="y99sus" class="y99n" hidden></div>
     <h2>Suspension</h2>
     <p>Lo, N and Hi raise and lower the truck. The dashed line shows the normal height, and the orange line moves with the body. A real truck takes up to 15 seconds to rise from N to Hi.</p>
     <p>Every joint stays connected while the truck moves.</p>

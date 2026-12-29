@@ -27,11 +27,17 @@ This file is made from `src/page/y1999.json`. Change the data there, then run `p
 | Timing belt | Replace every 90,000 miles. | Toyota 1999 scheduled maintenance guide |
 | Airbags | Driver and front passenger airbags, and seat belt pretensioners. | Side and curtain airbags came in 2003. |
 | Electrical | Engine immobilizer with transponder keys. OBD-II. Fuse boxes in the engine compartment and at the left kick panel. | The 2006 has two more fuse boxes, and all wiring in this manual is 2006 wiring. |
-| Not on a 1999 | VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags. | The 3D model still shows these parts. |
+| Not on a 1999 | VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags. | The 1999 owner's manual (OM60850U) names none of them. The 3D model still shows these parts. |
 | Toyota books | Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U. | The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. |
 | Recalls | NHTSA lists no safety recall for the 1999 Land Cruiser. | Checked 2026-12-29. Search your own VIN, because the list can change. |
 
 ## System by system
+
+### Suspension view
+
+**Differs on a 1999.** The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Nobody compared the arms, the ball joints or the shock absorbers here with a 1999 source yet.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
 
 ### Brakes
 
@@ -86,6 +92,8 @@ Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb
 
 **Differs on a 1999.** A 1999 has a 4-speed automatic, which owner guides name A343F. The 5-speed A750F in this view came in 2003. The gear diagram, the solenoids, the codes and every repair here are for the A750F. The fluid differs too: a 1999 uses ATF D-II or Dexron III and takes up to 3.5 L at a drain and refill. The 2006 uses Toyota ATF WS.
 
+Each repair of this system: Differs on a 1999.
+
 - **Look at the fluid level.** Differs on a 1999. These steps are for the A750F, which has no dipstick. An owner guide says that earlier trucks have a dipstick. Not checked in a 1999 book.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
@@ -121,7 +129,7 @@ Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb
 
 ### AHC height control
 
-**Not on a 1999.** Toyota did not offer AHC on the US Land Cruiser in 1999. The 1999 owner's manual shows the AHC fuses as "No circuit", and AHC first appears in the 2006 owner's manual. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.
+**Not on a 1999.** A 1999 US Land Cruiser has no AHC. The 1999 owner's manual shows the AHC fuses as "No circuit" and names no height control. The 2006 owner's manual describes AHC. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
 
