@@ -1145,7 +1145,7 @@ const frontCoolerView = p => /^(Front (?:cooling unit|cooler |expansion|evaporat
 const heaterView = p => /^(Front heater|Air (?:mix|outlet) |Air duct \((?:foot|vent)\)|Heater (?:pipe (?:clamp|bracket)|radiator)|Mode damper control link)/.test(p.d.part);
 const rearCoolerView = p => /^(Rear cooler (?!air duct|intake grille)|Rear cooling unit|Rear A\/C amplifier|Rear evaporator|Rear expansion|A\/C sub wire)/.test(p.d.part);
 const inspectionViews = {
-  cabin: ['Dashboard', [1900,0,1390], [1060,0,1048], 20, null, 'US left-hand drive with navigation and AHC.'],
+  cabin: ['Dashboard', [1900,0,1390], [1060,0,1048], 20, null, 'US left-hand drive. The center of the dash is drawn as a 1999, an estimate.'],
   gauges: ['Instruments', [1635,370,1350], [1100,370,1108], 30, null, 'Gauge needles and indicator lamps are illustrative.'],
   stack: ['Center stack', [1610,-105,1230], [1080,0,1035], 34],
   shifters: ['Shift controls', [1600,-90,1400], [1280,0,923], 34],
