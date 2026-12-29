@@ -1,6 +1,6 @@
 """2006 Land Cruiser 2UZ-FE front oil pump, 15100-50040.
 
-RM000000PXQ002X exploded view, RM000000SJW002X steps 1–2, PXR002X,
+RM000000PXQ002X exploded view, RM000000SJW002X steps 1 to 2, PXR002X,
 SJY002X, SJX002X and PXS002X. The relief valve has a threaded plug.
 The gallery position, two pickup studs, ribs and cover follow pump photos.
 The casting, depths, rotor profiles, flats and spring pitch are schematic.

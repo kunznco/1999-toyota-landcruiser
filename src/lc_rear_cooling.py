@@ -53,7 +53,7 @@ GUIDES={
 
 def wiring(nodes,seg):
     nodes.update(N)
-    # AC-REA pp. 3–7. BW1 is the local cooler sub-harness connection.
+    # AC-REA pp. 3 to 7. BW1 is the local cooler sub-harness connection.
     # The amplifier harness continues directly to R8 and R34, outside
     # BW1. This branch follows the floor wire up the rear pillar.
     for i,(name,r,a,m,b) in enumerate(seg):
@@ -244,7 +244,7 @@ def controls():
             box('bracket',(3293,-799,h-3),(3306.44,-755,h),BOLT,G,1.4)
             screw(P(3300,-770,h))
         # Bodies and cavity pitches are illustrative. Color and terminal
-        # IDs follow the numbered connector views in AC-REA pp. 3–8.
+        # IDs follow the numbered connector views in AC-REA pp. 3 to 8.
         entries=[
           ('A32',1071,37,{1:'L-W',2:'B-W',3:'W-L',4:'R',5:'R-Y',6:'GR-R',7:'Y',
                 8:'GR-G',9:'Y-G',11:'W-L',12:'Y',13:'R-Y',14:'L-B',15:'R-W',16:'R-G',

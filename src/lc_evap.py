@@ -1,7 +1,7 @@
 """2006 US 2UZ-FE vapor system, built in 2005.
 
 RM0010U 7S6001X / 7S3001X, 7S4001X, 7S8001X, early layout and
-NCF275U pp. 76–79. Functional ports follow the system diagram and
+NCF275U pp. 76 to 79. Functional ports follow the system diagram and
 inspection illustrations. Removal and installation swap two tube names.
 77740-60450 underbody photos confirm the three-port arrangement.
 Offsets, mount sizes and hose bends are illustrative.

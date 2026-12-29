@@ -192,7 +192,7 @@ def reset_button():
               {3:'G-W',4:'W-B'},depth=9,wire_radius=.97,insert_color=BLACK)
 
 # Wire-to-wire connections behind the glove box. InpaneL-W1 sheet 5,
-# W2 sheets 2–4. Leave a visible gap to the screen on the blower.
+# W2 sheets 2 to 4. Leave a visible gap to the screen on the blower.
 # Width, height, contact depth and row spacing estimated. The two
 # insert faces are independently numbered in the connector index.
 BANK={

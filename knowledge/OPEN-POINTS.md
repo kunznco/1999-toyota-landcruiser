@@ -7,7 +7,7 @@ The build month is unknown. Confirm the VIN, door label and installed equipment.
 ## Walkthroughs with evidence limits
 
 - **Fuel and vapor / Replace the fuel filter** (D) IH8MUD access · RM0010U fuel connection requirements. The bracket access comes from owner reports. Toyota gives the line nut torque and Type B connector method. Confirm the bracket torque and correct retainer by VIN before starting.
-- **Automatic transmission / Look at the fluid level** (B) RM0010U · A750F level and fill. B exception for final closure. With the truck secured and level, use Toyota Genuine ATF WS. Read the A/T OIL TEMP warning lamp in detection mode or confirm A/T OIL TEMP 1 with the Toyota tester in that mode. Check at idle in P, 36–46 °C. Verify the refill plug closure before starting.
+- **Automatic transmission / Look at the fluid level** (B) RM0010U · A750F level and fill. B exception for final closure. With the truck secured and level, use Toyota Genuine ATF WS. Read the A/T OIL TEMP warning lamp in detection mode or confirm A/T OIL TEMP 1 with the Toyota tester in that mode. Check at idle in P, 36 to 46 °C. Verify the refill plug closure before starting.
 - **Air conditioning and heater / Clear the evaporator drain** (D) Drain outlet inspection · Toyota hose reference and owner photos. General guidance for the exposed hose only. Toyota identifies the hose in cooling unit disassembly and reassembly. The photos show the installed outlet. Toyota gives no in-place cleaning procedure here.
 
 Grades describe the main source. Read each repair’s scope notes for exceptions. The exploded view only separates objects in the illustration.

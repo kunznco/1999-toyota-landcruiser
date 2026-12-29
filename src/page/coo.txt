@@ -39,7 +39,7 @@ VW.coo = plain({
           f:{b:1,n:1,p:1,...heatBranch},
           t:'The main valve limits flow through the radiator. The bypass is open. Coolant also circulates through the heater, oil cooler and throttle branches.'},
     hot:{n:'Warm',q:90,v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},
-         t:'The thermostat starts opening at 80–84 °C (176–183 °F). Its second valve restricts the bypass. The schematic shows the open position. Hot coolant reaches the radiator at the top and returns to the inlet from the bottom.'},
+         t:'The thermostat starts opening at 80 to 84 °C (176 to 183 °F). Its second valve restricts the bypass. The schematic shows the open position. Hot coolant reaches the radiator at the top and returns to the inlet from the bottom.'},
     heat:{n:'Cabin heat',q:88,v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},on:['core'],
           t:'An air mix damper directs air through the hot core. Follow the supply from the rear crossover to the inlet tee, then the front and underfloor branches. The outlet tee joins both returns to the pipe under the intake manifold.'},
     over:{n:'Pressure relief',q:105,v:setCirculation(true),f:{...hotCircuit,r:1},on:['cap'],c:{l:'hi',r:'hi'},
@@ -88,12 +88,12 @@ VW.coo = plain({
       <tr><td>Main path</td><td id="ctw"></td></tr><tr><td>Sensor E2</td><td id="ctr"></td></tr></tbody></table>
     <p>The illustration switches paths at 82 °C. It cannot predict lift, pressure or sensor resistance between test points. Check the actual thermostat stamp. Measure a disconnected sensor across pins 1 and 2 with its tip in a water bath and the connector dry.</p></section>
     <section><h2>Checks and limits</h2><div class="scr"><table><tbody>${[
-      ['Thermostat begins to open','80–84 °C (176–183 °F)'],
+      ['Thermostat begins to open','80 to 84 °C (176 to 183 °F)'],
       ['Lift at 95 °C (203 °F)','At least 10 mm (0.39 in)'],
       ['Below 40 °C (104 °F)','Fully closed'],
-      ['Sensor at 20 °C (68 °F)','2.32–2.59 kΩ'],
-      ['Sensor at 80 °C (176 °F)','310–326 Ω'],
-      ['Cap opening pressure','93–123 kPa standard. 78 kPa minimum.'],
+      ['Sensor at 20 °C (68 °F)','2.32 to 2.59 kΩ'],
+      ['Sensor at 80 °C (176 °F)','310 to 326 Ω'],
+      ['Cap opening pressure','93 to 123 kPa standard. 78 kPa minimum.'],
       ['System pressure test','118 kPa (17 psi), no drop'],
       ['Coolant, rear heater fitted','15.3 L per RM0010U. Owner’s manual p. 341 lists 15.4 L.'],
       ['Front heater only','14.8 L per RM0010U. Owner’s manual lists 14.7 L.'],
@@ -117,22 +117,22 @@ VW.coo = plain({
   J: {
     'Change the coolant': () => [
       {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000001A4O000X',section:'Step 1 · cold-engine caution', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'When completely cold, check the level and look for oil in the coolant or deposits around the filler neck. Place a catch pan below. Remove the radiator cap slowly. Stop if pressure remains.',see:'RM000000V1Q009X',section:'Steps 2–3 · level and quality', s: ['Radiator cap'], o: ['Radiator cap'], 'work': 'open'},
+      {t: 'When completely cold, check the level and look for oil in the coolant or deposits around the filler neck. Place a catch pan below. Remove the radiator cap slowly. Stop if pressure remains.',see:'RM000000V1Q009X',section:'Steps 2 to 3 · level and quality', s: ['Radiator cap'], o: ['Radiator cap'], 'work': 'open'},
       {t: 'Identify the winged plug on the engine side of the lower tank. You can fit a clear drain hose over the separate spout below. Loosen the plug to collect the coolant. Inspect the packing if you remove the plug.',see:'RM000001A4O000X',section:'Step 1(b) · radiator diagram', s: ['Radiator drain cock'], 'eye': [1, -0.2, -0.73]},
       {t: 'Drain both cylinder banks. Loosen the smaller plug on each side. Leave the larger brass fitting in place. Keep clear of the streams.',see:'RM000001A4O000X',section:'Step 1(b) · both block drains', s: ['Engine drain plug L', 'Engine drain plug R'], 'eye': [0.5, 0, -1]},
-      {t: 'Contain and dispose of old coolant according to local requirements. Clean up spills immediately. Close the radiator plug by hand. Tighten the two block drain plugs to 12.7 N·m (9 ft·lbf).',see:'RM000001A4O000X',section:'Step 1(b) and 2(a)–(b)', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R'], 'work': 'close'},
+      {t: 'Contain and dispose of old coolant according to local requirements. Clean up spills immediately. Close the radiator plug by hand. Tighten the two block drain plugs to 12.7 N·m (9 ft·lbf).',see:'RM000001A4O000X',section:'Step 1(b) and 2(a) to (b)', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R'], 'work': 'close'},
       {t: 'Use Toyota Super Long Life Coolant or an equivalent long-life hybrid organic acid, ethylene glycol coolant without silicate, amine, nitrite or borate. U.S. Toyota SLLC is a 50/50 premix with deionized water. Do not dilute it or use plain water.',see:'RM000001A4O000X',section:'Step 2(c) · coolant requirements', s: ['Radiator', 'Radiator reserve tank'], 'work': 'fill'},
-      {t: 'Fill the cold radiator. Slowly fill the reservoir to FULL. With two heaters Toyota lists 15.3 L total in the repair manual and 15.4 L in the owner’s manual. Some coolant remains during a drain. Use the level as the refill target.',see:'RM000001A4O000X',section:'Steps 2(c)–(d) · compare owner’s manual p. 341', s: ['Radiator', 'Radiator reserve tank']},
+      {t: 'Fill the cold radiator. Slowly fill the reservoir to FULL. With two heaters Toyota lists 15.3 L total in the repair manual and 15.4 L in the owner’s manual. Some coolant remains during a drain. Use the level as the refill target.',see:'RM000001A4O000X',section:'Steps 2(c) to (d) · compare owner’s manual p. 341', s: ['Radiator', 'Radiator reserve tank']},
       {t: 'With the engine off and cold, squeeze the upper and lower radiator hoses several times. Recheck levels and top up if needed.',see:'RM000001A4O000X',section:'Step 2(e)', s: ['Radiator hose, upper', 'Radiator hose, lower']},
       {t: 'Install the radiator cap. Check the fan, shroud, hoses, guards and wiring. Clear tools and people from underneath. Complete mechanical reassembly before starting.',see:'RM000001A4O000X',section:'Step 2(f)', s: ['Radiator cap'], r: ['Radiator cap']},
       {t: 'Work outdoors or with exhaust extraction. Set the climate control to MAX HOT. Warm up until the thermostat opens. Allow several minutes of circulation. Watch the gauge. Stop for leaks, steam or overheating.',see:'RM000001A4O000X',section:'Step 2(g)(1) · temperature setting', s: ['Thermostat', 'A/C control assembly'], 'work': 'bleed'},
-      {t: 'Toyota calls for 2,000–2,500 rpm during the bleed. Keep the vehicle secured in Park. The following hose step requires protective gloves and safe access. The hoses are hot. Keep clear of the fan, pulleys and belts. Stop for professional service if access is unsafe.',see:'RM000001A4O000X',section:'Step 2(g)(2) and caution', s: ['Radiator hose, upper', 'Radiator hose, lower', 'Fan']},
+      {t: 'Toyota calls for 2,000 to 2,500 rpm during the bleed. Keep the vehicle secured in Park. The following hose step requires protective gloves and safe access. The hoses are hot. Keep clear of the fan, pulleys and belts. Stop for professional service if access is unsafe.',see:'RM000001A4O000X',section:'Step 2(g)(2) and caution', s: ['Radiator hose, upper', 'Radiator hose, lower', 'Fan']},
       {t: 'Only where both hoses are safely accessible, Toyota calls for repeated gentle compression of the inlet and outlet hoses during the bleed. Do not loosen a cap or connection. Stop the engine and let the coolant return to ambient temperature.',see:'RM000001A4O000X',section:'Step 2(g)(3) and 2(h) · hot hoses and fan', s: ['Radiator hose, upper', 'Radiator hose, lower']},
       {t: 'Recheck the reservoir at ambient temperature. Bring it to FULL if low. Inspect for leaks as in the pressure-test procedure.',see:'RM000001A4O000X',section:'Step 2(i) and 3(a)', s: ['Radiator reserve tank'], 'work': 'check'},
-      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1–2 · leak and level checks', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
+      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2 · leak and level checks', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
     'Find a leak with pressure': () => [
       {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000000V1Q009X',section:'Step 1 · cooling system caution', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'Verify the cold level between LOW and FULL. Check the cap and neck for rust or scale, and look for oil in the coolant. Investigate excessive contamination.',see:'RM000000V1Q009X',section:'Steps 2–3', s: ['Radiator cap', 'Radiator reserve tank']},
+      {t: 'Verify the cold level between LOW and FULL. Check the cap and neck for rust or scale, and look for oil in the coolant. Investigate excessive contamination.',see:'RM000000V1Q009X',section:'Steps 2 to 3', s: ['Radiator cap', 'Radiator reserve tank']},
       {t: 'Remove the cold cap slowly. Fill the radiator and fit the tester to its neck. Confirm a tight seal before warming the engine.',see:'RM000000V1Q009X',section:'Step 1(a)', m: {'Radiator cap': [0, 0, 0.13]}, o: ['Radiator cap']},
       {t: 'Work outdoors or with exhaust extraction. Warm the engine with the tester fitted. Keep clear of the fan and belts. Watch for leaks and overheating.',see:'RM000000V1Q009X',section:'Step 1(b)', s: ['Radiator', 'Fan']},
       {t: 'Raise pressure with the tester to 118 kPa (17 psi). Do not exceed this system test pressure. The reading should hold. Stop the engine. Never remove the tester while hot.',see:'RM000000V1Q009X',section:'Step 1(c) · system test', s: ['Radiator', 'Radiator hose, upper', 'Radiator hose, lower']},
@@ -141,24 +141,24 @@ VW.coo = plain({
       {t: 'For unexplained pressure loss, inspect both heater cores and investigate internal leaks in the block and heads. Do not drive with unresolved coolant loss. Once cold, release residual pressure per the tester instructions and remove the tester.',see:'RM000000V1Q009X',section:'Step 1(c) · unexplained loss', s: ['Heater radiator (heater core)', 'Rear heater radiator', 'Cylinder block', 'Cylinder head L', 'Cylinder head R']},
       {t: 'For the separate cap test, rinse off any debris and wet both valve surfaces with water or coolant. Attach the correct adapter. Hold the tester at least 30° above horizontal for both checks.',see:'RM000000XYW00EX',section:'Step 1 · wet valves and tester angle', s: ['Radiator cap'], 'isolated': true},
       {t: 'Pump slowly at a constant rate, one stroke every three seconds or slower. Air should escape through the vacuum valve. If it does not, replace the cap.',see:'RM000000XYW00EX',section:'Step 1(a) · vacuum valve', s: ['Radiator cap'], 'isolated': true},
-      {t: 'For the relief test, complete the first stroke within one second to close the vacuum valve. Then slow down. Read the peak pressure. Standard is 93–123 kPa. Replace below 78 kPa. Investigate readings outside the standard range.',see:'RM000000XYW00EX',section:'Step 1(b) · relief valve', s: ['Radiator cap'], 'isolated': true},
-      {t: 'Remove the adapter safely. Correct any leaks and restore coolant and cap when cold. Bleed if coolant was lost and repeat checks after repair.',see:'RM000001A4O000X',section:'Steps 2–3 · refill, bleed and recheck', s: ['Radiator cap', 'Radiator reserve tank'], r: ['Radiator cap', 'Radiator reserve tank']}],
+      {t: 'For the relief test, complete the first stroke within one second to close the vacuum valve. Then slow down. Read the peak pressure. Standard is 93 to 123 kPa. Replace below 78 kPa. Investigate readings outside the standard range.',see:'RM000000XYW00EX',section:'Step 1(b) · relief valve', s: ['Radiator cap'], 'isolated': true},
+      {t: 'Remove the adapter safely. Correct any leaks and restore coolant and cap when cold. Bleed if coolant was lost and repeat checks after repair.',see:'RM000001A4O000X',section:'Steps 2 to 3 · refill, bleed and recheck', s: ['Radiator cap', 'Radiator reserve tank'], r: ['Radiator cap', 'Radiator reserve tank']}],
     'Replace the thermostat': () => [
       {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000001A4O000X',section:'Step 1 · cool completely', s: ['Radiator', 'Radiator reserve tank']},
       {t: 'Follow the lifting and AHC precautions. Verify the stands or lift carry the load and the jack is clear of the guard. Support and remove the No. 1 engine under cover. Keep the small service covers with it.',see:'RM000000V2C003X',section:'Step 1 · see support diagram RM0000018UP000X', m: {'Engine under cover': [0, 0, -0.29], 'Engine under cover No.3': [0, 0, -0.29], 'Oil filter service cover': [0, 0, -0.29]}, o: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
       ...coolantWork('open', 'close'),
       {t: 'Support the inlet and attached lower radiator hose. Remove the three inlet nuts. Draw the water inlet off its studs. Keep strain off the hose.',see:'RM000000V2C003X',section:'Step 3(a)', m: {'Water inlet': [-0.05, -0.16, 0.03]}, o: ['Water inlet']},
-      {t: 'Remove the thermostat from its seat. Discard the gasket. Clean both seats without gouging them.',see:'RM000000V2C003X',section:'Steps 4(a)–(b)', m: {'Thermostat': [-0.03, -0.14, 0.03], 'Thermostat gasket': [-0.03, -0.14, 0.03]}, o: ['Thermostat', 'Thermostat gasket']},
-      {t: 'To test, read the thermostat stamp. Immerse the part in water and heat gradually, using a thermometer and hot-water protection. Opening must start at 80–84 °C (176–183 °F).',see:'RM000000V2A003X',section:'Steps 1(a)–(b) · opening temperature', s: ['Thermostat'], 'isolated': true},
-      {t: 'Check for at least 10 mm of lift at 95 °C (203 °F) and full closure below 40 °C (104 °F). Replace for any failed check. Never omit the thermostat to address overheating.',see:'RM000000V2A003X',section:'Steps 1(c)–(d) · lift and closure', s: ['Thermostat'], 'isolated': true},
-      {t: 'Fit a new gasket around the rim. Seat the thermostat in the housing with the jiggle valve straight up. Toyota allows 30° either side of vertical.',see:'RM000000V29003X',section:'Steps 1(a)–(b) · orientation', s: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], r: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], 'isolated': true, 'eye': [-0.12, -1, 0.2]},
+      {t: 'Remove the thermostat from its seat. Discard the gasket. Clean both seats without gouging them.',see:'RM000000V2C003X',section:'Steps 4(a) to (b)', m: {'Thermostat': [-0.03, -0.14, 0.03], 'Thermostat gasket': [-0.03, -0.14, 0.03]}, o: ['Thermostat', 'Thermostat gasket']},
+      {t: 'To test, read the thermostat stamp. Immerse the part in water and heat gradually, using a thermometer and hot-water protection. Opening must start at 80 to 84 °C (176 to 183 °F).',see:'RM000000V2A003X',section:'Steps 1(a) to (b) · opening temperature', s: ['Thermostat'], 'isolated': true},
+      {t: 'Check for at least 10 mm of lift at 95 °C (203 °F) and full closure below 40 °C (104 °F). Replace for any failed check. Never omit the thermostat to address overheating.',see:'RM000000V2A003X',section:'Steps 1(c) to (d) · lift and closure', s: ['Thermostat'], 'isolated': true},
+      {t: 'Fit a new gasket around the rim. Seat the thermostat in the housing with the jiggle valve straight up. Toyota allows 30° either side of vertical.',see:'RM000000V29003X',section:'Steps 1(a) to (b) · orientation', s: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], r: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], 'isolated': true, 'eye': [-0.12, -1, 0.2]},
       {t: 'Seat the inlet squarely. Tighten the three nuts to 19 N·m (14 ft·lbf). Check lower hose seating and clip retention.',see:'RM000000V29003X',section:'Step 2(a)', s: ['Water inlet'], r: ['Water inlet']},
       ...coolantWork('close', 'check'),
-      {t: 'When cold, restore the reservoir to FULL if needed. Inspect the system, including the new thermostat gasket, for leaks.',see:'RM000000V29003X',section:'Steps 3–4', s: ['Water inlet', 'Radiator reserve tank']},
+      {t: 'When cold, restore the reservoir to FULL if needed. Inspect the system, including the new thermostat gasket, for leaks.',see:'RM000000V29003X',section:'Steps 3 to 4', s: ['Water inlet', 'Radiator reserve tank']},
       {t: 'Once safe to work underneath, refit the No. 1 under cover. Confirm the hardware is secure. Restore normal height control after lowering.',see:'RM000000V29003X',section:'Step 5', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
-      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1–2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
+      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
     'Replace the water pump': () => [
-      {t: 'Read all pump and timing figures. This sequence combines the shared access. Stop if the engine has lost timing or the correct tools are unavailable.',see:'RM000000V28003X',section:'Steps 1–10 · shared access and timing belt', s: ['Water pump', 'Timing belt'], a: 0},
+      {t: 'Read all pump and timing figures. This sequence combines the shared access. Stop if the engine has lost timing or the correct tools are unavailable.',see:'RM000000V28003X',section:'Steps 1 to 10 · shared access and timing belt', s: ['Water pump', 'Timing belt'], a: 0},
       ...timingWork('check', 'drain'),
       ...coolantWork('open', 'close'),
       ...timingWork('intake', 'inspect'),
@@ -172,16 +172,16 @@ VW.coo = plain({
       {t: 'Use the pump figure to identify five bolts, two stud bolts and one nut. Support the pump and remove its fasteners.',see:'RM000000V28003X',section:'Step 13(a) · fasteners', s: ['Water pump'], 'eye': [-1, 0.05, 0]},
       {t: 'Separate the pump from the block and bypass pipe. Discard the pump gasket.',see:'RM000000V28003X',section:'Step 13(a) · pump and gasket', m: {'Water pump': [-0.22, 0, 0], 'Water pump gasket': [-0.22, 0, 0]}, o: ['Water pump', 'Water pump gasket']},
       {t: 'Remove the old O-ring from the long bypass pipe. Keep debris out. Inspect the pipe end and block face for damage.',see:'RM000000V28003X',section:'Step 13(b) · pipe seal', m: {'Water bypass pipe O-ring': [-0.04, 0, 0]}, o: ['Water bypass pipe O-ring']},
-      {t: 'Fit a new O-ring to the bypass pipe. Wet the O-ring with soapy water. This small ring seals at the back of the pump.',see:'RM000000V25003X',section:'Steps 1(a)–(b)', s: ['Water bypass pipe O-ring', 'Water bypass pipe'], r: ['Water bypass pipe O-ring', 'Water bypass pipe'], 'isolated': true},
-      {t: 'Set a new pump gasket in place. Engage the pipe squarely without rolling its O-ring. Seat the pump against the block.',see:'RM000000V25003X',section:'Steps 1(c)–(d)', s: ['Water pump', 'Water pump gasket', 'Water pump rotor'], r: ['Water pump', 'Water pump gasket', 'Water pump rotor']},
+      {t: 'Fit a new O-ring to the bypass pipe. Wet the O-ring with soapy water. This small ring seals at the back of the pump.',see:'RM000000V25003X',section:'Steps 1(a) to (b)', s: ['Water bypass pipe O-ring', 'Water bypass pipe'], r: ['Water bypass pipe O-ring', 'Water bypass pipe'], 'isolated': true},
+      {t: 'Set a new pump gasket in place. Engage the pipe squarely without rolling its O-ring. Seat the pump against the block.',see:'RM000000V25003X',section:'Steps 1(c) to (d)', s: ['Water pump', 'Water pump gasket', 'Water pump rotor'], r: ['Water pump', 'Water pump gasket', 'Water pump rotor']},
       {t: 'Fit all five 35 mm bolts, both stud bolts and the nut. Tighten evenly in several passes. Bolts take 21 N·m. Stud bolts and nut take 18 N·m. Use the SI values on the component drawing. The alternate units in step 1(d) conflict.',see:'RM000000V25003X',section:'Step 1(d) · follow N·m and verify on the plate', s: ['Water pump'], 'eye': [-1, 0, 0]},
       {t: 'Clean the housing groove and both mating faces. Remove packing residue and debris. Use non-residue solvent and keep oil off both faces. Have the new O-ring, tools and bolts ready.',see:'RM000000V25003X',section:'Step 2(a)', s: ['Water inlet housing', 'Water pump']},
-      {t: 'Follow the illustrated groove at the pump face. Apply a 2–3 mm bead of Toyota or Three Bond 1282B, or equivalent. Assemble within five minutes. If that time elapses, remove it and reapply fresh material.',see:'RM000000V25003X',section:'Step 2(b) · bead and assembly time', s: ['Water inlet housing', 'Water inlet housing seal packing'], 'isolated': true, 'eye': [1, 0, 0.06]},
-      {t: 'Fit the other new O-ring to the round housing end. Wet it with soapy water and slide that end into the front bypass joint. Protect the bead beside it.',see:'RM000000V25003X',section:'Steps 2(c)–(e) · housing seal', s: ['Water inlet housing', 'Water inlet housing O-ring', 'Water bypass joint, front']},
+      {t: 'Follow the illustrated groove at the pump face. Apply a 2 to 3 mm bead of Toyota or Three Bond 1282B, or equivalent. Assemble within five minutes. If that time elapses, remove it and reapply fresh material.',see:'RM000000V25003X',section:'Step 2(b) · bead and assembly time', s: ['Water inlet housing', 'Water inlet housing seal packing'], 'isolated': true, 'eye': [1, 0, 0.06]},
+      {t: 'Fit the other new O-ring to the round housing end. Wet it with soapy water and slide that end into the front bypass joint. Protect the bead beside it.',see:'RM000000V25003X',section:'Steps 2(c) to (e) · housing seal', s: ['Water inlet housing', 'Water inlet housing O-ring', 'Water bypass joint, front']},
       {t: 'Seat the inlet and housing. Install A and B in the illustrated positions. Tighten alternately to 18 N·m. Reconnect the housing hose and secure the clip.',see:'RM000000V25003X',section:'Step 2(f) · bolt A and B lengths', s: ['Water inlet housing', 'Water inlet', 'Thermostat', 'Thermostat gasket', 'Water inlet housing O-ring', 'Water inlet housing seal packing', 'Oil cooler hose, upper'], r: ['Water inlet housing', 'Water inlet', 'Thermostat', 'Thermostat gasket', 'Water inlet housing O-ring', 'Water inlet housing seal packing', 'Oil cooler hose, upper']},
       {t: 'Install the No. 2 timing idler with its bolt at 34.5 N·m (25 ft·lbf). Check for smooth rotation. Confirm the timing pulleys are dry.',see:'RM000000V25003X',section:'Step 3(a)', s: ['Timing belt idler No.2'], r: ['Timing belt idler No.2']},
       ...timingWork('align', 'reconnect'),
-      {t: 'Confirm the timing checks, full mechanical installation, clamp locations, wiring and any sealant requirements. Account for lost ATF and prepare the WS level check before running.',see:'RM000000V25003X',section:'Steps 4–11 · reassembly and fluid checks', s: ['Water pump', 'Radiator', 'Timing belt']},
+      {t: 'Confirm the timing checks, full mechanical installation, clamp locations, wiring and any sealant requirements. Account for lost ATF and prepare the WS level check before running.',see:'RM000000V25003X',section:'Steps 4 to 11 · reassembly and fluid checks', s: ['Water pump', 'Radiator', 'Timing belt']},
       ...coolantWork('close', 'bleed'),
       ...timingWork('reconnect', 'fill'),
       ...coolantWork('bleed'),
@@ -189,7 +189,7 @@ VW.coo = plain({
   },
   SYM:{
     'The gauge climbs or steam appears':[
-      'Pull over safely. Use hazard lights, Park and the parking brake. Switch off A/C. Follow the emergency instructions on pages 274–275 of the owner’s manual.',
+      'Pull over safely. Use hazard lights, Park and the parking brake. Switch off A/C. Follow the emergency instructions on pages 274 to 275 of the owner’s manual.',
       'With steam or boiling over, stop the engine. Keep the hood closed until steam stops. Never open a hot cap.',
       'Without steam or boil-over, Toyota calls for a visual check while idling. Keep clear of the fan and belts. Shut down immediately for a failed belt or visible coolant leak. If unsure, stop and arrange assistance.',
       'After full cool-down, investigate any loss of coolant before driving. A major leak or continued overheating requires service.'],
@@ -220,7 +220,7 @@ VW.coo = plain({
   CP:{P0115:'Engine coolant temperature sensor',P0116:'Engine coolant temperature sensor',P0117:'Engine coolant temperature sensor',P0118:'Engine coolant temperature sensor',P0125:'Thermostat',P0128:'Thermostat'},
   src:`<section><details><summary>Sources and limits</summary>
     <p>US 2006 Toyota RM0010U, cooling system, ECT sensor and SFI. P0125 uses the May 2005 to January 2006 article. See each repair for links to the illustrated procedures.</p>
-    <p>Owner’s manual OM60B63U, pp. 274–275, 316–317 and 341. The 2006 Scheduled Maintenance Guide at 100,000 miles, footnote 5, sets the coolant interval.</p>
+    <p>Owner’s manual OM60B63U, pp. 274 to 275, 316 to 317 and 341. The 2006 Scheduled Maintenance Guide at 100,000 miles, footnote 5, sets the coolant interval.</p>
     <p>U.S. water piping catalog, dual heater arrangement. The early 2UZ-FE new-car features diagram informs the engine flow only. Branch paths, motion and line colors are illustrative. Symptom suggestions supplement Toyota’s checks.</p>
     </details></section>`
 });
@@ -229,7 +229,7 @@ function coolDraw(){
   $('ctv').textContent=(t+' °C ('+Math.round(t*1.8+32)+' °F)').replaceAll('-','−');
   $('cto').textContent=t<40?'Fully closed':t<80?'Below opening range':t<=84?'Opening range':t===95?'At least 10 mm lift':'Above opening range';
   $('ctw').textContent=t<80?'Bypass':t<=84?'Transition':'Radiator';
-  $('ctr').textContent=t===20?'2.32–2.59 kΩ':t===80?'310–326 Ω':'Test at 20 or 80 °C';
+  $('ctr').textContent=t===20?'2.32 to 2.59 kΩ':t===80?'310 to 326 Ω':'Test at 20 or 80 °C';
 }
 
 // Reuse the cap, drain, fill and bleed operations after other work.

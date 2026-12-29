@@ -274,7 +274,7 @@ function pinDraw(code,i,n) {
     const byWire=new Map();
     for(const link of links)if(link.sys===SY||!byWire.has(link.w))byWire.set(link.w,link);
     for(const {sys,c,i,w,name} of byWire.values()){
-      const b=pinsButton([w.s || w.p, wireCode(w,code+'-'+n) || '—', name].join('   ·   '),()=>{
+      const b=pinsButton([w.s || w.p, wireCode(w,code+'-'+n) || '-', name].join('   ·   '),()=>{
         $('pinDialog').close(); nav(sys);openTab('wire');wireSet(c,true);
         ww=i;wire3d();wireText();wireLook();
         $('wsay').scrollIntoView({block:'nearest'});

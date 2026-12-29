@@ -1,6 +1,6 @@
 """Parts that only the VVT-i engine has: timing tubes, vane rotors, oil control valves, VVT sensors, camshaft gears and caps, oil jets,
 intake air control valves (ACIS) and secondary air.
-See Toyota RM0010U SMV003X–SMR003X and NCF275U pp.47, 64–69.
+See Toyota RM0010U SMV003X to SMR003X and NCF275U pp.47, 64 to 69.
 Camshaft drive parts are in lc_camdrive.
 The early U.S. 2006 air injection variant, including its reference
 drawings and connections, is in lc_airpump.
@@ -137,7 +137,7 @@ def ocv_screen(s):
         turn('gauze',q,axis,[(a,3.93),(a,4.08),(a+.25,4.08),(a+.25,3.93)],DARK,20)
 
 def control():
-    # RM0010U engine control, EM0011U ECS 10–11. Socket tails, head
+    # RM0010U engine control, EM0011U ECS 10 to 11. Socket tails, head
     # clearances and oil ports are illustrative. C31 is a separate sender.
     from lc_engine_plugs import connector
     u=P_(1,0,0)

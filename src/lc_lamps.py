@@ -365,7 +365,7 @@ def wiring(N,SEG):
             if k=='fog':SEG.append(('Engine room No.4 wire',4,'FGB',[],node))
             else:SEG.append(('Engine room main wire',4.3,'FL' if s==1 else 'FR',[],node))
 
-# EM0011U HL p.2, TL p.1, TSHWL pp.1–2 and FFL p.1.
+# EM0011U HL p.2, TL p.1, TSHWL pp.1 to 2 and FFL p.1.
 # Entries are in terminal order as numbered on the EWD mating face.
 COLORS={'H1':('W-R','R-G'),'H2':('W-B','R-L'),
         'H3':('W-R','R-Y'),'H4':('W-B','R-B'),

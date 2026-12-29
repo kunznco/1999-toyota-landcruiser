@@ -1,6 +1,6 @@
 """U.S. 2006 fusible link block, adjacent to the battery positive post.
 
-EM0011U PS 1 gives the two separate paths off the clamp. F15–F19 and
+EM0011U PS 1 gives the two separate paths off the clamp. F15 to F19 and
 their relative cavity layouts come from 2UZFEL-P1 and the connector
 index. 82620-60030 and installed photographs inform the case and cap.
 Dimensions, the internal bends and the order of plugs along the exit

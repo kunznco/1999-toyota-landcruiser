@@ -1,4 +1,4 @@
-"""60/40 second row. RM0010U A8N/A8S, A8O/A8T, 18Y5, OM60B63U pp. 41–43.
+"""60/40 second row. RM0010U A8N/A8S, A8O/A8T, 18Y5, OM60B63U pp. 41 to 43.
 Each section has two covered pivot feet and four body bolts. The
 movable hook caps are stored on the seat. Leave the striker surrounds
 on the floor when the base is swung up. Pivots, hook pitch and bracket
@@ -143,7 +143,7 @@ def stored(side,ys):
              (2461,746),(2456,751),(2458,756),(2480,758),(2499,761))],2.3,
              WEB,G,8,squash=(5.4,.7),up=(0,0,1),transport=True)
 TETHER='Child restraint tether bracket'
-# The 2006 US owner’s manual, pp. 94–97, identifies three top tether
+# The 2006 US owner’s manual, pp. 94 to 97, identifies three top tether
 # locations and only two lower pairs. All positions are approximate.
 # No.1 is the second row. Both lower pairs are on the wider left section.
 CRS=[(2726,387),(2773,44),(2726,-387)]

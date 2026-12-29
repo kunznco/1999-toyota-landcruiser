@@ -174,7 +174,7 @@ def phaser(c,s):
         ring('face ring',c,-273.97,-273.79,39.2,40.03,BLACK,64)
 
 def nose(c):
-    # RM SLX004X §12: main journal 26.954–26.970, stub 30.984–31.000.
+    # RM SLX004X §12: main journal 26.954 to 26.970, stub 30.984 to 31.000.
     # Oil grooves on the portion inside the timing tube.
     turn('journal',c,X,[(-340,6.29),(-340,13.4),(-320.92,13.4),
        (-320.76,15.17),(-319,INTAKE_R),(-301,INTAKE_R),(-300,14.6),

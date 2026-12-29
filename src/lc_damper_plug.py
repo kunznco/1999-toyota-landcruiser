@@ -1,4 +1,4 @@
-"""D29–D32 plug and actuator receptacle, EM0011U AHCS sheets 2 and 3.
+"""D29 to D32 plug and actuator receptacle, EM0011U AHCS sheets 2 and 3.
 
 The five-way plug is 90980-11960. Toyota's mating face and the
 opposite actuator face in RM000001DUF000X are mirror images. Use the

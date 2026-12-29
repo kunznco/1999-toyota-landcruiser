@@ -1,7 +1,7 @@
 """Rear door handoffs at the center pillars, U.S. 2006 UZJ100.
 
-EM0011U BodyL-W1 pp.1–2, PW pp.2–4,7, WDLC pp.3–4, IL p.3,
-AS and AS-NS pp.3–4. Two parallel plugs share each loom, with
+EM0011U BodyL-W1 pp.1 to 2, PW pp.2 to 4,7, WDLC pp.3 to 4, IL p.3,
+AS and AS-NS pp.3 to 4. Two parallel plugs share each loom, with
 the speaker leads changing color at BC3. Plug position, attachment,
 fan-out and wire diameters are illustrative. Read pin numbers at
 the mating face in the EWD, not from the installed backs.

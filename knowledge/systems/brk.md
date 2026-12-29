@@ -7,7 +7,7 @@ A pump stores brake fluid under high pressure in an accumulator. When you press 
 ## Where the values come from
 
 Where the values come from
-2006 U.S. RM0010U supplies the service limits and steps. See RM000001EZD000X, RM000001EZF000X, RM0000018DJ000X, RM0000019ZG000X and RM0000018DF000X. Use the diagrams cited in each repair. For warnings, see the U.S. owner’s manual , pages 126, 231–234 and 319.
+2006 U.S. RM0010U supplies the service limits and steps. See RM000001EZD000X, RM000001EZF000X, RM0000018DJ000X, RM0000019ZG000X and RM0000018DF000X. Use the diagrams cited in each repair. For warnings, see the U.S. owner’s manual , pages 126, 231 to 234 and 319.
 Wheel nuts are 131 N·m (97 ft·lbf) for this U.S. vehicle. Follow the owner’s manual and the 2006 tire and wheel specifications. Use the metric dimensions where printed equivalents differ. In particular, 16.0 mm is about 0.630 in and the switch clearance is 1.9 mm (0.075 in).
 Read the VSC precautions (RM0000019JX000X), DTC and reset procedure (RM000001A5O000X), ordinary codes (RM000001A5E000X), test mode checks (RM000001A5P000X), terminal table (RM000001A5F000X), fail-safe chart (RM000001A5R000X) and zero point calibration (RM000001A55000X). Record codes and freeze frames from every system before disturbing connections. Use the named warning lamp to interpret each blink number. The test mode codes belong to the sensor check. Complete the specified check before diagnosing those results as faults.
 After changing the skid ECU, combined yaw and deceleration sensor, master cylinder or front alignment, follow the applicable calibration steps. Fit all parts, verify P and straight-ahead steering and keep the truck stationary on a surface less than 1° from level with the engine off. Clearing codes does not perform calibration.
@@ -47,7 +47,7 @@ Factory pedal load
 Charged, pump stopped Pressure released
 Factory test points from RM0000019ZG000X, step 1. Use the exact loads. Bars show allowed ranges and dots show minima or zero. The pressure conversions below use the factory metric values.
 Pressure test conditions
-Shop test only. Secure the truck, check for 10–14 V battery voltage, turn the ignition OFF and discharge the booster with more than 40 pedal strokes. Use SST 09709-29018 and a pedal effort gauge. Bleed before measurement. Step 1(d) follows release and precedes switching ON, despite its ambiguous heading. For 1(e), turn the ignition ON and wait for the pump to stop. After removing the gauges restore the closed system, bleed, check for leaks and verify braking.
+Shop test only. Secure the truck, check for 10 to 14 V battery voltage, turn the ignition OFF and discharge the booster with more than 40 pedal strokes. Use SST 09709-29018 and a pedal effort gauge. Bleed before measurement. Step 1(d) follows release and precedes switching ON, despite its ambiguous heading. For 1(e), turn the ignition ON and wait for the pump to stop. After removing the gauges restore the closed system, bleed, check for leaks and verify braking.
 Check measured values
 Use the thinnest lining or disc reading. Enter lining only, excluding backing plates. Leave unmeasured fields empty. A measurement within limits cannot establish that the brakes are safe.
 Unit Millimeters Inches
@@ -66,8 +66,8 @@ Rear disc runout | | 0.10 mm
 Parking brake lining | 4.0 mm | 1.0 mm
 Parking brake drum | 230 mm | 231 mm
 Shoe to lever | | <0.25 mm
-Pedal height | | 183.7–193.7 mm
-Pedal free play | | 1.0–6.0 mm
+Pedal height | | 183.7 to 193.7 mm
+Pedal free play | | 1.0 to 6.0 mm
 Pedal reserve | | >116 mm
 
 ## Repairs
@@ -110,19 +110,19 @@ The hydraulic brake booster can retain pressure with the ignition off. Use the s
 5. Loosen wheel nuts on the ground. For a shop jack follow Toyota’s lift article, including chocks before parking brake release and transmission N. Secure on stands and remove the wheel. Keep feet off the pedal with pads or calipers out. · RM0000018UP000X Steps 1 and 3, jack and stands
 6. Wear eye protection and gloves. Control brake dust with approved wet methods or an enclosed HEPA system. Avoid compressed air and dry brushing. Keep dirt, fluid and grease off friction faces. · [EPA-brakes](<https://www.epa.gov/asbestos/current-best-practices-preventing-asbestos-exposure-among-brake-and-clutch-repair-0>) Work Practices to Follow, brake dust
 7. Check through the caliper window, then measure the lining alone after removal. Replace at 1.0 mm or less or if contaminated or damaged. New lining is 11.5 mm. Investigate uneven wear. · RM0000018DT000X Step 2(a), front lining thickness
-8. Record the installed orientation. Remove the wire clip, withdraw the two pad pins and release the two pad retainer clips. · RM0000018DV000X Step 4(a–b), clip, pins and retainer clips
+8. Record the installed orientation. Remove the wire clip, withdraw the two pad pins and release the two pad retainer clips. · RM0000018DV000X Step 4(a to b), clip, pins and retainer clips
 9. Lift out both pads, both anti-squeal shims and the two piston retainers. Keep track of the two retainer clips. Clean the clips and inspect for wear, cracks, corrosion, distortion and spring tension. Replace any suspect hardware. · RM0000018DV000X Step 4(c) and notice, pad hardware
 10. Micrometer the disc on the swept surface at several positions. New is 32.0 mm, minimum 30.0 mm. A thin or damaged disc requires separate front hub service. This disc bolts behind the hub. · RM0000018DT000X Step 3(a), front disc thickness
-11. To check runout follow the hub procedure first. Limits for hub axial play and face deviation are each 0.05 mm. With the hub and disc secured, dial-indicate 10 mm in from the outer rim. Maximum disc runout is 0.07 mm. · RM0000018DX000X Step 1(a–b), hub checks and disc runout
+11. To check runout follow the hub procedure first. Limits for hub axial play and face deviation are each 0.05 mm. With the hub and disc secured, dial-indicate 10 mm in from the outer rim. Maximum disc runout is 0.07 mm. · RM0000018DX000X Step 1(a to b), hub checks and disc runout
 12. Inspect pistons, boots and hose for damage or leaks. Using a suitable pad spreader, press all four pistons back evenly while restraining opposing pistons. Monitor reservoir rise. Avoid pinching boots. · RM0000018DS000X Step 3(a), front piston control
 13. Never force a sticking piston. If needed, remove the caliper bleeder cap, attach a hose and open the plug to release fluid while retracting. Close before relaxing the tool. Tighten to 11 N·m and refit the cap. Repair any restriction and complete brake bleeding afterward. · RM0000018DS000X Step 3(a) hint, bleeder if difficult
-14. Fit the two retainers to the pistons as illustrated. Fit new anti-squeal shims with new pads. Apply disc brake grease sparingly to both sides of each shim at the marked contacts. Keep disc and lining dry. · RM0000018DS000X Step 3(b–c), retainers, shims and grease
+14. Fit the two retainers to the pistons as illustrated. Fit new anti-squeal shims with new pads. Apply disc brake grease sparingly to both sides of each shim at the marked contacts. Keep disc and lining dry. · RM0000018DS000X Step 3(b to c), retainers, shims and grease
 15. Apply disc brake grease sparingly at the pad contacts marked by the open arrows on the components plate. Install both pads with the dry linings toward the disc. Check the retainers sit against the pistons. · RM0000018DU000X Figure 1, pad orientation and grease arrows
 16. Refit both retainer clips and the two pad pins. Engage the wire clip in both pins and check that the hardware is captured and clear of the disc. · RM0000018DS000X Step 3(e), springs, clip and pins
 17. Check the assembled hardware and hose routing. If the union was opened, follow the hose article, renew both gaskets and torque to 30 N·m. Repeat on the opposite side only after reassembly. Avoid moving the pedal until all pad sets and calipers are secure. · RM0000018DS000X Steps 2 and 3(a), hose and pad sequence
-18. Seat pads with gentle pedal strokes, reservoir capped. Follow “Bleed the brakes” for line bleeding, final pressure release and fluid level. Booster bleeding is conditional. Check for leakage and drag before fitting wheels. · RM0000018DS000X Steps 4–8, fluid, bleeding and leak test
+18. Seat pads with gentle pedal strokes, reservoir capped. Follow “Bleed the brakes” for line bleeding, final pressure release and fluid level. Booster bleeding is conditional. Check for leakage and drag before fitting wheels. · RM0000018DS000X Steps 4 to 8, fluid, bleeding and leak test
 19. Remove any temporary nuts. Clean the mating faces. Start the wheel nuts by hand on clean dry threads. Snug in a star, lower safely, secure in P and tighten progressively in a star to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001EH6000X Hub nut torque
-20. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a–c), pedal reserve distance
+20. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a to c), pedal reserve distance
 
 #### Scope and references
 
@@ -158,7 +158,7 @@ Pad-only sequence with the hose connected. Have a hanger ready. Keep the slide f
 
 > If BRAKE stays on after releasing the parking brake with the engine running, comes on with the buzzer or stays on with ABS, press firmly, stop safely at once and arrange recovery. The booster retains high pressure after shutdown. Keep the reservoir capped during pedal strokes. For service park level, chock the wheels and support the truck securely.
 
-Use Rear Brake components for the shim stack, installation steps 2–5 for pad work and step 6 if the union is opened. Seat the hose lock and use two new gaskets in that case. For rear disc removal use Parking Brake Assembly.
+Use Rear Brake components for the shim stack, installation steps 2 to 5 for pad work and step 6 if the union is opened. Seat the hose lock and use two new gaskets in that case. For rear disc removal use Parking Brake Assembly.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -184,20 +184,20 @@ The hydraulic brake booster can retain pressure with the ignition off. Use the s
 5. Loosen wheel nuts on the ground. For a shop jack follow Toyota’s lift article, including chocks before parking brake release and transmission N. Secure on stands and remove the wheel. Keep feet off the pedal with pads or calipers out. · RM0000018UP000X Steps 1 and 3, jack and stands
 6. Wear eye protection and gloves. Control brake dust with approved wet methods or an enclosed HEPA system. Avoid compressed air and dry brushing. Keep dirt, fluid and grease off friction faces. · [EPA-brakes](<https://www.epa.gov/asbestos/current-best-practices-preventing-asbestos-exposure-among-brake-and-clutch-repair-0>) Work Practices to Follow, brake dust
 7. Check through the caliper window, then measure the lining alone after removal. Replace at 1.0 mm or less or if contaminated or damaged. New lining is 12.0 mm. Investigate uneven wear. · RM0000018DN000X Step 2(a), rear lining thickness
-8. Hold each sliding pin while removing its bolt. Lift off the caliper and suspend it securely without twisting or loading the hose. Leave the torque plate in place. · RM0000018DP000X Step 5(a–c), hold the sliding pin
-9. Remove both pads, the inner and outer shim on each pad and all four support plates. Preserve orientation. Clean and check plates. Replace any bent, cracked, worn, corroded or weak plate. · RM0000018DP000X Steps 6–8, pads, shims and four plates
+8. Hold each sliding pin while removing its bolt. Lift off the caliper and suspend it securely without twisting or loading the hose. Leave the torque plate in place. · RM0000018DP000X Step 5(a to c), hold the sliding pin
+9. Remove both pads, the inner and outer shim on each pad and all four support plates. Preserve orientation. Clean and check plates. Replace any bent, cracked, worn, corroded or weak plate. · RM0000018DP000X Steps 6 to 8, pads, shims and four plates
 10. Verify free sliding pins, intact boots and a sound mounting. Correct any sticking or damage before assembly. Separate the torque plate only for disc or mounting service. · RM0000018DO000X Figure 2, guide hardware and mounting
 11. Measure on the swept faces with a micrometer. New thickness is 18.0 mm. Replace below 16.0 mm. Before a runout test, follow Rear Axle Shaft for the disc-off checks. Maximums are 0.06 mm play and 0.05 mm flange deviation. · RM0000018DN000X Step 4(a), rear disc metric limit
-12. Use two temporary hub nuts to seat the disc for this test. Dial-indicate 10 mm from the outer rim. Limit 0.10 mm. Reindex on clean faces to minimize runout. Remove the nuts. Correct excessive runout or replace the disc before continuing. Keep at least 16.0 mm. · RM0000018DR000X Steps 1 and 2(a–d), disc seating and runout
-13. Install the four support plates. Use new shims with new pads. Apply disc brake grease sparingly to both faces of each inner shim only and fit inner then outer shim to each pad. Match Toyota’s orientation. · RM0000018DM000X Steps 2–3, supports and inner shim grease
+12. Use two temporary hub nuts to seat the disc for this test. Dial-indicate 10 mm from the outer rim. Limit 0.10 mm. Reindex on clean faces to minimize runout. Remove the nuts. Correct excessive runout or replace the disc before continuing. Keep at least 16.0 mm. · RM0000018DR000X Steps 1 and 2(a to d), disc seating and runout
+13. Install the four support plates. Use new shims with new pads. Apply disc brake grease sparingly to both faces of each inner shim only and fit inner then outer shim to each pad. Match Toyota’s orientation. · RM0000018DM000X Steps 2 to 3, supports and inner shim grease
 14. Fit the two pads to the mounting, linings toward the disc. Keep grease and oil off the swept and friction surfaces. · RM0000018DM000X Step 4(a) and notice, facing surfaces
 15. Inspect pistons, boots and hose for damage or leaks. Using a suitable pad spreader, press the piston straight back. Monitor reservoir rise. Avoid pinching boots. · RM0000018DM000X Step 5(a), press in the piston
 16. Never force a sticking piston. If needed, remove the caliper bleeder cap, attach a hose and open the plug to release fluid while retracting. Close before relaxing the tool. Tighten to 11 N·m and refit the cap. Repair any restriction and complete brake bleeding afterward. · RM0000018DM000X Step 5(a) hint, bleeder if difficult
 17. Lay the caliper over the pads without trapping boots. Hold each sliding pin and tighten the two caliper bolts to 26 N·m. The larger torque plate bolts have a separate specification. · RM0000018DM000X Step 5(b), two slide bolts
 18. Check hose routing. If the union was opened, seat the hose lock in its hole, use two new gaskets and torque to 30 N·m. Repeat on the opposite side after reassembly. Keep off the pedal until all pads and calipers are secure. · RM0000018DM000X Step 6(a) and hint, hose lock and gaskets
-19. Seat pads with gentle pedal strokes, reservoir capped. Follow “Bleed the brakes” for line bleeding, final pressure release and fluid level. Booster bleeding is conditional. Check for leakage and drag before fitting wheels. · RM0000018DM000X Steps 7–11, fluid, bleeding and leak test
+19. Seat pads with gentle pedal strokes, reservoir capped. Follow “Bleed the brakes” for line bleeding, final pressure release and fluid level. Booster bleeding is conditional. Check for leakage and drag before fitting wheels. · RM0000018DM000X Steps 7 to 11, fluid, bleeding and leak test
 20. Remove any temporary nuts. Clean the mating faces. Start the wheel nuts by hand on clean dry threads. Snug in a star, lower safely, secure in P and tighten progressively in a star to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001EH6000X Hub nut torque
-21. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a–c), pedal reserve distance
+21. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a to c), pedal reserve distance
 
 #### Scope and references
 
@@ -251,39 +251,39 @@ The hydraulic brake booster can retain pressure with the ignition off. Use the s
 #### Rear left · Rear right
 
 1. Initially secure in P on firm level ground. Chock both sides of the wheels that stay down. If fitted, select AHC height N, switch height control OFF and confirm its lamp. Switch ignition OFF, prevent restart and wait for movement to stop. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Page 162, disable AHC before jacking
-2. Before lifting, secure the front wheels with chocks in both directions. Only then release the parking brake. Plan to support both sides of the rear for adjustment. Work one side at a time and record hardware positions on both sides. · RM0000018UP000X Step 3(c–f), chocks and parking brake
+2. Before lifting, secure the front wheels with chocks in both directions. Only then release the parking brake. Plan to support both sides of the rear for adjustment. Work one side at a time and record hardware positions on both sides. · RM0000018UP000X Step 3(c to f), chocks and parking brake
 3. Loosen wheel nuts on the ground. For a shop jack follow Toyota’s lift article, including chocks before parking brake release and transmission N. Secure on stands and remove the wheel. Keep feet off the pedal with pads or calipers out. · RM0000018UP000X Steps 1 and 3, jack and stands
 4. Wear eye protection and gloves. Control brake dust with approved wet methods or an enclosed HEPA system. Avoid compressed air and dry brushing. Keep dirt, fluid and grease off friction faces. · [EPA-brakes](<https://www.epa.gov/asbestos/current-best-practices-preventing-asbestos-exposure-among-brake-and-clutch-repair-0>) Work Practices to Follow, brake dust
-5. Remove the two torque plate bolts and washers. Hang the caliper and torque plate together from a secure support. Leave the hose connected and free of tension or twists. · RM0000018E0000X Step 2(a–b), suspend complete caliper
-6. Mark the disc to the hub. If it binds, back off the shoe adjuster through the access hole until free. Check for seized linkage. Forcing against the shoes can break hold-downs. · RM0000018E0000X Step 3(a–b) and hint, binding disc
+5. Remove the two torque plate bolts and washers. Hang the caliper and torque plate together from a secure support. Leave the hose connected and free of tension or twists. · RM0000018E0000X Step 2(a to b), suspend complete caliper
+6. Mark the disc to the hub. If it binds, back off the shoe adjuster through the access hole until free. Check for seized linkage. Forcing against the shoes can break hold-downs. · RM0000018E0000X Step 3(a to b) and hint, binding disc
 7. Pull off the disc and inspect the inner drum. To change only the disc, retain sound shoe hardware and go to the drum measurements, then refit the disc and set clearances. · RM0000018E0000X Step 3(b), remove rear disc
-8. For shoe work, use eye protection and control spring energy. Follow the side-specific layout. With needle-nose pliers remove the spring and tension spring, then remove both shoe return springs with Toyota tool 09717-20010. · RM0000018E0000X Steps 4–5, tension and return springs
-9. Take out the shoe strut and its spring. Slide the rear shoe out enough to remove the adjuster and remaining tension spring. Keep the adjusting mechanism oriented for this side. · RM0000018E0000X Steps 6 and 7(a–b), strut and adjuster
+8. For shoe work, use eye protection and control spring energy. Follow the side-specific layout. With needle-nose pliers remove the spring and tension spring, then remove both shoe return springs with Toyota tool 09717-20010. · RM0000018E0000X Steps 4 to 5, tension and return springs
+9. Take out the shoe strut and its spring. Slide the rear shoe out enough to remove the adjuster and remaining tension spring. Keep the adjusting mechanism oriented for this side. · RM0000018E0000X Steps 6 and 7(a to b), strut and adjuster
 10. Remove the two hold-down cups, spring and pin at the rear shoe. Slide the front shoe out, disconnect the short No. 2 cable from its lever and release its hold-down assembly. · RM0000018E0000X Steps 7(c) and 8, hold-downs and cable
-11. Measure each lining alone. New is 4.0 mm. Replace at 1.0 mm or less or for severe or uneven wear. Inspect all hardware, the boot and both cables for wear, binding, rust or damage. · RM0000019XF000X Steps 1–2, wear and lining thickness
-12. Gauge the drum bore in the disc. New is 230 mm, maximum 231 mm. Replace an oversize disc. Check full shoe contact with chalk and remove the chalk afterward. Use replacement shoes or specialist service if contact is poor. · RM0000019XF000X Steps 3–4, drum bore and chalk contact
-13. For shoe renewal, remove the C-washer and transfer the shim and lever. Use a new C-washer. Measure lever clearance with a feeler gauge. It must be below 0.25 mm. Select a 0.3, 0.4, 0.5, 0.6 or 0.9 mm shim as required and recheck. · RM0000019XF000X Step 5(a–b), lever clearance and shims
+11. Measure each lining alone. New is 4.0 mm. Replace at 1.0 mm or less or for severe or uneven wear. Inspect all hardware, the boot and both cables for wear, binding, rust or damage. · RM0000019XF000X Steps 1 to 2, wear and lining thickness
+12. Gauge the drum bore in the disc. New is 230 mm, maximum 231 mm. Replace an oversize disc. Check full shoe contact with chalk and remove the chalk afterward. Use replacement shoes or specialist service if contact is poor. · RM0000019XF000X Steps 3 to 4, drum bore and chalk contact
+13. For shoe renewal, remove the C-washer and transfer the shim and lever. Use a new C-washer. Measure lever clearance with a feeler gauge. It must be below 0.25 mm. Select a 0.3, 0.4, 0.5, 0.6 or 0.9 mm shim as required and recheck. · RM0000019XF000X Step 5(a to b), lever clearance and shims
 14. If the bellcrank binds, stop and service it per the removal diagram before adjusting. Use new C-washers wherever removed. Its two bracket bolts tighten to 13 N·m. The stopper locknut uses a different torque. · RM0000018DZ000X Component plate, bellcrank bolts and clips
 15. Use high-temperature grease only at the indicated backing plate contact pads. Apply lithium soap base glycol grease to the specified lever pivot and bellcrank pin and boot contacts. Refer to the two arrow types on the components drawing. Keep linings and drum clean. · RM0000018DZ000X Component plate, two grease symbols
-16. Fit the front shoe and hold-down hardware, hook up the short cable and seat the shoe. Refit rear hold-down hardware, the lower tension spring and adjuster with the star wheel aligned to its access hole. Seat the rear shoe. · RM0000018E0000X Steps 7–8 in reverse, both shoes
+16. Fit the front shoe and hold-down hardware, hook up the short cable and seat the shoe. Refit rear hold-down hardware, the lower tension spring and adjuster with the star wheel aligned to its access hole. Seat the rear shoe. · RM0000018E0000X Steps 7 to 8 in reverse, both shoes
 17. Install the strut and spring as recorded. Verify all notches engage the webs and lever as shown. Check that the adjuster operates freely. · RM0000018E0000X Step 6 in reverse, strut and spring
-18. Use the return spring tool to install both upper return springs. Restore the spring and tension spring removed first. Check all hooks, cups, pins and clips against the drawing and verify nothing projects into the drum. · RM0000018E0000X Steps 4–5 in reverse, return springs
-19. With the disc off, confirm bearing play up to 0.06 mm and flange deviation up to 0.05 mm per Rear Axle Shaft. Repair any fault first. Refit the disc on clean faces at the matchmarks or choose the lowest runout for a new disc. Keep the parking brake released. · RM0000018S7000X Step 1(c–e), checks before disc refit
+18. Use the return spring tool to install both upper return springs. Restore the spring and tension spring removed first. Check all hooks, cups, pins and clips against the drawing and verify nothing projects into the drum. · RM0000018E0000X Steps 4 to 5 in reverse, return springs
+19. With the disc off, confirm bearing play up to 0.06 mm and flange deviation up to 0.05 mm per Rear Axle Shaft. Repair any fault first. Refit the disc on clean faces at the matchmarks or choose the lowest runout for a new disc. Keep the parking brake released. · RM0000018S7000X Step 1(c to e), checks before disc refit
 20. Measure on the swept faces with a micrometer. New thickness is 18.0 mm. Replace below 16.0 mm. Use the metric minimum. The printed 0.611 in conversion is inconsistent. Check for scoring and surface damage. · RM0000018DN000X Step 4(a), rear disc metric limit
-21. Use two temporary hub nuts to seat the disc for this test. Dial-indicate 10 mm from the outer rim. Limit 0.10 mm. Reindex on clean faces to minimize runout. Remove the nuts. Correct excessive runout or replace the disc before continuing. Keep at least 16.0 mm. · RM0000018DR000X Steps 1 and 2(a–d), disc seating and runout
+21. Use two temporary hub nuts to seat the disc for this test. Dial-indicate 10 mm from the outer rim. Limit 0.10 mm. Reindex on clean faces to minimize runout. Remove the nuts. Correct excessive runout or replace the disc before continuing. Keep at least 16.0 mm. · RM0000018DR000X Steps 1 and 2(a to d), disc seating and runout
 22. Fit the caliper and torque plate with both washers and bolts. Tighten the mounting bolts to 103 N·m. Check the hose route. If the caliper itself was separated, its two slide bolts take 26 N·m with the pins held. · RM0000018DM000X Steps 1 and 5(b), mounting and slide bolts
-23. With the parking lever fully released and truck secured, disconnect the external parking cable from the bellcrank. Remove the bellcrank spring hardware and loosen the stopper bolt. Verify free movement of the cable, equalizer and pivots. · RM0000018E1000X Step 1(a–c), release bellcrank
-24. Temporarily hold the disc with three hub nuts. Remove the access plug. Turn the shoe adjuster through the hole until the disc locks, then back off eight notches. Verify release and refit the plug. · RM0000018E1000X Step 1(d–h), three nuts and eight notches
-25. Pull the bellcrank to take up all internal play. Turn its adjusting bolt in to touch the dust seal, back it out one full turn, hold there and tighten the locknut to 5.4 N·m (48 in·lbf). · RM0000018E1000X Step 2(a–c), stopper and locknut
-26. Restore the springs, reconnect the cable and secure its pin and clips. Remove the three temporary nuts. Repeat at the other rear wheel. Verify full release and no drag on both sides. · RM0000018E1000X Step 2(d–f), spring, cable and nuts
-27. Finish the opposite side. With both sides assembled, seat the pads. Perform the brake line bleed and check fluid level, pedal, leaks, both brake functions and warning lights before moving the truck. · RM0000018DF000X Opening hint and steps 4–5, all four lines
+23. With the parking lever fully released and truck secured, disconnect the external parking cable from the bellcrank. Remove the bellcrank spring hardware and loosen the stopper bolt. Verify free movement of the cable, equalizer and pivots. · RM0000018E1000X Step 1(a to c), release bellcrank
+24. Temporarily hold the disc with three hub nuts. Remove the access plug. Turn the shoe adjuster through the hole until the disc locks, then back off eight notches. Verify release and refit the plug. · RM0000018E1000X Step 1(d to h), three nuts and eight notches
+25. Pull the bellcrank to take up all internal play. Turn its adjusting bolt in to touch the dust seal, back it out one full turn, hold there and tighten the locknut to 5.4 N·m (48 in·lbf). · RM0000018E1000X Step 2(a to c), stopper and locknut
+26. Restore the springs, reconnect the cable and secure its pin and clips. Remove the three temporary nuts. Repeat at the other rear wheel. Verify full release and no drag on both sides. · RM0000018E1000X Step 2(d to f), spring, cable and nuts
+27. Finish the opposite side. With both sides assembled, seat the pads. Perform the brake line bleed and check fluid level, pedal, leaks, both brake functions and warning lights before moving the truck. · RM0000018DF000X Opening hint and steps 4 to 5, all four lines
 28. Remove any temporary nuts. Clean the mating faces. Start the wheel nuts by hand on clean dry threads. Snug in a star, lower safely, secure in P and tighten progressively in a star to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001EH6000X Hub nut torque
-29. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1–2, travel and turnbuckle
+29. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1 to 2, travel and turnbuckle
 30. Confirm both wheels release without drag and the brake holds the secured truck. A binding cable, bellcrank or shoe needs repair. Do not mask it by tightening the cable. · RM0000018E2000X Step 2 hint, verify shoe clearance first
 31. Only after shoe or disc installation, verify both brakes, absence of leaks and normal warnings first. Have a qualified technician settle the shoes on a level, dry, closed course with ample stopping and cooling space. Never attempt this in traffic. · RM0000018E1000X Step 3(a), safe settling conditions
-32. Toyota’s settling test is about 50 km/h (31 mph), release button held in and 88 N (19.8 lbf) pull for about 400 m (¼ mile). Release fully. Toyota specifies two or three repeats. Stop for instability, drag or overheating. Recheck after cooling. · RM0000018E1000X Step 3(a–d), speed, force and distance
-33. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1–2, recheck after settling
-34. Confirm both wheels release without drag and the brake holds the secured truck. A binding cable, bellcrank or shoe needs repair. Do not mask it by tightening the cable. · RM0000018E1000X Steps 4–5, final lever check
+32. Toyota’s settling test is about 50 km/h (31 mph), release button held in and 88 N (19.8 lbf) pull for about 400 m (¼ mile). Release fully. Toyota specifies two or three repeats. Stop for instability, drag or overheating. Recheck after cooling. · RM0000018E1000X Step 3(a to d), speed, force and distance
+33. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1 to 2, recheck after settling
+34. Confirm both wheels release without drag and the brake holds the secured truck. A binding cable, bellcrank or shoe needs repair. Do not mask it by tightening the cable. · RM0000018E1000X Steps 4 to 5, final lever check
 
 #### Related repairs
 
@@ -325,7 +325,7 @@ Secure the truck independently before releasing the parking brake. A tight cable
 
 > If BRAKE stays on after releasing the parking brake with the engine running, comes on with the buzzer or stays on with ABS, press firmly, stop safely at once and arrange recovery. The booster retains high pressure after shutdown. Keep the reservoir capped during pedal strokes. For service park level, chock the wheels and support the truck securely.
 
-Use Parking Brake Assembly reassembly steps 1–2 and Parking Brake Lever inspection steps 1–2. New shoes or discs require the additional settling operation in reassembly step 3.
+Use Parking Brake Assembly reassembly steps 1 to 2 and Parking Brake Lever inspection steps 1 to 2. New shoes or discs require the additional settling operation in reassembly step 3.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -343,16 +343,16 @@ Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and
 
 1. On level ground, secure the truck against rolling. Pull the parking brake lever upward with about 196 N (44 lbf). Expect four to six clicks. Check for uneven holding and drag even if the count is correct. · RM0000018E2000X Step 1(a), lever force and clicks
 2. Initially secure in P on firm level ground. Chock both sides of the wheels that stay down. If fitted, select AHC height N, switch height control OFF and confirm its lamp. Switch ignition OFF, prevent restart and wait for movement to stop. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Page 162, disable AHC before jacking
-3. Secure the front wheels with chocks in both directions. Release the lever fully. Plan to support both sides of the rear for adjustment. Set shoe clearance and linkage at both drums before changing cable length. · RM0000018UP000X Step 3(c–f), front wheel chocks
+3. Secure the front wheels with chocks in both directions. Release the lever fully. Plan to support both sides of the rear for adjustment. Set shoe clearance and linkage at both drums before changing cable length. · RM0000018UP000X Step 3(c to f), front wheel chocks
 4. Loosen wheel nuts on the ground. For a shop jack follow Toyota’s lift article, including chocks before parking brake release and transmission N. Secure on stands and remove the wheel. Keep feet off the pedal with pads or calipers out. · RM0000018UP000X Steps 1 and 3, jack and stands
-5. With the parking lever fully released and truck secured, disconnect the external parking cable from the bellcrank. Remove the bellcrank spring hardware and loosen the stopper bolt. Verify free movement of the cable, equalizer and pivots. · RM0000018E1000X Step 1(a–c), release bellcrank
-6. Temporarily hold the disc with three hub nuts. Remove the access plug. Turn the shoe adjuster through the hole until the disc locks, then back off eight notches. Verify release and refit the plug. · RM0000018E1000X Step 1(d–h), three nuts and eight notches
-7. Pull the bellcrank to take up all internal play. Turn its adjusting bolt in to touch the dust seal, back it out one full turn, hold there and tighten the locknut to 5.4 N·m (48 in·lbf). · RM0000018E1000X Step 2(a–c), stopper and locknut
-8. Restore the springs, reconnect the cable and secure its pin and clips. Remove the three temporary nuts. Repeat at the other rear wheel. Verify full release and no drag on both sides. · RM0000018E1000X Step 2(d–f), spring, cable and nuts
+5. With the parking lever fully released and truck secured, disconnect the external parking cable from the bellcrank. Remove the bellcrank spring hardware and loosen the stopper bolt. Verify free movement of the cable, equalizer and pivots. · RM0000018E1000X Step 1(a to c), release bellcrank
+6. Temporarily hold the disc with three hub nuts. Remove the access plug. Turn the shoe adjuster through the hole until the disc locks, then back off eight notches. Verify release and refit the plug. · RM0000018E1000X Step 1(d to h), three nuts and eight notches
+7. Pull the bellcrank to take up all internal play. Turn its adjusting bolt in to touch the dust seal, back it out one full turn, hold there and tighten the locknut to 5.4 N·m (48 in·lbf). · RM0000018E1000X Step 2(a to c), stopper and locknut
+8. Restore the springs, reconnect the cable and secure its pin and clips. Remove the three temporary nuts. Repeat at the other rear wheel. Verify full release and no drag on both sides. · RM0000018E1000X Step 2(d to f), spring, cable and nuts
 9. Remove any temporary nuts. Clean the mating faces. Start the wheel nuts by hand on clean dry threads. Snug in a star, lower safely, secure in P and tighten progressively in a star to 131 N·m (97 ft·lbf). Refit the center cap. · RM000001EH6000X Hub nut torque
-10. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1–2, travel and turnbuckle
+10. After both sides are set, pull the lever with about 196 N (44 lbf). Target four to six clicks. If outside range, release, loosen the turnbuckle locknut, adjust the cable and secure the nut at 5.4 N·m. Recheck travel. · RM0000018E2000X Steps 1 to 2, travel and turnbuckle
 11. Confirm both wheels release without drag and the brake holds the secured truck. A binding cable, bellcrank or shoe needs repair. Do not mask it by tightening the cable. · RM0000018E2000X Step 2 hint, verify shoe clearance first
-12. After new shoes or a disc, also follow the controlled settling and final lever checks in “Rear disc and parking brake shoes”. · RM0000018E1000X Steps 3–5, settling and recheck
+12. After new shoes or a disc, also follow the controlled settling and final lever checks in “Rear disc and parking brake shoes”. · RM0000018E1000X Steps 3 to 5, settling and recheck
 
 #### Scope and references
 
@@ -382,7 +382,7 @@ Stationary service only. In motion, use firm continuous pedal force to stop safe
 
 > If BRAKE stays on after releasing the parking brake with the engine running, comes on with the buzzer or stays on with ABS, press firmly, stop safely at once and arrange recovery. The booster retains high pressure after shutdown. Keep the reservoir capped during pedal strokes. For service park level, chock the wheels and support the truck securely.
 
-Use the booster removal notice and Brake Fluid step 5. For a reservoir refill, compare the owner’s instructions on printed pages 318–319. Releasing hydraulic pressure leaves the nitrogen chamber charged.
+Use the booster removal notice and Brake Fluid step 5. For a reservoir refill, compare the owner’s instructions on printed pages 318 to 319. Releasing hydraulic pressure leaves the nitrogen chamber charged.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -390,13 +390,13 @@ The steps describe the service sequence. Read the cited instructions for tool se
 **Stored brake pressure**  
 The hydraulic brake booster can retain pressure with the ignition off. Use the specified depressurization sequence before opening a pressurized circuit. Do not drive until bleeding and all functional checks pass. 
 
-1. Stationary service only. While driving with a brake warning or loss of assist, apply steady firm pedal pressure and stop safely. Pumping the pedal consumes remaining assist. Arrange recovery if a warning or fault persists. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Pages 231–232, loss of brake assist
+1. Stationary service only. While driving with a brake warning or loss of assist, apply steady firm pedal pressure and stop safely. Pumping the pedal consumes remaining assist. Arrange recovery if a warning or fault persists. · [OM60B63U](<https://assets.sia.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U.pdf>) Pages 231 to 232, loss of brake assist
 2. Secure in P with wheels chocked. Record diagnostic codes and freeze frame data before disturbing parts. Stop the engine, switch ignition OFF and prevent restart. Wear eye protection and gloves. Keep the reservoir cap on to contain spray. · RM0000019JX000X Caution, record DTCs and freeze frames
 3. With the truck stationary, ignition OFF and reservoir capped, press the brake pedal more than 40 times. Effort should fall and travel increase. If this does not happen stop and diagnose the booster and lines. · RM0000018DF000X Step 5(a) and hint, pressure release
 4. The pump can recharge the system at key ON. Keep ignition OFF until the work is complete. Never loosen a tube to test for pressure. The accumulator retains nitrogen pressure. Leave its shell intact and use professional disposal. · RM0000019ZD000X Opening notice, keep ignition off
 5. For booster removal, next disconnect the negative battery cable and wait at least 90 seconds for SRS backup power to discharge. Follow the full removal article. Never bend the high-pressure No. 1 actuator tube. Pressure release alone is not a removal procedure. · RM0000019ZD000X Opening notice and step 1, SRS wait
 6. For a level check alone, after release stop pedaling, remove the cap and fill only to MAX with newly opened SAE J1703 or FMVSS 116 DOT 3 brake fluid. Refit the cap. A low or falling level requires diagnosis. · RM0000018DF000X Step 5(b), DOT 3 and MAX level
-7. After repairs, secure all lines and connectors, perform required bleeding and initialization, then confirm no leaks, normal pump shutoff, a firm pedal and normal warnings. Do not drive with a fault. · RM0000019ZA000X Steps 9–16, bleed, inspection and reset
+7. After repairs, secure all lines and connectors, perform required bleeding and initialization, then confirm no leaks, normal pump shutoff, a firm pedal and normal warnings. Do not drive with a fault. · RM0000019ZA000X Steps 9 to 16, bleed, inspection and reset
 
 #### Scope and references
 
@@ -422,7 +422,7 @@ Use a trained helper and newly opened DOT 3. If the booster was disassembled, a 
 
 > If BRAKE stays on after releasing the parking brake with the engine running, comes on with the buzzer or stays on with ABS, press firmly, stop safely at once and arrange recovery. The booster retains high pressure after shutdown. Keep the reservoir capped during pedal strokes. For service park level, chock the wheels and support the truck securely.
 
-Read Brake Fluid steps 1 and 4–5 for wheel lines and level. Use either step 2 or 3 for the booster. Keep the checker diagram and tool instructions open for that branch. For ordinary lines the powered rear sequence is taken from step 2, where pump pressure can maintain flow.
+Read Brake Fluid steps 1 and 4 to 5 for wheel lines and level. Use either step 2 or 3 for the booster. Keep the checker diagram and tool instructions open for that branch. For ordinary lines the powered rear sequence is taken from step 2, where pump pressure can maintain flow.
 
 **Workshop procedure**  
 The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable. 
@@ -438,23 +438,23 @@ Unload it on firm level ground. Switch height control off and stop the engine be
 
 1. Read all branches first. Use a trained helper. Secure in P, chock and disable AHC if fitted. If lifting, follow Toyota’s chock, parking brake, selector and support instructions for your lift method. Keep the engine stopped. Ensure calipers, pads and discs are secure and lines and wiring complete. Record DTCs and freeze frames. · RM0000019JX000X Caution, DTCs and freeze frames
 2. Wear gloves and eye protection. Keep the reservoir capped whenever the pedal moves. Ignition OFF, press more than 40 times until effort drops and travel increases. Stop if it does not. With feet off the pedal fill with fresh SAE J1703 or FMVSS 116 DOT 3 and recap. · RM0000018DF000X Opening notices, steps 1 and 5(a)
-3. Maintain MIN–MAX throughout. Close the bleeder before releasing the pedal or pausing to top up. Collect fluid through a clear hose into a suitable container. Never reuse fluid. Wash spills off paint promptly. Stop for absent flow or leaks. If the reservoir runs dry, restart with booster bleeding. · RM0000018DF000X Opening hint and step 4(a–d), fluid and hose
-4. Booster bleed applies after booster disassembly, a line disconnected at the booster or an empty reservoir. Choose one tool path. Without those conditions go to step 14 for the wheel line bleed. Do not proceed without the required tool for booster work. · RM0000018DF000X Steps 2–3, when to bleed the booster
-5. Tester path goes to step 6. For the ABS actuator checker only, ignition OFF, disconnect the two booster plugs shown in Toyota’s step 3 figure. Fit 09990-00150 and sub-harness 09990-00480 using AIR BLEED exactly as drawn. Red lead to battery positive, black to negative. · RM0000018DF000X Step 3(a–c), AIR BLEED connection diagram
-6. Both booster paths. Cap on, ignition OFF, press the pedal more than 40 times. Key ON, confirm the pump stops after about 30–40 seconds. If it does not, switch OFF and repeat this release and charge check. Stop for diagnosis if unsuccessful. Avoid continuous pump operation. · RM0000018DF000X Steps 2(a–c) and 3(d–f), pump stop
-7. Keep ignition ON. Press the pedal more than 20 times. Watch the reservoir. Bleed right front, then left front. Remove each bleeder cap and secure a hose. With the hose in place, press several times, hold down, open plug, then close when flow stops before pedal release. Repeat until clear of air. · RM0000018DF000X Steps 2(d–e), 3(g–h) and 4, fronts
+3. Maintain MIN to MAX throughout. Close the bleeder before releasing the pedal or pausing to top up. Collect fluid through a clear hose into a suitable container. Never reuse fluid. Wash spills off paint promptly. Stop for absent flow or leaks. If the reservoir runs dry, restart with booster bleeding. · RM0000018DF000X Opening hint and step 4(a to d), fluid and hose
+4. Booster bleed applies after booster disassembly, a line disconnected at the booster or an empty reservoir. Choose one tool path. Without those conditions go to step 14 for the wheel line bleed. Do not proceed without the required tool for booster work. · RM0000018DF000X Steps 2 to 3, when to bleed the booster
+5. Tester path goes to step 6. For the ABS actuator checker only, ignition OFF, disconnect the two booster plugs shown in Toyota’s step 3 figure. Fit 09990-00150 and sub-harness 09990-00480 using AIR BLEED exactly as drawn. Red lead to battery positive, black to negative. · RM0000018DF000X Step 3(a to c), AIR BLEED connection diagram
+6. Both booster paths. Cap on, ignition OFF, press the pedal more than 40 times. Key ON, confirm the pump stops after about 30 to 40 seconds. If it does not, switch OFF and repeat this release and charge check. Stop for diagnosis if unsuccessful. Avoid continuous pump operation. · RM0000018DF000X Steps 2(a to c) and 3(d to f), pump stop
+7. Keep ignition ON. Press the pedal more than 20 times. Watch the reservoir. Bleed right front, then left front. Remove each bleeder cap and secure a hose. With the hose in place, press several times, hold down, open plug, then close when flow stops before pedal release. Repeat until clear of air. · RM0000018DF000X Steps 2(d to e), 3(g to h) and 4, fronts
 8. Bleed right and left rear in turn. With each bleeder cap removed and hose secured, hold the pedal down and open briefly. Pump pressure can maintain continuous flow. Close before release. Avoid repeated pumping and stop before MIN. For checker go to step 11. For tester continue. · RM0000018DF000X Steps 2(f) and 3(i), powered rear bleed
-9. Tester only. Key OFF, connect Toyota Intelligent Tester with CAN VIM or a verified equivalent to DLC3. Key ON, select AIR BLEEDING. Choose FR LINE. With it active, press and hold to bleed right front. Close before release. Repeat until bubble-free. · RM0000018DF000X Step 2(g–h), tester and FR LINE
-10. Repeat using FL LINE for left front. Select RR LINE and bleed both rear calipers under tester control. Follow the tester prompts and limits. Close each bleeder before release. End the utility and disconnect per the tool instructions. Go to step 13. · RM0000018DF000X Step 2(i–k), FL LINE and RR LINE
-11. ABS actuator checker only. Select FRONT RH. Hold MAIN, press and hold the pedal and bleed the right front. Repeat until no air. Repeat at FRONT LH for left front. Limit MAIN to 10 seconds per operation and wait more than 20 seconds between activations. · RM0000018DF000X Step 3(j–k) and notices, MAIN limits
-12. Checker only. Hold SUB LH and SUB RH together for right rear, repeat until clear, then left rear. Use short cycles with more than 20 seconds rest. Key OFF. Disconnect checker and sub-harness as directed and reconnect both booster plugs. · RM0000018DF000X Step 3(l–o), SUB switches and reconnection
-13. After either booster method, clear service-related codes per the VSC procedure with an appropriate tester and check for returns. A persistent warning, pump fault or code needs diagnosis. Continue with the wheel line bleed. · RM000001A5O000X Steps 2 and 4–5, tester and lamps
-14. Wheel lines, all four. Toyota step 4 gives the pedal method without a fixed corner order. Here the fronts precede the rears as in Toyota’s booster sequence. Check fluid and cap, ignition ON with engine stopped for pump assist. Wait for normal pump shutoff. · RM0000018DF000X Step 4, all wheels, with step 2(d–f)
-15. Remove the caliper bleeder cap. With a clear hose secured, have the helper press several times then hold down. Open the right front bleeder. As flow stops close it before pedal release. Repeat until free of air. Repeat at the left front. Finish each plug at 11 N·m and refit caps. · RM0000018DF000X Step 4(a–e), pedal sequence and torque
+9. Tester only. Key OFF, connect Toyota Intelligent Tester with CAN VIM or a verified equivalent to DLC3. Key ON, select AIR BLEEDING. Choose FR LINE. With it active, press and hold to bleed right front. Close before release. Repeat until bubble-free. · RM0000018DF000X Step 2(g to h), tester and FR LINE
+10. Repeat using FL LINE for left front. Select RR LINE and bleed both rear calipers under tester control. Follow the tester prompts and limits. Close each bleeder before release. End the utility and disconnect per the tool instructions. Go to step 13. · RM0000018DF000X Step 2(i to k), FL LINE and RR LINE
+11. ABS actuator checker only. Select FRONT RH. Hold MAIN, press and hold the pedal and bleed the right front. Repeat until no air. Repeat at FRONT LH for left front. Limit MAIN to 10 seconds per operation and wait more than 20 seconds between activations. · RM0000018DF000X Step 3(j to k) and notices, MAIN limits
+12. Checker only. Hold SUB LH and SUB RH together for right rear, repeat until clear, then left rear. Use short cycles with more than 20 seconds rest. Key OFF. Disconnect checker and sub-harness as directed and reconnect both booster plugs. · RM0000018DF000X Step 3(l to o), SUB switches and reconnection
+13. After either booster method, clear service-related codes per the VSC procedure with an appropriate tester and check for returns. A persistent warning, pump fault or code needs diagnosis. Continue with the wheel line bleed. · RM000001A5O000X Steps 2 and 4 to 5, tester and lamps
+14. Wheel lines, all four. Toyota step 4 gives the pedal method without a fixed corner order. Here the fronts precede the rears as in Toyota’s booster sequence. Check fluid and cap, ignition ON with engine stopped for pump assist. Wait for normal pump shutoff. · RM0000018DF000X Step 4, all wheels, with step 2(d to f)
+15. Remove the caliper bleeder cap. With a clear hose secured, have the helper press several times then hold down. Open the right front bleeder. As flow stops close it before pedal release. Repeat until free of air. Repeat at the left front. Finish each plug at 11 N·m and refit caps. · RM0000018DF000X Step 4(a to e), pedal sequence and torque
 16. At each rear remove the bleeder cap and secure a hose. Hold the pedal down. Pump pressure can sustain flow after one press. Open briefly, close before releasing and repeat until bubble-free. Keep above MIN and avoid running the pump continuously. Tighten every plug to 11 N·m and refit caps. · RM0000018DF000X Steps 2(f) and 4, rear flow and torque
-17. With all plugs closed, reservoir capped and ignition OFF, press the pedal more than 40 times. Confirm reduced effort and longer travel. Stop pedaling. Only then remove the reservoir cap, fill to MAX with newly opened specified fluid and recap. Never set the final level under accumulator pressure. · RM0000018DF000X Step 5(a–b), pressure release before MAX
-18. Ignition ON, verify normal pump stop, check bleeders, fittings and hoses for leaks under pedal pressure and scan for faults. After booster work complete Toyota’s booster inspection and required initialization. Refit removed wheels and torque to 131 N·m. · RM0000019ZA000X Steps 14–16, leak test and booster checks
-19. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a–c), pedal reserve distance
+17. With all plugs closed, reservoir capped and ignition OFF, press the pedal more than 40 times. Confirm reduced effort and longer travel. Stop pedaling. Only then remove the reservoir cap, fill to MAX with newly opened specified fluid and recap. Never set the final level under accumulator pressure. · RM0000018DF000X Step 5(a to b), pressure release before MAX
+18. Ignition ON, verify normal pump stop, check bleeders, fittings and hoses for leaks under pedal pressure and scan for faults. After booster work complete Toyota’s booster inspection and required initialization. Refit removed wheels and torque to 131 N·m. · RM0000019ZA000X Steps 14 to 16, leak test and booster checks
+19. Check for leaks, firm pedal, normal pump and lamps. Secure against rolling. With carpet removed, parking brake released and engine running in a ventilated area, reserve must exceed 116 mm at 490 N. Stop for any fault. Verify braking at walking speed in a clear, closed area. · RM0000018DJ000X Step 4(a to c), pedal reserve distance
 
 #### Related repairs
 
@@ -540,12 +540,12 @@ Separated ordinary wheel bleeding from both tool procedures. Verified pump and p
 ### The parking brake slips or the lever travels too far
 
 1. Secure the truck in P on level ground with chocks. Inspect the cables, shoe condition and bellcranks. The shoes must be set before the cable.
-2. With the shoes set and no drag, the lever should move 4–6 clicks at about 196 N. Check both rear wheels again after adjustment. Arrange professional bedding after shoe or drum replacement. RM0000018E1000X · RM0000018E2000X
+2. With the shoes set and no drag, the lever should move 4 to 6 clicks at about 196 N. Check both rear wheels again after adjustment. Arrange professional bedding after shoe or drum replacement. RM0000018E1000X · RM0000018E2000X
 
 ### Several warning lights come on together
 
 1. A BRAKE warning with ABS, a buzzer or reduced assist requires an immediate safe stop and recovery. A single ABS or brake assist fault can also disable traction and stability control.
-2. Preserve codes and freeze frames before disconnecting or clearing anything. Record the system state, wheel speed, stop switch, pressure signal, yaw and steering. Check battery voltage first. Toyota’s preliminary range is 11–14 V.
+2. Preserve codes and freeze frames before disconnecting or clearing anything. Record the system state, wheel speed, stop switch, pressure signal, yaw and steering. Check battery voltage first. Toyota’s preliminary range is 11 to 14 V.
 3. Check body multiplex communication and CAN before local faults. Diagnose the indicated systems. A VSC report of an engine or ABS fault directs you back to that system. RM000001A53000X · RM000001A5S000X · RM000001A5R000X
 
 ### A warning lamp or the VSC buzzer fails its check
@@ -557,7 +557,7 @@ Separated ordinary wheel bleeding from both tool procedures. Verified pump and p
 ### The scanner cannot read codes or sensor checks will not start
 
 1. Use a Toyota-capable tool with the correct CAN interface. Verify the tool on another vehicle and check DLC3 power and grounds. Preserve stored data. Never bypass CAN wiring.
-2. For missing blink codes, verify the ABS and VSC TRAC lamps, center lock indication and TC circuit. For sensor test mode, check TS. At DLC3 with ignition ON and no jumper, expect 10–14 V from pin 13 TC or pin 12 TS to pin 4 CG. Identify the connector face first. RM000001A5N000X · RM000001BU4000X · RM000001BU5000X
+2. For missing blink codes, verify the ABS and VSC TRAC lamps, center lock indication and TC circuit. For sensor test mode, check TS. At DLC3 with ignition ON and no jumper, expect 10 to 14 V from pin 13 TC or pin 12 TS to pin 4 CG. Identify the connector face first. RM000001A5N000X · RM000001BU4000X · RM000001BU5000X
 3. Use the factory test area and equipment. Steering input or slip can invalidate the straight-line wheel check. Read both lamp groups. Ordinary code clearing, test mode and zero-point calibration are separate procedures. RM000001A5P000X · RM000001A5O000X · RM000001A55000X
 
 ## Trouble codes
@@ -595,14 +595,14 @@ Separated ordinary wheel bleeding from both tool procedures. Verified pump and p
 - **C1244** · ABS 44. Deceleration circuit fault. Check for a supply fault, intermittent open or excessive channel disagreement. Compare live GL1 and GL2. Check the combined sensor, then its harness. If those tests pass, follow the skid ECU branch. RM000001A68000X
 - **C1245** · ABS 45. Deceleration and wheel-speed estimates differ by over 0.35 g for at least 60 s at 30 km/h or more. Compare live GL1 and GL2. Check the combined sensor, then its harness. If those tests pass, follow the skid ECU branch. RM000001A67000X
 - **C1246** · ABS 46. Master cylinder pressure signal fault. If live pressure responds normally, verify STP changes with pedal movement. If pressure data fails, check VCM, E2 and PMC with Toyota’s gauge test, then the harness. RM000001A6C000X
-- **C1249** · ABS 49. Stop light circuit open. Verify the brake lamps first. If dark, check bulbs, STOP fuse, switch and wiring. With lamps working, expect 10–14 V at skid STP with the pedal depressed. A failed check calls for a harness test. RM000001A69000X
+- **C1249** · ABS 49. Stop light circuit open. Verify the brake lamps first. If dark, check bulbs, STOP fuse, switch and wiring. With lamps working, expect 10 to 14 V at skid STP with the pedal depressed. A failed check calls for a harness test. RM000001A69000X
 - **C1251** · ABS 51. Pump motor current too high or too little change on startup. A shop should check motor operation first. If silent, test actuator resistance and MT wiring. If it runs, test wiring and motor separately before the actuator. RM000001A6A000X
 - **C1252** · ABS 52. Brake pump powered for over 5 min. Do not run it to reproduce this. If the motor runs in the factory test, check its wiring and the motor separately. If silent, follow the relay wiring, PH and PL switches and relay checks. RM000001A6O000X
 - **C1253** · ABS 53. ABS motor relay control fault. If the shop active test passes, check skid ECU to actuator wiring. If it fails, test both relay feeds and relays, then the actuator and wiring. Do not jumper relays. RM000001A6P000X
 - **C1254** · ABS 54. PL open or shorted, or PH open. Follow the pressure-release and isolated resistance tests for PL, then PH. A failed switch points to the actuator. If both pass, test the harness before the skid ECU. RM000001A6N000X
 - **C1256** · ABS 56. Low accumulator pressure. For a BRAKE warning, buzzer or poor assist, stop safely and arrange recovery. Have a shop gauge-test the accumulator and repeat abnormal readings cool. If it passes, test pump operation. If the pump runs, check PH and PL. If silent, check the pump wire and motor. RM000001A6Q000X
 - **C1257** · ABS 57. Skid ECU supply or internal drive fault. Check battery and live ignition voltage, harness feeds, grounds and ECU-IG1. Repair any supply problem before considering the skid ECU. RM000001A6R000X
-- **C1268** · ABS 68. Low-range signal open or shorted. Check EXI2 first. In L4 this test expects 10–14 V. If it fails, check D5, the signal harness and the ECM branch before the skid ECU. RM000001A6U000X
+- **C1268** · ABS 68. Low-range signal open or shorted. Check EXI2 first. In L4 this test expects 10 to 14 V. If it fails, check D5, the signal harness and the ECM branch before the skid ECU. RM000001A6U000X
 - **C1271** · Test mode only, ABS 71. Right front speed signal low. Confirm the straight-line check completed without wheel slip or steering input. If still present, check sensor seating, output and rotor condition. RM000001A5P000X
 - **C1272** · Test mode only, ABS 72. Left front speed signal low. Confirm the straight-line check completed without wheel slip or steering input. If still present, check sensor seating, output and rotor condition. RM000001A5P000X
 - **C1273** · Test mode only, ABS 73. Right rear speed signal low. Confirm the straight-line check completed without wheel slip or steering input. If still present, check sensor seating, output and rotor condition. RM000001A5P000X
@@ -629,7 +629,7 @@ See the [wiring guide](../WIRING.md) for connector views, color changes, product
 
 ### Power and grounds
 
-ABS No. 1 feeds ABS SOL and the BS terminal. The 10 A ECU-B2 fuse supplies A44-15 even with the key out. Check all four grounds, including the link between GND3 and GND4. Record all codes and freeze frames before disconnecting parts. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1–2, 4 and PS 1–3 · RM0010U skid terminals, C0278/79, C1241/42 and C1257.
+ABS No. 1 feeds ABS SOL and the BS terminal. The 10 A ECU-B2 fuse supplies A44-15 even with the key out. Check all four grounds, including the link between GND3 and GND4. Record all codes and freeze frames before disconnecting parts. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1 to 2, 4 and PS 1 to 3 · RM0010U skid terminals, C0278/79, C1241/42 and C1257.
 
 From | signal | color | through | to
 
@@ -652,18 +652,18 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- Battery | C1241 or C1242 preliminary check | 11–14 V
+- Battery | C1241 or C1242 preliminary check | 11 to 14 V
 - ECU-IG1 and IGN | Removed fuse, each | Below 1 Ω
-- A42-6 IG1 and A44-22 IG2 | Ignition ON | 10–14 V each
+- A42-6 IG1 and A44-22 IG2 | Ignition ON | 10 to 14 V each
 - A41-6, A41-31, A42-8, A42-17 | Isolated harness, each to body | Below 1 Ω
-- A41-19 SR across A41-1 R1+ | Ignition ON, ABS lamp off. Read magnitude | 10–14 V
-- ABS SOL contact terminals 1–3 | Removed relay, coil unpowered | At least 10 kΩ
+- A41-19 SR across A41-1 R1+ | Ignition ON, ABS lamp off. Read magnitude | 10 to 14 V
+- ABS SOL contact terminals 1 to 3 | Removed relay, coil unpowered | At least 10 kΩ
 - ABS SOL socket 3 to A37-4 BS | Isolated harness, relay out | Below 1 Ω
-- A37-4 BS to A38-1 AST | Actuator side, both plugs disconnected | 30–36 Ω
+- A37-4 BS to A38-1 AST | Actuator side, both plugs disconnected | 30 to 36 Ω
 
 ### Booster pump motor
 
-The 40 A ABS No. 2 bus feeds both motor relays within the relay block. MR1 and MR2 command the two paths. The table lists MR2 as the pump stops, so verify operation with the C1253 test before judging that output. Do not jumper the motor, force a long run or open a hydraulic fitting. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1–2 · RM0010U skid terminals, C1251–53.
+The 40 A ABS No. 2 bus feeds both motor relays within the relay block. MR1 and MR2 command the two paths. The table lists MR2 as the pump stops, so verify operation with the C1253 test before judging that output. Do not jumper the motor, force a long run or open a hydraulic fitting. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1 to 2 · RM0010U skid terminals, C1251 to 53.
 
 From | signal | color | through | to
 
@@ -684,19 +684,19 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- ABS MTR 1 and 2 socket pin 1 to body | Both relays out. Protect the live feed | 10–14 V each
-- ABS MTR 1 and 2 contacts 1–2 | Removed relay, coil unpowered | At least 10 kΩ each
-- A41-29 MR1 across A41-1 R1+ | Ignition ON, pump running. Read magnitude | 10–14 V
-- A44-2 MR2 across A44-3 R2+ | Ignition ON, pump stops per terminal table. Read magnitude | 10–14 V
+- ABS MTR 1 and 2 socket pin 1 to body | Both relays out. Protect the live feed | 10 to 14 V each
+- ABS MTR 1 and 2 contacts 1 to 2 | Removed relay, coil unpowered | At least 10 kΩ each
+- A41-29 MR1 across A41-1 R1+ | Ignition ON, pump running. Read magnitude | 10 to 14 V
+- A44-2 MR2 across A44-3 R2+ | Ignition ON, pump stops per terminal table. Read magnitude | 10 to 14 V
 - A41-27 MTT | Ignition ON, motor relay off | Below 1.5 V
 - A41-28 MT+ to A41-18 MT− | Ignition ON | Below 1.5 V
-- A38-5 to A38-8 | Actuator side, A37 and A38 disconnected | 30–36 Ω
-- A37-2 and A38-3 to A38-7 | Actuator side, A37 and A38 disconnected | 30–36 Ω each
-- A37-1 and A38-6 to A38-5 | Actuator side, A37 and A38 disconnected | 30–36 Ω each
+- A38-5 to A38-8 | Actuator side, A37 and A38 disconnected | 30 to 36 Ω
+- A37-2 and A38-3 to A38-7 | Actuator side, A37 and A38 disconnected | 30 to 36 Ω each
+- A37-1 and A38-6 to A38-5 | Actuator side, A37 and A38 disconnected | 30 to 36 Ω each
 
 ### Control valves
 
-The coils share BS. Each wheel has hold and release valves. SA1 switches front right, SA2 front left, SA3 rear and STR stability control. The C0226 table repeats A39-1 for both right-front coils. Use EM0011U ABS 1 for pins 9 and 10. The repair figure also repeats the SRLR label. Confirm the connector face first. Never energize the valves directly. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1–2 · RM0010U C0226–56 and C1225–28.
+The coils share BS. Each wheel has hold and release valves. SA1 switches front right, SA2 front left, SA3 rear and STR stability control. The C0226 table repeats A39-1 for both right-front coils. Use EM0011U ABS 1 for pins 9 and 10. The repair figure also repeats the SRLR label. Confirm the connector face first. Never energize the valves directly. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 1 to 2 · RM0010U C0226 to 56 and C1225 to 28.
 
 From | signal | color | through | to
 
@@ -716,15 +716,15 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- All 12 outputs shown at A41 and A44 | Connected, ignition ON, ABS lamp off | 10–14 V each
-- A37-4 BS to A39-1, 3, 7, 9 | Actuator side at 20 °C, A37 and A39 off, release coils | 2.00–2.40 Ω each
-- A37-4 BS to A39-2, 4, 8, 10 | Same setup, hold coils | 6.95–7.45 Ω each
-- A37-4 BS to A39-5 | Same setup, SA3 | 6.95–7.45 Ω
-- A37-4 BS to A39-6, 11, 12 | Same setup, STR, SA2 and SA1 | 4.05–4.55 Ω each
+- All 12 outputs shown at A41 and A44 | Connected, ignition ON, ABS lamp off | 10 to 14 V each
+- A37-4 BS to A39-1, 3, 7, 9 | Actuator side at 20 °C, A37 and A39 off, release coils | 2.00 to 2.40 Ω each
+- A37-4 BS to A39-2, 4, 8, 10 | Same setup, hold coils | 6.95 to 7.45 Ω each
+- A37-4 BS to A39-5 | Same setup, SA3 | 6.95 to 7.45 Ω
+- A37-4 BS to A39-6, 11, 12 | Same setup, STR, SA2 and SA1 | 4.05 to 4.55 Ω each
 
 ### Pressure switches and sensor
 
-PH and PL are accumulator switches. PMC is the separate master cylinder signal. M4 uses a shield at A41-23. Keep the hydraulic circuit closed. Use C1252 steps 5 and 6 for the individual disconnected tests. For the released readings turn ignition OFF, cap the reservoir and make more than 40 pedal strokes with the specified plug off. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 2–3 · RM0010U skid terminals and C1246, C1252, C1254.
+PH and PL are accumulator switches. PMC is the separate master cylinder signal. M4 uses a shield at A41-23. Keep the hydraulic circuit closed. Use C1252 steps 5 and 6 for the individual disconnected tests. For the released readings turn ignition OFF, cap the reservoir and make more than 40 pedal strokes with the specified plug off. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 2 to 3 · RM0010U skid terminals and C1246, C1252, C1254.
 
 From | signal | color | through | to
 
@@ -739,14 +739,14 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A41-11 PH | Ignition ON, switch on / off | Below 1 V / 5–8 V
-- A44-9 PL | Ignition ON, switch on / off | 3–5 V / 7–11 V
-- A44-6 AST | Ignition ON, ABS lamp off | 10–14 V
-- A41-10 VCM to A41-12 E2 | Ignition ON, terminal check | 4.5–5.5 V
-- A41-22 PMC to A41-12 E2 | Ignition ON, stop light switch off | 0.3–0.7 V
+- A41-11 PH | Ignition ON, switch on / off | Below 1 V / 5 to 8 V
+- A44-9 PL | Ignition ON, switch on / off | 3 to 5 V / 7 to 11 V
+- A44-6 AST | Ignition ON, ABS lamp off | 10 to 14 V
+- A41-10 VCM to A41-12 E2 | Ignition ON, terminal check | 4.5 to 5.5 V
+- A41-22 PMC to A41-12 E2 | Ignition ON, stop light switch off | 0.3 to 0.7 V
 - A41-12 E2 to skid ground | Ignition OFF, de-energized | Below 1 Ω
-- A37-3 PH to A37-5 PHG | Isolated actuator, pressure released | 0.9–1.1 kΩ
-- A38-4 PL to A38-2 PLG | Isolated actuator, pressure released | 5.1–6.3 kΩ
+- A37-3 PH to A37-5 PHG | Isolated actuator, pressure released | 0.9 to 1.1 kΩ
+- A38-4 PL to A38-2 PLG | Isolated actuator, pressure released | 5.1 to 6.3 kΩ
 - A37-3 to 5 / A38-4 to 2 | Isolated actuator after charge and pump stop, C1252 procedure only | Below 1 Ω / 1.0 kΩ
 
 ### Speed sensors, front
@@ -762,8 +762,8 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A12-2 to 4 left | Unplugged sensor | 0.92–1.22 kΩ
-- A13-1 to 2 right | Unplugged sensor | 0.92–1.22 kΩ
+- A12-2 to 4 left | Unplugged sensor | 0.92 to 1.22 kΩ
+- A13-1 to 2 right | Unplugged sensor | 0.92 to 1.22 kΩ
 - Each signal pin to body | Unplugged sensor | At least 10 kΩ
 - A41-16 to 15 left, A41-14 to 13 right | Connected, ignition ON, respective wheel turning slowly | Pulses on each pair
 
@@ -780,14 +780,14 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A35-1 to 2 left | Unplugged sensor | 1.0–1.4 kΩ
-- A36-1 to 2 right | Unplugged sensor | 1.0–1.4 kΩ
+- A35-1 to 2 left | Unplugged sensor | 1.0 to 1.4 kΩ
+- A36-1 to 2 right | Unplugged sensor | 1.0 to 1.4 kΩ
 - Each signal pin to body | Unplugged sensor | At least 10 kΩ
 - A42-18 to 19 left, A42-20 to 21 right | Connected, ignition ON, respective wheel turning slowly | Pulses on each pair
 
 ### Yaw rate and deceleration sensor
 
-One Y1 sensor provides yaw and deceleration signals. The shield runs through IG4-22 to A43-18 YSS. Check installation and zero point requirements after service. Secure the truck on level ground. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 3 · RM0010U skid terminals, C1210, C1232–34, C1243–45 and C1336.
+One Y1 sensor provides yaw and deceleration signals. The shield runs through IG4-22 to A43-18 YSS. Check installation and zero point requirements after service. Secure the truck on level ground. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 3 · RM0010U skid terminals, C1210, C1232 to 34, C1243 to 45 and C1336.
 
 From | signal | color | through | to
 
@@ -800,10 +800,10 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- A43-9 VYS to A43-27 GYAW | Ignition ON | 4.5–5.5 V
-- A43-28 YAW to A43-27 | Ignition ON, stationary | 2.0–3.0 V
-- A43-22 GL1 and A43-10 GL2 to A43-27 | Ignition ON, level | 2.0–3.0 V each
-- A43-19 YD to skid ground | About 1 second after ignition ON | 4.5–5.3 V
+- A43-9 VYS to A43-27 GYAW | Ignition ON | 4.5 to 5.5 V
+- A43-28 YAW to A43-27 | Ignition ON, stationary | 2.0 to 3.0 V
+- A43-22 GL1 and A43-10 GL2 to A43-27 | Ignition ON, level | 2.0 to 3.0 V each
+- A43-19 YD to skid ground | About 1 second after ignition ON | 4.5 to 5.3 V
 - A43-27 GYAW to skid ground | Ignition OFF, de-energized | Below 1 Ω
 
 ### Steering angle sensor
@@ -821,14 +821,14 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- C17-1 IG1 to C17-2 ESS | Ignition ON | 10–14 V
-- C17-9 BAT to C17-2 ESS | Always, protect the live feed | 10–14 V
+- C17-1 IG1 to C17-2 ESS | Ignition ON | 10 to 14 V
+- C17-9 BAT to C17-2 ESS | Always, protect the live feed | 10 to 14 V
 - A43-14 SS1+ to A43-23 SS1− | Vehicle secured, ventilated, engine idling, turn steering slowly | Data pulses
-- A44-20 TRIG and A44-21 +BO | Ignition ON, ABS lamp off | 10–14 V each
+- A44-20 TRIG and A44-21 +BO | Ignition ON, ABS lamp off | 10 to 14 V each
 
 ### Lights, buzzer and switches
 
-P8 grounds through its mount. D4 grounds to EO, D5 switches GAUGE2 voltage in low range. A43-2 uses 8–14 V ON in the terminal table and 10–14 V in C1268. Meter runs change to SB beyond the intermediate connectors, as do the EXI and EXI2 runs between 3Q and IX1. STOP stays live with the key out. SK TC and TS also branch to DLC1. Identify DLC3 terminals by face diagram. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 2–7 and CDL 1 · RM0010U skid terminals, C1249, C1268 and RM000001F1J000X.
+P8 grounds through its mount. D4 grounds to EO, D5 switches GAUGE2 voltage in low range. A43-2 uses 8 to 14 V ON in the terminal table and 10 to 14 V in C1268. Meter runs change to SB beyond the intermediate connectors, as do the EXI and EXI2 runs between 3Q and IX1. STOP stays live with the key out. SK TC and TS also branch to DLC1. Identify DLC3 terminals by face diagram. Reference skid ECU voltages to A41-6 or 31 or A42-8 or 17 unless a pair is given. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 2 to 7 and CDL 1 · RM0010U skid terminals, C1249, C1268 and RM000001F1J000X.
 
 From | signal | color | through | to
 
@@ -856,23 +856,23 @@ From | signal | color | through | to
 Measure at | condition | correct value
 
 - A42-1 WA | Ignition ON, ABS warning off | Below 2 V
-- A43-5 BRL | Ignition ON, BRAKE on / off | 10–14 V / below 2 V
-- A43-4 VSCW, 6 IND, 7 WT | Ignition ON, VSC TRAC, slip, VSC OFF respectively on / off | Below 2 V / 10–14 V
-- A43-15 INFR | Ignition ON, TRAC on / off | Below 1.5 V / 10–14 V
+- A43-5 BRL | Ignition ON, BRAKE on / off | 10 to 14 V / below 2 V
+- A43-4 VSCW, 6 IND, 7 WT | Ignition ON, VSC TRAC, slip, VSC OFF respectively on / off | Below 2 V / 10 to 14 V
+- A43-15 INFR | Ignition ON, TRAC on / off | Below 1.5 V / 10 to 14 V
 - A42-2 BZ | Ignition ON, buzzer sounding | Below 1.5 V
-- A42-10 STP | Brake pedal depressed / released | 10–14 V / below 1.5 V
-- S5 pins 1–2 / 3–4 | Disconnected switch, pin out as with pedal depressed | Continuity / open
-- S5 pins 1–2 / 3–4 | Disconnected switch, pin pushed as with pedal released | Open / continuity
-- A42-13 PKB | Ignition ON, parking brake set / released, vehicle secured | Below 1.5 V / 10–14 V
-- A42-5 P | Ignition ON, selector P | 10–14 V
-- A43-2 EXI2 to body | Ignition ON, L4 per C1268 / H4 per terminals | 10–14 V / below 1.5 V
-- A43-3 EXI | Ignition ON, center lock indicator on / off | Below 1.5 V / 10–14 V
-- A42-11 TC and A42-12 TS | No jumper, ignition ON / OFF | 10–14 V / below 1 V
-- A42-3 D/G | Ignition ON, no tester | 10–14 V
+- A42-10 STP | Brake pedal depressed / released | 10 to 14 V / below 1.5 V
+- S5 pins 1 to 2 / 3 to 4 | Disconnected switch, pin out as with pedal depressed | Continuity / open
+- S5 pins 1 to 2 / 3 to 4 | Disconnected switch, pin pushed as with pedal released | Open / continuity
+- A42-13 PKB | Ignition ON, parking brake set / released, vehicle secured | Below 1.5 V / 10 to 14 V
+- A42-5 P | Ignition ON, selector P | 10 to 14 V
+- A43-2 EXI2 to body | Ignition ON, L4 per C1268 / H4 per terminals | 10 to 14 V / below 1.5 V
+- A43-3 EXI | Ignition ON, center lock indicator on / off | Below 1.5 V / 10 to 14 V
+- A42-11 TC and A42-12 TS | No jumper, ignition ON / OFF | 10 to 14 V / below 1 V
+- A42-3 D/G | Ignition ON, no tester | 10 to 14 V
 
 ### Links to other control units
 
-These are dedicated pairs. TRC carries skid control data to T29. ENG returns engine information from T29. C1203 directs a harness check here before the CAN network. A separate group carries speeds and mode signals to the suspension ECU if equipped. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 5–6 · RM0010U skid terminals, C1203 and AHC terminals.
+These are dedicated pairs. TRC carries skid control data to T29. ENG returns engine information from T29. C1203 directs a harness check here before the CAN network. A separate group carries speeds and mode signals to the suspension ECU if equipped. Ignition OFF for disconnection. Check resistance only on isolated, de-energized circuits. EM0011U ABS 5 to 6 · RM0010U skid terminals, C1203 and AHC terminals.
 
 From | signal | color | through | to
 
@@ -895,7 +895,7 @@ Measure at | condition | correct value
 
 ### CAN data line
 
-The engine, gateway, translate ECU and DLC3 connect to the CAN junction. The skid ECU communicates through T29. MPD1 goes to the meter on BEAN. SIL goes to the tester. Use the CAN Bus Line procedure RM000000WIO005X. Its 3 kΩ ground check differs from 3 MΩ in the VSC diagnosis table RM000001A5N000X. Confirm test setup and resolve borderline readings with the dedicated fault tree. Preserve twisted pairs. Never bypass the bus. Record codes before tests. Switch OFF, follow the isolation instructions and verify no live voltage before resistance checks, especially at battery feed D7-16. EM0011U ABS 5–6, MPX-CAN 1 and MPX-BEA 18.
+The engine, gateway, translate ECU and DLC3 connect to the CAN junction. The skid ECU communicates through T29. MPD1 goes to the meter on BEAN. SIL goes to the tester. Use the CAN Bus Line procedure RM000000WIO005X. Its 3 kΩ ground check differs from 3 MΩ in the VSC diagnosis table RM000001A5N000X. Confirm test setup and resolve borderline readings with the dedicated fault tree. Preserve twisted pairs. Never bypass the bus. Record codes before tests. Switch OFF, follow the isolation instructions and verify no live voltage before resistance checks, especially at battery feed D7-16. EM0011U ABS 5 to 6, MPX-CAN 1 and MPX-BEA 18.
 
 From | signal | color | through | to
 
@@ -919,17 +919,17 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- T29-1 to body | Harness side, ignition ON | 10–14 V
+- T29-1 to body | Harness side, ignition ON | 10 to 14 V
 - T29-40 to body | Isolated harness, ignition OFF | Below 1 Ω
 - T29-7 to 10 | Connected, ignition ON, differential scope | CAN pulses
-- D7-6 to 14 | CAN Bus Line step 1, ignition OFF, T29 unplugged | 54–67 Ω
+- D7-6 to 14 | CAN Bus Line step 1, ignition OFF, T29 unplugged | 54 to 67 Ω
 - D7-6 and 14 to D7-16 | Step 3, T29 reconnected, ignition OFF, isolate battery and verify no voltage | At least 1 MΩ each
 - D7-6 and 14 to D7-4 CG | Step 4, T29 reconnected, ignition OFF, isolated | At least 3 kΩ each per CAN article
-- T29-7 to 10 | Translate stop mode only, isolated harness, ignition OFF | 54–67 Ω
+- T29-7 to 10 | Translate stop mode only, isolated harness, ignition OFF | 54 to 67 Ω
 
 ### Tire pressure warning, switches and mirror antennas
 
-The receiver is behind the glove compartment. T27 is SET on the driver side. T28 selects the registered MAIN or 2nd wheel set. Check pressures cold against the vehicle label and verify the spare. Read codes before resetting anything. SET cannot register transmitter IDs. For removal, disconnect the negative battery cable and wait at least 90 seconds for SRS. Keep probes away from airbag connectors. Check resistance only on de-energized, isolated circuits. EM0011U TPWS 1–2 and GP 1, 3. RM0010U Tire Pressure Warning System, terminals, power source, reset, warning light and C2191, C2192 and C2195 test mode checks.
+The receiver is behind the glove compartment. T27 is SET on the driver side. T28 selects the registered MAIN or 2nd wheel set. Check pressures cold against the vehicle label and verify the spare. Read codes before resetting anything. SET cannot register transmitter IDs. For removal, disconnect the negative battery cable and wait at least 90 seconds for SRS. Keep probes away from airbag connectors. Check resistance only on de-energized, isolated circuits. EM0011U TPWS 1 to 2 and GP 1, 3. RM0010U Tire Pressure Warning System, terminals, power source, reset, warning light and C2191, C2192 and C2195 test mode checks.
 
 From | signal | color | through | to
 
@@ -945,7 +945,7 @@ From | signal | color | through | to
 - MAIN / 2nd T28-1 | GND | W-B → SB | IQ2-3 > J12-A > 3Q-58 | Ground II II | Changes after IQ2-3 → SB | J12 group A has two ground paths through 2Q-43 and 3Q-58. IQ2 also serves the glove compartment lamp.
 - Tire pressure ECU T26-3 | ANTL | GR | Ii1-1 | LH antenna T30-1 | Left mirror. The gray monitor wire has its own Ii1 joint at the left kick panel. The model groups it with adjacent looms through the door sleeve.
 - Tire pressure ECU T26-2 | ANTR | GR | Ij1-1 | RH antenna T31-1 | Right mirror via Ij1 at the right kick panel. The transmitter in each wheel sends a radio signal. Register IDs after receiver or transmitter replacement.
-- Tire pressure ECU T25-5 | IND | G-R → SB | 3G-2 > 3Q-24 | Combination meter C13-13 | Changes after 3Q-24 → SB | An open light circuit can also illuminate the lamp. Check all five tires. Owner manual p. 149 says the spare lacks a sensor, while pp. 150–151, RM0010U and the U.S. catalog support a monitored spare. Confirm your spare valve and the five registered IDs.
+- Tire pressure ECU T25-5 | IND | G-R → SB | 3G-2 > 3Q-24 | Combination meter C13-13 | Changes after 3Q-24 → SB | An open light circuit can also illuminate the lamp. Check all five tires. Owner manual p. 149 says the spare lacks a sensor, while pp. 150 to 151, RM0010U and the U.S. catalog support a monitored spare. Confirm your spare valve and the five registered IDs.
 - Tire pressure ECU T25-3 | SPD | V-W → SB | 3G-10 > 3Q-43 > J14-B | Combination meter C15-16 | Changes after 3Q-43 → SB | The meter sends speed through J14 group B. C2191 step 3 prints Z34, while the preceding step, the ECU terminal table and EM0011U identify T25. Verify the fitted plug before testing. For the V2 input see the transmission speedometer sender circuit.
 - Fuses, right side panel MET-7.5A | MET | SB | 3Q-7 | Combination meter C12-10
 - Fuses, right side panel ECU-B2-10A | +B | SB | 3Q-44 | Combination meter C15-12 | EM0011U CM 2 shows a constant feed on C15-12. RM000001A4U000X and RM000001ACC000X give C13-12. Verify fitted wiring and corrected Toyota data. Do not apply battery power to either terminal.
@@ -954,10 +954,10 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- T25-1 IG | Ignition ON. Power source step 3, unplugged harness to body | 10–14 V. Terminals table instead lists 10–16 for the connected check to T25-9.
+- T25-1 IG | Ignition ON. Power source step 3, unplugged harness to body | 10 to 14 V. Terminals table instead lists 10 to 16 for the connected check to T25-9.
 - T25-9 GND to body | Power OFF, T25 unplugged | Below 1 Ω
-- T25-4 SIL to T25-9 | Connected, ignition ON, no tester traffic | 8–15 V
-- T25-8 CALSW and T25-7 IDSW | Each to T25-9, connected, ignition ON. Check SET function in tester test mode. | 8–15 V with respective switch OFF, below 1.5 V ON
+- T25-4 SIL to T25-9 | Connected, ignition ON, no tester traffic | 8 to 15 V
+- T25-8 CALSW and T25-7 IDSW | Each to T25-9, connected, ignition ON. Check SET function in tester test mode. | 8 to 15 V with respective switch OFF, below 1.5 V ON
 - T27-3 to 4, removed | SET released / pressed | At least 10 kΩ / below 1 Ω
 - T28-2 to 1, removed | MAIN / 2nd | At least 10 kΩ / below 1 Ω
 - T25-8 to T27-3 and T25-7 to T28-2 | Harness only, both ends unplugged | Below 1 Ω each. Each signal to body at least 10 kΩ. T27-4 and T28-1 to body below 1 Ω each.
@@ -968,7 +968,7 @@ Measure at | condition | correct value
 
 ### DLC3 and underhood check connector
 
-Use D7 below the dash with a compatible tester. The engine and gateway use CAN. D7 also carries the separate SIL line. Record codes and freeze frames first. D1 on the right apron shares TC and TS with D7 but has a different terminal layout and supply. These traces identify wiring only. Do not bridge pins. For resistance, follow the specified power-down procedure and confirm the circuit is de-energized. EM0011U ECS 2–5, ABS 5–6, MPX-CAN 1 and GP 1–5. RM0010U SFI Diagnosis System §5, VSC and AHC Diagnosis System, CAN Bus Line.
+Use D7 below the dash with a compatible tester. The engine and gateway use CAN. D7 also carries the separate SIL line. Record codes and freeze frames first. D1 on the right apron shares TC and TS with D7 but has a different terminal layout and supply. These traces identify wiring only. Do not bridge pins. For resistance, follow the specified power-down procedure and confirm the circuit is de-energized. EM0011U ECS 2 to 5, ABS 5 to 6, MPX-CAN 1 and GP 1 to 5. RM0010U SFI Diagnosis System §5, VSC and AHC Diagnosis System, CAN Bus Line.
 
 From | signal | color | through | to
 
@@ -988,11 +988,11 @@ From | signal | color | through | to
 
 Measure at | condition | correct value
 
-- D7-16 BAT to body | Supply present with key off. SFI §5 | 9–14 V at D7. Check battery separately at 11–14 V
-- D7-16 BAT to body | VSC and AHC criteria | 11–14 V
-- D7-16 BAT to body | A/C diagnosis | 10–14 V
+- D7-16 BAT to body | Supply present with key off. SFI §5 | 9 to 14 V at D7. Check battery separately at 11 to 14 V
+- D7-16 BAT to body | VSC and AHC criteria | 11 to 14 V
+- D7-16 BAT to body | A/C diagnosis | 10 to 14 V
 - D7-4 CG and D7-5 SG, each to body | Isolated ground check | 1 Ω or less in SFI. Below 1 Ω for VSC, AHC and A/C
 - D7-7 SIL to D7-5 SG | During SIL communication | Pulses. CAN uses pins 6 and 14
-- D7-6 to D7-14 | SFI diagnosis, ignition OFF | 54–69 Ω
-- D7-6 to D7-14 | VSC Diagnosis System §2, ignition OFF | 54–67 Ω. This table does not call for unplugging T29.
-- D7-6 to D7-14 | CAN Bus Line step 1, ignition OFF with T29 disconnected | 54–67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding.
+- D7-6 to D7-14 | SFI diagnosis, ignition OFF | 54 to 69 Ω
+- D7-6 to D7-14 | VSC Diagnosis System §2, ignition OFF | 54 to 67 Ω. This table does not call for unplugging T29.
+- D7-6 to D7-14 | CAN Bus Line step 1, ignition OFF with T29 disconnected | 54 to 67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding.

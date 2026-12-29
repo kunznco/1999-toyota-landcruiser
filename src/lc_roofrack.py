@@ -2,7 +2,7 @@
 
 BRM080E RE-70/71 shows four pressings in the steel moonroof panel.
 RM0010U RM000001B6U000X gives the five mounting bolts, cushions, seal,
-reinforcements and covers on each side. OM60B63U pp.218–220 shows the
+reinforcements and covers on each side. OM60B63U pp.218 to 220 shows the
 sliding cross rails, stop positions in principle and separate knobs.
 Refer to MODEL.md for the field dimensions. Every profile and offset
 is an estimate, including the hidden second mount and the screw length.

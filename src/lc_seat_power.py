@@ -567,7 +567,7 @@ def wiring(N,SEG):
         add('SMT','MFV',2.8,[(1508,431,711),(1478,430,722)])
         add('SMT','MSL',2.8,[(1530,467,708),(1473,485,711),(1401,469,714)])
 def terminations(n,N):
-    # J18–21 share two steel clips. The shorting caps and wire
+    # J18 to 21 share two steel clips. The shorting caps and wire
     # ends are individually selectable with the other dash joints.
     if n=='Instrument panel integration wire':
         for code in ('JC18','JC20'):

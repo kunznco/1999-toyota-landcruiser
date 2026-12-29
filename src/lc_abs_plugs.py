@@ -1,6 +1,6 @@
 """Hydraulic booster plugs and exposed wire ends, U.S. UZJ100.
 
-EM0011U ABS 1–3 and the four connector face drawings define the
+EM0011U ABS 1 to 3 and the four connector face drawings define the
 terminals. RM0010U B114963E11, B114963E12 and B114963E10 show the
 actuator face and positions. A40 clips to the reservoir bracket.
 Pitch, installed angle, bend radii and terminal lengths are estimates.

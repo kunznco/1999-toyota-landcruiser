@@ -589,7 +589,7 @@ def column():
                  (1.2,5.1),(4.3,5.1),(4.9,4.6),(4.9,.1)],STEEL,18)
             turn('socket',surf,axis,[(4.86,.1),(4.86,2.55),(5.03,2.55),(5.03,.1)],DARKP,6)
     with part('Steering lock and ignition switch', 'Steering', 'estimated', 40, '2 break-off bolts', '', w, first):
-        # RM000001BYC002X plates 3–4, BYF002X step 11. The upper
+        # RM000001BYC002X plates 3 to 4, BYF002X step 11. The upper
         # clamp and lock bracket wrap the column, with two sheared
         # bolt heads at the split. The key slot must stay centered on
         # the bore in the driver's knee trim. Interior castings estimated.

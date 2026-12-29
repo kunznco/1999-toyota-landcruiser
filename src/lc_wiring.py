@@ -252,7 +252,7 @@ N.update(link06.N)
 SEG.extend(link06.SEG)
 import lc_seat_power as seats06
 seats06.wiring(N,SEG)
-# EM0011U SRS-BE 1–3 and BodyL-P2. The yellow retainers stay
+# EM0011U SRS-BE 1 to 3 and BodyL-P2. The yellow retainers stay
 # with the floor harness when the sealed restraint units are removed.
 N.update(P21=(1714,769,686),P22=(1714,-769,686),
          S11=(1730,838,662),S12=(1730,-838,662))
@@ -361,7 +361,7 @@ def wires():
                         p=open_jacket(p,10.45)
                         lc_height_plugs.plug(s[4],N[s[4]],p[-1])
                     if s[4] in ('AFL','AFR','ARL','ARR'):
-                        # D29–32 have individual insulated tails into
+                        # D29 to 32 have individual insulated tails into
                         # the frame loom. The overlay retains the port.
                         p=open_jacket(p,11.7)
                     shell=leads.jacket(s[2],s[4],TAPE if s[1]>5 else HOSE)

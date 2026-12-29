@@ -2,7 +2,7 @@
 
 RM0010U RM0000018Y5000X plates 1 to 3, 18Y6000X and 18Y4000X.
 Body, float, clip, bracket and nozzle dimensions are estimates. Black
-pump cage and two-port sock per photographs of the 06–07 assembly.
+pump cage and two-port sock per photographs of the 06 to 07 assembly.
 """
 import numpy as np
 from math import sin,cos,tau,pi

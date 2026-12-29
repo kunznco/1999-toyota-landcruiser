@@ -1,6 +1,6 @@
 """Hydraulic steering gear, LHD UZJ100 without VGRS.
 
-Toyota RM0010U RM0000018O4000X figs.1–3, 8O7000X assembly,
+Toyota RM0010U RM0000018O4000X figs.1 to 3, 8O7000X assembly,
 RM000001BYC002X figs.2,5 and RM0000018NJ004X. Progressive
 rack and turns per NCF229E p.215. See IH8MUD post 11649784
 for external routing, housing, guide and the two unions.
@@ -474,7 +474,7 @@ def dash_apertures():
 
 def hole_cover():
     from lc_underhood import wall_x
-    # RM0000018NJ004X steps 1–5. The four-bolt plate and the
+    # RM0000018NJ004X steps 1 to 5. The four-bolt plate and the
     # inner rubber cover with clamp stay fixed at the dash.
     with part('Steering column hole cover',A,'traced',32,'4 bolts','13',
                  (-1,0,0),'Steering intermediate shaft'):
@@ -571,7 +571,7 @@ def crossmember():
     """Stamped tray beneath the steering gear, plus two open arches.
 
     Approximate section inferred from the removed U.S. 100 frame
-    with four round holes across the crown. Keep the DI-14–17 rail
+    with four round holes across the crown. Keep the DI-14 to 17 rail
     station, the diff mount and the two front lower pivot seats.
     All these vertices drop once with the frame in lc_parts.lower().
     """

@@ -1,43 +1,43 @@
 ﻿system,circuit,measure_at,condition,correct_value
 Body and door locks,Key cylinders and door lock switches,B1222,Driver lock circuit,Record codes and compare live data with each switch released and operated. Check the switch and wiring for a stuck input.
-Body and door locks,Key cylinders and door lock switches,P12 master switch,"Unplugged switch, RM0000019PF000X §1","3–4 closed at LOCK, 3–14 closed at UNLOCK. Both open at rest."
-Body and door locks,Key cylinders and door lock switches,D20 passenger rocker,"Unplugged switch, same article §2","2–3 closed at LOCK, 2–1 closed at UNLOCK. Both open at rest."
+Body and door locks,Key cylinders and door lock switches,P12 master switch,"Unplugged switch, RM0000019PF000X §1","3 to 4 closed at LOCK, 3 to 14 closed at UNLOCK. Both open at rest."
+Body and door locks,Key cylinders and door lock switches,D20 passenger rocker,"Unplugged switch, same article §2","2 to 3 closed at LOCK, 2 to 1 closed at UNLOCK. Both open at rest."
 Body and door locks,Key cylinders and door lock switches,D18 and D19 cylinder switches,"DLC sheets 2 and 6, switches isolated",Terminal 3 is common. Terminal 2 is LOCK and 1 is UNLOCK. B3 has a different pinout.
-Body and door locks,Key cylinders and door lock switches,P12 supply,"Meter on connected switch to P12-2, RM0000018AG000X §1",P12-9 and P12-10 each 10–14 V. P12-20 also 10–14 V with ignition ON.
+Body and door locks,Key cylinders and door lock switches,P12 supply,"Meter on connected switch to P12-2, RM0000018AG000X §1",P12-9 and P12-10 each 10 to 14 V. P12-20 also 10 to 14 V with ignition ON.
 Body and door locks,Key cylinders and door lock switches,Conflicting labels,"Check the individual KL, KUL and UL2 rows","DLC shows KEYE on P12-3, SGND on P12-13 and D19-1 for unlock. Keep those distinctions when reading the terminal table."
-Body and door locks,Door lock motors and latch feedback,"D21–D24 and B4, pins 1 to 4","Each latch disconnected, measure between 1 and 4 with mechanism at UNLOCK",Continuity. Repeat at LOCK and expect no continuity.
+Body and door locks,Door lock motors and latch feedback,"D21 to D24 and B4, pins 1 to 4","Each latch disconnected, measure between 1 and 4 with mechanism at UNLOCK",Continuity. Repeat at LOCK and expect no continuity.
 Body and door locks,Door lock motors and latch feedback,Terminals 2 and 3,Motor pair. Use the inspection for the disconnected latch,Keep test power off the vehicle harness. See the applicable lock inspection §2 for bench procedure and §3 for overload protection.
 Body and door locks,Door lock motors and latch feedback,BS1 driver harness,Two L-B leads,Pin 2 goes to D21-3 on the motor. Pin 8 goes to D21-4 on the detection switch.
 Body and door locks,Door lock motors and latch feedback,LSR,Rear latch detection,A closed contact at either rear door or B4 can pull the common line low. Check each latch separately.
 Body and door locks,Door lock motors and latch feedback,Dash block labels,DLC sheet 4,"ACT+ 23, ACT− 24 and LSR 5 are internal connections. Use the numbered cowl block outlets shown on the route."
-Body and door locks,Door opening and key reminder inputs,D14–D17,Data list with switches connected. Open and close one door at a time.,D DOR CTY SW and P DOR CTY SW identify the front doors. Rr DOR CTY SW reads ON if either rear door is open. Close both before rechecking. See RM0000018AV000X.
+Body and door locks,Door opening and key reminder inputs,D14 to D17,Data list with switches connected. Open and close one door at a time.,D DOR CTY SW and P DOR CTY SW identify the front doors. Rr DOR CTY SW reads ON if either rear door is open. Close both before rechecking. See RM0000018AV000X.
 Body and door locks,Door opening and key reminder inputs,"B8-23, 24, 11, 12","Connected body ECU, to GND1 (4) or GND2 (16) per RM0000018AG000X §2","Below 1 V with the corresponding door open. The order is left front, right front, left rear, right rear."
 Body and door locks,Door opening and key reminder inputs,B2,Upper hatch,The switch uses BP4-11 and a separate W-B return via BP3-6. B4 is the actuator and unlock detector.
-Body and door locks,Door opening and key reminder inputs,U1 terminals 1–2,Isolated switch with pin pressed / released,Below 1 Ω / 10 kΩ or more. On the vehicle the key activates this switch independently of door position. RM00000184T000X §1.
+Body and door locks,Door opening and key reminder inputs,U1 terminals 1 to 2,Isolated switch with pin pressed / released,Below 1 Ω / 10 kΩ or more. On the vehicle the key activates this switch independently of door position. RM00000184T000X §1.
 Body and door locks,Wireless door lock receiver,D27-1,"Power isolated, receiver disconnected, harness side to body",Continuity. See RM000001DOH000X §2(b).
-Body and door locks,Wireless door lock receiver,D27-2 RDA,"Receiver connected, ignition OFF, all doors and hatch closed",10–14 V to body with no button pressed. Pulses when the remote is pressed. See RM000001DOH000X §2(e).
-Body and door locks,Wireless door lock receiver,B8-4 RDA,"Body ECU connected, ignition OFF, all doors and hatch closed. Use the specified reference for each state.","Button released, 11–14 V to GND1 (4). Button pressed, pulses to GND2 (16). See RM000001BHZ000X §1."
+Body and door locks,Wireless door lock receiver,D27-2 RDA,"Receiver connected, ignition OFF, all doors and hatch closed",10 to 14 V to body with no button pressed. Pulses when the remote is pressed. See RM000001DOH000X §2(e).
+Body and door locks,Wireless door lock receiver,B8-4 RDA,"Body ECU connected, ignition OFF, all doors and hatch closed. Use the specified reference for each state.","Button released, 11 to 14 V to GND1 (4). Button pressed, pulses to GND2 (16). See RM000001BHZ000X §1."
 Body and door locks,Wireless door lock receiver,B1242,"Ignition OFF, power isolated, receiver and body ECU disconnected",The RDA lead must have no continuity to ground. Follow RM0000017AL001X §2 with only the ECU reconnected before assigning a cause.
 Body and door locks,Wireless door lock receiver,D27-5 and B8-3,Resolve conflicting data before testing,Do not inject power or use those entries as pass or fail limits.
-AHC height control,Power and grounds,S22-1 IG,Ignition ON,9–14 V
-AHC height control,Power and grounds,"S20-13 B, S20-25 MRLY",Each with ignition ON,9–14 V
+AHC height control,Power and grounds,S22-1 IG,Ignition ON,9 to 14 V
+AHC height control,Power and grounds,"S20-13 B, S20-25 MRLY",Each with ignition ON,9 to 14 V
 AHC height control,Power and grounds,S20-26 and S22-7,"Each to body, ignition OFF, circuit de-energized",Below 1 Ω
-AHC height control,Power and grounds,A57 pins 1–3 / 2–4,"Removed relay, unpowered",About 62 Ω / ≥10 kΩ
-AHC height control,Pump motor,AHC relay socket 1 to body,"Relay out, battery connected. Protect against a short",10–14 V
-AHC height control,Pump motor,AHC relay pins 3–4 / 1–2,"Removed relay, unpowered",About 62 Ω / ≥10 kΩ
-AHC height control,Pump motor,S20-5 RC,"Doors closed, engine idling, request UP or DOWN from N",9–14 V
-AHC height control,Height valves,"C36 pin 2 to 1, 3, 4 and 5","Disconnected, valve side",3.0–3.8 Ω each
-AHC height control,Height valves,A58 pins 1–2,"Disconnected, valve side",3.0–3.6 Ω
-AHC height control,Height valves,S20-7 SLFG and S20-8 SLRG,Idling,9–14 V each
-AHC height control,Height valves,S20-24 SLB,"Idling, UP or DOWN from N",9–14 V
-AHC height control,Height valves,"S20-6 SLAC, S20-20 SLFL, S20-21 SLRL","Idling, UP or DOWN from N",5–14 V each
-AHC height control,"Damping actuators, front",D29 left · D30 right,"Each unplugged motor, pin 2 to 1, 3, 4 and 5",12.0–13.6 Ω each
+AHC height control,Power and grounds,A57 pins 1 to 3 / 2 to 4,"Removed relay, unpowered",About 62 Ω / ≥10 kΩ
+AHC height control,Pump motor,AHC relay socket 1 to body,"Relay out, battery connected. Protect against a short",10 to 14 V
+AHC height control,Pump motor,AHC relay pins 3 to 4 / 1 to 2,"Removed relay, unpowered",About 62 Ω / ≥10 kΩ
+AHC height control,Pump motor,S20-5 RC,"Doors closed, engine idling, request UP or DOWN from N",9 to 14 V
+AHC height control,Height valves,"C36 pin 2 to 1, 3, 4 and 5","Disconnected, valve side",3.0 to 3.8 Ω each
+AHC height control,Height valves,A58 pins 1 to 2,"Disconnected, valve side",3.0 to 3.6 Ω
+AHC height control,Height valves,S20-7 SLFG and S20-8 SLRG,Idling,9 to 14 V each
+AHC height control,Height valves,S20-24 SLB,"Idling, UP or DOWN from N",9 to 14 V
+AHC height control,Height valves,"S20-6 SLAC, S20-20 SLFL, S20-21 SLRL","Idling, UP or DOWN from N",5 to 14 V each
+AHC height control,"Damping actuators, front",D29 left · D30 right,"Each unplugged motor, pin 2 to 1, 3, 4 and 5",12.0 to 13.6 Ω each
 AHC height control,"Damping actuators, front",S22-4 to motor plug pin 5,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, front",S22-10 to motor plug pin 3,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, front",S22-5 to motor plug pin 1,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, front",S22-11 to motor plug pin 4,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, front",Motor harness pin 2 to BM,"Isolated harness, each side",Continuity
-AHC height control,"Damping actuators, rear",D31 left · D32 right,"Each unplugged motor, pin 2 to 1, 3, 4 and 5",12.0–13.6 Ω each
+AHC height control,"Damping actuators, rear",D31 left · D32 right,"Each unplugged motor, pin 2 to 1, 3, 4 and 5",12.0 to 13.6 Ω each
 AHC height control,"Damping actuators, rear",S22-2 to motor plug pin 5,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, rear",S22-8 to motor plug pin 3,"Isolated harness, each side",Continuity
 AHC height control,"Damping actuators, rear",S22-3 to motor plug pin 1,"Isolated harness, each side",Continuity
@@ -47,109 +47,109 @@ AHC height control,Height sensors,S21-1 SHB,Ignition ON,About 5 V
 AHC height control,Height sensors,S21-9 SHG to ECU ground,"Ignition OFF, de-energized",Below 1 Ω
 AHC height control,Height sensors,"S21-10 SHFL, S21-11 SHFR","Idling, select N and let the truck settle",About 2.5 V each
 AHC height control,Height sensors,S21-2 SHRR,"Idling, select N and let the truck settle",About 2.5 V
-AHC height control,Fluid pressure and temperature,F20-2 PACC to F20-3 SHG,"Connected, engine running at N height",1.48–1.85 V
+AHC height control,Fluid pressure and temperature,F20-2 PACC to F20-3 SHG,"Connected, engine running at N height",1.48 to 1.85 V
 AHC height control,Fluid pressure and temperature,S21-4 PACC to S20-26 or S22-7,"Idling at 6 MPa, reference only",1.7 V
-AHC height control,Fluid pressure and temperature,T24 pins 1–2,"Ignition OFF, disconnected sensor at 20 °C (68 °F)",2.45 ± 0.45 kΩ
+AHC height control,Fluid pressure and temperature,T24 pins 1 to 2,"Ignition OFF, disconnected sensor at 20 °C (68 °F)",2.45 ± 0.45 kΩ
 AHC height control,Switches,S21-8 UPSW / S21-7 DNSW,"Ignition ON, press corresponding button",Below 1.5 V
-AHC height control,Switches,S21-6 NSW,"Ignition ON, OFF switch pressed / released",Below 1.5 V / 9–14 V
-AHC height control,Switches,S21-5 TSW1,"Ignition ON, Comfort or Normal / Sport 1 or 2",Below 1.5 V / 9–14 V
-AHC height control,Switches,S21-13 TSW2,"Ignition ON, Normal or Sport 1 / Comfort or Sport 2",Below 1.5 V / 9–14 V
-AHC height control,Switches,S20-1 STP,"Ignition ON, brake pedal down / released",9–14 V / below 1.5 V
-AHC height control,Switches,S20-15 DOOR,"Ignition ON, a door open / all closed",Below 1.5 V / 9–14 V
+AHC height control,Switches,S21-6 NSW,"Ignition ON, OFF switch pressed / released",Below 1.5 V / 9 to 14 V
+AHC height control,Switches,S21-5 TSW1,"Ignition ON, Comfort or Normal / Sport 1 or 2",Below 1.5 V / 9 to 14 V
+AHC height control,Switches,S21-13 TSW2,"Ignition ON, Normal or Sport 1 / Comfort or Sport 2",Below 1.5 V / 9 to 14 V
+AHC height control,Switches,S20-1 STP,"Ignition ON, brake pedal down / released",9 to 14 V / below 1.5 V
+AHC height control,Switches,S20-15 DOOR,"Ignition ON, a door open / all closed",Below 1.5 V / 9 to 14 V
 AHC height control,Switches,S21-12 L4SW,"AHC data list, L4 / H4",ON / OFF
-AHC height control,Switches,S20-18 EXI,"Ignition ON, center lock indicator on / off",Below 1.5 V / 9–14 V
+AHC height control,Switches,S20-18 EXI,"Ignition ON, center lock indicator on / off",Below 1.5 V / 9 to 14 V
 AHC height control,"Speed, steering and lights","S20-3 SS2+, S20-16 SS2−","Ignition ON, slowly turn wheel",0 to about 5 V pulses
 AHC height control,"Speed, steering and lights","S20-4 FRO, S20-17 FLO",Record at about 20 km/h (12 mph) in a safe area,Pulses
 AHC height control,"Speed, steering and lights",S20-12 MOD4,Ignition ON,0 to about 5 V pulses
-AHC height control,"Speed, steering and lights",S20-2 REG,"Ignition ON, engine off / idling",Below 1.5 V / 9–14 V
-AHC height control,"Speed, steering and lights","S20-11 HI, S20-10 NR, S20-9 LO, S20-23 VN","Ignition ON, respective light on / off. VN drives OFF",9–14 V / below 1.5 V
-AHC height control,"Speed, steering and lights","S21-15 TC, S21-14 TS, S21-16 SIL","Ignition ON, no tester or jumper",9–14 V each
-AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9–14 V at D7. Check battery separately at 11–14 V
-AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11–14 V
-AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10–14 V
+AHC height control,"Speed, steering and lights",S20-2 REG,"Ignition ON, engine off / idling",Below 1.5 V / 9 to 14 V
+AHC height control,"Speed, steering and lights","S20-11 HI, S20-10 NR, S20-9 LO, S20-23 VN","Ignition ON, respective light on / off. VN drives OFF",9 to 14 V / below 1.5 V
+AHC height control,"Speed, steering and lights","S21-15 TC, S21-14 TS, S21-16 SIL","Ignition ON, no tester or jumper",9 to 14 V each
+AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9 to 14 V at D7. Check battery separately at 11 to 14 V
+AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11 to 14 V
+AHC height control,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10 to 14 V
 AHC height control,DLC3 and underhood check connector,"D7-4 CG and D7-5 SG, each to body",Isolated ground check,"1 Ω or less in SFI. Below 1 Ω for VSC, AHC and A/C"
 AHC height control,DLC3 and underhood check connector,D7-7 SIL to D7-5 SG,During SIL communication,Pulses. CAN uses pins 6 and 14
-AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54–69 Ω
-AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54–67 Ω. This table does not call for unplugging T29.
-AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54–67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
-Brakes,Power and grounds,Battery,C1241 or C1242 preliminary check,11–14 V
+AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54 to 69 Ω
+AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54 to 67 Ω. This table does not call for unplugging T29.
+AHC height control,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54 to 67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
+Brakes,Power and grounds,Battery,C1241 or C1242 preliminary check,11 to 14 V
 Brakes,Power and grounds,ECU-IG1 and IGN,"Removed fuse, each",Below 1 Ω
-Brakes,Power and grounds,A42-6 IG1 and A44-22 IG2,Ignition ON,10–14 V each
+Brakes,Power and grounds,A42-6 IG1 and A44-22 IG2,Ignition ON,10 to 14 V each
 Brakes,Power and grounds,"A41-6, A41-31, A42-8, A42-17","Isolated harness, each to body",Below 1 Ω
-Brakes,Power and grounds,A41-19 SR across A41-1 R1+,"Ignition ON, ABS lamp off. Read magnitude",10–14 V
-Brakes,Power and grounds,ABS SOL contact terminals 1–3,"Removed relay, coil unpowered",At least 10 kΩ
+Brakes,Power and grounds,A41-19 SR across A41-1 R1+,"Ignition ON, ABS lamp off. Read magnitude",10 to 14 V
+Brakes,Power and grounds,ABS SOL contact terminals 1 to 3,"Removed relay, coil unpowered",At least 10 kΩ
 Brakes,Power and grounds,ABS SOL socket 3 to A37-4 BS,"Isolated harness, relay out",Below 1 Ω
-Brakes,Power and grounds,A37-4 BS to A38-1 AST,"Actuator side, both plugs disconnected",30–36 Ω
-Brakes,Booster pump motor,ABS MTR 1 and 2 socket pin 1 to body,Both relays out. Protect the live feed,10–14 V each
-Brakes,Booster pump motor,ABS MTR 1 and 2 contacts 1–2,"Removed relay, coil unpowered",At least 10 kΩ each
-Brakes,Booster pump motor,A41-29 MR1 across A41-1 R1+,"Ignition ON, pump running. Read magnitude",10–14 V
-Brakes,Booster pump motor,A44-2 MR2 across A44-3 R2+,"Ignition ON, pump stops per terminal table. Read magnitude",10–14 V
+Brakes,Power and grounds,A37-4 BS to A38-1 AST,"Actuator side, both plugs disconnected",30 to 36 Ω
+Brakes,Booster pump motor,ABS MTR 1 and 2 socket pin 1 to body,Both relays out. Protect the live feed,10 to 14 V each
+Brakes,Booster pump motor,ABS MTR 1 and 2 contacts 1 to 2,"Removed relay, coil unpowered",At least 10 kΩ each
+Brakes,Booster pump motor,A41-29 MR1 across A41-1 R1+,"Ignition ON, pump running. Read magnitude",10 to 14 V
+Brakes,Booster pump motor,A44-2 MR2 across A44-3 R2+,"Ignition ON, pump stops per terminal table. Read magnitude",10 to 14 V
 Brakes,Booster pump motor,A41-27 MTT,"Ignition ON, motor relay off",Below 1.5 V
 Brakes,Booster pump motor,A41-28 MT+ to A41-18 MT−,Ignition ON,Below 1.5 V
-Brakes,Booster pump motor,A38-5 to A38-8,"Actuator side, A37 and A38 disconnected",30–36 Ω
-Brakes,Booster pump motor,A37-2 and A38-3 to A38-7,"Actuator side, A37 and A38 disconnected",30–36 Ω each
-Brakes,Booster pump motor,A37-1 and A38-6 to A38-5,"Actuator side, A37 and A38 disconnected",30–36 Ω each
-Brakes,Control valves,All 12 outputs shown at A41 and A44,"Connected, ignition ON, ABS lamp off",10–14 V each
-Brakes,Control valves,"A37-4 BS to A39-1, 3, 7, 9","Actuator side at 20 °C, A37 and A39 off, release coils",2.00–2.40 Ω each
-Brakes,Control valves,"A37-4 BS to A39-2, 4, 8, 10","Same setup, hold coils",6.95–7.45 Ω each
-Brakes,Control valves,A37-4 BS to A39-5,"Same setup, SA3",6.95–7.45 Ω
-Brakes,Control valves,"A37-4 BS to A39-6, 11, 12","Same setup, STR, SA2 and SA1",4.05–4.55 Ω each
-Brakes,Pressure switches and sensor,A41-11 PH,"Ignition ON, switch on / off",Below 1 V / 5–8 V
-Brakes,Pressure switches and sensor,A44-9 PL,"Ignition ON, switch on / off",3–5 V / 7–11 V
-Brakes,Pressure switches and sensor,A44-6 AST,"Ignition ON, ABS lamp off",10–14 V
-Brakes,Pressure switches and sensor,A41-10 VCM to A41-12 E2,"Ignition ON, terminal check",4.5–5.5 V
-Brakes,Pressure switches and sensor,A41-22 PMC to A41-12 E2,"Ignition ON, stop light switch off",0.3–0.7 V
+Brakes,Booster pump motor,A38-5 to A38-8,"Actuator side, A37 and A38 disconnected",30 to 36 Ω
+Brakes,Booster pump motor,A37-2 and A38-3 to A38-7,"Actuator side, A37 and A38 disconnected",30 to 36 Ω each
+Brakes,Booster pump motor,A37-1 and A38-6 to A38-5,"Actuator side, A37 and A38 disconnected",30 to 36 Ω each
+Brakes,Control valves,All 12 outputs shown at A41 and A44,"Connected, ignition ON, ABS lamp off",10 to 14 V each
+Brakes,Control valves,"A37-4 BS to A39-1, 3, 7, 9","Actuator side at 20 °C, A37 and A39 off, release coils",2.00 to 2.40 Ω each
+Brakes,Control valves,"A37-4 BS to A39-2, 4, 8, 10","Same setup, hold coils",6.95 to 7.45 Ω each
+Brakes,Control valves,A37-4 BS to A39-5,"Same setup, SA3",6.95 to 7.45 Ω
+Brakes,Control valves,"A37-4 BS to A39-6, 11, 12","Same setup, STR, SA2 and SA1",4.05 to 4.55 Ω each
+Brakes,Pressure switches and sensor,A41-11 PH,"Ignition ON, switch on / off",Below 1 V / 5 to 8 V
+Brakes,Pressure switches and sensor,A44-9 PL,"Ignition ON, switch on / off",3 to 5 V / 7 to 11 V
+Brakes,Pressure switches and sensor,A44-6 AST,"Ignition ON, ABS lamp off",10 to 14 V
+Brakes,Pressure switches and sensor,A41-10 VCM to A41-12 E2,"Ignition ON, terminal check",4.5 to 5.5 V
+Brakes,Pressure switches and sensor,A41-22 PMC to A41-12 E2,"Ignition ON, stop light switch off",0.3 to 0.7 V
 Brakes,Pressure switches and sensor,A41-12 E2 to skid ground,"Ignition OFF, de-energized",Below 1 Ω
-Brakes,Pressure switches and sensor,A37-3 PH to A37-5 PHG,"Isolated actuator, pressure released",0.9–1.1 kΩ
-Brakes,Pressure switches and sensor,A38-4 PL to A38-2 PLG,"Isolated actuator, pressure released",5.1–6.3 kΩ
+Brakes,Pressure switches and sensor,A37-3 PH to A37-5 PHG,"Isolated actuator, pressure released",0.9 to 1.1 kΩ
+Brakes,Pressure switches and sensor,A38-4 PL to A38-2 PLG,"Isolated actuator, pressure released",5.1 to 6.3 kΩ
 Brakes,Pressure switches and sensor,A37-3 to 5 / A38-4 to 2,"Isolated actuator after charge and pump stop, C1252 procedure only",Below 1 Ω / 1.0 kΩ
-Brakes,"Speed sensors, front",A12-2 to 4 left,Unplugged sensor,0.92–1.22 kΩ
-Brakes,"Speed sensors, front",A13-1 to 2 right,Unplugged sensor,0.92–1.22 kΩ
+Brakes,"Speed sensors, front",A12-2 to 4 left,Unplugged sensor,0.92 to 1.22 kΩ
+Brakes,"Speed sensors, front",A13-1 to 2 right,Unplugged sensor,0.92 to 1.22 kΩ
 Brakes,"Speed sensors, front",Each signal pin to body,Unplugged sensor,At least 10 kΩ
 Brakes,"Speed sensors, front","A41-16 to 15 left, A41-14 to 13 right","Connected, ignition ON, respective wheel turning slowly",Pulses on each pair
-Brakes,"Speed sensors, rear",A35-1 to 2 left,Unplugged sensor,1.0–1.4 kΩ
-Brakes,"Speed sensors, rear",A36-1 to 2 right,Unplugged sensor,1.0–1.4 kΩ
+Brakes,"Speed sensors, rear",A35-1 to 2 left,Unplugged sensor,1.0 to 1.4 kΩ
+Brakes,"Speed sensors, rear",A36-1 to 2 right,Unplugged sensor,1.0 to 1.4 kΩ
 Brakes,"Speed sensors, rear",Each signal pin to body,Unplugged sensor,At least 10 kΩ
 Brakes,"Speed sensors, rear","A42-18 to 19 left, A42-20 to 21 right","Connected, ignition ON, respective wheel turning slowly",Pulses on each pair
-Brakes,Yaw rate and deceleration sensor,A43-9 VYS to A43-27 GYAW,Ignition ON,4.5–5.5 V
-Brakes,Yaw rate and deceleration sensor,A43-28 YAW to A43-27,"Ignition ON, stationary",2.0–3.0 V
-Brakes,Yaw rate and deceleration sensor,A43-22 GL1 and A43-10 GL2 to A43-27,"Ignition ON, level",2.0–3.0 V each
-Brakes,Yaw rate and deceleration sensor,A43-19 YD to skid ground,About 1 second after ignition ON,4.5–5.3 V
+Brakes,Yaw rate and deceleration sensor,A43-9 VYS to A43-27 GYAW,Ignition ON,4.5 to 5.5 V
+Brakes,Yaw rate and deceleration sensor,A43-28 YAW to A43-27,"Ignition ON, stationary",2.0 to 3.0 V
+Brakes,Yaw rate and deceleration sensor,A43-22 GL1 and A43-10 GL2 to A43-27,"Ignition ON, level",2.0 to 3.0 V each
+Brakes,Yaw rate and deceleration sensor,A43-19 YD to skid ground,About 1 second after ignition ON,4.5 to 5.3 V
 Brakes,Yaw rate and deceleration sensor,A43-27 GYAW to skid ground,"Ignition OFF, de-energized",Below 1 Ω
-Brakes,Steering angle sensor,C17-1 IG1 to C17-2 ESS,Ignition ON,10–14 V
-Brakes,Steering angle sensor,C17-9 BAT to C17-2 ESS,"Always, protect the live feed",10–14 V
+Brakes,Steering angle sensor,C17-1 IG1 to C17-2 ESS,Ignition ON,10 to 14 V
+Brakes,Steering angle sensor,C17-9 BAT to C17-2 ESS,"Always, protect the live feed",10 to 14 V
 Brakes,Steering angle sensor,A43-14 SS1+ to A43-23 SS1−,"Vehicle secured, ventilated, engine idling, turn steering slowly",Data pulses
-Brakes,Steering angle sensor,A44-20 TRIG and A44-21 +BO,"Ignition ON, ABS lamp off",10–14 V each
+Brakes,Steering angle sensor,A44-20 TRIG and A44-21 +BO,"Ignition ON, ABS lamp off",10 to 14 V each
 Brakes,"Lights, buzzer and switches",A42-1 WA,"Ignition ON, ABS warning off",Below 2 V
-Brakes,"Lights, buzzer and switches",A43-5 BRL,"Ignition ON, BRAKE on / off",10–14 V / below 2 V
-Brakes,"Lights, buzzer and switches","A43-4 VSCW, 6 IND, 7 WT","Ignition ON, VSC TRAC, slip, VSC OFF respectively on / off",Below 2 V / 10–14 V
-Brakes,"Lights, buzzer and switches",A43-15 INFR,"Ignition ON, TRAC on / off",Below 1.5 V / 10–14 V
+Brakes,"Lights, buzzer and switches",A43-5 BRL,"Ignition ON, BRAKE on / off",10 to 14 V / below 2 V
+Brakes,"Lights, buzzer and switches","A43-4 VSCW, 6 IND, 7 WT","Ignition ON, VSC TRAC, slip, VSC OFF respectively on / off",Below 2 V / 10 to 14 V
+Brakes,"Lights, buzzer and switches",A43-15 INFR,"Ignition ON, TRAC on / off",Below 1.5 V / 10 to 14 V
 Brakes,"Lights, buzzer and switches",A42-2 BZ,"Ignition ON, buzzer sounding",Below 1.5 V
-Brakes,"Lights, buzzer and switches",A42-10 STP,Brake pedal depressed / released,10–14 V / below 1.5 V
-Brakes,"Lights, buzzer and switches",S5 pins 1–2 / 3–4,"Disconnected switch, pin out as with pedal depressed",Continuity / open
-Brakes,"Lights, buzzer and switches",S5 pins 1–2 / 3–4,"Disconnected switch, pin pushed as with pedal released",Open / continuity
-Brakes,"Lights, buzzer and switches",A42-13 PKB,"Ignition ON, parking brake set / released, vehicle secured",Below 1.5 V / 10–14 V
-Brakes,"Lights, buzzer and switches",A42-5 P,"Ignition ON, selector P",10–14 V
-Brakes,"Lights, buzzer and switches",A43-2 EXI2 to body,"Ignition ON, L4 per C1268 / H4 per terminals",10–14 V / below 1.5 V
-Brakes,"Lights, buzzer and switches",A43-3 EXI,"Ignition ON, center lock indicator on / off",Below 1.5 V / 10–14 V
-Brakes,"Lights, buzzer and switches",A42-11 TC and A42-12 TS,"No jumper, ignition ON / OFF",10–14 V / below 1 V
-Brakes,"Lights, buzzer and switches",A42-3 D/G,"Ignition ON, no tester",10–14 V
+Brakes,"Lights, buzzer and switches",A42-10 STP,Brake pedal depressed / released,10 to 14 V / below 1.5 V
+Brakes,"Lights, buzzer and switches",S5 pins 1 to 2 / 3 to 4,"Disconnected switch, pin out as with pedal depressed",Continuity / open
+Brakes,"Lights, buzzer and switches",S5 pins 1 to 2 / 3 to 4,"Disconnected switch, pin pushed as with pedal released",Open / continuity
+Brakes,"Lights, buzzer and switches",A42-13 PKB,"Ignition ON, parking brake set / released, vehicle secured",Below 1.5 V / 10 to 14 V
+Brakes,"Lights, buzzer and switches",A42-5 P,"Ignition ON, selector P",10 to 14 V
+Brakes,"Lights, buzzer and switches",A43-2 EXI2 to body,"Ignition ON, L4 per C1268 / H4 per terminals",10 to 14 V / below 1.5 V
+Brakes,"Lights, buzzer and switches",A43-3 EXI,"Ignition ON, center lock indicator on / off",Below 1.5 V / 10 to 14 V
+Brakes,"Lights, buzzer and switches",A42-11 TC and A42-12 TS,"No jumper, ignition ON / OFF",10 to 14 V / below 1 V
+Brakes,"Lights, buzzer and switches",A42-3 D/G,"Ignition ON, no tester",10 to 14 V
 Brakes,Links to other control units,A42-14 to 22 and A42-24 to 16,"Ignition ON, connected, scope differential ENG and TRC",Pulses on each pair
 Brakes,Links to other control units,"A42-14 to T29-14, A42-22 to T29-15","Both ends disconnected, harness side",Below 1 Ω per leg
 Brakes,Links to other control units,"A42-24 to T29-16, A42-16 to T29-17","Both ends disconnected, harness side",Below 1 Ω per leg
 Brakes,Links to other control units,S20-4 FRO and S20-17 FLO,"AHC, reference S20-26. Secure recorder before safe 20 km/h check",Pulses
 Brakes,Links to other control units,S20-12 MOD4 to S20-26,AHC ignition ON,About 0 to 5 V pulses
-Brakes,CAN data line,T29-1 to body,"Harness side, ignition ON",10–14 V
+Brakes,CAN data line,T29-1 to body,"Harness side, ignition ON",10 to 14 V
 Brakes,CAN data line,T29-40 to body,"Isolated harness, ignition OFF",Below 1 Ω
 Brakes,CAN data line,T29-7 to 10,"Connected, ignition ON, differential scope",CAN pulses
-Brakes,CAN data line,D7-6 to 14,"CAN Bus Line step 1, ignition OFF, T29 unplugged",54–67 Ω
+Brakes,CAN data line,D7-6 to 14,"CAN Bus Line step 1, ignition OFF, T29 unplugged",54 to 67 Ω
 Brakes,CAN data line,D7-6 and 14 to D7-16,"Step 3, T29 reconnected, ignition OFF, isolate battery and verify no voltage",At least 1 MΩ each
 Brakes,CAN data line,D7-6 and 14 to D7-4 CG,"Step 4, T29 reconnected, ignition OFF, isolated",At least 3 kΩ each per CAN article
-Brakes,CAN data line,T29-7 to 10,"Translate stop mode only, isolated harness, ignition OFF",54–67 Ω
-Brakes,"Tire pressure warning, switches and mirror antennas",T25-1 IG,"Ignition ON. Power source step 3, unplugged harness to body",10–14 V. Terminals table instead lists 10–16 for the connected check to T25-9.
+Brakes,CAN data line,T29-7 to 10,"Translate stop mode only, isolated harness, ignition OFF",54 to 67 Ω
+Brakes,"Tire pressure warning, switches and mirror antennas",T25-1 IG,"Ignition ON. Power source step 3, unplugged harness to body",10 to 14 V. Terminals table instead lists 10 to 16 for the connected check to T25-9.
 Brakes,"Tire pressure warning, switches and mirror antennas",T25-9 GND to body,"Power OFF, T25 unplugged",Below 1 Ω
-Brakes,"Tire pressure warning, switches and mirror antennas",T25-4 SIL to T25-9,"Connected, ignition ON, no tester traffic",8–15 V
-Brakes,"Tire pressure warning, switches and mirror antennas",T25-8 CALSW and T25-7 IDSW,"Each to T25-9, connected, ignition ON. Check SET function in tester test mode.","8–15 V with respective switch OFF, below 1.5 V ON"
+Brakes,"Tire pressure warning, switches and mirror antennas",T25-4 SIL to T25-9,"Connected, ignition ON, no tester traffic",8 to 15 V
+Brakes,"Tire pressure warning, switches and mirror antennas",T25-8 CALSW and T25-7 IDSW,"Each to T25-9, connected, ignition ON. Check SET function in tester test mode.","8 to 15 V with respective switch OFF, below 1.5 V ON"
 Brakes,"Tire pressure warning, switches and mirror antennas","T27-3 to 4, removed",SET released / pressed,At least 10 kΩ / below 1 Ω
 Brakes,"Tire pressure warning, switches and mirror antennas","T28-2 to 1, removed",MAIN / 2nd,At least 10 kΩ / below 1 Ω
 Brakes,"Tire pressure warning, switches and mirror antennas",T25-8 to T27-3 and T25-7 to T28-2,"Harness only, both ends unplugged",Below 1 Ω each. Each signal to body at least 10 kΩ. T27-4 and T28-1 to body below 1 Ω each.
@@ -157,261 +157,261 @@ Brakes,"Tire pressure warning, switches and mirror antennas","T26-3 to T30-1 lef
 Brakes,"Tire pressure warning, switches and mirror antennas",T25-5 IND to T25-9,"Connected, ignition ON, warning lamp lit",Below 0.5 V
 Brakes,"Tire pressure warning, switches and mirror antennas",T25-5 to C13-13 and T25-3 to C15-16,"Harness only, respective connectors unplugged",Below 1 Ω each. Each signal to body at least 10 kΩ.
 Brakes,"Tire pressure warning, switches and mirror antennas",T25-3 SPD to T25-9,"Connected, vehicle moving. Record with secured equipment. Keep the driver focused on the road.",Pulses
-Brakes,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9–14 V at D7. Check battery separately at 11–14 V
-Brakes,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11–14 V
-Brakes,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10–14 V
+Brakes,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9 to 14 V at D7. Check battery separately at 11 to 14 V
+Brakes,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11 to 14 V
+Brakes,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10 to 14 V
 Brakes,DLC3 and underhood check connector,"D7-4 CG and D7-5 SG, each to body",Isolated ground check,"1 Ω or less in SFI. Below 1 Ω for VSC, AHC and A/C"
 Brakes,DLC3 and underhood check connector,D7-7 SIL to D7-5 SG,During SIL communication,Pulses. CAN uses pins 6 and 14
-Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54–69 Ω
-Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54–67 Ω. This table does not call for unplugging T29.
-Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54–67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
-Power steering,"Power, ground and data line",Battery,"Engine off, start of diagnosis",11–14 V
-Power steering,"Power, ground and data line",T7-1 ECUB and T8-4 +B to T7-6,"Connected, always live, observe high voltage precautions",10–14 V each
-Power steering,"Power, ground and data line",T7-4 IG to T7-6,Ignition ON / LOCK,10–14 V / below 1 V
+Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54 to 69 Ω
+Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54 to 67 Ω. This table does not call for unplugging T29.
+Brakes,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54 to 67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
+Power steering,"Power, ground and data line",Battery,"Engine off, start of diagnosis",11 to 14 V
+Power steering,"Power, ground and data line",T7-1 ECUB and T8-4 +B to T7-6,"Connected, always live, observe high voltage precautions",10 to 14 V each
+Power steering,"Power, ground and data line",T7-4 IG to T7-6,Ignition ON / LOCK,10 to 14 V / below 1 V
 Power steering,"Power, ground and data line",T7-6 to body,"Isolated harness, de-energized",Below 1 Ω
-Power steering,Tilt and telescopic switch,T7-2 VC,"Connected, always live",4.5–5.5 V
+Power steering,Tilt and telescopic switch,T7-2 VC,"Connected, always live",4.5 to 5.5 V
 Power steering,Tilt and telescopic switch,T7-5 MSW,Released,Below 0.20 V
-Power steering,Tilt and telescopic switch,T7-5 MSW,Tilt up / down,1.30–1.70 V / 0.30–0.50 V
-Power steering,Tilt and telescopic switch,T7-5 MSW,Extend / retract,2.05–2.75 V / 0.65–0.95 V
-Power steering,Tilt and telescopic switch,C17-16 VC to C17-8 MSW,"Disconnected switch, up / down","352–368 Ω / 1,950–2,030 Ω"
-Power steering,Tilt and telescopic switch,C17-16 VC to C17-8 MSW,"Disconnected switch, extend / retract",156–164 Ω / 774–806 Ω
+Power steering,Tilt and telescopic switch,T7-5 MSW,Tilt up / down,1.30 to 1.70 V / 0.30 to 0.50 V
+Power steering,Tilt and telescopic switch,T7-5 MSW,Extend / retract,2.05 to 2.75 V / 0.65 to 0.95 V
+Power steering,Tilt and telescopic switch,C17-16 VC to C17-8 MSW,"Disconnected switch, up / down","352 to 368 Ω / 1,950 to 2,030 Ω"
+Power steering,Tilt and telescopic switch,C17-16 VC to C17-8 MSW,"Disconnected switch, extend / retract",156 to 164 Ω / 774 to 806 Ω
 Power steering,Tilt motor and position sensor,Tilt position,Tester active check with everyone clear,Moves up and down and position value changes
-Power steering,Tilt motor and position sensor,T8-13 S5V1 to T8-14 SG1,"Connected, ignition ON, low-voltage sensor pair only. Qualified service",4.5–5.5 V
+Power steering,Tilt motor and position sensor,T8-13 S5V1 to T8-14 SG1,"Connected, ignition ON, low-voltage sensor pair only. Qualified service",4.5 to 5.5 V
 Power steering,Telescopic motor and position sensor,Telescopic position,Tester active check with everyone clear,Extends and retracts and position value changes
-Power steering,Telescopic motor and position sensor,T8-12 S5V2 to T8-10 SG2,"Connected, ignition ON, low-voltage sensor pair only. Qualified service",4.5–5.5 V
-Cooling,Coolant temperature sensor,THW E5-21 to E2 E5-28,"Connected, idling at 80 °C (176 °F)",0.2–1.0 V
-Cooling,Coolant temperature sensor,Sensor E2-1 to E2-2,"Bench, sensing tip in water at about 20 °C (68 °F), terminals dry",2.32–2.59 kΩ
-Cooling,Coolant temperature sensor,Sensor E2-1 to E2-2,Same test at about 80 °C (176 °F),310–326 Ω
+Power steering,Telescopic motor and position sensor,T8-12 S5V2 to T8-10 SG2,"Connected, ignition ON, low-voltage sensor pair only. Qualified service",4.5 to 5.5 V
+Cooling,Coolant temperature sensor,THW E5-21 to E2 E5-28,"Connected, idling at 80 °C (176 °F)",0.2 to 1.0 V
+Cooling,Coolant temperature sensor,Sensor E2-1 to E2-2,"Bench, sensing tip in water at about 20 °C (68 °F), terminals dry",2.32 to 2.59 kΩ
+Cooling,Coolant temperature sensor,Sensor E2-1 to E2-2,Same test at about 80 °C (176 °F),310 to 326 Ω
 Cooling,Coolant temperature sensor,ECM coolant temperature,"Ignition on, sensor connected",−40 °C suggests an open. 140 °C or higher suggests a short. Use the corresponding isolation test before replacing anything.
-Cooling,Coolant temperature sensor,P0116 or P0125 alone,Check the thermostat before assuming a wiring fault,Opening temperature 80–84 °C (176–183 °F). For P0125 also rule out overcooling.
+Cooling,Coolant temperature sensor,P0116 or P0125 alone,Check the thermostat before assuming a wiring fault,Opening temperature 80 to 84 °C (176 to 183 °F). For P0125 also rule out overcooling.
 Cooling,Coolant temperature sensor,P0128 alone,"Rule out overcooling, then test the thermostat",Same opening range. Confirm complete closure below that range.
-Fuel and vapor,Fuel pump and its relays,FC E9-10 to E1 E7-1,"Connected, ignition on, engine stopped",9–14 V
-Fuel and vapor,Fuel pump and its relays,FPR E7-30 to E1 E7-1,"P0230 check, starting signal on then off","9–14 V with STA on, 0–3 V with STA off"
-Fuel and vapor,Fuel pump and its relays,Pump F12-4 to F12-5,"Pump unplugged, component side at 20 °C (68 °F)",0.2–3.0 Ω
-Fuel and vapor,Fuel pump and its relays,F14-1 to F14-2,"Resistor unplugged at 20 °C, compensate for lead resistance",0.94–1.0 Ω
-Fuel and vapor,Fuel pump and its relays,C/OPN pins 3–5,"Relay removed, isolated and unpowered",At least 10 kΩ
-Fuel and vapor,Fuel pump and its relays,F/PUMP contacts 3–4 then 3–5,"Relay removed, isolated and unpowered",Below 1 Ω for 3–4 and at least 10 kΩ for 3–5. The states reverse when energized.
+Fuel and vapor,Fuel pump and its relays,FC E9-10 to E1 E7-1,"Connected, ignition on, engine stopped",9 to 14 V
+Fuel and vapor,Fuel pump and its relays,FPR E7-30 to E1 E7-1,"P0230 check, starting signal on then off","9 to 14 V with STA on, 0 to 3 V with STA off"
+Fuel and vapor,Fuel pump and its relays,Pump F12-4 to F12-5,"Pump unplugged, component side at 20 °C (68 °F)",0.2 to 3.0 Ω
+Fuel and vapor,Fuel pump and its relays,F14-1 to F14-2,"Resistor unplugged at 20 °C, compensate for lead resistance",0.94 to 1.0 Ω
+Fuel and vapor,Fuel pump and its relays,C/OPN pins 3 to 5,"Relay removed, isolated and unpowered",At least 10 kΩ
+Fuel and vapor,Fuel pump and its relays,F/PUMP contacts 3 to 4 then 3 to 5,"Relay removed, isolated and unpowered",Below 1 Ω for 3 to 4 and at least 10 kΩ for 3 to 5. The states reverse when energized.
 Fuel and vapor,Fuel level sender and meter,Identify the connector,Ignition off. Leave all connectors seated,C15 is the white 20-way nearest the center stack. Confirm the stamped codes and numbered mating face.
 Fuel and vapor,Fuel level sender and meter,Sender inspection article,RM000001ANP000X,The supply voltage is missing. The half-mark figure in mm disagrees with its inch equivalent. Do not infer either value.
-Fuel and vapor,"Injectors, left bank","E7-2, E7-4, E7-6, E5-3 to E5-7 E01",Ignition ON,9–14 V
+Fuel and vapor,"Injectors, left bank","E7-2, E7-4, E7-6, E5-3 to E5-7 E01",Ignition ON,9 to 14 V
 Fuel and vapor,"Injectors, left bank","E7-2, E7-4, E7-6, E5-3 to E5-7 E01","Idling, ECM waveform 1",Pulses
-Fuel and vapor,"Injectors, left bank",Injector 1 to 2,Injector unplugged at 20 °C (68 °F),13.4–14.2 Ω
-Fuel and vapor,"Injectors, right bank","E7-3, E7-5, E7-7, E5-2 to E5-7 E01",Ignition ON,9–14 V
+Fuel and vapor,"Injectors, left bank",Injector 1 to 2,Injector unplugged at 20 °C (68 °F),13.4 to 14.2 Ω
+Fuel and vapor,"Injectors, right bank","E7-3, E7-5, E7-7, E5-2 to E5-7 E01",Ignition ON,9 to 14 V
 Fuel and vapor,"Injectors, right bank","E7-3, E7-5, E7-7, E5-2 to E5-7 E01","Idling, ECM waveform 1",Pulses
-Fuel and vapor,"Injectors, right bank",Injector 1 to 2,Injector unplugged at 20 °C (68 °F),13.4–14.2 Ω
-Fuel and vapor,Purge valve,E5-34 PRG to E7-1 E1,Ignition ON,9–14 V
+Fuel and vapor,"Injectors, right bank",Injector 1 to 2,Injector unplugged at 20 °C (68 °F),13.4 to 14.2 Ω
+Fuel and vapor,Purge valve,E5-34 PRG to E7-1 E1,Ignition ON,9 to 14 V
 Fuel and vapor,Purge valve,E5-34 PRG to E7-1 E1,"Idling during purge, ECM waveform 13",Pulses
-Fuel and vapor,Purge valve,V4-1 to V4-2,"Purge VSV unplugged, 20 °C (68 °F)",26–30 Ω
+Fuel and vapor,Purge valve,V4-1 to V4-2,"Purge VSV unplugged, 20 °C (68 °F)",26 to 30 Ω
 Fuel and vapor,Purge valve,V4-1 or V4-2 to body,"VSV unplugged, isolated circuit",At least 10 MΩ
 Fuel and vapor,Purge valve,V4-1 to E5-34,"Power off, both ends disconnected",Below 1 Ω end to end and at least 10 kΩ to body ground
-Fuel and vapor,Canister pump module,E9-5 VPMP to E7-1 E1,Ignition ON,9–14 V
-Fuel and vapor,Canister pump module,E9-6 MPMP to E7-1 E1,Leak detection pump OFF,0–3 V
-Fuel and vapor,Canister pump module,E9-6 MPMP to E7-1 E1,Leak detection pump ON,9–14 V
-Fuel and vapor,Canister pump module,E9-22 PPMP to E5-28 E2,Ignition ON,3.0–3.6 V
-Fuel and vapor,Canister pump module,E5-23 VC to E5-28 E2,Ignition ON,4.5–5.5 V
-Fuel and vapor,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9–14 V
-Fuel and vapor,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9–14 V
-Fuel and vapor,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9–14 V
+Fuel and vapor,Canister pump module,E9-5 VPMP to E7-1 E1,Ignition ON,9 to 14 V
+Fuel and vapor,Canister pump module,E9-6 MPMP to E7-1 E1,Leak detection pump OFF,0 to 3 V
+Fuel and vapor,Canister pump module,E9-6 MPMP to E7-1 E1,Leak detection pump ON,9 to 14 V
+Fuel and vapor,Canister pump module,E9-22 PPMP to E5-28 E2,Ignition ON,3.0 to 3.6 V
+Fuel and vapor,Canister pump module,E5-23 VC to E5-28 E2,Ignition ON,4.5 to 5.5 V
+Fuel and vapor,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9 to 14 V
+Fuel and vapor,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9 to 14 V
+Fuel and vapor,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9 to 14 V
 Fuel and vapor,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,"Ignition ON, engine stopped",Below 3.0 V
-Fuel and vapor,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9–14 V
+Fuel and vapor,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9 to 14 V
 Fuel and vapor,"ECM power, grounds and MIL",EFI OR ECD No. 1 fuse,Removed and isolated,Below 1 Ω
 Fuel and vapor,"ECM power, grounds and MIL",E7-1 E1 to body ground,"Power off, E7 disconnected, harness side",Below 1 Ω
-VVT-i valve timing and ACIS,Oil control valves,C32 or C33 terminals 1–2,"Valve disconnected, 20 °C (68 °F)",6.9–7.9 Ω
+VVT-i valve timing and ACIS,Oil control valves,C32 or C33 terminals 1 to 2,"Valve disconnected, 20 °C (68 °F)",6.9 to 7.9 Ω
 VVT-i valve timing and ACIS,Oil control valves,"Valve plug to ECM, each matching pin","Ignition off, both ends unplugged, general harness check",Below 1 Ω
 VVT-i valve timing and ACIS,Oil control valves,Each isolated conductor to body,"Ignition off, both ends unplugged, general harness check",At least 10 kΩ
 VVT-i valve timing and ACIS,Oil control valves,"E7-17 to E7-16, E7-15 to E7-14","Connected, engine idling",Pulse train on each pair. Compare ECM waveform 3.
-VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C34 or C35 pins 1–2,"Sensor disconnected, coil at about −10 to 50 °C (14–122 °F)","835–1,400 Ω"
-VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C34 or C35 pins 1–2,"Sensor disconnected, coil at about 50 to 100 °C (122–212 °F)","1,060–1,645 Ω"
+VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C34 or C35 pins 1 to 2,"Sensor disconnected, coil at about −10 to 50 °C (14 to 122 °F)","835 to 1,400 Ω"
+VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C34 or C35 pins 1 to 2,"Sensor disconnected, coil at about 50 to 100 °C (122 to 212 °F)","1,060 to 1,645 Ω"
 VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,"VV1 E7-25 to E7-24, VV2 E7-18 to E7-28","Connected, idling",Compare both pairs with ECM waveform 4.
-VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C31-3 VC to body ground,"C31 disconnected, harness side, ignition on",4.5–5.0 V
+VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,C31-3 VC to body ground,"C31 disconnected, harness side, ignition on",4.5 to 5.0 V
 VVT-i valve timing and ACIS,VVT sensors and camshaft position sensor,G2 E7-19 to E7-29,"Reconnect C31, scope at idle",Compare with ECM waveform 5 and the P1340/P1341 trace.
-VVT-i valve timing and ACIS,ACIS vacuum valve,ACIS E5-33 to E1 E7-1,"Connected, ignition on",9–14 V
-VVT-i valve timing and ACIS,ACIS vacuum valve,VSV terminals 1–2,"Valve disconnected, 20 °C (68 °F)",26–30 Ω
+VVT-i valve timing and ACIS,ACIS vacuum valve,ACIS E5-33 to E1 E7-1,"Connected, ignition on",9 to 14 V
+VVT-i valve timing and ACIS,ACIS vacuum valve,VSV terminals 1 to 2,"Valve disconnected, 20 °C (68 °F)",26 to 30 Ω
 VVT-i valve timing and ACIS,ACIS vacuum valve,VSV terminals 1 and 2 to body,Test separately with valve unplugged,At least 10 MΩ each
 VVT-i valve timing and ACIS,ACIS vacuum valve,Intake actuator rod,Apply 39.9 kPa (11.8 inHg) vacuum,Moves and stays displaced after one minute
 VVT-i valve timing and ACIS,ACIS vacuum valve,ACIS rod,Engine idling,Moves at idle and returns when the ACIS valve is disconnected
-Air injection,"Driver, pump and electric valve",AIRP E9-25 and AIRV E9-4 to E1 E7-1,"Connected, ignition on, ECM terminal reference",9–14 V. The commanded active-test limits use different conditions.
+Air injection,"Driver, pump and electric valve",AIRP E9-25 and AIRV E9-4 to E1 E7-1,"Connected, ignition on, ECM terminal reference",9 to 14 V. The commanded active-test limits use different conditions.
 Air injection,"Driver, pump and electric valve",A52-1 BATT and A53-5 +B to body,"P2444/P2445 supply check. A52 and A53 unplugged, harness side, ignition on.",At least 10 V each
 Air injection,"Driver, pump and electric valve",A53-1 E to body,"Power off, A53 disconnected, harness side",Below 1 Ω
-Air injection,"Driver, pump and electric valve",A55-1 to A55-2,"Pump unplugged, pump side, compensate for lead resistance",0.4–1.0 Ω
-Air injection,"Driver, pump and electric valve",A56-1 to A56-2,"Electric valve unplugged, component side",4.5–5.5 Ω
+Air injection,"Driver, pump and electric valve",A55-1 to A55-2,"Pump unplugged, pump side, compensate for lead resistance",0.4 to 1.0 Ω
+Air injection,"Driver, pump and electric valve",A56-1 to A56-2,"Electric valve unplugged, component side",4.5 to 5.5 Ω
 Air injection,"Driver, pump and electric valve",AIR INJ CHECK limits,After battery reconnection allow 7 minutes with ignition on or engine running. Follow WAIT and ERROR prompts.,"5 seconds per check, at most four per trip. Allow several minutes to cool between tests and never less than 30 seconds."
 Air injection,"Driver, pump and electric valve",AIDI E9-13 to E1 E7-1,"Authorized scan check in progress, scope at the ECM","Duty pulses per waveform 16. With AI STATUS NG, stop the engine for 10 minutes before retrying."
-Air injection,Air pressure sensor,AIR PMP PRS (A),"After harness checks, ignition ON, engine stopped",45–135 kPa absolute
-Air injection,Air pressure sensor,E5-23 VC to E5-28 E2,Ignition ON,4.5–5.5 V
-Air injection,Air pressure sensor,E5-32 AIP to E5-28 E2,"Ignition ON, air pump inspection §1",1.0–2.2 V
-Air injection,Air pressure sensor,E5-32 AIP to E7-1 E1,"Ignition ON, ECM terminal table",3.0–3.6 V
+Air injection,Air pressure sensor,AIR PMP PRS (A),"After harness checks, ignition ON, engine stopped",45 to 135 kPa absolute
+Air injection,Air pressure sensor,E5-23 VC to E5-28 E2,Ignition ON,4.5 to 5.5 V
+Air injection,Air pressure sensor,E5-32 AIP to E5-28 E2,"Ignition ON, air pump inspection §1",1.0 to 2.2 V
+Air injection,Air pressure sensor,E5-32 AIP to E7-1 E1,"Ignition ON, ECM terminal table",3.0 to 3.6 V
 Air injection,Vacuum switching valves,V10-1 or V11-1 to body,"Ignition ON, disconnected harness side",At least 9 V
-Air injection,Vacuum switching valves,E5-27 AIV1 or E5-26 AIV2 to E7-1 E1,"Ignition ON, connected circuit",9–14 V
-Air injection,Vacuum switching valves,"V10 or V11, terminals 1 to 2","Valve unplugged, 20 °C (68 °F)",33–39 Ω
+Air injection,Vacuum switching valves,E5-27 AIV1 or E5-26 AIV2 to E7-1 E1,"Ignition ON, connected circuit",9 to 14 V
+Air injection,Vacuum switching valves,"V10 or V11, terminals 1 to 2","Valve unplugged, 20 °C (68 °F)",33 to 39 Ω
 Air injection,Vacuum switching valves,Each valve terminal to ground,Unplugged and isolated. Use the article for the branch under test.,P1440/43 minimum 10 kΩ. Air pump inspection 1 MΩ. Early service data 10 MΩ. Resolve conflicting limits before replacement.
-Ignition and engine control,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9–14 V
-Ignition and engine control,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9–14 V
-Ignition and engine control,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9–14 V
+Ignition and engine control,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9 to 14 V
+Ignition and engine control,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9 to 14 V
+Ignition and engine control,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9 to 14 V
 Ignition and engine control,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,"Ignition ON, engine stopped",Below 3.0 V
-Ignition and engine control,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9–14 V
+Ignition and engine control,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9 to 14 V
 Ignition and engine control,"ECM power, grounds and MIL",EFI OR ECD No. 1 fuse,Removed and isolated,Below 1 Ω
 Ignition and engine control,"ECM power, grounds and MIL",E7-1 E1 to body ground,"Power off, E7 disconnected, harness side",Below 1 Ω
-Ignition and engine control,"Coils, power and grounds","I1 through I8, pin 1 to body","Ignition ON, coil plugs disconnected, harness side",9–14 V
+Ignition and engine control,"Coils, power and grounds","I1 through I8, pin 1 to body","Ignition ON, coil plugs disconnected, harness side",9 to 14 V
 Ignition and engine control,"Coils, power and grounds","I1 through I8, pin 4","Power isolated, check the ground path in the harness diagram","EO, white/black"
 Ignition and engine control,"Coils, left bank","E5-8, E5-11, E5-13, E5-14 to E7-1","Idling, waveform 9",IGT pulses
-Ignition and engine control,"Coils, left bank","E5-8, E5-11, E5-13, E5-14 to E7-1","Cranking with coil connected, P0351–P0358 step 5",0.1–4.5 V
-Ignition and engine control,"Coils, left bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Ignition ON, suspect coil unplugged",4.5–5.5 V
+Ignition and engine control,"Coils, left bank","E5-8, E5-11, E5-13, E5-14 to E7-1","Cranking with coil connected, P0351 to P0358 step 5",0.1 to 4.5 V
+Ignition and engine control,"Coils, left bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Ignition ON, suspect coil unplugged",4.5 to 5.5 V
 Ignition and engine control,"Coils, left bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Idling, connected circuit, waveform 9",Feedback pulses
 Ignition and engine control,"Coils, left bank","E5-8, E5-11, E5-13, E5-14 to E7-1","Only if directed by step 6, selected coil unplugged, cranking",At least 4.5 V on the corresponding IGT line. Reconnect with ignition off.
 Ignition and engine control,"Coils, right bank","E5-15, E5-10, E5-12, E5-9 to E7-1","Idling, waveform 9",IGT pulses
-Ignition and engine control,"Coils, right bank","E5-15, E5-10, E5-12, E5-9 to E7-1","Cranking with coil connected, P0351–P0358 step 5",0.1–4.5 V
-Ignition and engine control,"Coils, right bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Ignition ON, suspect coil unplugged",4.5–5.5 V
+Ignition and engine control,"Coils, right bank","E5-15, E5-10, E5-12, E5-9 to E7-1","Cranking with coil connected, P0351 to P0358 step 5",0.1 to 4.5 V
+Ignition and engine control,"Coils, right bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Ignition ON, suspect coil unplugged",4.5 to 5.5 V
 Ignition and engine control,"Coils, right bank",E5-24 IGF1 and E5-25 IGF2 to E7-1,"Idling, connected circuit, waveform 9",Feedback pulses
 Ignition and engine control,"Coils, right bank","E5-15, E5-10, E5-12, E5-9 to E7-1","Only if directed by step 6, selected coil unplugged, cranking",At least 4.5 V on the corresponding IGT line. Reconnect with ignition off.
-Ignition and engine control,Electronic throttle,E5-23 VC to E5-28 E2,Ignition ON,4.5–5.5 V
-Ignition and engine control,Electronic throttle,E5-20 VTA1 to E5-28 E2,"Ignition ON, fully closed / fully open",0.5–1.2 V / 3.2–4.8 V
-Ignition and engine control,Electronic throttle,E5-19 VTA2 to E5-28 E2,"Ignition ON, fully closed / fully open, ECM terminal table",2.1–3.1 V / 4.5–5.5 V
+Ignition and engine control,Electronic throttle,E5-23 VC to E5-28 E2,Ignition ON,4.5 to 5.5 V
+Ignition and engine control,Electronic throttle,E5-20 VTA1 to E5-28 E2,"Ignition ON, fully closed / fully open",0.5 to 1.2 V / 3.2 to 4.8 V
+Ignition and engine control,Electronic throttle,E5-19 VTA2 to E5-28 E2,"Ignition ON, fully closed / fully open, ECM terminal table",2.1 to 3.1 V / 4.5 to 5.5 V
 Ignition and engine control,Electronic throttle,E5-5 M+ or E5-4 M− to E6-3 ME01,"Warm idle, waveforms 7 and 8",Duty pulses
-Ignition and engine control,Electronic throttle,T16-1 to T16-2,Motor unplugged at 20 °C (68 °F),0.3–100 Ω
-Ignition and engine control,Electronic throttle,T16-5 VC to T16-3 E2,"Throttle body disconnected, component at 20 °C",1.2–3.2 kΩ
-Ignition and engine control,Accelerator pedal sensor,E9-26 to E9-20 and E9-27 to E9-21,"Ignition on, A14 connected, ECM terminal table",4.5–5.5 V
-Ignition and engine control,Accelerator pedal sensor,Same ECM pairs,"Ignition on, A14 disconnected, pedal DTC supply check",4.5–5.0 V
-Ignition and engine control,Accelerator pedal sensor,E9-18 VPA to E9-20 EPA,"A14 connected, ignition on, released to fully depressed",0.5–1.1 V to 2.6–4.5 V
-Ignition and engine control,Accelerator pedal sensor,E9-19 VPA2 to E9-21 EPA2,"A14 connected, ignition on, direct ECM test, released to fully depressed",1.2–2.0 V to 3.4–5.3 V
-Ignition and engine control,Accelerator pedal sensor,ACCEL POS #2 on tester,"On-vehicle data list, released to fully depressed",1.2–2.0 V to 3.4–5.0 V. The direct ECM test has a higher upper limit.
-Ignition and engine control,Accelerator pedal sensor,A14 pairs 3–6 and 1–4,"Sensor isolated, 20 °C (68 °F)",1.5–6.0 kΩ each
-Ignition and engine control,Air flow meter,M1-1 +B to body,"Ignition ON, unplugged harness side",9–14 V
-Ignition and engine control,Air flow meter,E5-30 VG to E5-29 E2G,"Idle in P or N, A/C off",0.5–3.0 V
-Ignition and engine control,Air flow meter,E5-22 THA to E5-28 E2,"Idle, intake air 20 °C (68 °F)",0.5–3.4 V
-Ignition and engine control,Air flow meter,M1-4 THA to M1-5 E2,Isolated meter at −20 °C (−4 °F),12.5–16.9 kΩ
-Ignition and engine control,Air flow meter,Same two pins,At 20 °C (68 °F),2.19–2.67 kΩ
-Ignition and engine control,Air flow meter,Same two pins,At 60 °C (140 °F),0.50–0.68 kΩ
-Ignition and engine control,"Crank, cam and VVT pickups",C3-1 to C3-2,"Pickup disconnected, cold / hot","1,630–2,740 Ω / 2,065–3,225 Ω"
-Ignition and engine control,"Crank, cam and VVT pickups","C34 or C35, pin 1 to pin 2","Pickup disconnected, cold / hot","835–1,400 Ω / 1,060–1,645 Ω"
-Ignition and engine control,"Crank, cam and VVT pickups",C31-3 to body ground,"Ignition ON, connector unplugged, harness side",4.5–5.0 V
+Ignition and engine control,Electronic throttle,T16-1 to T16-2,Motor unplugged at 20 °C (68 °F),0.3 to 100 Ω
+Ignition and engine control,Electronic throttle,T16-5 VC to T16-3 E2,"Throttle body disconnected, component at 20 °C",1.2 to 3.2 kΩ
+Ignition and engine control,Accelerator pedal sensor,E9-26 to E9-20 and E9-27 to E9-21,"Ignition on, A14 connected, ECM terminal table",4.5 to 5.5 V
+Ignition and engine control,Accelerator pedal sensor,Same ECM pairs,"Ignition on, A14 disconnected, pedal DTC supply check",4.5 to 5.0 V
+Ignition and engine control,Accelerator pedal sensor,E9-18 VPA to E9-20 EPA,"A14 connected, ignition on, released to fully depressed",0.5 to 1.1 V to 2.6 to 4.5 V
+Ignition and engine control,Accelerator pedal sensor,E9-19 VPA2 to E9-21 EPA2,"A14 connected, ignition on, direct ECM test, released to fully depressed",1.2 to 2.0 V to 3.4 to 5.3 V
+Ignition and engine control,Accelerator pedal sensor,ACCEL POS #2 on tester,"On-vehicle data list, released to fully depressed",1.2 to 2.0 V to 3.4 to 5.0 V. The direct ECM test has a higher upper limit.
+Ignition and engine control,Accelerator pedal sensor,A14 pairs 3 to 6 and 1 to 4,"Sensor isolated, 20 °C (68 °F)",1.5 to 6.0 kΩ each
+Ignition and engine control,Air flow meter,M1-1 +B to body,"Ignition ON, unplugged harness side",9 to 14 V
+Ignition and engine control,Air flow meter,E5-30 VG to E5-29 E2G,"Idle in P or N, A/C off",0.5 to 3.0 V
+Ignition and engine control,Air flow meter,E5-22 THA to E5-28 E2,"Idle, intake air 20 °C (68 °F)",0.5 to 3.4 V
+Ignition and engine control,Air flow meter,M1-4 THA to M1-5 E2,Isolated meter at −20 °C (−4 °F),12.5 to 16.9 kΩ
+Ignition and engine control,Air flow meter,Same two pins,At 20 °C (68 °F),2.19 to 2.67 kΩ
+Ignition and engine control,Air flow meter,Same two pins,At 60 °C (140 °F),0.50 to 0.68 kΩ
+Ignition and engine control,"Crank, cam and VVT pickups",C3-1 to C3-2,"Pickup disconnected, cold / hot","1,630 to 2,740 Ω / 2,065 to 3,225 Ω"
+Ignition and engine control,"Crank, cam and VVT pickups","C34 or C35, pin 1 to pin 2","Pickup disconnected, cold / hot","835 to 1,400 Ω / 1,060 to 1,645 Ω"
+Ignition and engine control,"Crank, cam and VVT pickups",C31-3 to body ground,"Ignition ON, connector unplugged, harness side",4.5 to 5.0 V
 Ignition and engine control,"Crank, cam and VVT pickups","E7-21 to E7-20 NE, E7-25 to E7-24 VV1, E7-18 to E7-28 VV2","Warm idle, waveform 4",Pulses
 Ignition and engine control,"Crank, cam and VVT pickups",E7-19 to E7-29 G2,"Idling, waveform 5",Pulses
 Ignition and engine control,"Crank, cam and VVT pickups",P0335 or P1340 · Toyota EG052-06,"A hot-start complaint with either code directs replacement of the C31 cam sensor. If the code repeats after clearing but the hot no-start cannot be reproduced, scope G2.",Replace C31 in the latter case only for a mismatch with the P1340 trace. See Ignition for verification.
-Ignition and engine control,Knock sensors,"EC1 male, 4 to 5 and 1 to 6","EC1 unplugged, ignition ON",4.5–5.5 V
-Ignition and engine control,Knock sensors,"EC1 female, 4 to 5 and 1 to 6","Ignition OFF, EC1 unplugged",120–280 kΩ
+Ignition and engine control,Knock sensors,"EC1 male, 4 to 5 and 1 to 6","EC1 unplugged, ignition ON",4.5 to 5.5 V
+Ignition and engine control,Knock sensors,"EC1 female, 4 to 5 and 1 to 6","Ignition OFF, EC1 unplugged",120 to 280 kΩ
 Ignition and engine control,Knock sensors,"E6-29 to E6-28 KNK1, E6-21 to E6-20 KNK2","Warm engine, trained scope check in the DTC procedure",Pulses
-Ignition and engine control,Knock sensors,K1 or K2 pins 1–2,Sensor alone at 20 °C (68 °F),120–280 kΩ
-Ignition and engine control,"Exhaust sensors, left bank","A50 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8–3.4 Ω
-Ignition and engine control,"Exhaust sensors, left bank","H6 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11–16 Ω
+Ignition and engine control,Knock sensors,K1 or K2 pins 1 to 2,Sensor alone at 20 °C (68 °F),120 to 280 kΩ
+Ignition and engine control,"Exhaust sensors, left bank","A50 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8 to 3.4 Ω
+Ignition and engine control,"Exhaust sensors, left bank","H6 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11 to 16 Ω
 Ignition and engine control,"Exhaust sensors, left bank","A50 or H6, 1 to 4","Sensor unplugged, insulation check",At least 10 kΩ
 Ignition and engine control,"Exhaust sensors, left bank",E6-22 and E6-30 to E7-1 E1,"Ignition ON, A/F sensor bias",3.3 V and 3.0 V
-Ignition and engine control,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9–14 V
+Ignition and engine control,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9 to 14 V
 Ignition and engine control,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Shop scope at idle, ECM waveform 12",Duty pulses
-Ignition and engine control,"Exhaust sensors, left bank",E5-1 to E7-1 E1,"Ignition ON, engine stopped / idling",9–14 V / below 3.0 V
+Ignition and engine control,"Exhaust sensors, left bank",E5-1 to E7-1 E1,"Ignition ON, engine stopped / idling",9 to 14 V / below 3.0 V
 Ignition and engine control,"Exhaust sensors, left bank",E5-18 to E7-1 E1,"Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes.",Pulse signal. Waveform 10 labels the OX1B reference E2. Confirm the test reference first.
-Ignition and engine control,"Exhaust sensors, right bank","A51 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8–3.4 Ω
-Ignition and engine control,"Exhaust sensors, right bank","H12 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11–16 Ω
+Ignition and engine control,"Exhaust sensors, right bank","A51 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8 to 3.4 Ω
+Ignition and engine control,"Exhaust sensors, right bank","H12 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11 to 16 Ω
 Ignition and engine control,"Exhaust sensors, right bank","A51 or H12, 1 to 4","Sensor unplugged, insulation check",At least 10 kΩ
 Ignition and engine control,"Exhaust sensors, right bank",E6-23 and E6-31 to E7-1 E1,"Ignition ON, A/F sensor bias",3.3 V and 3.0 V
-Ignition and engine control,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9–14 V
+Ignition and engine control,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9 to 14 V
 Ignition and engine control,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Shop scope at idle, ECM waveform 12",Duty pulses. The HA2A terminal row lists ignition on. Use the dedicated heater chart for static testing.
-Ignition and engine control,"Exhaust sensors, right bank",E6-5 to E7-1 E1,"Ignition ON, engine stopped / idling",9–14 V / below 3.0 V
+Ignition and engine control,"Exhaust sensors, right bank",E6-5 to E7-1 E1,"Ignition ON, engine stopped / idling",9 to 14 V / below 3.0 V
 Ignition and engine control,"Exhaust sensors, right bank",E6-33 to E7-1 E1,"Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes.",Pulse signal. Use the bank 2 terminal pair.
-Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9–14 V at D7. Check battery separately at 11–14 V
-Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11–14 V
-Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10–14 V
+Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,Supply present with key off. SFI §5,9 to 14 V at D7. Check battery separately at 11 to 14 V
+Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,VSC and AHC criteria,11 to 14 V
+Ignition and engine control,DLC3 and underhood check connector,D7-16 BAT to body,A/C diagnosis,10 to 14 V
 Ignition and engine control,DLC3 and underhood check connector,"D7-4 CG and D7-5 SG, each to body",Isolated ground check,"1 Ω or less in SFI. Below 1 Ω for VSC, AHC and A/C"
 Ignition and engine control,DLC3 and underhood check connector,D7-7 SIL to D7-5 SG,During SIL communication,Pulses. CAN uses pins 6 and 14
-Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54–69 Ω
-Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54–67 Ω. This table does not call for unplugging T29.
-Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54–67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
-Ignition and engine control,Starting circuit,E7-12 STSW to E7-1 E1,"Key at START, selector P or N",9–14 V
-Ignition and engine control,Starting circuit,E7-11 STA to E7-1 E1,"START, cranking diagnostic §3",9–14 V. The ECM reference has a separate 6 V minimum during cranking.
+Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"SFI diagnosis, ignition OFF",54 to 69 Ω
+Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"VSC Diagnosis System §2, ignition OFF",54 to 67 Ω. This table does not call for unplugging T29.
+Ignition and engine control,DLC3 and underhood check connector,D7-6 to D7-14,"CAN Bus Line step 1, ignition OFF with T29 disconnected","54 to 67 Ω. Toyota also marks ≤54 and ≥67 Ω as failures. If the reading is exactly 54 or 67 Ω, recheck and confirm the diagnostic branch before proceeding."
+Ignition and engine control,Starting circuit,E7-12 STSW to E7-1 E1,"Key at START, selector P or N",9 to 14 V
+Ignition and engine control,Starting circuit,E7-11 STA to E7-1 E1,"START, cranking diagnostic §3",9 to 14 V. The ECM reference has a separate 6 V minimum during cranking.
 Ignition and engine control,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, P or N",Below 3.0 V
-Ignition and engine control,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, outside P or N, wheels chocked and brake applied",9–14 V
+Ignition and engine control,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, outside P or N, wheels chocked and brake applied",9 to 14 V
 Ignition and engine control,Starting circuit,"P1 switch, 4 to 5","Isolated, P or N",Below 1 Ω
-Ignition and engine control,Starting circuit,Starter relay socket 5 to body,Relay removed. Live socket. Use protected probes.,9–14 V
-Ignition and engine control,Starting circuit,"Starter relay, 3 to 5",Isolated bench check. Coil 1–2 off / energized,At least 10 kΩ / below 1 Ω
+Ignition and engine control,Starting circuit,Starter relay socket 5 to body,Relay removed. Live socket. Use protected probes.,9 to 14 V
+Ignition and engine control,Starting circuit,"Starter relay, 3 to 5",Isolated bench check. Coil 1 to 2 off / energized,At least 10 kΩ / below 1 Ω
 Ignition and engine control,Stop signals and shift interlock,STOP LIGHT SW data,Ignition on,"ON pressed, OFF released"
-Ignition and engine control,Stop signals and shift interlock,"S5 pins 1–2, STP","Isolated switch, ignition off. Pedal pressed means plunger out.",Below 1 Ω pressed. At least 10 kΩ released.
-Ignition and engine control,Stop signals and shift interlock,"S5 pins 3–4, ST1−","Isolated switch, same conditions",At least 10 kΩ pressed. Below 1 Ω released.
-Ignition and engine control,Stop signals and shift interlock,E9-15 STP to E7-1,"Connected, brake pressed then released",7.5–14 V pressed. Below 1.5 V released.
-Ignition and engine control,Stop signals and shift interlock,E9-16 ST1− to E7-1,"Connected, ignition on, brake pressed then released",Below 1.5 V pressed. 7.5–14 V released.
-Ignition and engine control,Stop signals and shift interlock,A48-11 to A48-10,"Connected, brake depressed",10–14 V
-Ignition and engine control,Stop signals and shift interlock,A48-3 to A48-10,"Connected, key in ACC",10–14 V
-Ignition and engine control,Stop signals and shift interlock,A48-4 to A48-10,"Connected, ignition on",10–14 V
+Ignition and engine control,Stop signals and shift interlock,"S5 pins 1 to 2, STP","Isolated switch, ignition off. Pedal pressed means plunger out.",Below 1 Ω pressed. At least 10 kΩ released.
+Ignition and engine control,Stop signals and shift interlock,"S5 pins 3 to 4, ST1−","Isolated switch, same conditions",At least 10 kΩ pressed. Below 1 Ω released.
+Ignition and engine control,Stop signals and shift interlock,E9-15 STP to E7-1,"Connected, brake pressed then released",7.5 to 14 V pressed. Below 1.5 V released.
+Ignition and engine control,Stop signals and shift interlock,E9-16 ST1− to E7-1,"Connected, ignition on, brake pressed then released",Below 1.5 V pressed. 7.5 to 14 V released.
+Ignition and engine control,Stop signals and shift interlock,A48-11 to A48-10,"Connected, brake depressed",10 to 14 V
+Ignition and engine control,Stop signals and shift interlock,A48-3 to A48-10,"Connected, key in ACC",10 to 14 V
+Ignition and engine control,Stop signals and shift interlock,A48-4 to A48-10,"Connected, ignition on",10 to 14 V
 Ignition and engine control,Stop signals and shift interlock,A48-9 KLS+ to A48-10,"Connected, ACC, lever in P",Below 1 V
-Ignition and engine control,Stop signals and shift interlock,K3 terminals 1–2,"Key interlock solenoid unplugged, power off",12–17 Ω
+Ignition and engine control,Stop signals and shift interlock,K3 terminals 1 to 2,"Key interlock solenoid unplugged, power off",12 to 17 Ω
 Ignition and engine control,Speedometer sender V2 and SPD,Speedometer and ECM speed data,Compare using a safe workshop recording,Readings should follow the same speed changes. Use a calibrated tester for gauge accuracy.
 Ignition and engine control,Speedometer sender V2 and SPD,SPD E8-8 to E1 E7-1,"Ignition on, workshop recording",Repeating pulses with rotation. ECM waveform 6 uses 5 V/div and 20 ms/div at 40 km/h.
 Ignition and engine control,Speedometer sender V2 and SPD,Sender and meter ground,"Power off, confirm both return paths to ED",V2-2 through EB1-9 and C15-1 through IX1-8
-Starting and charging,Starting circuit,E7-12 STSW to E7-1 E1,"Key at START, selector P or N",9–14 V
-Starting and charging,Starting circuit,E7-11 STA to E7-1 E1,"START, cranking diagnostic §3",9–14 V. The ECM reference has a separate 6 V minimum during cranking.
+Starting and charging,Starting circuit,E7-12 STSW to E7-1 E1,"Key at START, selector P or N",9 to 14 V
+Starting and charging,Starting circuit,E7-11 STA to E7-1 E1,"START, cranking diagnostic §3",9 to 14 V. The ECM reference has a separate 6 V minimum during cranking.
 Starting and charging,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, P or N",Below 3.0 V
-Starting and charging,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, outside P or N, wheels chocked and brake applied",9–14 V
+Starting and charging,Starting circuit,E6-8 STAR NSW to E7-1 E1,"Ignition ON, no START request, outside P or N, wheels chocked and brake applied",9 to 14 V
 Starting and charging,Starting circuit,"P1 switch, 4 to 5","Isolated, P or N",Below 1 Ω
-Starting and charging,Starting circuit,Starter relay socket 5 to body,Relay removed. Live socket. Use protected probes.,9–14 V
-Starting and charging,Starting circuit,"Starter relay, 3 to 5",Isolated bench check. Coil 1–2 off / energized,At least 10 kΩ / below 1 Ω
+Starting and charging,Starting circuit,Starter relay socket 5 to body,Relay removed. Live socket. Use protected probes.,9 to 14 V
+Starting and charging,Starting circuit,"Starter relay, 3 to 5",Isolated bench check. Coil 1 to 2 off / energized,At least 10 kΩ / below 1 Ω
 Starting and charging,Charging circuit,Charge lamp,Key ON before starting / engine running,On / off
-Starting and charging,Charging circuit,Battery posts,"Idle to 2,000 rpm, loads off",13.2–14.8 V
+Starting and charging,Charging circuit,Battery posts,"Idle to 2,000 rpm, loads off",13.2 to 14.8 V
 Starting and charging,Charging circuit,"Alternator output, suitable tester","Idle to 2,000 rpm, loads off",At most 10 A
 Starting and charging,Charging circuit,"Alternator output, suitable tester","2,000 rpm, high beams and blower on high",At least 30 A. A full battery can draw less.
 Starting and charging,Charging circuit,Fuses and high-current fuses,Isolated with power disconnected,Below 1 Ω
-Starting and charging,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9–14 V
-Starting and charging,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9–14 V
-Starting and charging,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9–14 V
+Starting and charging,"ECM power, grounds and MIL",E9-3 BATT and E9-7 +BM,Key OFF or ON,9 to 14 V
+Starting and charging,"ECM power, grounds and MIL",E9-9 IGSW and E9-8 MREL,Ignition ON,9 to 14 V
+Starting and charging,"ECM power, grounds and MIL",E9-1 +B and E9-2 +B2,Ignition ON,9 to 14 V
 Starting and charging,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,"Ignition ON, engine stopped",Below 3.0 V
-Starting and charging,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9–14 V
+Starting and charging,"ECM power, grounds and MIL",E8-30 W to E7-1 E1,Idling,9 to 14 V
 Starting and charging,"ECM power, grounds and MIL",EFI OR ECD No. 1 fuse,Removed and isolated,Below 1 Ω
 Starting and charging,"ECM power, grounds and MIL",E7-1 E1 to body ground,"Power off, E7 disconnected, harness side",Below 1 Ω
 Automatic transmission,Lever position,Range and meter,Ignition ON. Select each position safely.,Readout matches lever. Verify the P and N start interlock.
 Automatic transmission,Lever position,P1 pins 4 to 5,"Ignition OFF, connector off. Measure on switch.",Below 1 Ω in P and N. Otherwise 10 kΩ or higher.
-Automatic transmission,Lever position,E8-11 to E7-1,"Ignition ON, R",9–14 V
-Automatic transmission,Lever position,E8-21 to E7-1,"Ignition ON, D or 4",9–14 V
-Automatic transmission,Lever position,E8-20 to E7-1,"Ignition ON, 4",9–14 V
-Automatic transmission,Lever position,E8-19 to E7-1,"Ignition ON, 3",9–14 V
-Automatic transmission,Lever position,E8-10 to E7-1,"Ignition ON, 2 or L",9–14 V
-Automatic transmission,Lever position,E8-9 to E7-1,"Ignition ON, L",9–14 V
+Automatic transmission,Lever position,E8-11 to E7-1,"Ignition ON, R",9 to 14 V
+Automatic transmission,Lever position,E8-21 to E7-1,"Ignition ON, D or 4",9 to 14 V
+Automatic transmission,Lever position,E8-20 to E7-1,"Ignition ON, 4",9 to 14 V
+Automatic transmission,Lever position,E8-19 to E7-1,"Ignition ON, 3",9 to 14 V
+Automatic transmission,Lever position,E8-10 to E7-1,"Ignition ON, 2 or L",9 to 14 V
+Automatic transmission,Lever position,E8-9 to E7-1,"Ignition ON, L",9 to 14 V
 Automatic transmission,Lever position,Same six ECM signals,"Ignition ON, outside the stated range",Below 1.5 V
-Automatic transmission,"Shift valves S1, S2, SR and SL1","E1-8, E1-15 and E1-7 to body ground","Isolated, 20 °C",11–15 Ω each
-Automatic transmission,"Shift valves S1, S2, SR and SL1",E1-12 to E1-4,"Isolated, 20 °C",5.0–5.6 Ω
+Automatic transmission,"Shift valves S1, S2, SR and SL1","E1-8, E1-15 and E1-7 to body ground","Isolated, 20 °C",11 to 15 Ω each
+Automatic transmission,"Shift valves S1, S2, SR and SL1",E1-12 to E1-4,"Isolated, 20 °C",5.0 to 5.6 Ω
 Automatic transmission,"Shift valves S1, S2, SR and SL1",E1-12 and E1-4 to body ground,"Isolated, 20 °C",10 kΩ or higher each
-Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-11 to E7-1, S1",Normal commanded D gears,9–14 V in 1st and 2nd. Below 1.5 V in 3rd to 5th.
-Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-10 to E7-1, S2",Normal commanded D gears,"9–14 V in 2nd and 3rd. Below 1.5 V in 1st, 4th and 5th."
-Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-9 to E7-1, SR",1st and 5th reference,"Below 1 V in 1st, 9–14 V in 5th"
+Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-11 to E7-1, S1",Normal commanded D gears,9 to 14 V in 1st and 2nd. Below 1.5 V in 3rd to 5th.
+Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-10 to E7-1, S2",Normal commanded D gears,"9 to 14 V in 2nd and 3rd. Below 1.5 V in 1st, 4th and 5th."
+Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-9 to E7-1, SR",1st and 5th reference,"Below 1 V in 1st, 9 to 14 V in 5th"
 Automatic transmission,"Shift valves S1, S2, SR and SL1","E6-19 to E6-18, SL1",Shop scope at idle,"Pulses at 5 V/div, 1 ms/div"
-Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLT, E1-14 to E1-6","Isolated, 20 °C",5.0–5.6 Ω
-Automatic transmission,"Pressure valves SLT, SL2 and SLU","SL2, E1-11 to E1-3","Isolated, 20 °C",5.0–5.6 Ω
-Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLU, E1-13 to E1-5","Isolated, 20 °C",5.0–5.6 Ω
+Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLT, E1-14 to E1-6","Isolated, 20 °C",5.0 to 5.6 Ω
+Automatic transmission,"Pressure valves SLT, SL2 and SLU","SL2, E1-11 to E1-3","Isolated, 20 °C",5.0 to 5.6 Ω
+Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLU, E1-13 to E1-5","Isolated, 20 °C",5.0 to 5.6 Ω
 Automatic transmission,"Pressure valves SLT, SL2 and SLU",Each end of the three pairs to body ground,"Isolated, 20 °C",10 kΩ or higher
 Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLT, E6-13 to E6-12",Shop scope at idle,"Pulses at 5 V/div, 1 ms/div"
 Automatic transmission,"Pressure valves SLT, SL2 and SLU","SL2, E6-17 to E6-16",Shop scope at idle,"Pulses at 5 V/div, 1 ms/div"
 Automatic transmission,"Pressure valves SLT, SL2 and SLU","SLU, E6-15 to E6-14","Shop scope, confirmed lock-up in 4th or 5th","Pulses at 5 V/div, 1 ms/div"
-Automatic transmission,Speed sensors NT and SP2,"T17 pins 1 to 2, NT","Ignition OFF, disconnected sensor at 20 °C",560–680 Ω
-Automatic transmission,Speed sensors NT and SP2,"V3 pins 1 to 2, SP2","Ignition OFF, disconnected sensor at 20 °C",560–680 Ω
+Automatic transmission,Speed sensors NT and SP2,"T17 pins 1 to 2, NT","Ignition OFF, disconnected sensor at 20 °C",560 to 680 Ω
+Automatic transmission,Speed sensors NT and SP2,"V3 pins 1 to 2, SP2","Ignition OFF, disconnected sensor at 20 °C",560 to 680 Ω
 Automatic transmission,Speed sensors NT and SP2,"E6-35 to E6-27, NT",Shop scope at idle in P or N,"Pulses at 1 V/div, 2 ms/div"
 Automatic transmission,Speed sensors NT and SP2,"E6-34 to E6-26, SP2",Shop recording at 20 km/h,"Pulses at 2 V/div, 2 ms/div"
-Automatic transmission,Fluid temperature sensors,"E1-10 to E1-2, No. 1",Sensor at 20 °C,3–4 kΩ
-Automatic transmission,Fluid temperature sensors,"E1-10 to E1-2, No. 1",110 °C reference only,220–280 Ω
+Automatic transmission,Fluid temperature sensors,"E1-10 to E1-2, No. 1",Sensor at 20 °C,3 to 4 kΩ
+Automatic transmission,Fluid temperature sensors,"E1-10 to E1-2, No. 1",110 °C reference only,220 to 280 Ω
 Automatic transmission,Fluid temperature sensors,E1-10 to E1-2 and E1-9 to E1-1,Open or short screening range only,79 Ω to 156 kΩ per pair
 Automatic transmission,Fluid temperature sensors,E1-10 and E1-2 to body ground,No. 1 isolated,1 MΩ or higher each
 Automatic transmission,Fluid temperature sensors,E1-9 and E1-1 to body ground,No. 2 isolated,10 kΩ or higher each
 Automatic transmission,Fluid temperature sensors,"Scanner, either temperature",Implausible extreme readings,−40 °C suggests an open. 150 °C or more may indicate a short. Rule out true overheating.
 Automatic transmission,PWR and 2nd start switches,E4 pins 5 to 3,"Ignition OFF, switch disconnected",Below 1 Ω in PWR. At least 10 kΩ in NORM.
 Automatic transmission,PWR and 2nd start switches,E4 pins 2 to 3,"Ignition OFF, switch disconnected",Below 1 Ω held in 2nd start. At least 10 kΩ released.
-Automatic transmission,PWR and 2nd start switches,"E8-31 to E7-1, PWR","Ignition ON, circuit connected",9–14 V in NORM. Below 1 V in PWR.
-Automatic transmission,PWR and 2nd start switches,"E8-27 to E7-1, SNWI","Ignition ON, circuit connected",9–14 V released. Below 1 V held.
+Automatic transmission,PWR and 2nd start switches,"E8-31 to E7-1, PWR","Ignition ON, circuit connected",9 to 14 V in NORM. Below 1 V in PWR.
+Automatic transmission,PWR and 2nd start switches,"E8-27 to E7-1, SNWI","Ignition ON, circuit connected",9 to 14 V released. Below 1 V held.
 Automatic transmission,Stop signals and shift interlock,STOP LIGHT SW data,Ignition on,"ON pressed, OFF released"
-Automatic transmission,Stop signals and shift interlock,"S5 pins 1–2, STP","Isolated switch, ignition off. Pedal pressed means plunger out.",Below 1 Ω pressed. At least 10 kΩ released.
-Automatic transmission,Stop signals and shift interlock,"S5 pins 3–4, ST1−","Isolated switch, same conditions",At least 10 kΩ pressed. Below 1 Ω released.
-Automatic transmission,Stop signals and shift interlock,E9-15 STP to E7-1,"Connected, brake pressed then released",7.5–14 V pressed. Below 1.5 V released.
-Automatic transmission,Stop signals and shift interlock,E9-16 ST1− to E7-1,"Connected, ignition on, brake pressed then released",Below 1.5 V pressed. 7.5–14 V released.
-Automatic transmission,Stop signals and shift interlock,A48-11 to A48-10,"Connected, brake depressed",10–14 V
-Automatic transmission,Stop signals and shift interlock,A48-3 to A48-10,"Connected, key in ACC",10–14 V
-Automatic transmission,Stop signals and shift interlock,A48-4 to A48-10,"Connected, ignition on",10–14 V
+Automatic transmission,Stop signals and shift interlock,"S5 pins 1 to 2, STP","Isolated switch, ignition off. Pedal pressed means plunger out.",Below 1 Ω pressed. At least 10 kΩ released.
+Automatic transmission,Stop signals and shift interlock,"S5 pins 3 to 4, ST1−","Isolated switch, same conditions",At least 10 kΩ pressed. Below 1 Ω released.
+Automatic transmission,Stop signals and shift interlock,E9-15 STP to E7-1,"Connected, brake pressed then released",7.5 to 14 V pressed. Below 1.5 V released.
+Automatic transmission,Stop signals and shift interlock,E9-16 ST1− to E7-1,"Connected, ignition on, brake pressed then released",Below 1.5 V pressed. 7.5 to 14 V released.
+Automatic transmission,Stop signals and shift interlock,A48-11 to A48-10,"Connected, brake depressed",10 to 14 V
+Automatic transmission,Stop signals and shift interlock,A48-3 to A48-10,"Connected, key in ACC",10 to 14 V
+Automatic transmission,Stop signals and shift interlock,A48-4 to A48-10,"Connected, ignition on",10 to 14 V
 Automatic transmission,Stop signals and shift interlock,A48-9 KLS+ to A48-10,"Connected, ACC, lever in P",Below 1 V
-Automatic transmission,Stop signals and shift interlock,K3 terminals 1–2,"Key interlock solenoid unplugged, power off",12–17 Ω
+Automatic transmission,Stop signals and shift interlock,K3 terminals 1 to 2,"Key interlock solenoid unplugged, power off",12 to 17 Ω
 Automatic transmission,Speedometer sender V2 and SPD,Speedometer and ECM speed data,Compare using a safe workshop recording,Readings should follow the same speed changes. Use a calibrated tester for gauge accuracy.
 Automatic transmission,Speedometer sender V2 and SPD,SPD E8-8 to E1 E7-1,"Ignition on, workshop recording",Repeating pulses with rotation. ECM waveform 6 uses 5 V/div and 20 ms/div at 40 km/h.
 Automatic transmission,Speedometer sender V2 and SPD,Sender and meter ground,"Power off, confirm both return paths to ED",V2-2 through EB1-9 and C15-1 through IX1-8
-Automatic transmission,Rear camera and reverse signal,"T22 power, each to body",Unplug T22 with power off. Measure DC voltage at harness side. Keep the live +B feed clear of ground.,"10–14 V at 1 at all times, 5 in ACC and 2 with ignition ON."
+Automatic transmission,Rear camera and reverse signal,"T22 power, each to body",Unplug T22 with power off. Measure DC voltage at harness side. Keep the live +B feed clear of ground.,"10 to 14 V at 1 at all times, 5 in ACC and 2 with ignition ON."
 Automatic transmission,Rear camera and reverse signal,T22-8 GND1 to body,"Ignition off, T22 disconnected and the ground circuit de-energized",Below 1 Ω. The BK return is shared with other equipment.
 Automatic transmission,Rear camera and reverse signal,T21-27 REV to P1-1,Power isolated. Disconnect T21 and P1.,Below 1 Ω end to end and at least 10 kΩ from T21-27 to body.
-Automatic transmission,Rear camera and reverse signal,"REV voltage, disputed test points","Ignition ON, engine stopped, brakes held in R. Verify connector IDs, signal pin and reference from current service data before any live test.","10–14 V expected on REV. EM0011U NS 4 and RM0000017CD001X §1 identify T21-27. Its §3 calls T21-11 REV, but that is the green image channel. Do not apply power or follow that pin number."
-Automatic transmission,Rear camera and reverse signal,N2-14 REV on navigation ECU,"Engine stopped, ignition ON, brakes held in R. Use verified pins.","10–14 V to body. RM000001B5V000X and NS 2 identify N2-14. The general table also labels N2-10 REV, but that is an audio lead."
+Automatic transmission,Rear camera and reverse signal,"REV voltage, disputed test points","Ignition ON, engine stopped, brakes held in R. Verify connector IDs, signal pin and reference from current service data before any live test.","10 to 14 V expected on REV. EM0011U NS 4 and RM0000017CD001X §1 identify T21-27. Its §3 calls T21-11 REV, but that is the green image channel. Do not apply power or follow that pin number."
+Automatic transmission,Rear camera and reverse signal,N2-14 REV on navigation ECU,"Engine stopped, ignition ON, brakes held in R. Use verified pins.","10 to 14 V to body. RM000001B5V000X and NS 2 identify N2-14. The general table also labels N2-10 REV, but that is an audio lead."
 Automatic transmission,Rear camera and reverse signal,N2-14 to P1-1,Power isolated. Unplug N2 and P1.,Below 1 Ω end to end. At least 10 kΩ from N2-14 to body on the harness.
-Automatic transmission,Rear camera and reverse signal,N2 supply and ground,"With N2 unplugged and de-energized, check 17 to body. For voltage restore power with N2 disconnected. Use 17 as reference.",Ground below 1 Ω. 10–14 V at 9 at all times and 18 in ACC. ACC and RADIO fuses each below 1 Ω when removed.
+Automatic transmission,Rear camera and reverse signal,N2 supply and ground,"With N2 unplugged and de-energized, check 17 to body. For voltage restore power with N2 disconnected. Use 17 as reference.",Ground below 1 Ω. 10 to 14 V at 9 at all times and 18 in ACC. ACC and RADIO fuses each below 1 Ω when removed.
 Automatic transmission,Rear camera and reverse signal,"CB+, T20-4 to T20-3","After restoring connections as directed. Ignition ON, engine stopped, brakes held in R.",About 6 V. T21-20 is the ECU supply output. Do not feed this circuit battery voltage.
 Automatic transmission,Rear camera and reverse signal,T21 to rear camera T20,Power isolated. Both plugs disconnected. Measure each lead on the harness.,"20 to 4, 19 to 3, 40 to 2 and 39 to 1 each below 1 Ω. Each of those four isolated T21 leads to body at least 10 kΩ, including both returns."
 Automatic transmission,Rear camera and reverse signal,Camera and camera ECU returns,Separate installed-circuit reference from RM0000017KV001X. Resistance only with power off and verified de-energized.,"T20-1 to T20-3 and T20-3 to body below 1 Ω. At the ECU, T21-39 and T21-19 to T22-8 below 1 Ω each. These values require their return paths connected."
@@ -421,7 +421,7 @@ Automatic transmission,Rear camera and reverse signal,AVC-LAN at T21,Power isola
 Automatic transmission,Rear camera and reverse signal,"Composite video, scope","Connections restored. Ignition ON, engine stopped, brakes held in R. T20-2 to T20-3 or T21-40 to T22-8.",Compare waveform 1 in RM0000017KV001X. The article prints 0.2 V/div and 0.2 µs/div. Verify scope setup against the trace.
 Automatic transmission,Rear camera and reverse signal,"Red, green, blue and sync, scope","With map displayed check inputs T21-15, 14, 13 and 34. With map or camera displayed check outputs T21-10, 11, 12 and 31. Use verified GND1.",Compare waveforms 2 and 3 at 10 µs/div. RGB uses 200 mV/div and sync uses 500 mV/div. Channel names and insulation colors differ.
 "4WD, shafts and axles",Center differential lock motor,C5-3 and C5-2,"Ignition ON, circuit connected",DIFF supply at 3. Ground II at 2.
-"4WD, shafts and axles",Center differential lock motor,C2 pins 5 and 1,"Ignition OFF, isolated motor",0.3–100 Ω
+"4WD, shafts and axles",Center differential lock motor,C2 pins 5 and 1,"Ignition OFF, isolated motor",0.3 to 100 Ω
 "4WD, shafts and axles",Center differential lock motor,C2-5 and C2-1 to body ground,"Ignition OFF, isolated motor",More than 0.5 MΩ each
 "4WD, shafts and axles",Center differential lock motor,C2-4 harness return,"Power OFF, trace wiring",Shares EO via EB1-5 with transfer neutral switch.
 "4WD, shafts and axles",Center differential lock switch,"C28-2, DEFC","Ignition ON, circuit connected",GAUGE1 supply
@@ -431,27 +431,27 @@ Automatic transmission,Rear camera and reverse signal,"Red, green, blue and sync
 "4WD, shafts and axles",Center differential lock switch,"Switch alone, pins 2 and 3",Same separate switch only. Do not apply its numbering to C28.,"Open OFF, continuity ON"
 "4WD, shafts and axles",Center differential lock switch,"Switch alone, pins 1 and 3",Same isolated switch,Open in both states
 "4WD, shafts and axles",Lock indicator and feedback,D4 pins 1 to 2,"Power OFF, isolated indicator switch. Ball depressed then released.",Below 1 Ω depressed. At least 10 kΩ released.
-"4WD, shafts and axles",Lock indicator and feedback,S20-18 to body ground,"Connected, ignition ON, confirmed engagement then release",Below 1.5 V locked. 9–14 V unlocked.
-"4WD, shafts and axles",Lock indicator and feedback,A43-3 to A41-6,"Connected, ignition ON, engagement then release",Below 1.5 V locked. 10–14 V unlocked.
+"4WD, shafts and axles",Lock indicator and feedback,S20-18 to body ground,"Connected, ignition ON, confirmed engagement then release",Below 1.5 V locked. 9 to 14 V unlocked.
+"4WD, shafts and axles",Lock indicator and feedback,A43-3 to A41-6,"Connected, ignition ON, engagement then release",Below 1.5 V locked. 10 to 14 V unlocked.
 "4WD, shafts and axles",Lock indicator and feedback,AHC data list,"Ignition ON, center lock request changes",ON after locking. OFF after release.
 "4WD, shafts and axles",Transfer L and N switches,D5 pins 1 to 2 and D6 pins 1 to 2,"Ignition OFF, isolated switches. P2772 and P0818 tests.",Below 1 Ω with ball pushed. At least 10 kΩ released.
 "4WD, shafts and axles",Transfer L and N switches,L4 scan status,"Secured truck, ignition ON","ON in L, OFF in H"
-"4WD, shafts and axles",Transfer L and N switches,A43-2 to body ground,"Connected, ignition ON, transfer in L",10–14 V per C1268 test
-"4WD, shafts and axles",Transfer L and N switches,"E6-25 to E7-1, TFN","Connected, ignition ON. Chock wheels and hold brake. Park cannot hold in transfer N.",Below 1.5 V in transfer N. 9–14 V in H or L.
-Air conditioning and heater,Power and grounds of the control unit,A47-11 +B to A47-12 GND,"A47 unplugged, harness side, always",10–14 V
-Air conditioning and heater,Power and grounds of the control unit,A47-22 IG to A47-12 GND,"A47 unplugged, harness side, ignition on",10–14 V
+"4WD, shafts and axles",Transfer L and N switches,A43-2 to body ground,"Connected, ignition ON, transfer in L",10 to 14 V per C1268 test
+"4WD, shafts and axles",Transfer L and N switches,"E6-25 to E7-1, TFN","Connected, ignition ON. Chock wheels and hold brake. Park cannot hold in transfer N.",Below 1.5 V in transfer N. 9 to 14 V in H or L.
+Air conditioning and heater,Power and grounds of the control unit,A47-11 +B to A47-12 GND,"A47 unplugged, harness side, always",10 to 14 V
+Air conditioning and heater,Power and grounds of the control unit,A47-22 IG to A47-12 GND,"A47 unplugged, harness side, ignition on",10 to 14 V
 Air conditioning and heater,Power and grounds of the control unit,A47-12 GND to body,"Ignition off, A47 unplugged, harness side",Below 1 Ω
 Air conditioning and heater,Power and grounds of the control unit,VER5 A47-14 and VER2 A47-17 to A47-12,Power off. Include A47-15 VER4 only if equipped.,Continuity
 Air conditioning and heater,Power and grounds of the control unit,VER1 A47-18 to body,"Power off. J25 group H with navigation, J23 group F without.",Continuity
 Air conditioning and heater,Magnetic clutch and lock sensor,A45-7 MGC and A45-11 AC1 to A47-12,"Ignition on, clutch disengaged",Battery voltage
 Air conditioning and heater,Magnetic clutch and lock sensor,MGC A45-7 and AC1 A45-11 to A47-12,"Engine idling, compressor operating. Keep clear of belt and fan.",Below 1.0 V each
 Air conditioning and heater,Magnetic clutch and lock sensor,A47-4 ACT,ECM interface. The compressor chart and amplifier table disagree on voltage states.,Verify against the correct diagram and scan data. Do not diagnose from ACT level alone.
-Air conditioning and heater,Magnetic clutch and lock sensor,A5-1 to A5-2,"Lock sensor unplugged, 20 °C (68 °F)","570–1,050 Ω"
+Air conditioning and heater,Magnetic clutch and lock sensor,A5-1 to A5-2,"Lock sensor unplugged, 20 °C (68 °F)","570 to 1,050 Ω"
 Air conditioning and heater,Magnetic clutch and lock sensor,TACH E8-1 to E1 E7-1,"Connected, idling",Pulse train. Compare ECM waveform 11.
 Air conditioning and heater,Magnetic clutch and lock sensor,A45-7 to 1B-8 and 1B-26 to A5-3,"Power isolated, 1B, A45, A47 and A5 unplugged. Follow Toyota’s battery and SRS precautions.","Below 1 Ω end to end, at least 10 kΩ from each isolated lead to body"
 Air conditioning and heater,Magnetic clutch and lock sensor,A45-11 to E8-24 and A47-4 to E8-25,"Power isolated, A45, A47 and E8 disconnected","Below 1 Ω end to end, at least 10 kΩ from each isolated lead to body"
 Air conditioning and heater,Front blower motor,A45-9 FRHR to A47-12,"Ignition on, blower off then operating","Battery voltage, then below 1.0 V"
-Air conditioning and heater,Front blower motor,A45-23 FRBLW to A47-12,"Ignition on, blower off then operating. Use a scope.","Battery voltage, then a pulse train. The generic 10–14 V blower check is insufficient to judge pulse control."
+Air conditioning and heater,Front blower motor,A45-23 FRBLW to A47-12,"Ignition on, blower off then operating. Use a scope.","Battery voltage, then a pulse train. The generic 10 to 14 V blower check is insufficient to judge pulse control."
 Air conditioning and heater,Front blower motor,B1-1 to body ground,"Harness connected, ignition and blower on",Battery supply via HTR and IG5-2
 Air conditioning and heater,Front blower motor,B1-2 to body ground,"Power off, B1 disconnected, harness side",Continuity to II via 3H-2
 Air conditioning and heater,Front blower motor,B1-3 control lead,Compare with A45-23 through 4C-1 and 4F-9,Same pulse signal. Do not power the controller directly for a bare motor test.
@@ -459,31 +459,31 @@ Air conditioning and heater,Pressure switch,A47-8 PSW to A47-12 GND,"Ignition on
 Air conditioning and heater,Pressure switch,PSW with switch open,Observe pressure and voltage together,About 12 V
 Air conditioning and heater,Pressure switch,Low-pressure action,Pressure falling then rising,Opens at 196 kPa and closes again at 225 kPa
 Air conditioning and heater,Pressure switch,High-pressure action,Pressure rising then falling,"Opens at 3,140 kPa and closes again at 2,550 kPa"
-Air conditioning and heater,Pressure switch,A4 switch terminals 4 (+) and 1 (−),Disconnected switch side. Match the four-cavity face to the component illustration.,"Continuity when closed. The code text says 1–2, but the diagram and component test use 1–4."
-Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-3 to body ground,"Plug removed, harness side. Bright light, AUTO and ignition on.",5.2–9.0 V. With ignition off and driver’s door closed again expect below 1 V.
+Air conditioning and heater,Pressure switch,A4 switch terminals 4 (+) and 1 (−),Disconnected switch side. Match the four-cavity face to the component illustration.,"Continuity when closed. The code text says 1 to 2, but the diagram and component test use 1 to 4."
+Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-3 to body ground,"Plug removed, harness side. Bright light, AUTO and ignition on.",5.2 to 9.0 V. With ignition off and driver’s door closed again expect below 1 V.
 Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-6 to body ground,Harness side unplugged. Verify circuit de-energized before measuring continuity.,Continuity
-Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-3 to body ground,"Sensor reconnected, bright light, AUTO and ignition on. Use appropriate back-probe equipment.",10–14 V
+Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-3 to body ground,"Sensor reconnected, bright light, AUTO and ignition on. Use appropriate back-probe equipment.",10 to 14 V
 Air conditioning and heater,A31 automatic lights and the AUTO switch,A31-4 to body ground,"Sensor connected, same test conditions. Use a scope.",Pulse signal. No voltage or duty-cycle threshold is specified here.
-Air conditioning and heater,Temperature and solar sensors,A46-17 FRTR to A46-18 FRSG,"Connected, ignition on. Cabin at 25 °C then 40 °C.",1.8–2.2 V then 1.2–1.6 V
-Air conditioning and heater,Temperature and solar sensors,Front room sensor R7 pins 1–2,Unplugged. At 25 °C then 50 °C.,1.65–1.75 kΩ then 0.55–0.65 kΩ
-Air conditioning and heater,Temperature and solar sensors,A46-7 TAM to A46-18 FRSG,"Connected, ignition on. Ambient at 25 °C then 40 °C.",1.35–1.75 V then 0.85–1.25 V
-Air conditioning and heater,Temperature and solar sensors,Ambient sensor A1 pins 1–2,Unplugged. At 25 °C then 40 °C.,1.6–1.8 kΩ then 0.5–0.7 kΩ. Reconnect A1 before reconnecting the battery.
-Air conditioning and heater,Temperature and solar sensors,A46-16 FRTE to A46-18 FRSG,"Connected, ignition on. Evaporator at 0 °C then 15 °C.",2.0–2.4 V then 1.4–1.8 V
-Air conditioning and heater,Temperature and solar sensors,Evaporator sensor A19 pins 1–2,Disconnected. At 0 °C then 15 °C.,4.5–5.2 kΩ then 2.0–2.7 kΩ
+Air conditioning and heater,Temperature and solar sensors,A46-17 FRTR to A46-18 FRSG,"Connected, ignition on. Cabin at 25 °C then 40 °C.",1.8 to 2.2 V then 1.2 to 1.6 V
+Air conditioning and heater,Temperature and solar sensors,Front room sensor R7 pins 1 to 2,Unplugged. At 25 °C then 50 °C.,1.65 to 1.75 kΩ then 0.55 to 0.65 kΩ
+Air conditioning and heater,Temperature and solar sensors,A46-7 TAM to A46-18 FRSG,"Connected, ignition on. Ambient at 25 °C then 40 °C.",1.35 to 1.75 V then 0.85 to 1.25 V
+Air conditioning and heater,Temperature and solar sensors,Ambient sensor A1 pins 1 to 2,Unplugged. At 25 °C then 40 °C.,1.6 to 1.8 kΩ then 0.5 to 0.7 kΩ. Reconnect A1 before reconnecting the battery.
+Air conditioning and heater,Temperature and solar sensors,A46-16 FRTE to A46-18 FRSG,"Connected, ignition on. Evaporator at 0 °C then 15 °C.",2.0 to 2.4 V then 1.4 to 1.8 V
+Air conditioning and heater,Temperature and solar sensors,Evaporator sensor A19 pins 1 to 2,Disconnected. At 0 °C then 15 °C.,4.5 to 5.2 kΩ then 2.0 to 2.7 kΩ
 Air conditioning and heater,Temperature and solar sensors,A46-9 FRS5 to A46-18 FRSG,"Connected, ignition on then off",5 V then no voltage
 Air conditioning and heater,Temperature and solar sensors,A18-2 (+) to A18-1 (−),"Sensor disconnected. Light on, then fully covered.","Finite resistance in light, open when covered"
 Air conditioning and heater,Temperature and solar sensors,Solar voltage reference,Code 21 uses FRS5 and TS. The terminal table uses TS and FRSG.,Verify the reference pair against the vehicle before using any voltage limit.
-Air conditioning and heater,Air mix motor,A46-5 FRTP to A46-18 FRSG,"Connected, ignition on, maximum cool to maximum warm",3.5–4.5 V down to 0.5–1.5 V
+Air conditioning and heater,Air mix motor,A46-5 FRTP to A46-18 FRSG,"Connected, ignition on, maximum cool to maximum warm",3.5 to 4.5 V down to 0.5 to 1.5 V
 Air conditioning and heater,Air mix motor,A45-22 FRAMC and A45-21 FRAMH to A47-12,"Ignition on, maximum cool then maximum warm",Cool drive at battery voltage and warm below 1 V for maximum cool. Opposite at maximum warm.
-Air conditioning and heater,Air mix motor,A25-4 PT to A25-6 GND,Isolated sensor at full cool then full warm,3.6–6.8 kΩ then 0.5–1.1 kΩ
-Air conditioning and heater,Air mix motor,Actuator check,"Use the displayed codes, distinct from the step numbers","0–2 cool, 3–4 halfway, 5–7 warm"
-Air conditioning and heater,Air inlet motor,TPI A46-14 to FRSG A46-18,"Connected, ignition on, fresh then recirculation",0.5–1.5 V then 3.5–4.5 V
+Air conditioning and heater,Air mix motor,A25-4 PT to A25-6 GND,Isolated sensor at full cool then full warm,3.6 to 6.8 kΩ then 0.5 to 1.1 kΩ
+Air conditioning and heater,Air mix motor,Actuator check,"Use the displayed codes, distinct from the step numbers","0 to 2 cool, 3 to 4 halfway, 5 to 7 warm"
+Air conditioning and heater,Air inlet motor,TPI A46-14 to FRSG A46-18,"Connected, ignition on, fresh then recirculation",0.5 to 1.5 V then 3.5 to 4.5 V
 Air conditioning and heater,Air inlet motor,A45-1 AIF and A45-2 AIR to A47-12,"Ignition on, fresh then recirculation",Fresh gives battery voltage on AIF and below 1 V on AIR. Opposite on recirculation.
-Air conditioning and heater,Air inlet motor,A24-1 GND to A24-3 PT,Isolated sensor at fresh then recirculation,0.8–1.6 kΩ then 3.1–5.8 kΩ
-Air conditioning and heater,Air inlet motor,Actuator check,Watch the display code,"0–1 fresh, 2 halfway, 3 recirculation, 4–7 fresh"
+Air conditioning and heater,Air inlet motor,A24-1 GND to A24-3 PT,Isolated sensor at fresh then recirculation,0.8 to 1.6 kΩ then 3.1 to 5.8 kΩ
+Air conditioning and heater,Air inlet motor,Actuator check,Watch the display code,"0 to 1 fresh, 2 halfway, 3 recirculation, 4 to 7 fresh"
 Air conditioning and heater,Air outlet motor,A26-6 and A26-7,"Ignition on, connected",Ignition supply on 6 through the A/C fuse. Ground at 7 through 2D-23 to IF.
 Air conditioning and heater,Air outlet motor,"A45-16 FACE, A45-15 B/L, A45-13 F/D or A45-12 DEF to A47-12","Ignition on, select each matching outlet",Below 0.7 V when selected. Battery voltage in other modes.
-Air conditioning and heater,Air outlet motor,Actuator display code,Check the actual air outlet at each display code,"0–2 face, 3 bi-level, 4–5 foot, 6 foot and defrost, 7 defrost"
+Air conditioning and heater,Air outlet motor,Actuator display code,Check the actual air outlet at each display code,"0 to 2 face, 3 bi-level, 4 to 5 foot, 6 foot and defrost, 7 defrost"
 Air conditioning and heater,Air outlet motor,Isolated A26 position inputs,Use the component test with the servo disconnected from the vehicle,"1 face, 2 bi-level, 3 foot, 4 foot and defrost, 5 defrost. Never ground the amplifier outputs."
 Air conditioning and heater,Rear amplifier power and data,A32-1 +B to A32-22,"Connected, always",Battery voltage
 Air conditioning and heater,Rear amplifier power and data,A32-2 IG1 to A32-22,"Connected, ignition on",Battery voltage
@@ -491,25 +491,25 @@ Air conditioning and heater,Rear amplifier power and data,A32-22 to body ground,
 Air conditioning and heater,Rear amplifier power and data,"A32-18 CID, A32-19 CSD and A32-20 CLK to A32-22","Connected, ignition on, check each wire with a scope",Pulse generation on all three
 Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-13 HRRC to A32-22,"Rear FACE, blower off to low",Battery voltage to below 1.0 V
 Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-3 VMRC to A32-22,"Rear FACE, blower low to medium to high","7.2 V, 4.2 V, 0.5 V"
-Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-4 BLWRC to A32-22,"Rear FACE, blower off to low",Below 1.0 V to 1.5–3.0 V
+Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-4 BLWRC to A32-22,"Rear FACE, blower off to low",Below 1.0 V to 1.5 to 3.0 V
 Air conditioning and heater,"Rear cooler, blower and magnetic valve",A45-40 RRMGV to A47-12,"Ignition on, rear cooler off to on",Battery voltage to below 1.0 V
-Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-7 TER to A32-9 SG1,"Connected, ignition on. Evaporator at 0 °C then 15 °C.",2.0–2.4 V then 1.4–1.8 V per code 17. The terminal table repeats the 0 °C range at 15 °C.
-Air conditioning and heater,"Rear cooler, blower and magnetic valve",R21-1 to R21-2,Evaporator sensor disconnected at 0 °C then 15 °C,4.5–5.2 kΩ then 2.0–2.7 kΩ
-Air conditioning and heater,"Rear cooler, blower and magnetic valve",R16-3 to R16-4,Power transistor disconnected,2.0–2.4 kΩ
+Air conditioning and heater,"Rear cooler, blower and magnetic valve",A32-7 TER to A32-9 SG1,"Connected, ignition on. Evaporator at 0 °C then 15 °C.",2.0 to 2.4 V then 1.4 to 1.8 V per code 17. The terminal table repeats the 0 °C range at 15 °C.
+Air conditioning and heater,"Rear cooler, blower and magnetic valve",R21-1 to R21-2,Evaporator sensor disconnected at 0 °C then 15 °C,4.5 to 5.2 kΩ then 2.0 to 2.7 kΩ
+Air conditioning and heater,"Rear cooler, blower and magnetic valve",R16-3 to R16-4,Power transistor disconnected,2.0 to 2.4 kΩ
 Air conditioning and heater,Rear heater,A32-14 HRRH to A32-22,"Rear FOOT, blower off to low",Battery voltage to below 1.0 V
 Air conditioning and heater,Rear heater,A32-15 VMRH to A32-22,"Rear FOOT, blower low to medium to high","7.2 V, 4.2 V, 0.5 V"
-Air conditioning and heater,Rear heater,A32-16 BLWRH to A32-22,"Rear FOOT, blower off to low",Below 1.0 V to 1.5–3.0 V
-Air conditioning and heater,Rear heater,A32-5 S51 to A32-9 SG1,"Connected, ignition on",4.5–5.5 V
-Air conditioning and heater,Rear heater,A32-6 TPR to A32-9 SG1,Maximum cool then maximum warm,3.5–4.5 V then 0.5–1.5 V
-Air conditioning and heater,Rear heater,R9-3 PT to R9-4 GND,"Sensor isolated, maximum cool then maximum warm",3.6–6.8 kΩ then 0.5–1.1 kΩ
-Air conditioning and heater,Rear heater,A32-8 TINR to A32-9 SG1,"Connected, ignition on, at 40 °C (104 °F)",1.2–1.6 V
-Air conditioning and heater,Rear heater,TINR at 25 °C (77 °F),Code 26 gives 1.8–2.2 V. The terminal table gives 1.5–1.9 V.,Do not combine the ranges. Confirm with the isolated sensor test.
-Air conditioning and heater,Rear heater,R26-1 to R26-2,"Unplugged, at 25 °C then 50 °C",1.65–1.75 kΩ then 0.55–0.65 kΩ
-Air conditioning and heater,Rear heater,R25-3 to R25-4,Power transistor disconnected,2.0–2.4 kΩ
-Air conditioning and heater,Rear switch and rear room sensor,A33-7 TRR to A33-12 SG2,"Connected, ignition on. Cabin at 25 °C then 40 °C.",1.8–2.2 V then 1.2–1.6 V
-Air conditioning and heater,Rear switch and rear room sensor,R34-1 to R34-2,Room sensor disconnected at 25 °C then 50 °C,1.65–1.75 kΩ then 0.55–0.65 kΩ
-Air conditioning and heater,Rear switch and rear room sensor,A33-1 IG2 to A34-8 RG,"Connected, ignition on",10–14 V
-Air conditioning and heater,Rear switch and rear room sensor,A33-4 S52 to A33-12 SG2,"Connected, ignition on",4.5–5.5 V
+Air conditioning and heater,Rear heater,A32-16 BLWRH to A32-22,"Rear FOOT, blower off to low",Below 1.0 V to 1.5 to 3.0 V
+Air conditioning and heater,Rear heater,A32-5 S51 to A32-9 SG1,"Connected, ignition on",4.5 to 5.5 V
+Air conditioning and heater,Rear heater,A32-6 TPR to A32-9 SG1,Maximum cool then maximum warm,3.5 to 4.5 V then 0.5 to 1.5 V
+Air conditioning and heater,Rear heater,R9-3 PT to R9-4 GND,"Sensor isolated, maximum cool then maximum warm",3.6 to 6.8 kΩ then 0.5 to 1.1 kΩ
+Air conditioning and heater,Rear heater,A32-8 TINR to A32-9 SG1,"Connected, ignition on, at 40 °C (104 °F)",1.2 to 1.6 V
+Air conditioning and heater,Rear heater,TINR at 25 °C (77 °F),Code 26 gives 1.8 to 2.2 V. The terminal table gives 1.5 to 1.9 V.,Do not combine the ranges. Confirm with the isolated sensor test.
+Air conditioning and heater,Rear heater,R26-1 to R26-2,"Unplugged, at 25 °C then 50 °C",1.65 to 1.75 kΩ then 0.55 to 0.65 kΩ
+Air conditioning and heater,Rear heater,R25-3 to R25-4,Power transistor disconnected,2.0 to 2.4 kΩ
+Air conditioning and heater,Rear switch and rear room sensor,A33-7 TRR to A33-12 SG2,"Connected, ignition on. Cabin at 25 °C then 40 °C.",1.8 to 2.2 V then 1.2 to 1.6 V
+Air conditioning and heater,Rear switch and rear room sensor,R34-1 to R34-2,Room sensor disconnected at 25 °C then 50 °C,1.65 to 1.75 kΩ then 0.55 to 0.65 kΩ
+Air conditioning and heater,Rear switch and rear room sensor,A33-1 IG2 to A34-8 RG,"Connected, ignition on",10 to 14 V
+Air conditioning and heater,Rear switch and rear room sensor,A33-4 S52 to A33-12 SG2,"Connected, ignition on",4.5 to 5.5 V
 Air conditioning and heater,Rear switch and rear room sensor,A33-8 TSETR to A33-12 SG2,"Connected, move slider from maximum cool to maximum warm",5 V down to 0 V
 Air conditioning and heater,Rear switch and rear room sensor,A34-1 through A34-4 to A34-8,"Press AUTO, OFF, LO and ME one at a time",Corresponding input drops from battery voltage to below 1.0 V while pressed.
 Air conditioning and heater,Rear switch and rear room sensor,A34-9 through A34-12 to A32-22,"Press HI, FACE, B/L and FOOT one at a time",Corresponding input drops from battery voltage to below 1.0 V while pressed.
@@ -529,52 +529,52 @@ Front seats,Seat adjusters · feeds and grounds,P24-6 and L4-2 to body,Same unpo
 Front seats,Seat adjusters · feeds and grounds,P23-12 or P24-12 to body,"Qualified voltage check at disconnected switch harness only. Seat secured, SRS and floor connectors safely reconnected before restoring power.",Battery voltage even with ignition off
 Front seats,Seat adjusters · feeds and grounds,L3-4 or L4-1 to body,Same harness voltage check at the lumbar switch. Isolate again before reconnecting.,Battery voltage even with ignition off
 Front seats,"Driver · slide, lift and recline",P23 · all functions,"Unplugged switch, OFF",Each output in the diagram has continuity to pin 6. Check the selected pairs below for continuity as you operate one control at a time.
-Front seats,"Driver · slide, lift and recline",P23 · Slide,FRONT / REAR,FRONT connects 12–8 and 6–4. REAR connects 12–4 and 6–8.
-Front seats,"Driver · slide, lift and recline",P23 · Front lift,UP / DOWN,UP connects 12–10 and 6–9. DOWN connects 12–9 and 6–10.
-Front seats,"Driver · slide, lift and recline",P23 · Rear lift,UP / DOWN,UP connects 12–2 and 6–3. DOWN connects 12–3 and 6–2.
-Front seats,"Driver · slide, lift and recline",P23 · Recline,FRONT / REAR,FRONT connects 12–1 and 6–5. REAR connects 12–5 and 6–1.
+Front seats,"Driver · slide, lift and recline",P23 · Slide,FRONT / REAR,FRONT connects 12 to 8 and 6 to 4. REAR connects 12 to 4 and 6 to 8.
+Front seats,"Driver · slide, lift and recline",P23 · Front lift,UP / DOWN,UP connects 12 to 10 and 6 to 9. DOWN connects 12 to 9 and 6 to 10.
+Front seats,"Driver · slide, lift and recline",P23 · Rear lift,UP / DOWN,UP connects 12 to 2 and 6 to 3. DOWN connects 12 to 3 and 6 to 2.
+Front seats,"Driver · slide, lift and recline",P23 · Recline,FRONT / REAR,FRONT connects 12 to 1 and 6 to 5. REAR connects 12 to 5 and 6 to 1.
 Front seats,"Driver · slide, lift and recline",If a single axis fails,"Check the switch contacts, then the adjuster and wiring. Keep clear of the track and hinges.",Smooth movement in both directions. Leave motor current and overload testing to a suitably equipped shop.
 Front seats,"Passenger · slide, lift and recline",P24 · all functions,"Unplugged switch, OFF",Each output in the diagram has continuity to pin 6. Check the selected pairs below for continuity as you operate one control at a time.
-Front seats,"Passenger · slide, lift and recline",P24 · Slide,FRONT / REAR,FRONT connects 12–8 and 6–4. REAR connects 12–4 and 6–8.
-Front seats,"Passenger · slide, lift and recline",P24 · Front lift,UP / DOWN,UP connects 12–9 and 6–10. DOWN connects 12–10 and 6–9.
-Front seats,"Passenger · slide, lift and recline",P24 · Rear lift,UP / DOWN,UP connects 12–3 and 6–2. DOWN connects 12–2 and 6–3.
-Front seats,"Passenger · slide, lift and recline",P24 · Recline,FRONT / REAR,FRONT connects 12–1 and 6–5. REAR connects 12–5 and 6–1.
+Front seats,"Passenger · slide, lift and recline",P24 · Slide,FRONT / REAR,FRONT connects 12 to 8 and 6 to 4. REAR connects 12 to 4 and 6 to 8.
+Front seats,"Passenger · slide, lift and recline",P24 · Front lift,UP / DOWN,UP connects 12 to 9 and 6 to 10. DOWN connects 12 to 10 and 6 to 9.
+Front seats,"Passenger · slide, lift and recline",P24 · Rear lift,UP / DOWN,UP connects 12 to 3 and 6 to 2. DOWN connects 12 to 2 and 6 to 3.
+Front seats,"Passenger · slide, lift and recline",P24 · Recline,FRONT / REAR,FRONT connects 12 to 1 and 6 to 5. REAR connects 12 to 5 and 6 to 1.
 Front seats,"Passenger · slide, lift and recline",If a single axis fails,"Check the switch contacts, then the adjuster and wiring. Keep clear of the track and hinges.",Smooth movement in both directions. Leave motor current and overload testing to a suitably equipped shop.
-Front seats,Lumbar support · both seats,L3 driver switch,"OFF, unplugged",Continuity 1–3 and 2–3
-Front seats,Lumbar support · both seats,L3,HOLD / RELEASE,HOLD connects 1–4 and 2–3. RELEASE connects 1–3 and 2–4.
-Front seats,Lumbar support · both seats,L4 passenger switch,"OFF, unplugged",Continuity 2–3 and 2–4
-Front seats,Lumbar support · both seats,L4,HOLD / RELEASE,HOLD connects 1–4 and 2–3. RELEASE connects 1–3 and 2–4.
+Front seats,Lumbar support · both seats,L3 driver switch,"OFF, unplugged",Continuity 1 to 3 and 2 to 3
+Front seats,Lumbar support · both seats,L3,HOLD / RELEASE,HOLD connects 1 to 4 and 2 to 3. RELEASE connects 1 to 3 and 2 to 4.
+Front seats,Lumbar support · both seats,L4 passenger switch,"OFF, unplugged",Continuity 2 to 3 and 2 to 4
+Front seats,Lumbar support · both seats,L4,HOLD / RELEASE,HOLD connects 1 to 4 and 2 to 3. RELEASE connects 1 to 3 and 2 to 4.
 Front seats,Lumbar support · both seats,BN1 left or Ba1 right,Power isolated. Check the harness by terminal number.,Both left wire colors change at BN1. The right pair keeps its colors through Ba1.
 Front seats,Driver · seat heater,Both seats cold,Ignition ON. Check SEAT HTR #61 in right kick panel.,15 A fuse fed through IG1 No. 3 relay. Both heater switches share 3D-2 and ground II.
-Front seats,Driver · seat heater,S3 on console,"Isolated switch, OFF","No continuity at 3–4, 5–6 or 4–5"
-Front seats,Driver · seat heater,S3,HI / LO,HI has continuity at 3–4 and 5–6. LO has continuity at 4–5.
+Front seats,Driver · seat heater,S3 on console,"Isolated switch, OFF","No continuity at 3 to 4, 5 to 6 or 4 to 5"
+Front seats,Driver · seat heater,S3,HI / LO,HI has continuity at 3 to 4 and 5 to 6. LO has continuity at 4 to 5.
 Front seats,Driver · seat heater,S3 indicators,"Separate switch bench check only, positive at 4 and negative at 6",Selected indicator lights in HI and in LO. This does not prove mat continuity.
-Front seats,Driver · seat heater,S9 backrest and S15 cushion,Both heaters disconnected and unpowered,Continuity across S9 pins 1–2 and S15 pins 1–4 at all temperatures
-Front seats,Driver · seat heater,S9 and S15 pins 2–3,Check each thermostat separately at 30°C then 40°C using controlled warmth per Toyota.,"Continuity at 30°C, open at 40°C. Toyota’s 25–35°C and 35–45°C bands meet at 35°C. Avoid that boundary."
+Front seats,Driver · seat heater,S9 backrest and S15 cushion,Both heaters disconnected and unpowered,Continuity across S9 pins 1 to 2 and S15 pins 1 to 4 at all temperatures
+Front seats,Driver · seat heater,S9 and S15 pins 2 to 3,Check each thermostat separately at 30°C then 40°C using controlled warmth per Toyota.,"Continuity at 30°C, open at 40°C. Toyota’s 25 to 35°C and 35 to 45°C bands meet at 35°C. Avoid that boundary."
 Front seats,Driver · seat heater,Heater too hot,Switch off immediately,Check both thermostats and element wiring before reuse. Do not pierce or bridge a mat.
 Front seats,Passenger · seat heater,Both seats cold,Ignition ON. Check SEAT HTR #61 in right kick panel.,15 A fuse fed through IG1 No. 3 relay. Both heater switches share 3D-2 and ground II.
-Front seats,Passenger · seat heater,S4 on console,"Isolated switch, OFF","No continuity at 3–4, 5–6 or 4–5"
-Front seats,Passenger · seat heater,S4,HI / LO,HI has continuity at 3–4 and 5–6. LO has continuity at 4–5.
+Front seats,Passenger · seat heater,S4 on console,"Isolated switch, OFF","No continuity at 3 to 4, 5 to 6 or 4 to 5"
+Front seats,Passenger · seat heater,S4,HI / LO,HI has continuity at 3 to 4 and 5 to 6. LO has continuity at 4 to 5.
 Front seats,Passenger · seat heater,S4 indicators,"Separate switch bench check only, positive at 4 and negative at 6",Selected indicator lights in HI and in LO. This does not prove mat continuity.
-Front seats,Passenger · seat heater,S10 backrest and S16 cushion,Both heaters disconnected and unpowered,Continuity across S10 pins 1–2 and S16 pins 1–4 at all temperatures
-Front seats,Passenger · seat heater,S10 and S16 pins 2–3,Check each thermostat separately at 30°C then 40°C using controlled warmth per Toyota.,"Continuity at 30°C, open at 40°C. Toyota’s 25–35°C and 35–45°C bands meet at 35°C. Avoid that boundary."
+Front seats,Passenger · seat heater,S10 backrest and S16 cushion,Both heaters disconnected and unpowered,Continuity across S10 pins 1 to 2 and S16 pins 1 to 4 at all temperatures
+Front seats,Passenger · seat heater,S10 and S16 pins 2 to 3,Check each thermostat separately at 30°C then 40°C using controlled warmth per Toyota.,"Continuity at 30°C, open at 40°C. Toyota’s 25 to 35°C and 35 to 45°C bands meet at 35°C. Avoid that boundary."
 Front seats,Passenger · seat heater,Heater too hot,Switch off immediately,Check both thermostats and element wiring before reuse. Do not pierce or bridge a mat.
-Front seats,Heater switch illumination,S3 black and S4 brown,"Switches unplugged, power isolated",Each switch has continuity across pins 1–2.
+Front seats,Heater switch illumination,S3 black and S4 brown,"Switches unplugged, power isolated",Each switch has continuity across pins 1 to 2.
 Front seats,Heater switch illumination,Both symbols dark,Compare nearby lamps with tail lamps on,"Check PANEL #15, then the common supply and dimmer return."
 Front seats,Heater switch illumination,R6-3,Trace the shared return through the dash harness,Never jumper the dimmer lead to body ground.
-Exhaust,"Exhaust sensors, left bank","A50 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8–3.4 Ω
-Exhaust,"Exhaust sensors, left bank","H6 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11–16 Ω
+Exhaust,"Exhaust sensors, left bank","A50 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8 to 3.4 Ω
+Exhaust,"Exhaust sensors, left bank","H6 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11 to 16 Ω
 Exhaust,"Exhaust sensors, left bank","A50 or H6, 1 to 4","Sensor unplugged, insulation check",At least 10 kΩ
 Exhaust,"Exhaust sensors, left bank",E6-22 and E6-30 to E7-1 E1,"Ignition ON, A/F sensor bias",3.3 V and 3.0 V
-Exhaust,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9–14 V
+Exhaust,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9 to 14 V
 Exhaust,"Exhaust sensors, left bank",E6-2 to E6-7 E04,"Shop scope at idle, ECM waveform 12",Duty pulses
-Exhaust,"Exhaust sensors, left bank",E5-1 to E7-1 E1,"Ignition ON, engine stopped / idling",9–14 V / below 3.0 V
+Exhaust,"Exhaust sensors, left bank",E5-1 to E7-1 E1,"Ignition ON, engine stopped / idling",9 to 14 V / below 3.0 V
 Exhaust,"Exhaust sensors, left bank",E5-18 to E7-1 E1,"Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes.",Pulse signal. Waveform 10 labels the OX1B reference E2. Confirm the test reference first.
-Exhaust,"Exhaust sensors, right bank","A51 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8–3.4 Ω
-Exhaust,"Exhaust sensors, right bank","H12 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11–16 Ω
+Exhaust,"Exhaust sensors, right bank","A51 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),1.8 to 3.4 Ω
+Exhaust,"Exhaust sensors, right bank","H12 heater, 1 to 2",Unplugged sensor at 20 °C (68 °F),11 to 16 Ω
 Exhaust,"Exhaust sensors, right bank","A51 or H12, 1 to 4","Sensor unplugged, insulation check",At least 10 kΩ
 Exhaust,"Exhaust sensors, right bank",E6-23 and E6-31 to E7-1 E1,"Ignition ON, A/F sensor bias",3.3 V and 3.0 V
-Exhaust,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9–14 V
+Exhaust,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Connected, ignition on, upstream heater DTC test",9 to 14 V
 Exhaust,"Exhaust sensors, right bank",E6-1 to E6-7 E04,"Shop scope at idle, ECM waveform 12",Duty pulses. The HA2A terminal row lists ignition on. Use the dedicated heater chart for static testing.
-Exhaust,"Exhaust sensors, right bank",E6-5 to E7-1 E1,"Ignition ON, engine stopped / idling",9–14 V / below 3.0 V
+Exhaust,"Exhaust sensors, right bank",E6-5 to E7-1 E1,"Ignition ON, engine stopped / idling",9 to 14 V / below 3.0 V
 Exhaust,"Exhaust sensors, right bank",E6-33 to E7-1 E1,"Downstream terminal table. Workshop recording after warm-up at 2,500 rpm for 2 minutes.",Pulse signal. Use the bank 2 terminal pair.

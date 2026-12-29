@@ -1,6 +1,6 @@
 """US UZJ100, 2006 model year. DENSO 10PA20C and front refrigerant lines.
 
-Toyota RM0010U 8QG–8QL, 8QM and 8QW, EM0011U AC-FRO sheet 7, parts figure 8718.
+Toyota RM0010U 8QG to 8QL, 8QM and 8QW, EM0011U AC-FRO sheet 7, parts figure 8718.
 The belt plane, service access, drive topology, line ends and common A5
 coupler constrain the layout. The castings, internal cuts, mount pads and
 line routes are illustrations, not manufacturing drawings. See MODEL.md.

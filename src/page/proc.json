@@ -95,7 +95,7 @@
   "Adjust the front pressure": [
    "A",
    "RM0010U · Neutral pressure and height sensor setup",
-   "This method uses AHC scan data. Use 6.4–7.4 MPa for front inspection and 6.6–7.2 MPa after adjustment. The gauge at a bleeder has a different specification.",
+   "This method uses AHC scan data. Use 6.4 to 7.4 MPa for front inspection and 6.6 to 7.2 MPa after adjustment. The gauge at a bleeder has a different specification.",
    {
     "docs": [
      "RM000001DW8002X",
@@ -277,7 +277,7 @@
      "battery",
      "run"
     ],
-    "section": "Plate 1 covers vehicle removal and lower supports. Plate 2 shows the tank, grommet and three-cushion reservoir bracket. Use removal §1 through §4 and disassembly §1–2. Refit using reassembly §8–9, reverse vehicle installation and the separate fluid bleeding article.",
+    "section": "Plate 1 covers vehicle removal and lower supports. Plate 2 shows the tank, grommet and three-cushion reservoir bracket. Use removal §1 through §4 and disassembly §1 to 2. Refit using reassembly §8 to 9, reverse vehicle installation and the separate fluid bleeding article.",
     "related": [
      [
       "ahc",
@@ -361,7 +361,7 @@
      "wheel",
      "brake"
     ],
-    "section": "Use Rear Brake components for the shim stack, installation steps 2–5 for pad work and step 6 if the union is opened. Seat the hose lock and use two new gaskets in that case. For rear disc removal use Parking Brake Assembly."
+    "section": "Use Rear Brake components for the shim stack, installation steps 2 to 5 for pad work and step 6 if the union is opened. Seat the hose lock and use two new gaskets in that case. For rear disc removal use Parking Brake Assembly."
    }
   ],
   "Rear disc and parking brake shoes": [
@@ -439,7 +439,7 @@
      "ahc",
      "wheel"
     ],
-    "section": "Use Parking Brake Assembly reassembly steps 1–2 and Parking Brake Lever inspection steps 1–2. New shoes or discs require the additional settling operation in reassembly step 3."
+    "section": "Use Parking Brake Assembly reassembly steps 1 to 2 and Parking Brake Lever inspection steps 1 to 2. New shoes or discs require the additional settling operation in reassembly step 3."
    }
   ],
   "Release the stored pressure": [
@@ -463,7 +463,7 @@
      "shop",
      "brake"
     ],
-    "section": "Use the booster removal notice and Brake Fluid step 5. For a reservoir refill, compare the owner’s instructions on printed pages 318–319. Releasing hydraulic pressure leaves the nitrogen chamber charged."
+    "section": "Use the booster removal notice and Brake Fluid step 5. For a reservoir refill, compare the owner’s instructions on printed pages 318 to 319. Releasing hydraulic pressure leaves the nitrogen chamber charged."
    }
   ],
   "Bleed the brakes": [
@@ -493,7 +493,7 @@
      "ahc",
      "jack"
     ],
-    "section": "Read Brake Fluid steps 1 and 4–5 for wheel lines and level. Use either step 2 or 3 for the booster. Keep the checker diagram and tool instructions open for that branch. For ordinary lines the powered rear sequence is taken from step 2, where pump pressure can maintain flow.",
+    "section": "Read Brake Fluid steps 1 and 4 to 5 for wheel lines and level. Use either step 2 or 3 for the booster. Keep the checker diagram and tool instructions open for that branch. For ordinary lines the powered rear sequence is taken from step 2, where pump pressure can maintain flow.",
     "related": [
      [
       "brk",
@@ -519,12 +519,12 @@
      "MUD-PS-photos",
      "RM0000018UP000X"
     ],
-    "checks": "Checked the split between engine-off sweeps and idling on the ground, the 2–3 second holds, the second aeration check and the warm idle-to-stopped level change. The 10-second limit belongs to the gauge tests.",
+    "checks": "Checked the split between engine-off sweeps and idling on the ground, the 2 to 3 second holds, the second aeration check and the warm idle-to-stopped level change. The 10-second limit belongs to the gauge tests.",
     "safety": [
      "jack",
      "run"
     ],
-    "section": "Power steering on-vehicle inspection, steps 2–3. Owner’s manual pp. 319–320."
+    "section": "Power steering on-vehicle inspection, steps 2 to 3. Owner’s manual pp. 319 to 320."
    }
   ],
   "Replace a tie rod end": [
@@ -553,7 +553,7 @@
      "jack",
      "wheel"
     ],
-    "section": "Steering knuckle removal step 4 and installation step 2. Rack installation step 2. Alignment steps 5–7.",
+    "section": "Steering knuckle removal step 4 and installation step 2. Rack installation step 2. Alignment steps 5 to 7.",
     "related": [
      [
       "str",
@@ -590,7 +590,7 @@
      "jack",
      "wheel"
     ],
-    "section": "Gear disassembly steps 1–3 and reassembly steps 13–14. See the separate gear removal job for the full bench method.",
+    "section": "Gear disassembly steps 1 to 3 and reassembly steps 13 to 14. See the separate gear removal job for the full bench method.",
     "related": [
      [
       "str",
@@ -630,7 +630,7 @@
      "jack",
      "run"
     ],
-    "section": "Vane pump component plate, removal steps 1–8, installation steps 1–9 and on-vehicle steering inspection.",
+    "section": "Vane pump component plate, removal steps 1 to 8, installation steps 1 to 9 and on-vehicle steering inspection.",
     "related": [
      [
       "str",
@@ -697,7 +697,7 @@
      "run",
      "wheel"
     ],
-    "section": "Gear installation step 4. Column removal steps 1–3 and 14, installation steps 7 and 18–20. Oil bracket steps 5 and 7 in the oil pump articles.",
+    "section": "Gear installation step 4. Column removal steps 1 to 3 and 14, installation steps 7 and 18 to 20. Oil bracket steps 5 and 7 in the oil pump articles.",
     "related": [
      [
       "str",
@@ -729,7 +729,7 @@
      "shop",
      "wheel"
     ],
-    "section": "Steering system repair steps 1–2. Alignment steps 5–7. VSC calibration steps 4–5."
+    "section": "Steering system repair steps 1 to 2. Alignment steps 5 to 7. VSC calibration steps 4 to 5."
    }
   ]
  },
@@ -800,7 +800,7 @@
      "RM0000017FW001X",
      "RM0000018UP000X"
     ],
-    "checks": "Verified three inlet nuts, the 80–84 °C opening range, lift at 95 °C and closure below 40 °C. For P0125 the production split is January 2006, so use the earlier chart.",
+    "checks": "Verified three inlet nuts, the 80 to 84 °C opening range, lift at 95 °C and closure below 40 °C. For P0125 the production split is January 2006, so use the earlier chart.",
     "safety": [
      "cool",
      "jack",
@@ -917,7 +917,7 @@
      "run",
      "shop"
     ],
-    "section": "Fuel precautions step 1 and injector removal steps 1–2. Pump component plate 1 and pump installation steps 8–12 cover the floor. See both rear No. 1 seat procedures and hinge torque rows."
+    "section": "Fuel precautions step 1 and injector removal steps 1 to 2. Pump component plate 1 and pump installation steps 8 to 12 cover the floor. See both rear No. 1 seat procedures and hinge torque rows."
    }
   ],
   "Measure the pressure": [
@@ -943,7 +943,7 @@
      "run",
      "shop"
     ],
-    "section": "Fuel system on-vehicle inspection §§1–2 and diagram 2(e). Injector installation §1(h) for the normal pipe mount.",
+    "section": "Fuel system on-vehicle inspection §§1 to 2 and diagram 2(e). Injector installation §1(h) for the normal pipe mount.",
     "related": [
      [
       "fue",
@@ -981,7 +981,7 @@
      "run",
      "shop"
     ],
-    "section": "Pump plates 1–3, removal steps 1–12 and installation steps 1–13. The engine cover operation is supplemental access for the engine-off pump test.",
+    "section": "Pump plates 1 to 3, removal steps 1 to 12 and installation steps 1 to 13. The engine cover operation is supplemental access for the engine-off pump test.",
     "related": [
      [
       "fue",
@@ -1017,7 +1017,7 @@
      "run",
      "shop"
     ],
-    "section": "Fuel precautions 2(c), (h)–(j) and injector inspection 2(a), (c) identify the line and Type B fitting. IH8MUD supplies access and alignment only. Follow Toyota for pressure release and retainer replacement.",
+    "section": "Fuel precautions 2(c), (h) to (j) and injector inspection 2(a), (c) identify the line and Type B fitting. IH8MUD supplies access and alignment only. Follow Toyota for pressure release and retainer replacement.",
     "related": [
      [
       "fue",
@@ -1053,7 +1053,7 @@
      "shop",
      "run"
     ],
-    "section": "Early EVAP System steps 1–3, 10, 13, 27–29, 37 and both monitor confirmations. The emission inspection step 5 line test has different conditions. For a missing diagnostic path, check the current Toyota procedure."
+    "section": "Early EVAP System steps 1 to 3, 10, 13, 27 to 29, 37 and both monitor confirmations. The emission inspection step 5 line test has different conditions. For a missing diagnostic path, check the current Toyota procedure."
    }
   ],
   "Remove the injectors": [
@@ -1080,14 +1080,14 @@
      "US-23250C",
      "US-1708-V4"
     ],
-    "checks": "Verified four spacers, eight seals and insulators, connector orientation, crossover before final rail torque, regulator return connection, tool-dependent damper torque and post-service leak check. The return-pipe N·m value matches the torque table despite the step’s inch-pound typo. Regulator remains on the right rail for injector service. Disconnect and restore its sensing line. Purge No. 1, illustrated with 91511-B0812, has 18 N·m in both plates and the emission table, 7.5 N·m in the intake table. Keep the intake secure and leave the cover off through the engine-off leak check for visibility. The cover goes on after that check, as in regulator installation steps 2–3.",
+    "checks": "Verified four spacers, eight seals and insulators, connector orientation, crossover before final rail torque, regulator return connection, tool-dependent damper torque and post-service leak check. The return-pipe N·m value matches the torque table despite the step’s inch-pound typo. Regulator remains on the right rail for injector service. Disconnect and restore its sensing line. Purge No. 1, illustrated with 91511-B0812, has 18 N·m in both plates and the emission table, 7.5 N·m in the intake table. Keep the intake secure and leave the cover off through the engine-off leak check for visibility. The cover goes on after that check, as in regulator installation steps 2 to 3.",
     "safety": [
      "fuel",
      "battery",
      "run",
      "shop"
     ],
-    "section": "Injector components plate 2 and installation steps 1–6. The return pipe takes 7.5 N·m (66 in·lbf). The 13 in·lbf conversion in step 2 conflicts with the fuel torque table. Confirm the purge VSV bolt before tightening.",
+    "section": "Injector components plate 2 and installation steps 1 to 6. The return pipe takes 7.5 N·m (66 in·lbf). The 13 in·lbf conversion in step 2 conflicts with the fuel torque table. Confirm the purge VSV bolt before tightening.",
     "related": [
      [
       "fue",
@@ -1125,18 +1125,18 @@
      "RM0000018UO000X",
      "RM000000PDK00EX"
     ],
-    "checks": "Checked the U.S. 2006 interval against the dated guide. Toyota gives a nominal 1.1 mm in the owner’s manual and a 1.0–1.1 mm new range in the inspection. The used limit is 1.3 mm. The coil bolt takes 66 inch-pounds.",
+    "checks": "Checked the U.S. 2006 interval against the dated guide. Toyota gives a nominal 1.1 mm in the owner’s manual and a 1.0 to 1.1 mm new range in the inspection. The used limit is 1.3 mm. The coil bolt takes 66 inch-pounds.",
     "safety": [
      "battery",
      "power",
      "run"
     ],
-    "section": "Ignition inspection §§1–2 and both coil articles. Access torques from OCV installation. Owner’s manual pp. 231, 311, 341. Schedule sheet 24, footnote 6."
+    "section": "Ignition inspection §§1 to 2 and both coil articles. Access torques from OCV installation. Owner’s manual pp. 231, 311, 341. Schedule sheet 24, footnote 6."
    }
   ],
   "Test for a spark": [
    "A",
-   "RM0010U · Grounded spark check and P0351–P0358 diagnosis",
+   "RM0010U · Grounded spark check and P0351 to P0358 diagnosis",
    "Trained shop test. Secure a ground fixture, disable all eight injectors and control the key manually. Turn OFF within two seconds. Releasing to ON can leave the starter engaged.",
    {
     "docs": [
@@ -1168,7 +1168,7 @@
      "fuel",
      "shop"
     ],
-    "section": "P0300–P0308 steps 7 and 9, ignition §1, P0351–P0358 steps 1–8, crank-hold circuit and owner’s manual p. 252."
+    "section": "P0300 to P0308 steps 7 and 9, ignition §1, P0351 to P0358 steps 1 to 8, crank-hold circuit and owner’s manual p. 252."
    }
   ],
   "Find a misfire": [
@@ -1204,7 +1204,7 @@
      "run",
      "battery"
     ],
-    "section": "P0300–P0308 steps 1–18 and Confirmation Driving Pattern. Use the linked inspection procedures for setup and safety.",
+    "section": "P0300 to P0308 steps 1 to 18 and Confirmation Driving Pattern. Use the linked inspection procedures for setup and safety.",
     "related": [
      [
       "ign",
@@ -1264,7 +1264,7 @@
      "run",
      "shop"
     ],
-    "section": "EG052-06 pp. 1–3. C31 removal §§1–7 and installation §§1–9. Timing §§18–19 and §§9–10. Coolant §§1–3. Cooling system §1.",
+    "section": "EG052-06 pp. 1 to 3. C31 removal §§1 to 7 and installation §§1 to 9. Timing §§18 to 19 and §§9 to 10. Coolant §§1 to 3. Cooling system §1.",
     "related": [
      [
       "eng",
@@ -1305,7 +1305,7 @@
      "run",
      "shop"
     ],
-    "section": "C3 removal §§1–3, inspection §1 and installation §§1–4. Timing removal §3 and installation §28. Oil pump plate 1. EG052-06 pp. 1–3."
+    "section": "C3 removal §§1 to 3, inspection §1 and installation §§1 to 4. Timing removal §3 and installation §28. Oil pump plate 1. EG052-06 pp. 1 to 3."
    }
   ]
  },
@@ -1376,7 +1376,7 @@
      "jack",
      "srs"
     ],
-    "section": "Starter removal §§1–19 and installation §§1–20, with intake §8/§2 and air pump §§10–11/§2–3. Bench assembly §§1–4. The starter refit text at step 6(b) undercounts intake fasteners. Use the six bolts and four nuts shown in starter removal 14(a) and intake installation 2(c). The pump plate shows two nuts and two bolts where the text says four bolts.",
+    "section": "Starter removal §§1 to 19 and installation §§1 to 20, with intake §8/§2 and air pump §§10 to 11/§2 to 3. Bench assembly §§1 to 4. The starter refit text at step 6(b) undercounts intake fasteners. Use the six bolts and four nuts shown in starter removal 14(a) and intake installation 2(c). The pump plate shows two nuts and two bolts where the text says four bolts.",
     "related": [
      [
       "sta",
@@ -1437,7 +1437,7 @@
      "run",
      "shop"
     ],
-    "section": "Generator removal and installation, vane pump removal §8 and installation §1 only. Radiator §§8–9 and §§2–3 supply shroud details. Charging inspection §§1–8.",
+    "section": "Generator removal and installation, vane pump removal §8 and installation §1 only. Radiator §§8 to 9 and §§2 to 3 supply shroud details. Charging inspection §§1 to 8.",
     "related": [
      [
       "sta",
@@ -1489,13 +1489,13 @@
      "srs",
      "run"
     ],
-    "section": "Cranking Holding Function Circuit §§1–9, ECM terminals and P0617. Owner’s manual pp. 127, 252, 270 and 341."
+    "section": "Cranking Holding Function Circuit §§1 to 9, ECM terminals and P0617. Owner’s manual pp. 127, 252, 270 and 341."
    }
   ],
   "Service the starter on the bench": [
    "A",
    "RM0010U · 2.0 kW starter inspection and overhaul",
-   "Removed starter only. Guard the pinion, clamp the unit and use a rated, remotely switched starter tester. The powered tests have a 3–5 second limit. Never jump the vehicle terminals.",
+   "Removed starter only. Guard the pinion, clamp the unit and use a rated, remotely switched starter tester. The powered tests have a 3 to 5 second limit. Never jump the vehicle terminals.",
    {
     "docs": [
      "RM0000013XJ003X",
@@ -1514,7 +1514,7 @@
      "shop",
      "battery"
     ],
-    "section": "Starting System inspection §1, Starter plate 4, disassembly §§1–4, inspection §§1–6 and reassembly §§1–4. Starting service and torque data.",
+    "section": "Starting System inspection §1, Starter plate 4, disassembly §§1 to 4, inspection §§1 to 6 and reassembly §§1 to 4. Starting service and torque data.",
     "related": [
      [
       "sta",
@@ -1546,7 +1546,7 @@
      "shop",
      "battery"
     ],
-    "section": "Generator plate 2, disassembly §§1–5, inspection §§1–4, drive-end bearing replacement §1, reassembly §§1–5. Charging service and torque data.",
+    "section": "Generator plate 2, disassembly §§1 to 5, inspection §§1 to 4, drive-end bearing replacement §1, reassembly §§1 to 5. Charging service and torque data.",
     "related": [
      [
       "sta",
@@ -1574,7 +1574,7 @@
      "jack",
      "run"
     ],
-    "section": "Replacement steps 1–8. See the owner’s manual for the dipstick check and oil grade."
+    "section": "Replacement steps 1 to 8. See the owner’s manual for the dipstick check and oil grade."
    }
   ],
   "Measure the oil pressure": [
@@ -1678,7 +1678,7 @@
      "cool",
      "run"
     ],
-    "section": "Use the detailed radiator procedure for the combined shroud, fan and drive belt sequence. Use pump removal step 8 and compressor removal step 7 for the mountings only. Fan pulley nuts follow fan installation step 2 and generator installation step 3. Compressor-to-block fasteners follow compressor installation step 1 and the engine torque table. See engine unit reassembly steps 23–24 if renewing idlers. Cylinder head disassembly step 5 identifies the screw plug and the cam hex separately.",
+    "section": "Use the detailed radiator procedure for the combined shroud, fan and drive belt sequence. Use pump removal step 8 and compressor removal step 7 for the mountings only. Fan pulley nuts follow fan installation step 2 and generator installation step 3. Compressor-to-block fasteners follow compressor installation step 1 and the engine torque table. See engine unit reassembly steps 23 to 24 if renewing idlers. Cylinder head disassembly step 5 identifies the screw plug and the cam hex separately.",
     "related": [
      [
       "coo",
@@ -1704,7 +1704,7 @@
   "Look at the fluid level": [
    "B",
    "RM0010U · A750F level and fill. B exception for final closure",
-   "With the truck secured and level, use Toyota Genuine ATF WS. Read the A/T OIL TEMP warning lamp in detection mode or confirm A/T OIL TEMP 1 with the Toyota tester in that mode. Check at idle in P, 36–46 °C. Verify the refill plug closure before starting.",
+   "With the truck secured and level, use Toyota Genuine ATF WS. Read the A/T OIL TEMP warning lamp in detection mode or confirm A/T OIL TEMP 1 with the Toyota tester in that mode. Check at idle in P, 36 to 46 °C. Verify the refill plug closure before starting.",
    {
     "docs": [
      "RM0000013BU004X",
@@ -1727,7 +1727,7 @@
      "run",
      "power"
     ],
-    "section": "RM0000013BU004X steps 1–6 and T-SB-0129-08, Land Cruiser 2UZ-FE row, supersede older temperature data. OM60B63U p. 342 gives a drain reference. Toyota’s 2006 fluid article ends at step 6(c)(7). The final refill plug torque and closing sequence come from RM1071U AT-3-3 and the 2005 instructions. Confirm this B item against current Toyota information for the VIN before loosening a plug. Use the forum for access photos only."
+    "section": "RM0000013BU004X steps 1 to 6 and T-SB-0129-08, Land Cruiser 2UZ-FE row, supersede older temperature data. OM60B63U p. 342 gives a drain reference. Toyota’s 2006 fluid article ends at step 6(c)(7). The final refill plug torque and closing sequence come from RM1071U AT-3-3 and the 2005 instructions. Confirm this B item against current Toyota information for the VIN before loosening a plug. Use the forum for access photos only."
    }
   ],
   "Replace the oil strainer and clean the pan": [
@@ -1752,7 +1752,7 @@
      "battery",
      "run"
     ],
-    "section": "Removal 1–4, installation 3–8 and unit reassembly 48–50. Use the separate level check, including its B exception for the refill plug.",
+    "section": "Removal 1 to 4, installation 3 to 8 and unit reassembly 48 to 50. Use the separate level check, including its B exception for the refill plug.",
     "related": [
      [
       "trn",
@@ -1910,7 +1910,7 @@
      "cool",
      "run"
     ],
-    "section": "Follow RM0000018ZD000X steps 1–21 and RM0000018ZB000X steps 1–24. For the shield use installation step 7 and plate 2. HF2A removal gives 28 N·m. For the engine covers use step 24. The plate gives 29 N·m. Both values round to 21 ft·lbf. For the reservoir use the dedicated fan installation step 3. The linked ATF check has a B exception for closure. Compare the single cover bolt and six setting bolts in A750F steps 13 and 10 with engine steps 29–30. Engine step 28 shows the spacer order. Transmission inspection step 2 gives a different crank bolt procedure. See assembly removal step 14, installation step 9 and unit reassembly step 56 for the distinct elbow joint.",
+    "section": "Follow RM0000018ZD000X steps 1 to 21 and RM0000018ZB000X steps 1 to 24. For the shield use installation step 7 and plate 2. HF2A removal gives 28 N·m. For the engine covers use step 24. The plate gives 29 N·m. Both values round to 21 ft·lbf. For the reservoir use the dedicated fan installation step 3. The linked ATF check has a B exception for closure. Compare the single cover bolt and six setting bolts in A750F steps 13 and 10 with engine steps 29 to 30. Engine step 28 shows the spacer order. Transmission inspection step 2 gives a different crank bolt procedure. See assembly removal step 14, installation step 9 and unit reassembly step 56 for the distinct elbow joint.",
     "related": [
      [
       "trn",
@@ -2026,7 +2026,7 @@
      "cool",
      "jack"
     ],
-    "section": "Head removal 1–37, disassembly 5, inspection 12–15, reassembly 1–2 and installation 9–46. See belt removal 27 and installation 1. The camshaft steps assume access under the full Toyota teardown. Use component drawing 8 and the installation drawings together. The two rear stampings and the pulley bolt circle are selectable separately.",
+    "section": "Head removal 1 to 37, disassembly 5, inspection 12 to 15, reassembly 1 to 2 and installation 9 to 46. See belt removal 27 and installation 1. The camshaft steps assume access under the full Toyota teardown. Use component drawing 8 and the installation drawings together. The two rear stampings and the pulley bolt circle are selectable separately.",
     "related": [
      [
       "eng",
@@ -2042,7 +2042,7 @@
   "Test the ACIS valves": [
    "A",
    "RM0010U · ACIS on-vehicle and bench tests",
-   "Steps 1–5 are the in-vehicle test. Stop there if it passes. Further access requires fuel pressure relief and manifold removal. The wire support and switching valve have separate bolts.",
+   "Steps 1 to 5 are the in-vehicle test. Stop there if it passes. Further access requires fuel pressure relief and manifold removal. The wire support and switching valve have separate bolts.",
    {
     "docs": [
      "RM0000018IX000X",
@@ -2074,7 +2074,7 @@
      "cool",
      "shop"
     ],
-    "section": "Idle check §1, component plate 3, removal §§1–9, inspection §§1–2, installation §§1–11, ACIS at ECM E5.",
+    "section": "Idle check §1, component plate 3, removal §§1 to 9, inspection §§1 to 2, installation §§1 to 11, ACIS at ECM E5.",
     "related": [
      [
       "fue",
@@ -2123,7 +2123,7 @@
      "battery",
      "run"
     ],
-    "section": "SFI DTC chart and fail-safe, P0412/P0418, P1440–45, P1613, P2430–33, P2440–45 articles as listed. Bulletin steps 1–10.",
+    "section": "SFI DTC chart and fail-safe, P0412/P0418, P1440 to 45, P1613, P2430 to 33, P2440 to 45 articles as listed. Bulletin steps 1 to 10.",
     "related": [
      [
       "inj",
@@ -2186,7 +2186,7 @@
      "shop",
      "run"
     ],
-    "section": "Air pump §§1–11, disassembly, inspection, reassembly and installation §§2–14. Intake VSV removal §8 and installation §2. Toyota bulletin steps 2–10.",
+    "section": "Air pump §§1 to 11, disassembly, inspection, reassembly and installation §§2 to 14. Intake VSV removal §8 and installation §2. Toyota bulletin steps 2 to 10.",
     "related": [
      [
       "fue",
@@ -2223,7 +2223,7 @@
      "run",
      "shop"
     ],
-    "section": "Air pump removal §12 and installation §1, P0418, P1613, P2444/P2445 and bulletin pp. 2, 7–8."
+    "section": "Air pump removal §12 and installation §1, P0418, P1613, P2444/P2445 and bulletin pp. 2, 7 to 8."
    }
   ]
  },
@@ -2251,7 +2251,7 @@
     "safety": [
      "jack"
     ],
-    "section": "Transfer oil, steps 1–2. Unit removal, steps 3–4. Compare transmission installation step 7. Chassis, step 5. Owner’s manual p. 342. The forum photos identify the openings."
+    "section": "Transfer oil, steps 1 to 2. Unit removal, steps 3 to 4. Compare transmission installation step 7. Chassis, step 5. Owner’s manual p. 342. The forum photos identify the openings."
    }
   ],
   "Change the oil of both differentials": [
@@ -2345,7 +2345,7 @@
      "shop",
      "jack"
     ],
-    "section": "Use both component plates. Follow front removal steps 1–4 and installation step 1, or rear removal steps 1–3 and installation step 1. The separate press and snap-ring procedures apply only when rebuilding a joint.",
+    "section": "Use both component plates. Follow front removal steps 1 to 4 and installation step 1, or rear removal steps 1 to 3 and installation step 1. The separate press and snap-ring procedures apply only when rebuilding a joint.",
     "related": [
      [
       "drv",
@@ -2392,7 +2392,7 @@
      "brake",
      "wheel"
     ],
-    "section": "Drive shaft removal steps 1–9, including installation notes. Knuckle installation step 1. Hub installation step 4. Side seal replacement step 3 only if needed. Use the VSC operation check for the speed sensor. The separate shaft rebuild figures apply to a bench overhaul.",
+    "section": "Drive shaft removal steps 1 to 9, including installation notes. Knuckle installation step 1. Hub installation step 4. Side seal replacement step 3 only if needed. Use the VSC operation check for the speed sensor. The separate shaft rebuild figures apply to a bench overhaul.",
     "related": [
      [
       "drv",
@@ -2426,7 +2426,7 @@
     "safety": [
      "shop"
     ],
-    "section": "Front drive shaft components, both plates. Removal steps 8–9 for the differential setting ring and inspection. Disassembly steps 1–7 and reassembly 1–6. Use the reassembly figures for the press, tools, cage orientation and measurement points. Hub installation step 4 covers the separate outer retaining ring.",
+    "section": "Front drive shaft components, both plates. Removal steps 8 to 9 for the differential setting ring and inspection. Disassembly steps 1 to 7 and reassembly 1 to 6. Use the reassembly figures for the press, tools, cage orientation and measurement points. Hub installation step 4 covers the separate outer retaining ring.",
     "related": [
      [
       "drv",
@@ -2464,14 +2464,14 @@
      "RM0000018RY000X",
      "MUD-hub-removal"
     ],
-    "checks": "Kept the seating torque, low-range adjustment and lock-nut torque distinct. Verified both 42–67 N checks and the scale direction. The on-vehicle inspection text calls for disc removal while its drawing still shows the disc. The hub removal and installation articles keep hub and disc together for adjustment. Forum preferences do not set preload. The knuckle plate 8RY marks both spindle nuts and the claw washer for renewal. The hub plate 8RQ omits those marks. Use new parts when removed. Both specify a new lock washer.",
+    "checks": "Kept the seating torque, low-range adjustment and lock-nut torque distinct. Verified both 42 to 67 N checks and the scale direction. The on-vehicle inspection text calls for disc removal while its drawing still shows the disc. The hub removal and installation articles keep hub and disc together for adjustment. Forum preferences do not set preload. The knuckle plate 8RY marks both spindle nuts and the claw washer for renewal. The hub plate 8RQ omits those marks. Use new parts when removed. Both specify a new lock washer.",
     "safety": [
      "shop",
      "jack",
      "brake",
      "wheel"
     ],
-    "section": "Hub removal steps 1–4 through lock washer removal, then installation steps 2–7. For damaged parts see separate disassembly and reassembly. Use the VSC operation check after reassembly.",
+    "section": "Hub removal steps 1 to 4 through lock washer removal, then installation steps 2 to 7. For damaged parts see separate disassembly and reassembly. Use the VSC operation check after reassembly.",
     "related": [
      [
       "drv",
@@ -2509,14 +2509,14 @@
      "RM0000018RY000X",
      "MUD-hub-removal"
     ],
-    "checks": "Verified the inner and outer cup drivers, seal driver, grease packing, soft jaws, matchmarks, five disc bolts and both tangential 42–67 N checks. The hub plate identifies new bearing sets. The knuckle plate additionally marks the claw washer and both spindle nuts for renewal. Replace all three when removed. The forum guide illustrates the loose cone. Use Toyota’s preload sequence and values.",
+    "checks": "Verified the inner and outer cup drivers, seal driver, grease packing, soft jaws, matchmarks, five disc bolts and both tangential 42 to 67 N checks. The hub plate identifies new bearing sets. The knuckle plate additionally marks the claw washer and both spindle nuts for renewal. Replace all three when removed. The forum guide illustrates the loose cone. Use Toyota’s preload sequence and values.",
     "safety": [
      "shop",
      "jack",
      "brake",
      "wheel"
     ],
-    "section": "Front axle hub removal 1–4, disassembly 1–4, reassembly 1–6 and installation 1–7. Compare components plates 8RQ and 8RY. See 8RU for the separate dial indicator inspection and the VSC operation check for the final speed signal test.",
+    "section": "Front axle hub removal 1 to 4, disassembly 1 to 4, reassembly 1 to 6 and installation 1 to 7. Compare components plates 8RQ and 8RY. See 8RU for the separate dial indicator inspection and the VSC operation check for the final speed signal test.",
     "related": [
      [
       "drv",
@@ -2561,7 +2561,7 @@
      "power",
      "jack"
     ],
-    "section": "Owner’s manual pp. 141–143 and CDL pp. 1–3 control the behavior. Use only step 1 of on-vehicle inspection for this button check. Isolated component tests use their own connector faces. Confirm navigation equipment before reading the panel pins."
+    "section": "Owner’s manual pp. 141 to 143 and CDL pp. 1 to 3 control the behavior. Use only step 1 of on-vehicle inspection for this button check. Isolated component tests use their own connector faces. Confirm navigation equipment before reading the panel pins."
    }
   ]
  },
@@ -2663,7 +2663,7 @@
      "wheel",
      "run"
     ],
-    "section": "Compressor removal 1–7 and installation 1–9. See the component drawing for hose bolts. Read the whole left front shaft walkthrough. Follow the replacement manufacturer’s oil and commissioning instructions.",
+    "section": "Compressor removal 1 to 7 and installation 1 to 9. See the component drawing for hose bolts. Read the whole left front shaft walkthrough. Follow the replacement manufacturer’s oil and commissioning instructions.",
     "related": [
      [
       "drv",
@@ -2843,7 +2843,7 @@
      "jack",
      "run"
     ],
-    "section": "Condenser removal 1–7 and reverse installation. Air-cooled transmission oil cooler removal through step 3 and corresponding installation. Use the transmission fluid job to complete the WS level check.",
+    "section": "Condenser removal 1 to 7 and reverse installation. Air-cooled transmission oil cooler removal through step 3 and corresponding installation. Use the transmission fluid job to complete the WS level check.",
     "related": [
      [
       "trn",
@@ -2953,7 +2953,7 @@
      "cool",
      "ac"
     ],
-    "section": "Front heater disassembly and reassembly, §§1–5. Removal and refit in the vehicle require separate dash and cooling unit procedures.",
+    "section": "Front heater disassembly and reassembly, §§1 to 5. Removal and refit in the vehicle require separate dash and cooling unit procedures.",
     "related": [
      [
       "coo",
@@ -3034,9 +3034,9 @@
     ]
    }
   ],
-  "Check or replace an air–fuel ratio sensor": [
+  "Check or replace an air-fuel ratio sensor": [
    "A",
-   "RM0010U · Air–fuel ratio sensor",
+   "RM0010U · Air-fuel ratio sensor",
    "Use the relevant side only. The examples move the left probe. See the connector drawing and illustrated SST setup.",
    {
     "docs": [
@@ -3049,7 +3049,7 @@
      "RM000000WC000CX",
      "MUD-2006probes"
     ],
-    "checks": "Sensor 1 threads into the manifold. Rear engine under cover required. Heater 1.8–3.4 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.",
+    "checks": "Sensor 1 threads into the manifold. Rear engine under cover required. Heater 1.8 to 3.4 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.",
     "safety": [
      "jack",
      "battery",
@@ -3072,7 +3072,7 @@
      "RM000000WC000CX",
      "MUD-2006probes"
     ],
-    "checks": "Sensor 2 is in the converter shell. The dedicated exhaust table, sensor plates, exhaust pipe removal and owner report agree. The emission control torque summary repeats the manifold location in error. Heater 11–16 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.",
+    "checks": "Sensor 2 is in the converter shell. The dedicated exhaust table, sensor plates, exhaust pipe removal and owner report agree. The emission control torque summary repeats the manifold location in error. Heater 11 to 16 Ω at 20 °C across the disconnected sensor. Verified direct and SST torque and initialization.",
     "safety": [
      "jack",
      "battery",
@@ -3110,7 +3110,7 @@
      "battery",
      "srs"
     ],
-    "section": "RM0000019Z6000X steps 1–3. RM0000019Z4006X steps 1–3. See also the pre-January parts plates."
+    "section": "RM0000019Z6000X steps 1 to 3. RM0000019Z4006X steps 1 to 3. See also the pre-January parts plates."
    }
   ],
   "Replace the power and lumbar switches": [
@@ -3151,7 +3151,7 @@
      "srs",
      "power"
     ],
-    "section": "Disassembly steps 1–3. Reassembly steps 15–17. Switch tests have separate LH and RH tables. Owner photos provide mechanical context only.",
+    "section": "Disassembly steps 1 to 3. Reassembly steps 15 to 17. Switch tests have separate LH and RH tables. Owner photos provide mechanical context only.",
     "related": [
      [
       "seat",
@@ -3226,7 +3226,7 @@
      "EW-SeatL-W",
      "OM60B63U"
     ],
-    "checks": "Heater element terminals differ by mat. Thermostats are 2–3 on each. Indicator test is separate from continuity. No thermostat bypass or direct supply to a mat.",
+    "checks": "Heater element terminals differ by mat. Thermostats are 2 to 3 on each. Indicator test is separate from continuity. No thermostat bypass or direct supply to a mat.",
     "safety": [
      "battery",
      "srs",

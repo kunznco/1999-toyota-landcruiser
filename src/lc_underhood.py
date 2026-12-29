@@ -92,7 +92,7 @@ def master_sensor():
     import lc_booster
     lc_booster.sender()
 def ahc_reservoir():
-    # RM000001DUB000X §§8–9, assembly 48910-60012. The two tank
+    # RM000001DUB000X §§8 to 9, assembly 48910-60012. The two tank
     # screws run horizontally through molded ears below the vessel.
     turn('neck',(364,-598,1140),(0,0,1),[(-2,22),(-2,37),(0,37),(1,34),
          (1,27),(3.9,27),(3.9,22)],OPAQUE,40)

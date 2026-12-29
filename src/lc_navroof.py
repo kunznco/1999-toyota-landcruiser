@@ -1,6 +1,6 @@
 """2006 US navigation and overhead wiring.
 
-EM0011U NS 2,5, MR 1, AGRM, IL 1–2, ILL 2, GDO, PRQW,
+EM0011U NS 2,5, MR 1, AGRM, IL 1 to 2, ILL 2, GDO, PRQW,
 BodyL-P1/2, BodyL-W1 and InpaneL-W1. RM0010U AI5, 95D/E, BG5/6.
 Left-hand-drive mic at the driver's grille per IH8MUD 1234989 #5.
 861703E shows antenna and two screws above the combination meter.
@@ -185,7 +185,7 @@ def panel(tag,lo,hi,m=FACE,r=.65):
 
 
 def room_lamps(zr,pill):
-    """OM60B63U p.113, RM000001CM4000X steps 33–34, PNCs 81240B/E.
+    """OM60B63U p.113, RM000001CM4000X steps 33 to 34, PNCs 81240B/E.
     F10 has three festoons and personal light switches. R27 has one.
     Lens profiles, contact clips, bulb orientation and screw pitch are estimates.
     """

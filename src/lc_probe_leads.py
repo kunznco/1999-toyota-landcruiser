@@ -1,6 +1,6 @@
 """Leads on the four threaded exhaust probes.
 
-EM0011U ECS 8–9, 13–14 and routing 2UZFEL-P1/P2. H6 returns via
+EM0011U ECS 8 to 9, 13 to 14 and routing 2UZFEL-P1/P2. H6 returns via
 EB3, H12 returns on the engine harness. Estimated mating positions,
 bends and mounting. Circuit colors are in the electrical diagram.
 """

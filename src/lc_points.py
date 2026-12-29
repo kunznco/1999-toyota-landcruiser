@@ -20,7 +20,7 @@ def solve(P0, half, D, sig=40, it=60):
         r = np.r_[r[0], rr]; J = np.vstack([J[0], JJ]); X = X-np.linalg.lstsq(J, r, rcond=None)[0]
     return {k: (X[ix[k]], half[k], X[ix[k]+1]) for k in n}, np.array(rr), float(np.sqrt(np.mean((X-X0)**2)))
 S, O = 1, -1
-# DI-4 supplies only c–l and d–m on the same vehicle side. Their lateral
+# DI-4 supplies only c to l and d to m on the same vehicle side. Their lateral
 # stations are estimates at the mounting faces of the modeled hinges.
 half = dict(a=664.5, b=796, c=851, d=838, e=719, f=799.5, g=804, h=807, i=670, j=736, k=805, l=870, m=852, n=736, o=806.5, p=809.5, q=665, r=721, s=803.5)
 start = dict(a=(1160,1712), b=(585,1185), c=(690,1000), d=(734,650), e=(1105,1535), f=(690,780), g=(955,556), h=(1270,545), i=(1500,1712), j=(1733,1530), k=(1555,790), l=(1775,1000), m=(1769,650), n=(1790,1530), o=(1762,800), p=(2100,556), q=(2100,1716), r=(2545,1580), s=(2375,920))
@@ -45,7 +45,7 @@ for k, n in (('B','Lower arm pivot, front'),('D','Lower arm pivot, rear'),('C','
 x, y, z = FRAME['J']; PTS.append(dict(group='Frame', key='DI-9 J', name='Rear lateral rod pivot R', x=x, y=-y, z=round(z-drop(x), 1), hole='', src='Toyota', tol=10))
 for k, n in (('A','Front fender nut, front'),('B','Front fender nut, middle'),('C','Front fender nut, rear')): add('Engine bay', 'DI-3 '+k, n, BAY[k], 'M6', 'Toyota', 25)
 add('Engine bay', 'DI-3 D', 'Cowl top center mark', BAY['D'], '', 'Toyota', 25, False)
-# DI-3 specifies F–H (524 mm) in three dimensions. Estimate the
+# DI-3 specifies F to H (524 mm) in three dimensions. Estimate the
 # longitudinal offset of H at the front of the lower support, then
 # solve the vertical component to retain that published diagonal.
 RAD = dict(F=(-585, 410, 985), G=(-585, 410.5, 724),

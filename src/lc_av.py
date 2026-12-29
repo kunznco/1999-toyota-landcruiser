@@ -1,7 +1,7 @@
 """US navigation, rear monitor and stereo amplifier under the RH seat.
 
 Sources RM0010U RM000001AI5000X, RM0000017C8001X, EM0011U BodyL-P1,
-BodyL-P2, AS-NS, NS pp.1–5 and EPC 861701C/861703E/861944A. A 2007
+BodyL-P2, AS-NS, NS pp.1 to 5 and EPC 861701C/861703E/861944A. A 2007
 vehicle in IH8MUD thread 876207 shows the two cover clips, raised
 trim, rear-facing DVD shutter and stamped supports. Position, clearances,
 box sizes and lead dressing are illustrative. In particular the internal
@@ -86,7 +86,7 @@ def branch(a,b,path,r):
     q=np.asarray(path[::-1],float)
     p=np.array(xyz,float)
     f=plugs.frame(p,u,v)
-    # NS pp.10–11 and AS-NS p.5 identify housing colors.
+    # NS pp.10 to 11 and AS-NS p.5 identify housing colors.
     color=BLACK if b=='N4' else plugs.LOCK if b[0]=='S' else plugs.SHELL
     plugs.collar(f,b+' plug',.16,8,w,h,1.7,color)
     plugs.collar(f,'terminal retainer',7.95,10,w-1,h-1,.9,color)

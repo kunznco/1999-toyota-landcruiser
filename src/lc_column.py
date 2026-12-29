@@ -1,5 +1,5 @@
 """US LHD column and driver's footwell. RM0010U BYC002X / A40000X
-and 1961000X. The four switch connectors follow EM0011U C16–19, A14
+and 1961000X. The four switch connectors follow EM0011U C16 to 19, A14
 is the 6-way position sensor on the accelerator. Cross sections, details
 and the hidden cable fan are illustrative. All SRS parts remain sealed.
 """
@@ -93,7 +93,7 @@ def switches():
                 label(word,a+u*w+AX*(11.8 if w<30 else 12.35)+UP*v,size,18 if w>30 else 10,INK,-LEFT,UP)
 def covers(m):
     """Two stalk reliefs, one tilt-switch window, pair of wheel-end screws
-    and one bottom screw. RM000001BYC002X plate 2, 8NM004X §§4–5.
+    and one bottom screw. RM000001BYC002X plate 2, 8NM004X §§4 to 5.
     Sections fitted to the meter, column and hard shell of each plug.
     The dimensions of the molded skirts and ribs are estimates in mm.
     """

@@ -1,7 +1,7 @@
 """Split rear gate hardware for the U.S. 2006 Land Cruiser.
 
 The upper and lower doors have separate handles and mechanisms. Toyota
-RM000001BLG000X plates 1–3 and RM000001BLH000X steps 10–14 and 19–25.
+RM000001BLG000X plates 1 to 3 and RM000001BLH000X steps 10 to 14 and 19 to 25.
 The B3 lead is electrical. Only the two lateral release cables operate
 the lower side catches. The forks are shown open for the illustrated
 gate motion. The exact pivot, cable and spring geometry is estimated.

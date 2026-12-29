@@ -21,7 +21,7 @@
   // from RM000000PDJ00EX §5 and RM000001A5N000X §2.
   const dlc=T.WIR.ahc.dlc;
   check(dlc===T.WIR.brk.dlc,'D7 test panel in AHC and Brakes');
-  for(const [name,limit] of [['SFI','54–69 Ω'],['VSC','54–67 Ω'],['CAN Bus Line','54–67 Ω']]){
+  for(const [name,limit] of [['SFI','54 to 69 Ω'],['VSC','54 to 67 Ω'],['CAN Bus Line','54 to 67 Ω']]){
     const row=dlc.c.find(([pins,how])=>pins==='D7-6 to D7-14' && how.startsWith(name));
     check(row && /ignition OFF/i.test(row[1]) && row[2].startsWith(limit),name+' CAN range');
     if(name==='CAN Bus Line'){
@@ -70,7 +70,7 @@
     check(release.some(q=>q.s?.includes(cap) && /8\.3 N·m/.test(q.t)),side+' corner bleed torque');
   }
 
-  // RM000001DW8002X §§7–10, RM000001DWA000X §3, RM000001DUI000X §1.
+  // RM000001DW8002X §§7 to 10, RM000001DWA000X §3, RM000001DUI000X §1.
   T.nav('ahc');
   unit('cu',1);
   for(const id of ['cf','cr','ca','cb'])input(id,'');
