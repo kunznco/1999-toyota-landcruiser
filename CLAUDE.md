@@ -70,10 +70,10 @@ Coordinates are in millimeters from the front axle. x goes to the rear, y to the
 
 Build the page with `test`, start `python3 src/tools/open_manual.py --test --no-open --port 4199`, copy `src/tests/y1999_test.js` to `viewer/_test.js`, open `http://127.0.0.1:4199/_t.html` and load `/_test.js` in the page. `window.RES` holds the result. The other files in `src/tests` run the same way.
 
-## Put the page on Cloudflare
+## Put the page on the web
 
-```
-npx wrangler@4 deploy
-```
+The page is at https://1999-toyota-landcruiser.vercel.app. Vercel serves the `viewer` folder, as `vercel.json` says, with no build step. So build the page first and commit `viewer/index.html`.
 
-`wrangler.jsonc` names the worker. Change the name if you use your own account.
+Each pull request gets a preview link from Vercel. A merge to `main` puts the page on the web. Do not deploy by hand.
+
+`wrangler.jsonc` and `viewer/_headers` come from the 2006 project, which uses Cloudflare. This edition does not use them.

@@ -23,13 +23,19 @@ This is an independent project. It is not connected with Toyota.
 
 ## Open the manual
 
+**[Open the 3D manual in your browser](https://1999-toyota-landcruiser.vercel.app)**
+
+There is nothing to download or install. The first load is about 30 MB.
+
+### Open it from the project folder
+
 You need [Python](https://www.python.org/downloads/) and a copy of this project. Click the green **Code** button at the top of this page, click **Download ZIP**, and unzip the file.
 
 **Mac and Linux:** Run `python3 src/tools/open_manual.py` in the project folder.
 
 **Windows:** Double-click `Open manual.cmd` in the project folder. If Python is not found, install it again and select **Add python.exe to PATH**.
 
-The manual opens in your browser. Keep the terminal window open while you use it. The first load is about 30 MB.
+The manual opens in your browser. Keep the terminal window open while you use it.
 
 ## What is done and what is not
 
