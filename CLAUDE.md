@@ -58,7 +58,9 @@ These commands write the tables in `knowledge` and the search index `knowledge/i
 
 ## Build the 3D model
 
-You need Blender, Node.js, Python and a Bash shell. The scripts were used only on Windows with Git Bash. They look for Blender in `C:\Tools\Blender\current`, so change this path if yours is different.
+You need Blender, Node.js, Python and a Bash shell. The scripts run on Windows with Git Bash and on macOS. They look for Blender in `C:\Tools\Blender\current` and for Python as `python`. Set `BLENDER` and `PYTHON` if yours are different. On macOS with Blender from Homebrew, put `BLENDER=blender PYTHON=python3` before each command. A full build takes about 10 minutes on a recent Mac with Blender 5.3.
+
+Two checks need files that are not in this repository: the connector check needs the owner's copy of the manual index, and the overlap comparison needs `model/clashes.csv`. The script skips a check when its file is not there, and says so.
 
 1. Run `bash src/tools/realtime.sh 1`. Read `joints.txt` and `overlaps.txt` in `out/tmp/rt-1`, and correct the errors first.
 2. Run `bash src/tools/realtime.sh 1 export`. This writes the Blender file, the GLB files and the part list.

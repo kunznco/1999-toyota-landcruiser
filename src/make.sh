@@ -1,7 +1,7 @@
 #!/bin/bash
 # make.sh : whole model from source. build -> fit test -> two fit rounds (parts cut to fit each other) -> fit test. About 4 minutes.
 # results: out/raw.blend (as built), out/work.blend (fitted), out/clash_raw.json, out/clash_fit.json. Then run finish.py and render.py.
-cd "$(dirname "$0")"; B=${BLENDER:-/c/Tools/Blender/current/blender}; O=$(cd ..; pwd -W)/out; mkdir -p "$O"/fit; set -o pipefail
+cd "$(dirname "$0")"; B=${BLENDER:-/c/Tools/Blender/current/blender}; O=$(cd ..; { pwd -W 2>/dev/null || pwd; })/out; mkdir -p "$O"/fit; set -o pipefail
 [ "$1" = fit ] || { $B -b -P build.py 2>&1 | grep -E "^parts|FAILED|no part"; }      # "make.sh fit" skips the build
 $B -b "$O"/raw.blend -P clash.py -- "$O"/clash_raw.json 2>&1 | grep CLASH
 round() { rm -f "$O"/fit/$1?.blend "$O"/fit/$1?.json; for k in 0 1 2 3 4 5 6 7; do $B -b -t 2 "$O"/$1.blend -P lc_fit.py -- "$2" $k 8 "$O"/fit/$1$k > "$O"/fit/$1$k.log 2>&1 & done; wait
