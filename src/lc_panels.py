@@ -29,7 +29,10 @@ def fp(pts): return np.array([(fy(u), fz_(v)) for u, v in pts])                 
 BELT = lambda px: float(np.interp(px, [470,560,799,1064,1300], [192,190,187,184.5,182]))
 SEAM = [(143,516),(141,490),(140.5,450),(140,400),(141.5,364),(144,340),(150,300),(160,250),(175,196),(190,150),(200,122)]
 LAMP_IN = [(98,484.5),(222,484),(231,478),(234,468),(232,458),(222,430),(212,400),(205,384),(196,374),(186,367),(176,365),(110,364)]
-FOG = rcorner([(104.5,496),(191.6,496),(203.8,541),(110.5,538)], [7,8,5,27]); FOG_LENS = rcorner([(107.3,498),(183.6,498),(187.6,536),(111.5,534.8)], [6,6,6,24])      # front drawing
+from lc_year import Y99
+FK = .74 if Y99 else 1.      # 1999: smaller fog lamps in the bumper. Estimated from Toyota's press photo
+fk = lambda pts: [(153+(u-153)*FK, 518+(v-518)*FK) for u, v in pts]
+FOG = rcorner(fk([(104.5,496),(191.6,496),(203.8,541),(110.5,538)]), [r*FK for r in [7,8,5,27]]); FOG_LENS = rcorner(fk([(107.3,498),(183.6,498),(187.6,536),(111.5,534.8)]), [r*FK for r in [6,6,6,24]])      # front drawing
 def arch_rim(kind):
     """the wheel opening as x, y, z points on the body skin, from its rear end over the top to its front end"""
     p, reg, a = (FRW, (FRW.uk[8], FRW.U), ARCH_F) if kind == 'Front' else (CAB, (0, float(CAB.uk[17])), ARCH_R)
