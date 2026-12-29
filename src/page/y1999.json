@@ -2,11 +2,12 @@
  "edition": {
   "year": 1999,
   "checked": "2026-12-29",
-  "short": "The 3D model, the repair steps, the torques and the wiring come from the 2006 truck. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
+  "short": "The repair steps, the torques and the wiring come from the 2006 truck. The 3D model shows a stock 1999 truck where a source gives the shape, and it leaves out the parts that a 1999 does not have. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
   "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
-  "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year."
+  "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
+  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first."
  },
  "glance": [
   {
@@ -115,10 +116,10 @@
    "fit": "differs",
    "note": "The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Nobody compared the arms, the ball joints or the shock absorbers here with a 1999 source yet.",
    "src": [
-   [
-    "Toyota 1999 Land Cruiser owner's manual, OM60850U",
-    "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-   ]
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
    ]
   },
   "ahc": {
@@ -459,7 +460,7 @@
  "open": [
   "No repair step, torque or part number was compared with the 1999 repair manual (RM661U).",
   "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.",
-  "The 3D model is the 2006 body: the grille and bumpers of 2003, the lamps of 2006, 18 inch wheels, the 2003 dash and the navigation screen. A 1999 has 16 inch wheels, the first dash and no navigation.",
+  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The engine, the transmission, the instrument cluster and the parts under the truck are still drawn as the 2006 parts.",
   "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
   "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
   "The refrigerant amount, the battery size and the OBD protocol of a 1999 are not confirmed.",
@@ -536,6 +537,226 @@
   [
    "IH8MUD, 2UZ throttle body with a cable (owner reports)",
    "https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/"
+  ],
+  [
+   "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+   "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
   ]
+ ],
+ "parts": [
+  {
+   "k": "ahc",
+   "fit": "absent",
+   "note": "A 1999 US truck has no AHC. Its owner's manual shows the AHC fuses as \"No circuit\".",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
+    ],
+    [
+     "Slee Off Road, 100 Series guide (owner source)",
+     "https://www.sleeoffroad.com/newbie/newbieUZJ100.htm"
+    ]
+   ],
+   "groups": [
+    "Height control (AHC)"
+   ],
+   "names": [
+    "AHC main relay",
+    "Fuse AHC-B 15 A",
+    "Fuse AHC-IG 20 A"
+   ]
+  },
+  {
+   "k": "inj",
+   "fit": "absent",
+   "note": "A 1999 has no air injection pump. Toyota added it later.",
+   "src": [
+    [
+     "Slee Off Road, 100 Series guide (owner source)",
+     "https://www.sleeoffroad.com/newbie/newbieUZJ100.htm"
+    ],
+    [
+     "Toyota dealer parts catalog, 2005 air injection pump",
+     "https://www.toyotapartsdeal.com/oem-2005-toyota-land_cruiser-air_injection_pump.html"
+    ]
+   ],
+   "groups": [
+    "Air injection"
+   ],
+   "names": [
+    "Air injection control driver",
+    "Air injection rail on exhaust manifold",
+    "Fuse AIR PUMP 50 A"
+   ]
+  },
+  {
+   "k": "vvt",
+   "fit": "absent",
+   "note": "A 1999 engine has no VVT-i. Toyota added it for 2006.",
+   "src": [
+    [
+     "Cars.com, what is new for the 2006 Land Cruiser",
+     "https://www.cars.com/articles/2006-toyota-land-cruiser-whats-new-1420687155770"
+    ],
+    [
+     "Toyota pressroom, Land Cruiser history",
+     "https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/"
+    ],
+    [
+     "Slee Off Road, 100 Series guide (owner source)",
+     "https://www.sleeoffroad.com/newbie/newbieUZJ100.htm"
+    ]
+   ],
+   "names": [
+    "Camshaft timing oil control valve",
+    "Oil control valve filter",
+    "VVT sensor",
+    "VVT-i lock pin",
+    "VVT-i vane rotor"
+   ]
+  },
+  {
+   "k": "tpw",
+   "fit": "absent",
+   "note": "A 1999 has no tire pressure warning system. Its owner's manual names none. The 2006 owner's manual describes it.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Front tire pressure valve and transmitter",
+    "Rear tire pressure valve and transmitter",
+    "Spare tire pressure valve and transmitter",
+    "Tire pressure antenna",
+    "Tire pressure monitor ECU",
+    "Tire pressure warning reset switch",
+    "Tire pressure warning select switch"
+   ]
+  },
+  {
+   "k": "nav",
+   "fit": "absent",
+   "note": "The 1999 owner's manual names no navigation system, no rear view monitor, no microphone and no rear seat audio. The 2006 owner's manual describes them.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Multi-display (navigation)",
+    "Navigation ECU",
+    "Navigation ECU brackets",
+    "Navigation disc cover",
+    "GPS antenna",
+    "GPS antenna cable",
+    "Television camera (rear)",
+    "Television camera ECU",
+    "Overhead microphone",
+    "Microphone amplifier",
+    "Microphone amplifier cover",
+    "Microphone bracket",
+    "Rear seat audio controls"
+   ]
+  },
+  {
+   "k": "srs",
+   "fit": "absent",
+   "note": "A 1999 has front airbags only. Side airbags in the seats and curtain airbags came in 2003.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota press release for the 2003 model, August 2002",
+     "https://www.theautochannel.com/news/2002/08/16/145840.html"
+    ],
+    [
+     "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
+    ]
+   ],
+   "names": [
+    "Curtain shield airbag (if equipped)",
+    "Seat side airbag (if equipped)",
+    "Side airbag sensor (if equipped)",
+    "Rear airbag sensor (if equipped)",
+    "Roll sensing curtain switch (if equipped)"
+   ]
+  },
+  {
+   "k": "vsc",
+   "fit": "absent",
+   "note": "A 1999 has no stability control (VSC). Toyota added it for 2000.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 2000 Land Cruiser owner's manual, OM60866U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf"
+    ],
+    [
+     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "VSC warning buzzer",
+    "Steering angle sensor"
+   ]
+  },
+  {
+   "k": "rack",
+   "fit": "absent",
+   "note": "Toyota's photos of 1998 to 2001 trucks show no roof rack, and the 1999 owner's manual names no roof luggage carrier. The 2006 owner's manual describes one.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ],
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
+    ]
+   ],
+   "groups": [
+    "Roof rack"
+   ]
+  },
+  {
+   "k": "step",
+   "fit": "absent",
+   "note": "Toyota's photos of 1998 to 2001 trucks show no side steps.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ]
+   ],
+   "names": [
+    "Side step"
+   ]
+  }
  ]
 }

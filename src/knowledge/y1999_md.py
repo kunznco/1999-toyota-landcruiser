@@ -33,6 +33,11 @@ for k in order:
         out.append('')
     if S.get('src'):
         out += ['Sources: ' + ' · '.join(source(s) for s in S['src']), '']
+out += ['## Left out of the 1999 truck', '', E['left'], '']
+for g in Y['parts']:
+    what = ['group ' + n for n in g.get('groups', [])] + g.get('names', [])
+    out += [f"- **{FIT[g['fit']]}.** {g['note']} Parts: {', '.join(what)}. Sources: " + ' · '.join(source(s) for s in g['src'])]
+out.append('')
 out += ['## Not settled yet', ''] + ['- ' + t for t in Y['open']]
 out += ['', '## Where the 1999 facts come from', ''] + ['- ' + source(s) for s in Y['sources']] + ['', E['help'], '']
 missing = [k for k in Y['systems'] if k not in NAMES]

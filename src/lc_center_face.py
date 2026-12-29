@@ -157,6 +157,89 @@ def clips():
                              ((-.63,-1),(.0,-1),(.0,1),(-.63,1))])
             loft('retaining spring',rows,sleeve,G,mirror=True,sharp=37)
 
+# ---- 1999: the first center stack. OM60850U, instrument panel overview (view B), the audio drawing and the air conditioning drawing.
+# The radio sits between the center vents, the clock strip is below it, and the air conditioning has three dials. Sizes are estimates.
+def knob99(name,y,z,d,r,h,cap=GUN):
+    c=(XF(z)+d,y,z)
+    lathe_x(name+' base',c,[(.1,-.1),(r+1.6,-.1),(r+1.6,1.2),(r+.9,2.1),(.1,2.1)],BLACK,G,40)
+    lathe_x(name+' ring',c,[(.1,1.9),(r,1.9),(r,h-1.6),(r-.5,h-.5),(r-1.6,h),(.1,h)],ctl.DIAL,G,48)
+    lathe_x(name+' cap',c,[(.1,h-.05),(r-2.4,h-.05),(r-2.6,h+.6),(r-3.4,h+1),(.1,h+1.2)],cap,G,40)
+
+def frame99():
+    # The surround of the radio and the clock strip. It takes the place of the 2006 display frame.
+    face('backing',rect(-119.94,119.94,1094.45,1194),-40,-33.5,LINER,5)
+    bezel=roundrect(0,119.9,1094.42,1194.11,5.6)
+    port=roundrect(0,97,1098.4,1190.2,5)
+    def d(y,z):
+        return .05+.62*(1-(y/120.)**2)+np.minimum(3.48,np.maximum(0,(z-1173)*.21))
+    front('radio frame',bezel,[port],d,GUN)
+    reveal('framed edge',[(bezel,d),(roundrect(0,120.47,1094.4,1194.55,4.9),-1.4),
+           (roundrect(0,120.47,1094.4,1194.55,4.9),-31),(bezel,-37)],GUN)
+    reveal('radio return',[(port,d),(port,-24)],LINER)
+    face('clock base',rect(-120.28,120.28,1036.2,1094.1),-30,0,GUN,4.1,1.42)
+    face('clock',[(-94,1050.3),(94,1050.3),(98,1051.7),
+         (99,1081.58),(-99,1081.58),(-98,1051.7)],-2,1.67,LENS,4.8,.67)
+    for y in (-58,-72,-86):
+        face('time adjuster',rect(y-3,y+3,1042.2,1045.2),1.2,2.54,ctl.DIAL,1.08,.38)
+
+def receiver99():
+    # Compact disc slot at the top, the display, the cassette door, six station keys in the lowest row
+    d=-4.2
+    face('case',rect(-92.75,92.75,1113,1187),-40,-12,STEEL,8.6,1.05)
+    face('receiver bezel',rect(-95.6,95.6,1099.8,1188.8),-17,d,CONS,6,2.11)
+    face('disc frame',rect(-64,58,1175.6,1183.6),d-2,d+1.1,GUN,3,1.08)
+    face('disc slot',rect(-61,55,1179,1180.5),d+.7,d+1.5,BLACK,.66,.27)
+    face('disc eject key',rect(70,84,1174.6,1184.4),d-.6,d+3.2,CAP,2.4,1.1)
+    face('display frame',rect(-52,40,1148.5,1170.5),d-2,d+1.1,GUN,3,1.08)
+    face('display',rect(-50,38,1150.3,1168.7),d-.2,d+1.34,LENS,2.2,.85)
+    face('tape frame',rect(-52,40,1123.4,1142.6),d-2,d+1.11,GUN,4.07,1.08)
+    face('tape door',rect(-50.4,38.4,1124.6,1141.4),d-.2,d+1.34,SCREEN,3.2,.85)
+    face('tape slot',rect(-47,35,1138.6,1140),d+.71,d+1.52,BLACK,.66,.27)
+    face('tape eject key',rect(46,58,1124,1142),d-.6,d+3.2,CAP,2.4,1.1)
+    knob99('volume knob',74,1158,d,10.8,13)
+    for a in np.linspace(0,math.tau,46,endpoint=False):
+        tube('knurl',[(XF(1158)+d+v,74+10.9*math.cos(a),1158+10.9*math.sin(a)) for v in (2.36,11.4)],.28,GUN,G,6)
+    for z in (1164,1148,1132):
+        face('source surround',rect(-86.9,-62.1,z-6.6,z+6.6),d-.7,d+.65,BLACK,4.4,.7)
+        face('source key',rect(-86.4,-62.6,z-6,z+6),d-.52,d+3.22,CAP,4.87,1.3)
+    face('seek rim',rect(66.6,81.4,1104.6,1137.4),d-.7,d+.48,BLACK,3.1,.71)
+    face('seek rocker',rect(67,81,1105,1137),d-.68,d+3.22,CAP,3.5,1.23)
+    for y in np.linspace(46,-42,6):
+        face('station surround',rect(y-7.6,y+7.6,1103.5,1117.5),d-.7,d+.65,BLACK,3,.7)
+        face('station key',rect(y-7.1,y+7.1,1104,1117),d-.52,d+3.22,CAP,3.4,1.3)
+    knob99('tone knob',-74,1111,d,7.2,10)
+
+def control_panel99():
+    # The same surround as in 2006. A closed face with three dials takes the place of the radio opening.
+    outer=roundrect(0,120.48,904.25,1035.37,7.83)
+    lip=roundrect(0,120.85,904.,1035.62,7.88)
+    inner=roundrect(0,108.8,911.25,1023.6,14.21)
+    lower=roundrect(0,101.24,914.45,1017.4,11.68)
+    edge=roundrect(0,96.4,914.96,1011.18,9.73)
+    slope=lambda y,z:-2.44-.054*(z-914)
+    reveal('rolled return',[(outer,-21.23),(lip,-6.1),(lip,-.95),(outer,.04),
+            (roundrect(0,118.52,905.63,1033.75,7.8),.61),
+            (roundrect(0,114.45,907.53,1029.7,9.91),.77),
+            (inner,.06),(lower,lambda y,z:-2.46-.025*(z-914)),(edge,slope)],ctl.TRIM)
+    keys=[roundrect(y,15.99,920.57,936.41,6.34)for y in (63,20,-23,-67)]
+    front('dial face',edge,keys,slope,GUN,4)
+    for hole in keys:
+        reveal('button port',[(hole,slope),(hole,-9.01)],LINER)
+    for y in (-108,108):
+        box('lug',(1072,y-4,920),(1088,y+4,934),ctl.TRIM,G,1.4)
+        box('flange',(1084,y-8,916),(1099,y+8,919.4),ctl.TRIM,G,1.19)
+    rail=roundrect(0,117.8,905.8,1034.55,7)
+    reveal('inner flange',[(outer,-21.22),(rail,-21.22),(rail,-19.25)],GUN)
+    for y in (60,0,-60):                                 # temperature, air flow, fan speed
+        dz=float(slope(y,968))
+        knob99('dial',y,968,dz,20.5,15,CAP)
+        face('dial grip',rect(y-3.4,y+3.4,950,986),dz+14.5,dz+21,ctl.DIAL,3,1.2)
+        ridges('scale',y,968,25.6,dz+.3,-.5,math.pi+.5,ctl.DIAL)
+    for y0,y1 in ((62,84),(36,58),(-74,-46)):            # two air intake keys and the A/C key
+        dz=float(slope(0,1002))
+        face('key surround',rect(y0-.5,y1+.5,996.4,1007.6),dz-.7,dz+.65,BLACK,3,.7)
+        face('key',rect(y0,y1,997,1007),dz-.52,dz+2.6,CAP,3.4,1.2)
+
 def control_panel():
     # Draw one continuous rounded surround with a deep central radio
     # opening, a flared upper brow and four independent lower keyways.

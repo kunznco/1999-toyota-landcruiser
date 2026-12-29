@@ -319,30 +319,52 @@ def front():
     # 520905-A. One open horizontal vane, five vertical webs and
     # two captive plate nuts molded into the bumper opening.
     from lc_lib import lathe_x
-    ys=np.linspace(-473,473,91)
-    loft('Intake vane',[[(X(y)+t,y,647+d) for t,d in [
-        (49,-5),(29,-7),(21,-7),(17,-5),(16,-2),(16,3),
-        (18,6),(21,7.5),(33,7),(49,5)]]
-        for y in ys],BLACK,'Bumpers',sharp=32)
-    for y in (-322,-174,0,174,322):
-        loft('Intake upright',[[(X(y)+t,y+d,z) for t,d in
-            [(20,-2.3),(19,-1),(19,1),(20,2.3),(46,2.6),(46,-2.6)]]
-            for z in (579,593,641,655,691,712)],BLACK,'Bumpers',sharp=30)
-    # Dark reveal inside the painted aperture. The condenser and
-    # reinforcement remain visible through the opening.
-    rim=fillet(sym([(0,712),(477,712),(465,581),(0,581)]),
-               [0,18,21,0,21,18],9)
-    def surround(d,depth):
-        y,z=rim.T
-        y=y*(1-d/470.)
-        return np.c_[X(y)+depth,y,646+(z-646)*(1-d/65.)]
-    loft('Intake edging',[surround(d,t) for d,t in
-        [(0,21),(2,19),(5,19),(9,22),(10,38),(10,48),(7,48),(7,29),(0,29)]],
-        BLACK,'Bumpers',caps=False,sharp=28)
+    if Y99:
+        # 1999: two horizontal bars and three webs in a low slot. Estimated from Toyota's press photo
+        ys=np.linspace(-436,436,85)
+        for zc in (647,675):
+            loft('Intake vane',[[(X(y)+t,y,zc+d) for t,d in [
+                (49,-4),(29,-5.5),(21,-5.5),(17,-4),(16,-1.5),(16,2),
+                (18,4.5),(21,5.5),(33,5.5),(49,4)]]
+                for y in ys],BLACK,'Bumpers',sharp=32)
+        for y in (-240,0,240):
+            loft('Intake upright',[[(X(y)+t,y+d,z) for t,d in
+                [(20,-2.3),(19,-1),(19,1),(20,2.3),(46,2.6),(46,-2.6)]]
+                for z in (621,633,647,661,675,689,702)],BLACK,'Bumpers',sharp=30)
+        rim=fillet(sym([(0,702),(442,702),(434,626),(0,626)]),
+                   [0,14,14,0,14,14],9)
+        def surround(d,depth):
+            y,z=rim.T
+            y=y*(1-d/436.)
+            return np.c_[X(y)+depth,y,664+(z-664)*(1-d/38.)]
+        loft('Intake edging',[surround(d,t) for d,t in
+            [(0,21),(2,19),(5,19),(9,22),(10,38),(10,48),(7,48),(7,29),(0,29)]],
+            BLACK,'Bumpers',caps=False,sharp=28)
+    else:
+        ys=np.linspace(-473,473,91)
+        loft('Intake vane',[[(X(y)+t,y,647+d) for t,d in [
+            (49,-5),(29,-7),(21,-7),(17,-5),(16,-2),(16,3),
+            (18,6),(21,7.5),(33,7),(49,5)]]
+            for y in ys],BLACK,'Bumpers',sharp=32)
+        for y in (-322,-174,0,174,322):
+            loft('Intake upright',[[(X(y)+t,y+d,z) for t,d in
+                [(20,-2.3),(19,-1),(19,1),(20,2.3),(46,2.6),(46,-2.6)]]
+                for z in (579,593,641,655,691,712)],BLACK,'Bumpers',sharp=30)
+        # Dark reveal inside the painted aperture. The condenser and
+        # reinforcement remain visible through the opening.
+        rim=fillet(sym([(0,712),(477,712),(465,581),(0,581)]),
+                   [0,18,21,0,21,18],9)
+        def surround(d,depth):
+            y,z=rim.T
+            y=y*(1-d/470.)
+            return np.c_[X(y)+depth,y,646+(z-646)*(1-d/65.)]
+        loft('Intake edging',[surround(d,t) for d,t in
+            [(0,21),(2,19),(5,19),(9,22),(10,38),(10,48),(7,48),(7,29),(0,29)]],
+            BLACK,'Bumpers',caps=False,sharp=28)
     # Integral crosspiece and two captive nuts.
     import lc_impact
     lc_impact.plate_trim(X)
-    for z,h,depth in [(614,40,25)]:
+    for z,h,depth in [(640,30,25) if Y99 else (614,40,25)]:
         loft('Intake plinth',[[(X(y)+depth+t,y,z+d) for t,d in [
              (0,3-h/2),(2,-h/2),(27,-h/2),(30,1-h/2),(30,h/2-1),
              (27,h/2),(3,h/2),(0,h/2-3)]]

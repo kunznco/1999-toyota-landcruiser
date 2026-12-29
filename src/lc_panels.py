@@ -32,6 +32,8 @@ LAMP_IN = [(98,484.5),(222,484),(231,478),(234,468),(232,458),(222,430),(212,400
 from lc_year import Y99
 FK = .74 if Y99 else 1.      # 1999: smaller fog lamps in the bumper. Estimated from Toyota's press photo
 fk = lambda pts: [(153+(u-153)*FK, 518+(v-518)*FK) for u, v in pts]
+# The opening in the front bumper, as y and z of its right half. 1999: a low slot with two bars. Estimated from Toyota's press photo
+INTAKE = [(0,702),(446,702),(438,620),(0,620)] if Y99 else [(0,712),(481,712),(468.8,571),(0,571)]
 FOG = rcorner(fk([(104.5,496),(191.6,496),(203.8,541),(110.5,538)]), [r*FK for r in [7,8,5,27]]); FOG_LENS = rcorner(fk([(107.3,498),(183.6,498),(187.6,536),(111.5,534.8)]), [r*FK for r in [6,6,6,24]])      # front drawing
 def arch_rim(kind):
     """the wheel opening as x, y, z points on the body skin, from its rear end over the top to its front end"""
@@ -150,7 +152,7 @@ def build_body():
     for n, p, a in (('CAB liner', CAB, 16), ):
         pass
     # --- bumpers
-    ink = fillet(sym([(0,712),(481,712),(468.8,571),(0,571)]), [0,20,26,0,26,20], 10); fog = fp(FOG)
+    ink = fillet(sym(INTAKE), [0,20,26,0,26,20] if not Y99 else [0,16,16,0,16,16], 10); fog = fp(FOG)
     F = (0, FBF.U); fl = [FBF.inv(resample(ccw(ink), 4), (1, 2), F)]+[FBF.inv(resample(ccw(fog*[s, 1]), 3), (1, 2), F) for s in (1, -1)]
     import lc_impact
     panel('Front bumper', lc_impact.Recess(FBF), [bumper_loop(FBF, ARCH_F, lambda p: p[0] <= 143, (-700, -200), 1)]+fl, PAINT2, 'Bumpers', mirror=False, hem=34, r=3, step=4)

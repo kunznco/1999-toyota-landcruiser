@@ -18,8 +18,22 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
       const tags = [...$('jb').querySelectorAll('.fit')].length, want = Object.keys(T.VW[k].J).filter(n => T.fitOf(k, n).fit !== 'check').length; if (tags !== want) bad(`${k} repair tags ${tags} of ${want}`); c('repair lists');
       if (document.documentElement.scrollWidth > innerWidth+1) bad('too wide: '+k);
     }
+    // the parts that a 1999 does not have: the data names real parts, the whole truck leaves them out, and a system that a 1999 does not have shows them
+    const named = new Set(T.parts.map(p => p.d.part)), groups = new Set(T.parts.map(p => p.d.asm));
+    for (const g of Y.parts) {
+      c('part groups'); if (!kinds.includes(g.fit) || g.fit === 'check' || g.fit === 'same') bad('parts fit '+g.fit); if (!g.note) bad('parts without a note'); if (!(g.src || []).length) bad('parts without a source: '+g.note);
+      for (const s of g.src || []) if (!s[0] || (s[1] && !/^https:\/\//.test(s[1]))) bad('parts source '+s);
+      for (const n of g.names || []) if (!named.has(n)) bad('unknown part '+n); for (const n of g.groups || []) if (!groups.has(n)) bad('unknown group '+n);
+    }
+    T.wholeTruck(); await tick(); const out99 = T.parts.filter(p => T.fitPart(p)); R.n['parts left out'] = out99.length; if (out99.length < 100) bad('parts left out '+out99.length);
+    if (out99.some(p => p.o.visible)) bad('the whole truck shows a part that a 1999 does not have: '+out99.find(p => p.o.visible).d.part); if (out99.some(p => T.ghosted(p))) bad('a part that a 1999 does not have is in the ghost');
+    if (T.parts.filter(p => !T.fitPart(p) && !p.o.visible).length > 0 && T.parts.filter(p => !T.fitPart(p) && p.o.visible).length < 1500) bad('the whole truck lost other parts');
+    const rackPart = out99.find(p => p.d.asm === 'Roof rack'); T.goPart(rackPart); await tick(); if (!rackPart.o.visible) bad('an opened part does not show'); if (out99.some(p => p.d.asm === 'Roof rack' && !p.o.visible)) bad('the parts of the same group do not show'); if (out99.some(p => p.d.part === 'Side step' && p.o.visible)) bad('an opened part shows another group'); if (!$('info').textContent.includes('On a 1999')) bad('the part card has no 1999 line'); c('part card');
+    T.pick(null); T.wholeTruck(); await tick(); if (rackPart.o.visible) bad('the part stays after it is closed');
+    T.nav('ahc'); await tick(); if (!out99.some(p => p.d.asm === 'Height control (AHC)' && p.o.visible)) bad('the AHC view does not show the AHC parts'); c('absent system shows its parts');
+    T.nav('brk'); await tick(); if (out99.some(p => /^(Front|Rear) tire pressure/.test(p.d.part) && p.o.visible)) bad('the brake view shows the tire pressure parts');
     T.wholeTruck(); await tick(); if (!$('y99sys').hidden) bad('note stays on the whole truck'); if ($('y99sus').hidden || !$('y99sus').textContent.includes(T.FIT[T.fitOf('sus').fit][0])) bad('suspension note'); if (!rows[0].querySelector('.fit')) bad('suspension tag');
-    $('y99b').click(); await tick(); if (!$('y99').open) bad('notes did not open'); if ($('y99body').querySelectorAll('.ys > li').length !== Object.keys(T.VW).length+1) bad('notes list'); c('dialog');
+    $('y99b').click(); await tick(); if (!$('y99').open) bad('notes did not open'); if ($('y99body').querySelectorAll('.ys > li').length !== Object.keys(T.VW).length+1) bad('notes list'); if (![...$('y99body').querySelectorAll('h2')].some(h => h.textContent === 'Left out of the 1999 truck')) bad('no list of the parts left out'); c('dialog');
     const first = $('y99body').querySelector('.ys button'); first.click(); await tick(); if ($('y99').open) bad('notes did not close'); if (!document.body.classList.contains('sus')) bad('notes did not go to the suspension view');
     T.fitOpen('trn'); await tick(); if (!$('y99').open || !$('y99-trn')) bad('notes for one system'); $('y99x').click(); if ($('y99').open) bad('close button'); T.wholeTruck();
   } catch (e) { bad('stopped: '+e.message); }

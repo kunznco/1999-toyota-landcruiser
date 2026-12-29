@@ -1,0 +1,30 @@
+"""Quick pictures of the cabin, to compare a change of the dash with a photo or a drawing.
+blender -b out/work.blend -P src/tools/cabin_views.py -- outdir [view,view]
+Views: dash, stack, wheel, console, driver. Each picture takes some seconds. They are not the final stills of render.py."""
+import bpy, sys, os, math
+from mathutils import Vector
+a = sys.argv[sys.argv.index('--')+1:]; out = os.path.abspath(a[0]); os.makedirs(out, exist_ok=True)
+s = bpy.context.scene; M = [o for o in s.objects if o.type == 'MESH']
+P = [o.matrix_world @ Vector(c) for o in M for c in o.bound_box]
+lo = Vector([min(p[i] for p in P) for i in range(3)]); hi = Vector([max(p[i] for p in P) for i in range(3)])
+k = .001 if (hi-lo).length < 100 else 1.                                 # the model can be in millimetres or in metres
+# A point of the model: x to the rear from the front axle, y to the left, z up, in millimetres. In the file the truck points to -y and its left side is +x.
+axle = lo.y+(hi.y-lo.y)*895/4890; mid = (lo.x+hi.x)/2
+W = lambda x, y, z: Vector((mid+y*k, axle+x*k, lo.z+z*k))
+# Each view: the eye, the target and the lens in millimetres
+VIEWS = dict(dash=((1900, 0, 1330), (1050, 0, 1080), 20), stack=((1560, 0, 1150), (1050, 0, 1010), 32), wheel=((1750, 372, 1230), (1150, 372, 1090), 30),
+             console=((1700, 0, 1500), (1420, 0, 820), 26), driver=((1900, 372, 1300), (1050, 200, 1080), 20))
+s.render.engine = 'CYCLES'; s.cycles.samples = 48; s.cycles.use_denoising = True; s.render.resolution_x, s.render.resolution_y = 1400, 840; s.render.image_settings.file_format = 'JPEG'; s.render.image_settings.quality = 88
+try:
+    p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = 'METAL' if sys.platform == 'darwin' else p.compute_device_type; p.get_devices()
+    if any(d.use for d in p.devices) and p.compute_device_type != 'NONE': s.cycles.device = 'GPU'
+except Exception as err: print('cabin_views: the GPU is not used:', err)
+Wd = bpy.data.worlds.new('views'); s.world = Wd; Wd.use_nodes = True; Wd.node_tree.nodes['Background'].inputs[0].default_value = (.9, .92, .95, 1); Wd.node_tree.nodes['Background'].inputs[1].default_value = 1.2
+for n, at, e in (('views lamp', (1500, 0, 1560), 60), ('views lamp 2', (1750, 0, 1250), 25)):     # a lamp under the roof and one at the eye, because little daylight reaches the dash
+    L = bpy.data.objects.new(n, bpy.data.lights.new(n, 'POINT')); L.data.energy = e*(1 if k < 1 else 1e6); L.data.shadow_soft_size = 200*k; L.location = W(*at); s.collection.objects.link(L)
+cam = bpy.data.objects.new('views cam', bpy.data.cameras.new('views cam')); cam.data.clip_start = 20*k; cam.data.clip_end = 20000*k; s.collection.objects.link(cam); s.camera = cam
+hide = [o for o in M if any(t in o.name for t in ('seat', 'Seat', 'headrest', 'Headrest'))]             # the seats stand between the eye and the dash
+for o in hide: o.hide_render = True
+for v in (a[1].split(',') if len(a) > 1 else VIEWS):
+    eye, at, lens = VIEWS[v]; cam.data.lens = lens; cam.location = W(*eye); cam.rotation_euler = (W(*at)-cam.location).to_track_quat('-Z', 'Y').to_euler()
+    s.render.filepath = os.path.join(out, v+'.jpg'); bpy.ops.render.render(write_still=True); print('view', v, s.render.filepath)
