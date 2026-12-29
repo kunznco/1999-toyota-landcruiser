@@ -76,6 +76,7 @@ function index() {
     for (const g of a.groups) { if (g.l.length > 1) add('Area', g.n, a.name+', '+g.l.length+' close-ups', a.name+' '+a.kw, () => browse(a.id, g.n)); for (const {k} of g.l) add('Close-up', inspectionViews[k][0], a.name+', '+g.n, a.name+' '+g.n+' '+a.kw+' '+(inspectionViews[k][5] || ''), () => closeUp(k), -.5); }
   }
   add('Reference','What differs on a 1999','Engine, transmission, brakes and the systems a 1999 does not have','1998 2000 2001 2002 year fit differences vvt-i a343f four speed ahc early model',()=>fitOpen(),2);
+  add('Reference','Service plan for a 1999','What Toyota asks for at each mileage','maintenance schedule interval service miles oil change timing belt 90000 spark plugs coolant tune up',()=>svcOpen(),2);
   add('Reference','Move, fold or take out the seats','Front, second and third row','3rd row remove delete fold tumble slide recline cargo space',()=>seatOpen('L3'));
   add('Reference','Connector pin locator','EM0011U','connector face diagram terminals wiring',()=>pinOpen());
   for (const code of plugCodes) {

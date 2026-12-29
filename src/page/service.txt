@@ -1,0 +1,67 @@
+// ---- 1999 service plan: what Toyota asks for at each mileage. SVC is src/page/service.json
+// an item is due at a stop when the stop is a multiple of its miles for the chosen use: n = normal use, h = hard use, 0 = not for this use
+// "from" is the first stop of the item, and at a multiple of "skip" a stronger item takes its place
+const SVC = @@SERVICE@@, svcNum = n => n.toLocaleString('en-US');
+const svcDue = (it, stop, use) => !!it[use] && stop % it[use] === 0 && !(it.from && stop < it.from) && !(it.skip && stop % it.skip === 0);
+const svcStops = (miles, use, count) => { const e = SVC.use[use].every, first = Math.max(1, Math.ceil(miles/e)); return Array.from({length: count}, (_, i) => (first+i)*e); };
+function svcGo(it) {                                                     // open the repair, or the system if the plan names no repair
+  $('svc').close(); leaveBrowse(); jump = true;
+  if (it.job) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
+}
+function svcItem(it) {
+  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job); li.append(MK('span', it.t));
+  if (tag) li.append(' ', tag);
+  for (const k of ['spec', 'note']) if (it[k]) li.append(MK('small', it[k]));
+  if (it.sys && VW[it.sys]) { const b = MK('button', it.job ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
+  return li;
+}
+function svcStop(stop, use) {                                            // the two lists of one stop
+  const box = MK('div', '', 'svs');
+  for (const [kind, name] of [['do', 'Replace and service'], ['look', 'Inspect']]) {
+    const l = SVC.items.filter(it => it.kind === kind && svcDue(it, stop, use)); if (!l.length) continue;
+    const u = MK('ul'); u.append(...l.map(svcItem)); box.append(MK('h3', name), u);
+  }
+  return box;
+}
+function svcBig(miles, use) {                                            // the items that come seldom: when each one was due and when it comes next
+  const t = MK('table'), hd = MK('tr'); hd.append(MK('th', 'Item'), MK('th', 'Was due at'), MK('th', 'Comes next at')); t.append(hd);
+  for (const it of SVC.items.filter(it => it.kind === 'do' && it[use] >= 30000)) {
+    const e = it[use], last = Math.floor(miles/e)*e, r = MK('tr'); r.append(MK('td', it.t), MK('td', last ? svcNum(last)+' miles' : 'Not yet'), MK('td', svcNum(last+e)+' miles')); t.append(r);
+  }
+  return t;
+}
+function svcAll(use) {                                                   // the whole plan, one group for each distance
+  const box = MK('div'), by = {};
+  for (const it of SVC.items) if (it[use]) (by[it[use]] = by[it[use]] || []).push(it);
+  for (const e of Object.keys(by).map(Number).sort((a, b) => a-b)) {
+    const d = MK('details'), u = MK('ul'); u.append(...by[e].map(it => MK('li', (it.kind === 'look' ? 'Inspect: ' : '')+it.t+(it.from ? `. First at ${svcNum(it.from)} miles` : ''))));
+    d.append(MK('summary', `Every ${svcNum(e)} miles or ${e/1250} months`), u); box.append(d);
+  }
+  return box;
+}
+function svcShow() {
+  const use = $('svcu').value, raw = $('svcm').value.trim(), miles = Math.min(2e6, Math.max(0, Math.round(+raw || 0))), has = raw !== '' && isFinite(+raw), O = $('svco');
+  const stops = svcStops(has ? miles : 0, use, 4), now = has && miles > 0 && miles === stops[0], kids = [MK('p', SVC.use[use].say, 'soft')];
+  kids.push(MK('h2', (now ? 'Due now: ' : has ? 'Next stop: ' : 'First stop: ')+svcNum(stops[0])+' miles'), svcStop(stops[0], use));
+  kids.push(MK('h2', 'After that'), ...stops.slice(1).map(s => { const d = MK('details'); d.append(MK('summary', svcNum(s)+' miles'), svcStop(s, use)); return d; }));
+  if (has) kids.push(MK('h2', 'The items that come seldom'), svcBig(miles, use));
+  if (stops[0] > 120000) kids.push(MK('p', SVC.after, 'soft'));
+  kids.push(MK('h2', 'The whole plan for '+SVC.use[use].name.toLowerCase()), svcAll(use));
+  O.replaceChildren(...kids);
+}
+function svcOpen() {
+  const B = $('svcbody');
+  if (!B.firstChild) {
+    const open = MK('ul'); open.append(...SVC.open.map(t => MK('li', t)));
+    const f = MK('div', '', 'svf'), lm = MK('label', 'Miles on the truck'), m = MK('input'), lu = MK('label', 'How you use the truck'), u = MK('select'), out = MK('div');
+    m.type = 'number'; m.id = 'svcm'; m.min = 0; m.step = 1; m.inputMode = 'numeric'; m.autocomplete = 'off'; m.oninput = svcShow; lm.append(m);
+    u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = svcShow; lu.append(u); f.append(lm, lu);
+    out.id = 'svco'; out.setAttribute('aria-live', 'polite');
+    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, MK('p', SVC.private, 'soft'), out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+  }
+  svcShow(); if (!$('svc').open) $('svc').showModal(); $('svc').scrollTop = 0;
+}
+function svcInit() {
+  $('svch').onclick = svcOpen; $('svcx').onclick = () => $('svc').close();
+  if (!('closedBy' in HTMLDialogElement.prototype)) $('svc').addEventListener('click', e => { if (e.target === $('svc')) $('svc').close(); });   // a click outside closes it in older browsers
+}
