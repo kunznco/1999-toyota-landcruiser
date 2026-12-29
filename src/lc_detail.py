@@ -32,7 +32,8 @@ def strip(name, patch, uv, w, mat, group, off, mirror=True, step=14):
     p = resample(np.asarray(uv, float), step, False); t = np.gradient(p, axis=0); t /= np.linalg.norm(t, axis=1, keepdims=True); n = np.c_[-t[:, 1], t[:, 0]]; a, b = p+n*w/2, p-n*w/2; lim = [patch.U, patch.V]
     a, b = np.clip(a, 0, lim), np.clip(b, 0, lim); V = np.vstack([patch(a)+patch.normal(a)*off, patch(b)+patch.normal(b)*off]); k = len(p); return mesh(name, V, [(i, i+1, k+i+1, k+i) for i in range(k-1)], mat, group, 0, mirror)
 # ================================================================ wheels: traced from NCF229E p.145 (18 x 8JJ, PCD 150, offset 60), tyre 275/60R18
-WZ, RT = 382.0, 393.6
+from lc_year import Y99, DR, RT
+WZ = 382.0
 from functools import lru_cache
 
 @lru_cache(maxsize=1)
@@ -41,14 +42,19 @@ def wheel_shells():
     port=lc_rim.hub_relief()
     s = 492/2/236.5; W = lambda pts: np.array([((x-242)*s, -(y-240)*s) for x, y in pts])
     win = curve([(190,418),(205,385),(222,352),(241,340),(260,352),(277,385),(292,418),(268,425),(242,427),(214,425)], 6, True); win = W(win)
-    rot = lambda p, k: p@np.array([[math.cos(k), math.sin(k)], [-math.sin(k), math.cos(k)]]); holes = [rot(win, TAU/5*i) for i in range(5)]
-    outer = ell((0,0), 226, 226, 150); lugc = [np.array([75*math.cos(math.pi/2+TAU/5*i), 75*math.sin(math.pi/2+TAU/5*i)]) for i in range(5)]; P, F = triangulate([outer,port]+[resample(ccw(h), 6) for h in holes]+[ell(c, 19.5, 19.5, 36) for c in lugc]+[ell((0,0),55.5,55.5,48)], 5)
+    rot = lambda p, k: p@np.array([[math.cos(k), math.sin(k)], [-math.sin(k), math.cos(k)]])
+    # 1999 wheel, from Toyota's press photo of the 1999 truck: five wide spokes, and a window in line with each nut. Radius in mm and angle in degrees from the window axis. Estimated, not measured.
+    if Y99: win = curve([(r*math.sin(math.radians(a)), -r*math.cos(math.radians(a))) for r, a in [(175,-19),(178,-10),(178,0),(178,10),(175,19),(160,17.5),(140,14.5),(122,10.5),(111,5.5),(108,0),(111,-5.5),(122,-10.5),(140,-14.5),(160,-17.5)]], 6, True)
+    SA = math.pi/2+(TAU/10 if Y99 else 0); FR = 226-DR      # SA: the angle of a spoke. FR: the radius of the wheel face
+    wide = lambda r: np.where(r > 100, 100+(r-100)*126/(FR-100), r)      # the radius on the 18 inch face that has the same place
+    holes = [rot(win, TAU/5*i+(TAU/10 if Y99 else 0)) for i in range(5)]
+    outer = ell((0,0), FR, FR, 150); lugc = [np.array([75*math.cos(math.pi/2+TAU/5*i), 75*math.sin(math.pi/2+TAU/5*i)]) for i in range(5)]; P, F = triangulate([outer,port]+[resample(ccw(h), 6) for h in holes]+[ell(c, 19.5, 19.5, 36) for c in lugc]+[ell((0,0),55.5,55.5,48)], 5)
     def face(p, hub=True):
-        r = np.hypot(p[:, 0], p[:, 1]); th = np.arctan2(p[:, 1], p[:, 0]); k = np.round((th-math.pi/2)/(TAU/5)); d = np.abs(r*np.sin(th-math.pi/2-k*TAU/5))
+        r = np.hypot(p[:, 0], p[:, 1]); th = np.arctan2(p[:, 1], p[:, 0]); k = np.round((th-SA)/(TAU/5)); d = np.abs(r*np.sin(th-SA-k*TAU/5)); r = wide(r)
         crown = 0-10*smooth(60, 130, r)*0+6*smooth(150, 60, r)-16*smooth(170, 226, r)**1.5; fac = 17*smooth(31, 62, d)*smooth(85, 120, r); surface=crown-fac-14*smooth(192,216,r)*smooth(25,44,d)
         # Taper into the inside of the rim. Leave a flat seat through
         # the casting near the valve window instead of burying the cap.
-        return np.maximum(surface,-42.5)+(-42-np.maximum(surface,-42.5))*smooth(169,187,-p[:,1])*smooth(31,11,np.abs(p[:,0]))
+        return np.maximum(surface,-42.5)+(-42-np.maximum(surface,-42.5))*smooth(169-DR,187-DR,-p[:,1])*smooth(31,11,np.abs(p[:,0]))
     back = lambda p: -30.5-14.5*smooth(128, 158, np.hypot(p[:, 0], p[:, 1]))          # hollow behind the hub, for the rear drum
     n = len(P); V = [np.c_[P[:, 0], face(P), P[:, 1]]]; F = [tuple(f) for f in F]; k = n
     for h in holes:
@@ -73,9 +79,11 @@ def wheel_shells():
     m=len(port)
     F.extend((k+i,k+(i+1)%m,k+m+(i+1)%m,k+m+i) for i in range(m))
     V = np.vstack(V); w = 101.6                                      # half rim width
-    rim = [(224,-19),(228,-10),(233,0),(238,9),(243,14),(246,12),(246,5),(236,-2),(231,-14),(228,-34),(205,-60),(205,-120),(228,-170),(231,-190),(246,-196),(246,-203),(224,-200),(198,-124),(198,-58),(218,-30)]
+    rim = [(r-DR, y) for r, y in [(224,-19),(228,-10),(233,0),(238,9),(243,14),(246,12),(246,5),(236,-2),(231,-14),(228,-34),(205,-60),(205,-120),(228,-170),(231,-190),(246,-196),(246,-203),(224,-200),(198,-124),(198,-58),(218,-30)]]
     tr = lambda x: RT-6*np.abs(x/112)**2.6                             # tread crown
     prof = [(244,-6),(252,6),(262,16),(266,18.5),(270,18),(290,32),(296,36.5),(301,36),(320,41),(338,39),(342,41),(346,37.5),(362,30),(374,21),(382,13)]; ins = [(382,-210),(366,-224),(345,-234),(318,-238),(285,-230),(258,-212),(244,-191)]
+    tall = lambda r: 244-DR+(r-244)*(RT-11.6-244+DR)/138      # the side wall of the 16 inch tire is taller
+    prof = [(tall(r), y) for r, y in prof]; ins = [(tall(r), y) for r, y in ins]
     yc = -98.5; na = 200; tx = np.array([-112,-104,-78,-74,-70,-66,-42,-38,-34,-30,-8,-5,-2,2,5,8,30,34,38,42,66,70,74,78,104,112])
     ob = {}
     ang = np.linspace(0, TAU, na, endpoint=False); T = []
@@ -209,7 +217,10 @@ def front():
     grille_tabs()
     def rad(p, tight): a, b = p-np.roll(p, 1, 0), np.roll(p, -1, 0)-p; c = (a*b).sum(1)/np.linalg.norm(a, axis=1)/np.linalg.norm(b, axis=1); return np.where(c > .9, 300, tight)      # gentle bends get a long curve
     outer = sym([(0,1090),(342,1089),(440,1085),(503,1072),(508,1062),(478,840),(468,815),(436,800),(0,799)]); outer = fillet(outer, rad(outer, 42), 14)
-    inner = sym([(0,1064),(400,1062),(470,1040),(486,1018),(462,888),(440,858),(405,845),(0,843)]); inner = fillet(inner, rad(inner, 34), 14)
+    inner = sym([(0,1064),(400,1062),(470,1040),(486,1018),(462,888),(440,858),(405,845),(0,843)])
+    # 1999 grille, from Toyota's press photo of the 1999 truck: a thin bright frame, five dark bars and a small emblem. The sizes are estimates from the photo.
+    if Y99: inner = sym([(0,1076),(340,1075),(437,1071),(489,1060),(493,1052),(464,843),(456,826),(431,814),(0,813)])
+    inner = fillet(inner, rad(inner, 34), 14)
     def gpanel(name, loops, mat, dx, hem, crown=0, sp=14):
         L = [resample(ccw(q), 8) for q in loops]; P, F = triangulate(L, sp); d = np.minimum.reduce([dist(P, q) for q in L]); X = GX(P[:, 0], P[:, 1])+dx-crown*np.sqrt(1-(1-np.clip(d/16, 0, 1))**2); V = [np.c_[X, P]]; k = len(P)
         for q in L: m = len(q); V += [np.c_[GX(q[:, 0], q[:, 1])+dx, q], np.c_[GX(q[:, 0], q[:, 1])+dx+hem, q]]; F = list(F)+[(k+i, k+(i+1) % m, k+m+(i+1) % m, k+m+i) for i in range(m)]; k += 2*m
@@ -231,7 +242,7 @@ def front():
             p = o+(i-o)*t[:, None]; rows.append(np.c_[GX(p[:, 0], p[:, 1])-crown*math.sin(a), p])
         rows.append(np.c_[GX(i[:, 0], i[:, 1])+depth(i), i]); mesh(name, np.vstack(rows), [(q*n+j, q*n+(j+1) % n, (q+1)*n+(j+1) % n, (q+1)*n+j) for q in range(len(rows)-1) for j in range(n)], mat, 'Grille', 50, False, True)
     half = lambda q: (lambda h: h if h[0, 1] > h[-1, 1] else h[::-1])((lambda c: np.vstack([[(0, np.interp(0, *np.array(sorted(map(tuple, q[(q[:, 1] > 950) & (abs(q[:, 0]) < 420)]))).T))], c, [(0, np.interp(0, *np.array(sorted(map(tuple, q[(q[:, 1] < 950) & (abs(q[:, 0]) < 420)]))).T))]]))((lambda u: u[np.argsort(-np.arctan2(u[:, 1]-950, u[:, 0]))])(q[q[:, 0] > 1])))
-    gband('Grille surround', half(outer), half(inner), [(503,1072), (455,808)], [(478,1028), (440,858)], CHROME, 9, 40)
+    gband('Grille surround', half(outer), half(inner), [(503,1072), (455,808)], [(489,1060), (450,820)] if Y99 else [(478,1028), (440,858)], CHROME, 5 if Y99 else 9, 40)
     # Each rib reaches the inner return on both sides. Sample GX down
     # each upright to follow the curved face between the horizontal bars.
     border = inner[inner[:,0]>365]
@@ -247,9 +258,9 @@ def front():
     # U.S. 05/2005-on grille. The seven fine ribs run vertically
     # behind the three horizontal bars. Service views RM000000X2A003X
     # and RM000000X3S003X show the emblem as an adhesive-backed part.
-    for i,z in enumerate((1010,953,896)):
-        bar(f'Grille bar {i+1}',z,19 if i==1 else 35,6,SATIN,23)
-    for i,y in enumerate((0,-130,130,-257,257,-374,374)):
+    for i,z in enumerate((1050,997,944,892,839) if Y99 else (1010,953,896)):
+        bar(f'Grille bar {i+1}',z,(30 if Y99 else 19 if i==1 else 35),6,DARK if Y99 else SATIN,23)
+    for i,y in enumerate((0,) if Y99 else (0,-130,130,-257,257,-374,374)):
         loft(f'Grille upright {i+1}',[[(GX(y+a,z)+b,y+a,z) for a,b in
              ((-1.3,23),(1.3,23),(1.7,41),(-1.7,41))]
              for z in np.linspace(841,1064,37)],DARK,'Grille')
@@ -262,20 +273,22 @@ def front():
         return np.c_[GX(y,z)+d,y,z]
     r=[(109,81,19),(108,80,3),(103,77,-2),(97,70,-6),
        (94,66,-7),(92,64,-5),(91,63,7)]
-    loft('Grille badge rim',[oval(*a) for a in r],SATIN,'Grille',caps=False,sharp=28)
-    e=ell((0,953),92,64,96)
-    gpanel('Emblem base',[e],BLACK,-5.3,17,0,9)
+    EK,EZ=(.76,944) if Y99 else (1,953)      # the 1999 emblem is smaller and has no rim. It sits on the middle bar
+    if not Y99:
+        loft('Grille badge rim',[oval(*a) for a in r],SATIN,'Grille',caps=False,sharp=28)
+        e=ell((0,953),92,64,96)
+        gpanel('Emblem base',[e],BLACK,-5.3,17,0,9)
     from lc_lib import part
     with part('Radiator grille emblem','Front body','estimated',13,out=(-1,0,0)):
         # Width 170 mm from the 05/2005-on replacement badge.
         # Shallow chromed sections and their tape land follow the face.
-        for a,b,dz,w in [(79,53,0,6),(48,22,24,5),(19,44,0,5.2)]:
+        for a,b,dz,w in [(EK*a,EK*b,EK*dz,EK*w) for a,b,dz,w in [(79,53,0,6),(48,22,24,5),(19,44,0,5.2)]]:
             def sweep(radius,depth):
                 nz=np.sin(t)*a
                 ny=np.cos(t)*b
                 length=np.hypot(nz,ny)
                 y=a*np.cos(t)+ny*radius/length
-                z=953+dz+b*np.sin(t)+nz*radius/length
+                z=EZ+dz+b*np.sin(t)+nz*radius/length
                 return np.c_[GX(y,z)-depth,y,z]
             for name,m,prof in [
                 ('adhesive',BLACK,[(w-1,5.4),(w-1,6.9),(1-w,6.9),(1-w,5.4),(w-1,5.4)]),
