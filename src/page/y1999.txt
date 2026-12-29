@@ -1,0 +1,31 @@
+// ---- 1999 edition: how each system and repair fits a 1999 truck. Y99 is src/page/y1999.json
+// fit: same = checked and the same, check = 2006 data that nobody compared yet, differs = a 1999 has it but it is different,
+// option = only trucks with the option have it, absent = a US 1999 truck does not have it
+// "all" on a system gives its fit to each repair that has no entry of its own
+const Y99 = @@Y1999@@, FIT = {same: ['Same on a 1999', 'ok'], check: ['2006 data, not checked for 1999', ''], differs: ['Differs on a 1999', 'df'], option: ['Only with the option', 'df'], absent: ['Not on a 1999', 'no']};
+const fitOf = (k, n) => { const S = Y99.systems[k] || {fit: 'check'}, r = n && S.repairs && S.repairs[n]; return r ? {src: S.src, ...r} : n ? {fit: S.fit === 'absent' ? 'absent' : S.all || 'check'} : S; };
+const fitLast = k => fitOf(k).fit === 'absent' ? 1 : 0;                  // in the lists, the systems that a 1999 has come first
+function fitTag(k, n) { const f = fitOf(k, n); return f.fit && f.fit !== 'check' ? MK('span', FIT[f.fit][0], 'fit '+FIT[f.fit][1]) : null; }
+function fitSources(l) {                                                 // [label] or [label, link]. A book is named by its number, with no link
+  const u = MK('ul'); u.append(...(l || []).map(([t, h]) => { const li = MK('li'); if (h) { const a = MK('a', t); a.href = h; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); } else li.textContent = t; return li; })); return u;
+}
+function fitBox(e, k) {                                                  // the note above a system
+  const f = fitOf(k), [t, c] = FIT[f.fit] || FIT.check, more = MK('button', 'All 1999 notes'); more.type = 'button'; more.onclick = () => fitOpen(k);
+  e.className = 'y99n '+c; e.replaceChildren(MK('b', t), MK('p', f.note || Y99.edition.unchecked)); if (f.src && f.src.length) e.append(fitSources(f.src)); e.append(more); e.hidden = false;
+}
+function fitNote(k) { for (const id of ['y99sys', 'y99fix']) fitBox($(id), k); }
+function fitOpen(k) {
+  const B = $('y99body'), E = Y99.edition, glance = MK('dl'), sys = MK('ul', '', 'ys'), open = MK('ul');
+  for (const g of Y99.glance) { const d = MK('dd', g.v); if (g.note) d.append(document.createElement('br'), MK('small', g.note)); glance.append(MK('dt', g.k), d); }
+  for (const s of Object.keys(VW).sort((a, b) => fitLast(a)-fitLast(b))) {
+    const f = fitOf(s), li = MK('li'), hd = MK('div', '', 'hd'), b = MK('button', VW[s].n), tag = MK('span', (FIT[f.fit] || FIT.check)[0], 'fit '+(FIT[f.fit] || FIT.check)[1]); tag.style.marginInlineStart = '0';
+    b.type = 'button'; b.onclick = () => { $('y99').close(); leaveBrowse(); jump = true; sysHome(s); }; hd.append(b, tag); li.id = 'y99-'+s; li.append(hd, MK('p', f.note || E.unchecked));
+    const R = Object.entries(f.repairs || {}); if (R.length) { const u = MK('ul'); u.append(...R.map(([n, r]) => { const l = MK('li'); l.append(MK('b', n+'. '), (FIT[r.fit] || FIT.check)[0]+'. '+(r.note || '')); return l; })); li.append(u); }
+    if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); li.append(d); }
+    sys.append(li);
+  }
+  open.append(...Y99.open.map(t => MK('li', t)));
+  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
+}
+function fitInit() { $('y99say').textContent = Y99.edition.short; for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close(); }

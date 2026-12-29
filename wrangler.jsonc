@@ -1,7 +1,7 @@
 // Puts the page on Cloudflare: npx wrangler@4 deploy
 // Files in viewer/.assetsignore are not uploaded.
 {
-  "name": "land-cruiser-100",
+  "name": "1999-toyota-landcruiser",
   "compatibility_date": "2026-10-01",
   "assets": { "directory": "./viewer" }
 }
