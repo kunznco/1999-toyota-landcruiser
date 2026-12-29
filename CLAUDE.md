@@ -74,6 +74,10 @@ After a change, run `python3 -X utf8 src/knowledge/service_md.py` to make `knowl
 
 The page keeps nothing about the reader's truck. Do not add browser storage without the owner's decision.
 
+## The job sheet
+
+`src/page/sheet.txt` makes the job sheet of the open repair. It reads each step from the step panel, so the sheet and the screen cannot differ. Do not write the steps or the values a second time for the sheet. `src/tests/sheet_test.js` checks it.
+
 ## Test the 1999 marks
 
 Build the page with `test`, start `python3 src/tools/open_manual.py --test --no-open --port 4199`, copy `src/tests/y1999_test.js` to `viewer/_test.js`, open `http://127.0.0.1:4199/_t.html` and load `/_test.js` in the page. `window.RES` holds the result. The other files in `src/tests` run the same way.
