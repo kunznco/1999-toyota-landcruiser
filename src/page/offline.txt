@@ -7,11 +7,16 @@ function offSay(d) {
 }
 function offInit() {
   if (!offOn) return;
-  const sw = navigator.serviceWorker, had = !!sw.controller;
+  const sw = navigator.serviceWorker; let asked = false;
   sw.addEventListener('message', e => { if (e.data && e.data.lc100 === 'copy') offSay(e.data); });
-  sw.addEventListener('controllerchange', () => { if (had) $('offnew').hidden = false; });        // a newer build took over while this page was open
-  $('offnewb').onclick = () => location.reload();
+  sw.addEventListener('controllerchange', () => { if (asked) location.reload(); });               // the newer build took over because the reader asked
+  // a newer build waits with all its files. Offer it. Without an answer it takes over when no page of the manual is open
+  const offer = w => { if (!w || !sw.controller) return; $('offnew').hidden = false; $('offnewb').onclick = () => { asked = true; $('offnewb').disabled = true; w.postMessage('lc100-skip'); }; };
   // ask for the rest of the files after the page has its model, so no file comes twice at the same time
   const fill = n => MODEL.every(m => (m.got || 0) >= m.n) || n > 90 ? sw.ready.then(r => r.active.postMessage('lc100-fill')) : setTimeout(fill, 2000, n+1);
-  sw.register('sw.js').then(() => fill(0)).catch(() => {});
+  sw.register('sw.js').then(reg => {
+    offer(reg.waiting);
+    reg.addEventListener('updatefound', () => { const w = reg.installing; if (w) w.addEventListener('statechange', () => { if (w.state === 'installed') offer(reg.waiting); }); });
+    fill(0);
+  }).catch(err => console.warn('Manual copy: it did not start.', err));
 }

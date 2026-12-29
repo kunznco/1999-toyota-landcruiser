@@ -4,20 +4,21 @@
 const SVC = @@SERVICE@@, svcNum = n => n.toLocaleString('en-US');
 const svcDue = (it, stop, use) => !!it[use] && stop % it[use] === 0 && !(it.from && stop < it.from) && !(it.skip && stop % it.skip === 0);
 // the reader's truck: the miles, the use and the done marks stay in this browser only (localStorage). The page sends nothing
-const SVK = 'lc100.service', svcDone = new Set();
+const SVK = 'lc100.service', svcDone = new Set(); let svcShut = false;      // svcShut: this browser does not let the page keep an entry
 function svcMem() {                                                      // what the browser holds, checked, or null
   try { const d = JSON.parse(localStorage.getItem(SVK)); if (!d || typeof d !== 'object') return null;
-    return {miles: Number.isFinite(d.miles) && d.miles >= 0 ? Math.min(2e6, Math.round(d.miles)) : null, use: SVC.use[d.use] ? d.use : 'n', done: Array.isArray(d.done) ? d.done.filter(k => typeof k === 'string').slice(0, 600) : [], at: typeof d.at === 'string' ? d.at.slice(0, 10) : ''}; } catch { return null; }
+    return {miles: Number.isFinite(d.miles) && d.miles >= 0 ? Math.min(2e6, Math.round(d.miles)) : null, use: Object.hasOwn(SVC.use, d.use) ? d.use : 'n', done: Array.isArray(d.done) ? d.done.filter(k => typeof k === 'string').slice(0, 600) : [], at: typeof d.at === 'string' ? d.at.slice(0, 10) : ''}; } catch (err) { if (!(err instanceof SyntaxError)) svcShut = true; return null; }      // a broken entry counts as no entry
 }
+const svcDay = (d = new Date()) => [d.getFullYear(), d.getMonth()+1, d.getDate()].map(n => String(n).padStart(2, '0')).join('-');      // the day here, not in UTC
 function svcKeep() {                                                     // write the form and the done marks, or remove the entry when both are empty
   const raw = $('svcm').value.trim(), miles = raw !== '' && isFinite(+raw) ? Math.min(2e6, Math.max(0, Math.round(+raw))) : null;
-  try { if (miles === null && !svcDone.size) localStorage.removeItem(SVK); else localStorage.setItem(SVK, JSON.stringify({miles, use: $('svcu').value, done: [...svcDone].slice(-600), at: new Date().toISOString().slice(0, 10)})); } catch {}
+  try { if (miles === null && !svcDone.size) localStorage.removeItem(SVK); else localStorage.setItem(SVK, JSON.stringify({miles, use: $('svcu').value, done: [...svcDone].slice(-600), at: svcDay()})); svcShut = false; } catch (err) { svcShut = true; }
   svcKept();
 }
 function svcKept() {                                                     // the line that says what is kept, with the button that removes it
-  const d = svcMem(), P = $('svck'); if (!d) return P.replaceChildren(MK('span', SVC.private));
+  const d = svcMem(), P = $('svck'); if (!d) return P.replaceChildren(MK('span', svcShut ? SVC.shut : SVC.private));
   const b = MK('button', 'Forget my truck'); b.type = 'button';
-  b.onclick = () => { try { localStorage.removeItem(SVK); } catch {} svcDone.clear(); $('svcm').value = ''; $('svcu').value = 'n'; svcShow(); svcKept(); $('svcm').focus(); };
+  b.onclick = () => { try { localStorage.removeItem(SVK); } catch (err) { svcShut = true; } svcDone.clear(); $('svcm').value = ''; $('svcu').value = 'n'; svcShow(); svcKept(); $('svcm').focus(); };
   const day = /^\d{4}-\d\d-\d\d$/.test(d.at) ? new Date(d.at+'T12:00:00').toLocaleDateString('en-US', {year: 'numeric', month: 'short', day: 'numeric'}) : '';
   P.replaceChildren(MK('span', 'Kept in this browser only'+(d.miles !== null ? ': '+svcNum(d.miles)+' miles' : '')+(d.done.length ? `, ${d.done.length} done` : '')+(day ? ', saved '+day : '')+'.'), b);
 }

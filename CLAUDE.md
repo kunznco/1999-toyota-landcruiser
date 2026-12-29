@@ -76,7 +76,7 @@ The plan keeps the reader's miles, use and done marks in one `localStorage` entr
 
 ## The copy on the device
 
-`src/page/sw.js` is the service worker. `assemble.py` writes it to `viewer/sw.js` with the list of files, each with a short hash, so build the page after each change of a file in `viewer`. The worker keeps the page, the model, three.js and the icons in the cache `lc100-copy`. It answers only for these files, and it holds nothing about the reader. `src/page/offline.txt` starts it on https only. For a test on this computer, add `?offline` to the address and run `src/tests/offline_test.js` on `/_t.html?offline`. The test removes the copy at its end.
+`src/page/sw.js` is the service worker. `assemble.py` writes it to `viewer/sw.js` with the list of files, each with a short hash, so build the page after each change of a file in `viewer`. The worker keeps the page, the model, three.js and the icons in the cache `lc100-copy`. A newer build takes its changed files first and then waits. It takes over when the reader presses "Load it", or when no page of the manual is open. So the page and the model in the copy always come from one build. It answers only for these files, and it holds nothing about the reader. `src/page/offline.txt` starts it on https only. For a test on this computer, add `?offline` to the address and run `src/tests/offline_test.js` on `/_t.html?offline`. The test removes the copy at its end.
 
 `viewer/manifest.webmanifest` and the icons from `src/tools/make_icons.py` let a phone add the manual to its home screen.
 
