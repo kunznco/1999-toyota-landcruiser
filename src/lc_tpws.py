@@ -53,12 +53,13 @@ def valve(name,c,axis):
             loft(n,[[pt(x,y-h,d-x*x/485)
                for x,h in fillet(np.array([(-a,-b),(a,-b),(a,b),(-a,b)]),3,3)]
                for d,y in f],m,G,sharp=38,mirror=name!='Spare')
-        shell('transmitter',POT,31,14,[(208.4,-76),(211,-75),(224,-73),(226,-73)])
-        shell('cover',BLACK,29,12,[(225,-73),(227,-73)])
+        from lc_year import DW      # the parts follow the rim of the model year
+        shell('transmitter',POT,31,14,[(208.4-DW,-76),(211-DW,-75),(224-DW,-73),(226-DW,-73)])
+        shell('cover',BLACK,29,12,[(225-DW,-73),(227-DW,-73)])
         for sign in (-1,1):
             loft('molded pad',[[pt(x+sign*16,-74-y,d-(x+sign*16)**2/485)
               for x,y in fillet(np.array([(-10,-7),(10,-7),(10,7),(-10,7)]),3,3)]
-              for d in (226.8,228.3)],POT,G,sharp=30,mirror=name!='Spare')
+              for d in (226.8-DW,228.3-DW)],POT,G,sharp=30,mirror=name!='Spare')
         turn(DARK,[(4,-25),(6,-25),(7,-19),(7,-17),(4,-16)],12)
         tube('vent',[pt(0,-77,226),pt(0,-77,230)],3,STEEL,G,10,name!='Spare')
         tube('vent hole',[pt(0,-77,229),pt(0,-77,230.2)],1.6,BLACK,G,10,name!='Spare')

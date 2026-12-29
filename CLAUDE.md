@@ -8,6 +8,7 @@ This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](h
 
 - The 1999 layer is `src/page/y1999.json` (the data) and `src/page/y1999.txt` (the code). [knowledge/1999-DIFFERENCES.md](knowledge/1999-DIFFERENCES.md) is the same data as text.
 - A fit is one of five words. `same`: checked against a 1999 source and the same. `check`: 2006 data that nobody compared yet, the default. `differs`: a 1999 has it, but it is different. `option`: only trucks with the option have it. `absent`: a US 1999 truck does not have it.
+- The outer body of the 3D model is a 1999 body in some parts. `src/lc_year.py` holds the switch for the model year, and [knowledge/1999-BODY.md](knowledge/1999-BODY.md) lists each part, its state and its source. A shape that comes from a photo is an estimate, so say this in that file.
 - Each fit other than `check` needs a note and a source. Never mark a value `same` from memory. A torque, a pin, a wire color or a part number counts as 1999 data only when a 1999 source gives it.
 - A source is a link to a page that may show it (Toyota, NHTSA, EPA, a parts catalog, a forum thread), or a Toyota book named by its number with no link.
 - Toyota TIS is not a source for this repository. Its terms of use do not allow a subscriber to publish its data or to collect it with software. Put nothing from TIS here, and do not sign in to TIS for the owner. [knowledge/1999-TIS.md](knowledge/1999-TIS.md) says how the owner gets the 1999 books and what to look up first.
@@ -59,7 +60,9 @@ These commands write the tables in `knowledge` and the search index `knowledge/i
 
 ## Build the 3D model
 
-You need Blender, Node.js, Python and a Bash shell. The scripts were used only on Windows with Git Bash. They look for Blender in `C:\Tools\Blender\current`, so change this path if yours is different.
+You need Blender, Node.js, Python and a Bash shell. The scripts run on Windows with Git Bash and on macOS. They look for Blender in `C:\Tools\Blender\current` and for Python as `python`. Set `BLENDER` and `PYTHON` if yours are different. On macOS with Blender from Homebrew, put `BLENDER=blender PYTHON=python3` before each command. A full build takes about 10 minutes on a recent Mac with Blender 5.3.
+
+Two checks need files that are not in this repository: the connector check needs the owner's copy of the manual index, and the overlap comparison needs `model/clashes.csv`. The script skips a check when its file is not there, and says so.
 
 1. Run `bash src/tools/realtime.sh 1`. Read `joints.txt` and `overlaps.txt` in `out/tmp/rt-1`, and correct the errors first.
 2. Run `bash src/tools/realtime.sh 1 export`. This writes the Blender file, the GLB files and the part list.

@@ -13,6 +13,7 @@ import lc_engine_plugs as connectors
 from lc_frame import turn
 from lc_mat import mat, LENS, CHROME, BLACK, STEEL, RUBBER, DARK, REFL, SATIN, AMBER, BRASS
 from lc_controls import label
+from lc_year import Y99
 
 G='Lights'
 TAU=2*math.pi
@@ -235,13 +236,14 @@ def reflector(kind):
     x,y,z=MOUNT[kind]
     wide=kind=='low'
     sy,sz= (72,76) if wide else (53,66)
+    if Y99: sy,sz=(50,88) if wide else (52,88)      # 1999: two cells with square corners behind one rectangular lens. Estimated from Toyota's press photo
     ns=96
     rings=[]
     for r in [.18,.20,.26,.35,.45,.55,.65,.75,.85,.94,.986,1]:
         ring=[]
         for j,t in enumerate(np.arange(ns)*(TAU/ns)):
             a,b=math.cos(t),math.sin(t)
-            k=2+((.32 if wide else 3.1)*r*r)
+            k=2+((7. if Y99 else .32 if wide else 3.1)*r*r)
             k=(abs(a)**k+abs(b)**k)**(-1/k)
             v=sz*b*r*k;u=sy*a*r*k+v*(.105 if not wide else 0)
             d=67 if wide else 66
@@ -273,7 +275,7 @@ def corner(sd,outline):
     edges=np.array(FRW(sd))
     ys=np.interp(z,edges[::-1,2],edges[::-1,1])
     # The two rails span the angled corner. Work in patch parameters.
-    a=FRW.inv([(798-3*u,z1) for z1,u in zip(z,v)],(1,2),(0,FRW.uk[10]))
+    a=FRW.inv([((755 if Y99 else 798)-3*u,z1) for z1,u in zip(z,v)],(1,2),(0,FRW.uk[10]))
     b=FRW.inv([(y1-6,z1) for y1,z1 in zip(ys,z)],(1,2),(FRW.uk[6],FRW.uk[15]))
     def wave(u,offset):
         q=a+(b-a)*u
