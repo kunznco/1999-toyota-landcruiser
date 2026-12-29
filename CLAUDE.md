@@ -2,7 +2,21 @@
 
 This file helps people and coding assistants who work on the project. [README.md](README.md) describes the project itself.
 
+## What this edition is
+
+This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](https://github.com/guthriealexander/land-cruiser-100). The 3D model, the repair steps, the torques and the wiring still describe the 2006 US truck. The 1999 layer says how each system and repair fits a 1999 US truck (UZJ100, 2UZ-FE without VVT-i, A343F).
+
+- The 1999 layer is `src/page/y1999.json` (the data) and `src/page/y1999.txt` (the code). [knowledge/1999-DIFFERENCES.md](knowledge/1999-DIFFERENCES.md) is the same data as text.
+- A fit is one of five words. `same`: checked against a 1999 source and the same. `check`: 2006 data that nobody compared yet, the default. `differs`: a 1999 has it, but it is different. `option`: only trucks with the option have it. `absent`: a US 1999 truck does not have it.
+- Each fit other than `check` needs a note and a source. Never mark a value `same` from memory. A torque, a pin, a wire color or a part number counts as 1999 data only when a 1999 source gives it.
+- A source is a link to a page that may show it (Toyota, NHTSA, EPA, a parts catalog, a forum thread), or a Toyota book named by its number with no link.
+- Keep the credit to the 2006 project in the page, the README and `LICENSE-CONTENT.md`. The CC BY license needs it.
+- This repository is public. Put nothing about one owner or one truck in it: no VIN, license plate, registration, address or purchase record.
+
 ## Answer a repair question
+
+For a 1999 truck, read the fit of the system and of the repair in `src/page/y1999.json` first. If the fit is `check`, `differs` or `absent`, say so before you give a 2006 value.
+
 
 1. Build the search index once, as described in "Build the tables".
 2. Search it: `python -X utf8 knowledge/search.py "front brake pads"`. `-k` limits the search to one kind: `repair`, `symptom`, `code`, `circuit`, `part`, `check` or `system`. `-f` prints the full text.
@@ -52,10 +66,14 @@ You need Blender, Node.js, Python and a Bash shell. The scripts were used only o
 
 Coordinates are in millimeters from the front axle. x goes to the rear, y to the left and z up. The part data is in `src/lc_parts.py`, `src/ids.py` and `src/lc_torque.py`.
 
-## Put the page on Cloudflare
+## Test the 1999 marks
 
-```
-npx wrangler@4 deploy
-```
+Build the page with `test`, start `python3 src/tools/open_manual.py --test --no-open --port 4199`, copy `src/tests/y1999_test.js` to `viewer/_test.js`, open `http://127.0.0.1:4199/_t.html` and load `/_test.js` in the page. `window.RES` holds the result. The other files in `src/tests` run the same way.
 
-`wrangler.jsonc` names the worker. Change the name if you use your own account.
+## Put the page on the web
+
+The page is at https://1999-toyota-landcruiser.vercel.app. Vercel serves the `viewer` folder, as `vercel.json` says, with no build step. So build the page first and commit `viewer/index.html`.
+
+Each pull request gets a preview link from Vercel. A merge to `main` puts the page on the web. Do not deploy by hand.
+
+`wrangler.jsonc` and `viewer/_headers` come from the 2006 project, which uses Cloudflare. This edition does not use them.

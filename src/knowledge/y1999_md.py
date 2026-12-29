@@ -1,0 +1,41 @@
+"""Writes knowledge/1999-DIFFERENCES.md from src/page/y1999.json, so the 1999 notes have one home.
+run: python3 -X utf8 src/knowledge/y1999_md.py"""
+import csv, json, os
+
+D = os.path.dirname(os.path.abspath(__file__))
+Y = json.load(open(D + '/../page/y1999.json', encoding='utf-8'))
+NAMES = {'sus': 'Suspension view'}   # a view of the page, with no repairs of its own
+for r in csv.DictReader(open(D + '/../../knowledge/procedures.csv', encoding='utf-8-sig')):
+    NAMES[r['system_id']] = r['system']
+FIT = {'same': 'Same on a 1999', 'check': '2006 data, not checked for 1999', 'differs': 'Differs on a 1999',
+       'option': 'Only with the option', 'absent': 'Not on a 1999'}
+
+
+def source(s):
+    return f'[{s[0]}]({s[1]})' if len(s) > 1 and s[1] else s[0]
+
+
+E = Y['edition']
+out = ['# What differs on a 1999', '', E['intro'], '', '> **Warning:** ' + E['warn'], '',
+       'This file is made from `src/page/y1999.json`. Change the data there, then run `python3 -X utf8 src/knowledge/y1999_md.py`.', '',
+       '## A 1999 at a glance', '', '| Item | 1999 US truck | Note |', '|---|---|---|']
+out += [f"| {g['k']} | {g['v']} | {g.get('note', '')} |" for g in Y['glance']]
+out += ['', '## System by system', '']
+order = sorted(NAMES, key=lambda k: Y['systems'].get(k, {}).get('fit') == 'absent')
+for k in order:
+    S = Y['systems'].get(k, {'fit': 'check'})
+    out += [f'### {NAMES[k]}', '', f"**{FIT[S['fit']]}.** {S.get('note') or E['unchecked']}", '']
+    if S.get('all'):
+        out += [f"Each repair of this system: {FIT[S['all']]}.", '']
+    for n, r in (S.get('repairs') or {}).items():
+        out.append(f"- **{n}.** {FIT[r['fit']]}. {r.get('note', '')}")
+    if S.get('repairs'):
+        out.append('')
+    if S.get('src'):
+        out += ['Sources: ' + ' · '.join(source(s) for s in S['src']), '']
+out += ['## Not settled yet', ''] + ['- ' + t for t in Y['open']]
+out += ['', '## Where the 1999 facts come from', ''] + ['- ' + source(s) for s in Y['sources']] + ['', E['help'], '']
+missing = [k for k in Y['systems'] if k not in NAMES]
+assert not missing, missing
+open(D + '/../../knowledge/1999-DIFFERENCES.md', 'w', encoding='utf-8', newline='\n').write('\n'.join(out))
+print('systems', len(order), 'with a 1999 note', sum(1 for k in order if Y['systems'].get(k, {}).get('fit', 'check') != 'check'))

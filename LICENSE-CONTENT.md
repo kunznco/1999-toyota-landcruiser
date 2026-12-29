@@ -10,6 +10,12 @@ The [Creative Commons Attribution 4.0 International license](https://creativecom
 
 You can use, change and sell work that contains these items. You must give credit and say what you changed. Example of a credit line: "Land Cruiser 100 model by Guthrie Alexander, CC BY 4.0".
 
+## Credit for this edition
+
+The 3D model, the diagrams, the repair texts and the tables are the work of Guthrie Alexander, from [land-cruiser-100](https://github.com/guthriealexander/land-cruiser-100), under CC BY 4.0. This edition changed that work: it added the 1999 notes (`src/page/y1999.json`, `src/page/y1999.txt`, `knowledge/1999-DIFFERENCES.md`), the fit tags in the page and the 1999 titles. The 1999 notes are the work of Chris Kunz, also under CC BY 4.0.
+
+Credit line for this edition: "1999 Land Cruiser 100 manual by Chris Kunz, based on the Land Cruiser 100 model by Guthrie Alexander, CC BY 4.0".
+
 These licenses cover only the work of this project. They give no rights to Toyota names, logos, manuals or designs. Toyota and Land Cruiser are trademarks of Toyota Motor Corporation.
 
 The `viewer/vendor/three` and `src/vendor/meshoptimizer` folders hold work of other authors. Each folder has its own MIT license file.

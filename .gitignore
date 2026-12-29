@@ -23,3 +23,8 @@ node_modules/
 
 # single-file copy of the page, made by src/tools/make_single_file.py
 land-cruiser-100-manual.html
+
+# local settings and secrets
+.env*
+.vercel/
+lc_page_check.mjs
