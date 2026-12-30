@@ -11,6 +11,7 @@ from lc_lib import part,tube,pipe,loft,lathe_x,lathe,lathe_v,box,bolt
 from lc_mat import mat,BLACK,STEEL,DARK,RUBBER,CHROME,SATIN,BRASS,LENS,PAINT,WHITEL
 from lc_controls import INK,PRINT
 from lc_lamps import QUARTZ,SEAL,SHOE
+from lc_year import Y99
 
 H='Hatch'
 T='Tail gate'
@@ -293,7 +294,8 @@ def badge():
     from lc_detail import text
     # Small plated emblem above the driver's side of the garnish.
     with part('V8 emblem',H,'estimated',28,out=(1,0,0)):
-        x,y,z=hp(503,1075,0)
+        # 1999: the mark sits level with the name on the door, an estimate from photos of a US truck of the 1998 model year
+        x,y,z=hp(520,1042,0) if Y99 else hp(503,1075,0)
         for off,depth,material in ((1.1,3,SHOE),(3.4,2.1,CHROME)):
             q=text('badge','V8',(x+off,y,z),31,material,G,depth=depth,space=.97,slant=.08)
             curve_text(q,y,z,x)
