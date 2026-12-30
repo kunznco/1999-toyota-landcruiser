@@ -468,7 +468,8 @@ const carried = {
   'Rear No.1 seat cushion': /^Rear No\.1 seat (hook cover (inner|outer)|lower anchor(s| cover))$/,
   'Front console panel': /^(Seat heater switch|Pattern select switch|AHC height and damping switches)/,
   'A/C control assembly': /^Integration control (board|housing|knobs)$/,
-  'Center register': /^(Center differential lock switch|Center cluster integration switch No.1|Hazard warning switch knob|Antenna switch knob)$/,
+  'Center register': /^(Center differential lock switch|Center cluster integration switch No.1|Hazard warning switch knob)$/,
+  'Radio receiver': /^Antenna switch knob$/,           // 1999: the switch is in the clock strip, which belongs to the radio
   'AHC control valve assembly': /^AHC control valve (gasket|cover)$/,
   'Steering intermediate shaft': /^Steering (shaft lower joint|lower joint cross)$/,
   'Steering upper intermediate shaft': /^Steering upper joint cross$/,

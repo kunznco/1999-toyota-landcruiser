@@ -173,6 +173,32 @@ def automatic_lever(zfloor):
     for x in (1245,1252):
         box('web',(x,8,783),(x+2.3,67,793),BLACK,G,.8)
 
+# 1999: the knob of the shift lever, from the bottom up: height, center x, half width across the truck, half width along it.
+# The shape is an estimate from photos of a US truck of the 1998 model year. OM60850U, page 100, shows the two buttons.
+KNOB99=[(948,1207.6,9.8,9.8),(953,1206.6,11.3,11),(964,1204.4,13.8,13),(982,1201.2,17.5,16),(1002,1197.8,21.4,19.2),
+        (1020,1195,24.2,21.6),(1034,1193.2,25.4,22.8),(1042,1192.4,24.8,22.3),(1046.5,1192,22.6,20.3),(1049,1191.8,18.8,17),(1050.4,1191.7,11,10)]
+def knob_point(a,z,x,w,d,n=2.35):
+    c,s=math.cos(a),math.sin(a)
+    g=lambda v:math.copysign(abs(v)**(2/n),v)
+    return np.array((x+d*g(c),41+w*g(s),z))
+
+def knob99():
+    from lc_cabin import BLEA
+    from lc_controls import THREAD
+    loft('knob leather',[[knob_point(math.tau*i/44,*r) for i in range(44)] for r in KNOB99],BLEA,G,sharp=50)
+    z,x,w,d=np.array(KNOB99).T
+    at99=lambda h:(h,float(np.interp(h,z,x)),float(np.interp(h,z,w)),float(np.interp(h,z,d)))
+    for sg in (1,-1):                                  # a seam along each rear corner
+        for h in np.arange(956,1038,2.7):
+            p=knob_point(sg*1.0,*at99(h)); o=np.array((.54,sg*.84,0.))
+            t=np.array((-.84*sg,.54,0.))
+            tube('cross stitch',[p+o*.1-t*1.5-Z*.8,p+o*.1+t*1.5+Z*.8],.45,THREAD,G,5)
+    h=1030; side=41+at99(h)[2]
+    turn('lock release button',np.array((at99(h)[1]-1,side-3,h)),Y,[(0,.05),(0,8.2),(3.4,8.2),(3.4,7.3),(8,7.3),(9,6.2),(9,.05)],BLACK,28)
+    h=1010; side=41+at99(h)[2]; x0=at99(h)[1]
+    box('overdrive switch surround',(x0-8.5,side-4,h-6.5),(x0+8.5,side+1,h+6.5),DARK,G,1.6)
+    box('overdrive switch',(x0-6.5,side-3,h-4.7),(x0+6.5,side+3.4,h+4.7),BLACK,G,1.4)
+
 def range_lever(zfloor):
     flange(zfloor,True)
     p=at(1225,-59,781)
