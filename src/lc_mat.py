@@ -1,4 +1,5 @@
 import bpy
+from lc_year import Y99
 def mat(name, col, metal=0, rough=.5, coat=0, trans=0, ior=1.5, emit=None, alpha=1, flake=0):
     m = bpy.data.materials.new(name); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']; I = b.inputs
     c = [((v/255)/12.92 if v/255 <= .04045 else ((v/255+.055)/1.055)**2.4) for v in col]+[1]
@@ -6,7 +7,8 @@ def mat(name, col, metal=0, rough=.5, coat=0, trans=0, ior=1.5, emit=None, alpha
     I['Coat Weight'].default_value = coat; I['Coat Roughness'].default_value = .03; I['Transmission Weight'].default_value = trans; I['Alpha'].default_value = alpha
     if emit: I['Emission Color'].default_value = c; I['Emission Strength'].default_value = emit
     m.diffuse_color = c[:3]+[alpha]; m.metallic = metal; m.roughness = rough; return m
-PAINT = mat('Paint', (166,169,172), .85, .3, 1)
+# 1999: Riverrock Green Mica, one of the eight colors in the 1999 brochure, which lists no silver. The value is an estimate from the brochure
+PAINT = mat('Paint', (88,96,80) if Y99 else (166,169,172), .85, .3, 1)
 PAINT2 = mat('Lower trim paint', (124,121,117), .8, .36, .8)
 BLACK = mat('Black trim', (14,14,15), 0, .45)
 GLOSSBLK = mat('Black window frame', (9,9,10), 0, .22, .3)

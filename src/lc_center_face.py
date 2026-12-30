@@ -11,15 +11,17 @@ from lc_mat import mat,BLACK,RUBBER,SATIN,STEEL
 from lc_frame import rrect
 import lc_controls as ctl
 from lc_cabin import XF,face,rect,CONS,KEYS,SILV,UPPER,SCREEN,MARK
+from lc_year import Y99
 
 G='Cabin'
-GUN=mat('Dark satin bezel',(75,72,68),.37,.4)
+GUN=mat('Black center bezel',(29,28,28),.05,.5) if Y99 else mat('Dark satin bezel',(75,72,68),.37,.4)      # 1999: the radio, the clock strip and the air conditioning panel are black in the photo of the dash in the 1999 brochure
+LCD99=mat('Lit display, green',(142,160,52),0,.4,emit=.3)      # the radio and the clock show a yellow-green display in that photo
 SILK=mat('Brushed display trim',(163,161,158),.46,.5)
 LENS=mat('Clock filter',(20,19,19),.22,.22)
 LINER=mat('Display recess',(31,30,31),.03,.76)
 INNER=mat('Inside center vent',(19,19,18),0,.87)
 VANE=mat('Vent vanes',(51,48,46),.08,.57)
-CAP=mat('Receiver buttons',(68,64,61),.23,.4)
+CAP=mat('Receiver buttons',(40,39,38) if Y99 else (68,64,61),.05 if Y99 else .23,.45 if Y99 else .4)
 
 def q(uv,depth):
     y,z=np.array(uv).T
@@ -162,7 +164,7 @@ def clips():
 def knob99(name,y,z,d,r,h,cap=GUN):
     c=(XF(z)+d,y,z)
     lathe_x(name+' base',c,[(.1,-.1),(r+1.6,-.1),(r+1.6,1.2),(r+.9,2.1),(.1,2.1)],BLACK,G,40)
-    lathe_x(name+' ring',c,[(.1,1.9),(r,1.9),(r,h-1.6),(r-.5,h-.5),(r-1.6,h),(.1,h)],ctl.DIAL,G,48)
+    lathe_x(name+' ring',c,[(.1,1.9),(r,1.9),(r,h-1.6),(r-.5,h-.5),(r-1.6,h),(.1,h)],CAP,G,48)
     lathe_x(name+' cap',c,[(.1,h-.05),(r-2.4,h-.05),(r-2.6,h+.6),(r-3.4,h+1),(.1,h+1.2)],cap,G,40)
 
 def frame99():
@@ -179,6 +181,7 @@ def frame99():
     face('clock base',rect(-120.28,120.28,1036.2,1094.1),-30,0,GUN,4.1,1.42)
     face('clock',[(-94,1050.3),(94,1050.3),(98,1051.7),
          (99,1081.58),(-99,1081.58),(-98,1051.7)],-2,1.67,LENS,4.8,.67)
+    face('clock display',rect(-88,-8,1056,1076),1.2,1.9,LCD99,2,.3)
     for y in (-58,-72,-86):
         face('time adjuster',rect(y-3,y+3,1042.2,1045.2),1.2,2.54,ctl.DIAL,1.08,.38)
 
@@ -191,7 +194,7 @@ def receiver99():
     face('disc slot',rect(-61,55,1179,1180.5),d+.7,d+1.5,BLACK,.66,.27)
     face('disc eject key',rect(70,84,1174.6,1184.4),d-.6,d+3.2,CAP,2.4,1.1)
     face('display frame',rect(-52,40,1148.5,1170.5),d-2,d+1.1,GUN,3,1.08)
-    face('display',rect(-50,38,1150.3,1168.7),d-.2,d+1.34,LENS,2.2,.85)
+    face('display',rect(-50,38,1150.3,1168.7),d-.2,d+1.34,LCD99,2.2,.85)
     face('tape frame',rect(-52,40,1123.4,1142.6),d-2,d+1.11,GUN,4.07,1.08)
     face('tape door',rect(-50.4,38.4,1124.6,1141.4),d-.2,d+1.34,SCREEN,3.2,.85)
     face('tape slot',rect(-47,35,1138.6,1140),d+.71,d+1.52,BLACK,.66,.27)
@@ -220,7 +223,7 @@ def control_panel99():
     reveal('rolled return',[(outer,-21.23),(lip,-6.1),(lip,-.95),(outer,.04),
             (roundrect(0,118.52,905.63,1033.75,7.8),.61),
             (roundrect(0,114.45,907.53,1029.7,9.91),.77),
-            (inner,.06),(lower,lambda y,z:-2.46-.025*(z-914)),(edge,slope)],ctl.TRIM)
+            (inner,.06),(lower,lambda y,z:-2.46-.025*(z-914)),(edge,slope)],GUN)
     keys=[roundrect(y,15.99,920.57,936.41,6.34)for y in (63,20,-23,-67)]
     front('dial face',edge,keys,slope,GUN,4)
     for hole in keys:

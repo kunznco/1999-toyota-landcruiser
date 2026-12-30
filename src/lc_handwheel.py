@@ -69,7 +69,7 @@ def rim(leather):
         loft('padded spoke',rows,leather,G,sharp=50)
     ctl.steering_details(WC,D,U,V,polar)
     # Slim inner frames behind the lower switch wings.
-    for s in (-1,1):
+    for s in (() if Y99 else (-1,1)):       # 1999: no switch wings, so no frames for them
         loft('switch support',[[p(s*u,v,d)for u,d in ((inside,-10.31),
            (outside,-10.31),(outside-2.48,-18.6),(inside+1.24,-22.36))]
            for v,inside,outside in [(-90,93,105),(-77,88,105),(-53,86,105),

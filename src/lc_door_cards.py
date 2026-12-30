@@ -13,11 +13,14 @@ from lc_gate_shell import passage
 from lc_mat import mat,BLACK,SATIN,RUBBER,STEEL,LEATHER
 from lc_doors import G,LINING,TRIM,EDGE,SHADE,MESH,GRILL
 from lc_controls import label,INK
+from lc_year import Y99
 
 SEAM=mat('Door welt',(67,52,42),0,.88)
 DOT=mat('Door perforation',(80,66,57),0,.83)
 SEW=mat('Door top stitch',(207,187,161),0,.62)
 PAD=mat('Door elbow pad',(103,86,75),0,.59)
+# 1999: photos of a US truck of this body show the gathered panel in the darker color of the band around it. An estimate
+GATHER=mat('Door gathered panel',(112,94,82),0,.56) if Y99 else LEATHER
 POCKET=mat('Door pocket recess',(90,72,59),0,.87)
 def blend(a,b,t):
     return a+(b-a)*t
@@ -475,7 +478,7 @@ def elbow(rear):
             y-=7*(1-u**8)*(1-v**6)
             row.append((trans(x),y,z))
         rings.append(row+[(row[-1][0],779,row[-1][2]),(row[0][0],779,row[0][2])])
-    loft('gathered leather',rings,LEATHER,G,mirror=True,sharp=50)
+    loft('gathered leather',rings,GATHER,G,mirror=True,sharp=50)
     for s in seams:
         index=int(np.argmin(abs(np.array(cols)-s)))
         path=[(x,y-1,z)for x,y,z in (r[index]for r in rings[2:-2])]

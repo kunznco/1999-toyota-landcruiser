@@ -20,7 +20,8 @@ import lc_junctions as junctions
 import lc_points as M
 TAU = 2*math.pi; G = 'Cabin'; IN = 25.4
 HEADL = newmat('Headliner cloth', (184,166,142), 0, .95); PILL = newmat('Upper trim', (174,154,130), 0, .7); BELT = newmat('Seat belt', (150,132,110), 0, .85); DARKP = newmat('Dark plastic', (40,39,37), 0, .6); SCREEN = newmat('Screen', (12,16,20), 0, .12, .5); MARK = newmat('Dial marks', (235,236,230), 0, .5, 0, 0, 1.5, .5); FOAM = newmat('Bare metal', (118,121,124), .6, .5)
-UPPER = newmat('Interior upper, dark', (74,67,61), 0, .62); CONS = newmat('Center panel, charcoal', (50,46,43), 0, .5); SILV = newmat('Center panel, silver', (148,145,141), .35, .42); KEYS = newmat('Center buttons', (112,108,104), .2, .5); WLEA = newmat('Steering wheel leather', (60,54,50), 0, .5); BLEA = newmat('Black leather', (18,18,19), 0, .42)
+# 1999: the center of the dash and the plate around the shift lever are black in the photos of the 1999 brochure
+UPPER = newmat('Interior upper, dark', (74,67,61), 0, .62); CONS = newmat('Center panel, black' if Y99 else 'Center panel, charcoal', (25,24,24) if Y99 else (50,46,43), 0, .5); SILV = newmat('Console panel, black' if Y99 else 'Center panel, silver', (33,32,31) if Y99 else (148,145,141), 0 if Y99 else .35, .78 if Y99 else .42); KEYS = newmat('Center buttons', (112,108,104), .2, .5); WLEA = newmat('Steering wheel leather', (60,54,50), 0, .5); BLEA = newmat('Black leather', (18,18,19), 0, .42)
 Sx = lambda x, z: (251+x/S0, 257-(z-995.6)/(S0*1.003))
 def SP(P): return [Sx(*p) for p in P]
 def side_panel(name, P, mat, off, holes=(), r=18, hem=14, crown=0, spacing=26, mirror=True, group=G, raw=False):
@@ -378,13 +379,13 @@ def dash():
         # Short coupler leads from both registers to the lower panel.
         from lc_lib import cut
         cut(face('switch opening',rect(134,168,937,1019),-59,-6,BLACK,3,1,'L')[0])
-        cut(face('lamp opening',rect(135,167,991,1017),-49,-9,BLACK,2,1,'R')[0])
+        if not Y99: cut(face('lamp opening',rect(135,167,991,1017),-49,-9,BLACK,2,1,'R')[0])      # 1999: no lamp for the passenger airbag beside the right vent. View B in OM60850U names none
         for c in box('lead exit',(1037,108,1009),(1073,157,1030),BLACK,G,2,True): cut(c)
         for z,r,w in ((947,6,13),(970,6,13),(1001,8,16)):
             cut(face('switch recess',rect(151-w,151+w,z-r,z+r),-18,12,BLACK,r-.7,1,'L')[0])
         center.outlets()
         center.clips()
-        face('airbag lamp', rect(139,167,994,1014), -2, 4, BLACK, 7, 1.5, 'R')
+        if not Y99: face('airbag lamp', rect(139,167,994,1014), -2, 4, BLACK, 7, 1.5, 'R')
     stack.panel_switch(XF)
     for label,z in (('Center differential lock switch',947),('Antenna switch knob',970),('Hazard warning switch knob',1001)):
         with part(label,A,'traced',20,out=(1,0,0),move=stack.SW1):
@@ -489,8 +490,8 @@ def console():
         top('panel', [(1119.6,-114),(1500,-114),(1500,114),(1119.6,114)], 0, 7, BLACK, 8)
         top('brake recess',[(1395,83),(1496,83),(1496,110),(1395,110)],5,9,BLACK,11,1)
         handle_opening()
-        top('plate rim', [(1122,-92),(1392,-100),(1392,100),(1122,92)], 4, 9, SATIN, 34); top('plate', [(1129,-85),(1385,-93),(1385,93),(1129,85)], 5, 10.4, SILV, 30)
-        top('gate frame', [(1184,2),(1334,2),(1334,80),(1184,80)], 8, 13.5, CHROME, 12, 2.5); top('gate plate', [(1192,10),(1326,10),(1326,72),(1192,72)], 11, 14.4, SATIN, 8, .6); W = [(1200,32),(1222,32),(1222,24),(1250,24),(1250,32),(1272,32),(1272,40),(1294,40),(1294,42),(1318,42),(1318,54),(1282,54),(1282,50),(1262,52),(1262,46),(1236,46),(1236,50),(1200,50)]
+        top('plate rim', [(1122,-92),(1392,-100),(1392,100),(1122,92)], 4, 9, BLACK if Y99 else SATIN, 34); top('plate', [(1129,-85),(1385,-93),(1385,93),(1129,85)], 5, 10.4, SILV, 30)
+        top('gate frame', [(1184,2),(1334,2),(1334,80),(1184,80)], 8, 13.5, BLACK if Y99 else CHROME, 12, 2.5); top('gate plate', [(1192,10),(1326,10),(1326,72),(1192,72)], 11, 14.4, SILV if Y99 else SATIN, 8, .6); W = [(1200,32),(1222,32),(1222,24),(1250,24),(1250,32),(1272,32),(1272,40),(1294,40),(1294,42),(1318,42),(1318,54),(1282,54),(1282,50),(1262,52),(1262,46),(1236,46),(1236,50),(1200,50)]
         if Y99: W = [(1200,35),(1318,35),(1318,47),(1200,47)]               # 1999: a straight slot, P R N D 2 L (OM60850U)
         top('gate slot', W, 13.6, 15, BLACK, 2, .3)
         lc_shift.gate(W)
