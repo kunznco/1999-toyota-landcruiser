@@ -37,7 +37,29 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
     T.wholeTruck(); await tick(); if (!$('y99sys').hidden) bad('note stays on the whole truck'); if ($('y99sus').hidden || !$('y99sus').textContent.includes(T.FIT[T.fitOf('sus').fit][0])) bad('suspension note'); if (!rows[0].querySelector('.fit')) bad('suspension tag');
     $('y99b').click(); await tick(); if (!$('y99').open) bad('notes did not open'); if ($('y99body').querySelectorAll('.ys > li').length !== Object.keys(T.VW).length+1) bad('notes list'); if (![...$('y99body').querySelectorAll('h2')].some(h => h.textContent === 'Left out of the 1999 truck')) bad('no list of the parts left out'); if (![...$('y99body').querySelectorAll('h2')].some(h => h.textContent === 'Drawn as the 1999 part')) bad('no list of the parts drawn as 1999'); c('dialog');
     const first = $('y99body').querySelector('.ys button'); first.click(); await tick(); if ($('y99').open) bad('notes did not close'); if (!document.body.classList.contains('sus')) bad('notes did not go to the suspension view');
+    // the 1999 fuses and specifications: the list is whole, each fuse has one position, and the list opens at a fuse
+    const F = Y.fuses, pos = F.boxes.flatMap(b => b.rows.flat()).filter(x => x > 0).sort((a, b) => a-b); R.n['1999 fuses'] = F.list.length;
+    if (F.list.some((f, i) => f.n !== i+1 || !f.name || !(f.amps > 0))) bad('1999 fuse list'); if (pos.join() !== F.list.map(f => f.n).join()) bad('1999 fuse positions'); if (!(F.src || []).length) bad('1999 fuses without a source');
+    T.f99Open(27); await tick(); if (!$('f99').open) bad('1999 fuses did not open'); const on = $('f99body').querySelector('li.on'); if (!on || !on.textContent.includes('DIFF') || !on.textContent.includes('Rear differential lock')) bad('1999 fuse 27');
+    if ($('f99body').querySelectorAll('.f99g button').length !== F.list.length || $('f99body').querySelectorAll('.f99l li').length !== F.list.length) bad('1999 fuse cells'); $('f99body').querySelector('.f99g button[data-n="43"]').click(); await tick(); if (!$('f99body').querySelector('li.on').textContent.includes(F.none)) bad('1999 fuse with no circuit');
+    if (document.documentElement.scrollWidth > innerWidth+1) bad('1999 fuses too wide'); $('f99x').click(); if ($('f99').open) bad('1999 fuses did not close'); c('1999 fuse list opens');
+    for (const g of Y.specs) { c('spec groups'); if (!g.h || !(g.src || []).length) bad('spec group '+g.h); for (const r of g.rows) { c('spec values'); if (r.length !== 2 || !r[0] || !r[1]) bad('spec row '+r); } }
+    T.fitOpen('specs'); await tick(); if (![...$('y99body').querySelectorAll('h2')].some(h => h.textContent === '1999 specifications') || $('y99body').querySelectorAll('h3').length !== Y.specs.length) bad('specs in the notes'); $('y99x').click();
+    if (!$('fuse99').textContent.includes(F.old)) bad('no 1999 note in the fuse map');
+    // the search marks what a 1999 does not have
+    const hit = (q, t) => T.lookup(q).l.map(r => r.e).find(e => e.t === t), tagged = (q, t, y) => { const e = hit(q, t); if (!e) bad('search: no '+t+' for '+q); else if ((e.y || '') !== y) bad(`search: ${t} has the tag "${e.y}"`); else c('search tags'); };
+    tagged('C1761', 'C1761', 'no'); tagged('P0010', 'P0010', 'no'); tagged('P0412', 'P0412', 'no'); tagged('C1249', 'C1249', ''); tagged('roof rack', T.label(T.parts.find(p => p.d.asm === 'Roof rack')), 'op'); tagged('side step', T.label(T.parts.find(p => p.d.part === 'Side step')), 'no'); tagged('throttle fuse', '#12 · THROTTLE · 15 A', '');
+    const q = $('q'); q.value = 'C1761'; q.oninput(); await tick(); if (![...$('ql').querySelectorAll('.fit.no')].length) bad('the search list shows no tag'); q.value = ''; q.oninput(); await tick();
+    const X = T.wireIndex(), w99 = X.all.filter(e => T.wire99(e.w, e.k)); R.n['wires not on a 1999'] = w99.length; if (!w99.length || w99.length > X.all.length/2) bad('wires not on a 1999: '+w99.length+' of '+X.all.length);
     T.fitOpen('trn'); await tick(); if (!$('y99').open || !$('y99-trn')) bad('notes for one system'); $('y99x').click(); if ($('y99').open) bad('close button'); T.wholeTruck();
+    // the 1999 part numbers: each name is a part name of the page, the card names the year of each number, and the search finds a 1999 number
+    const L9 = Y.pn.list, names = new Set(T.parts.map(p => p.d.part)); R.n['1999 part numbers'] = Object.keys(L9).length; if (Object.keys(L9).length < 50) bad('1999 part numbers: '+Object.keys(L9).length);
+    for (const [k, e] of Object.entries(L9)) { if (!T.PN[k]) bad('1999 number for a name with no catalog entry: '+k); if (![e.n, e.L, e.R].some(x => /^[0-9A-Z]{5}-[0-9A-Z]{5}(-[0-9A-Z]{2})?$/.test(x || ''))) bad('1999 number is not a part number: '+k); if (names.has(k)) c('1999 numbers on a part of the model'); }
+    const card9 = async (name, words) => { const p = T.parts.find(q => q.d.part === name); if (!p) return bad('no part '+name); T.goPart(p); await tick(); const t = $('info').textContent; for (const w of words) if (!t.includes(w)) bad('card of '+name+' has no "'+w+'"'); c('cards with a year on the number'); };
+    await card9('Front brake pads', ['Part number (1999)', '04465-60220', 'Part number (2006)', '04465-60230']); await card9('Air cleaner element', ['Part number (1999)', '17801-50040', 'The 2006 truck has the same number.']); await card9('Radiator grille', ['Part number (2006)', 'Nobody compared this number with a 1999 catalog yet.']);
+    const tie = T.parts.find(q => q.d.part === 'Tie rod end' && q.d.side === 'left'); if (!tie || T.pn99(tie) !== '45047-69100') bad('the left tie rod end has the wrong 1999 number');
+    if (!T.lookup('04465-60220').l.some(r => /Front brake pads/.test(r.e.t))) bad('the search does not find a 1999 part number');
+    T.pick(null); T.wholeTruck(); await tick();
   } catch (e) { bad('stopped: '+e.message); }
   R.done = true;
 })();

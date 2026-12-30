@@ -26,10 +26,199 @@ This file is made from `src/page/y1999.json`. Change the data there, then run `p
 | Fuel | 96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance. | Same tank size in 2006. |
 | Timing belt | Replace every 90,000 miles. | Toyota 1999 scheduled maintenance guide |
 | Airbags | Driver and front passenger airbags, and seat belt pretensioners. | Side and curtain airbags came in 2003. |
-| Electrical | Engine immobilizer with transponder keys. OBD-II. Fuse boxes in the engine compartment and at the left kick panel. | The 2006 has two more fuse boxes, and all wiring in this manual is 2006 wiring. |
+| Electrical | Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel. | The list of 1999 fuses is below. The fuse map and all wiring in this manual are 2006 data. |
 | Not on a 1999 | VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags. | The 1999 owner's manual (OM60850U) names none of them. The 3D model still shows these parts. |
-| Toyota books | Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U. | The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. |
+| Toyota books | Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U. | The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. Toyota's file for OM60850U prints the number OM60811U on its last page. Its file for OM60811U prints OM60793U. The fuse list and the specifications are the same in both files. |
 | Recalls | NHTSA lists no safety recall for the 1999 Land Cruiser. | Checked 2026-12-29. Search your own VIN, because the list can change. |
+
+## 1999 fuses
+
+A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.
+
+### Engine compartment, small block
+
+On the driver's side of the engine compartment, next to the main block. It holds one small fuse and three large ones.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 1 | ALT-S | 7.5 A | Charging system |
+| 48 | MAIN | 100 A | No circuit on a US 1999 truck |
+| 49 | ALT | 140 A | The fuses J/B NO.2, MIR HTR, AM1 NO.1, ACC, CDS FAN, HTR and ABS NO.1 |
+| 50 | J/B NO.2 | 100 A | The fuses ECU-B, FR FOG, DEFOG, AHC-B, TAIL, STOP, DOME, POWER, OBD, RR A.C and RR HTR |
+
+### Engine compartment, main block
+
+On the driver's side of the engine compartment, under a lid. The spare fuses are in the lid. The relays sit in the middle of the block.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 2 | AM1 NO.2 | 20 A | Starting system, turn signals, hazard flashers, and the fuses CIGAR, ECU-IG, MIRR and SRS |
+| 3 | A.C | 20 A | Air conditioning |
+| 4 | POWER HTR | 10 A | No circuit on a US 1999 truck |
+| 5 | SEAT HTR | 15 A | Seat heaters |
+| 6 | FUEL HTR | 20 A | No circuit on a US 1999 truck |
+| 7 | MIR HTR | 15 A | Heaters of the outside mirrors |
+| 8 | HEAD CLNER | 20 A | No circuit on a US 1999 truck |
+| 9 | CDS FAN | 20 A | Electric cooling fan |
+| 10 | EFI or ECD | 20 A | Fuel injection, emission control, fuel pump |
+| 11 | HORN | 10 A | Horns |
+| 12 | THROTTLE | 15 A | Electronic throttle control |
+| 13 | RADIO | 20 A | Audio system |
+| 14 | HAZ-TRN | 15 A | Hazard flashers, turn signals |
+| 15 | AM2 | 30 A | Starting system, fuel injection, and the fuse IGN |
+| 16 | ECU-B1 | 10 A | Door locks, power windows, rear wiper and washer, illuminated entry, remote control, power mirrors, gauges, air conditioning, automatic lights, theft deterrent |
+| 17 | HEAD (LH-UPR) | 20 A | Left headlight, high beam |
+| 18 | HEAD (RH-UPR) | 20 A | Right headlight, high beam |
+| 19 | HEAD (LH-LWR) | 10 A | Left headlight, low beam, and the front fog lights |
+| 20 | HEAD (RH-LWR) | 10 A | Right headlight, low beam |
+| 42 | ABS NO.1 | 40 A | ABS |
+| 43 | AHC | 50 A | No circuit on a US 1999 truck |
+| 44 | ACC | 50 A | The fuse PWR OUTLET |
+| 45 | ABS NO.2 | 40 A | ABS |
+| 46 | STARTER | 30 A | Starting system |
+| 51 | AM1 NO.1 | 80 A | Charging system, and the fuses AM1 NO.2, GAUGE, WIPER, DIFF, A.C and SEAT HTR |
+| 52 | HTR | 60 A | Air conditioning |
+| 53 | GLOW | 80 A | No circuit on a US 1999 truck |
+
+### Left kick panel
+
+Inside the truck, low on the driver's side by the door, behind a cover.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 21 | MIRR | 10 A | Power mirrors |
+| 22 | SRS | 15 A | Airbags, seat belt pretensioners |
+| 23 | CIGAR | 15 A | Cigarette lighter, audio system, power antenna |
+| 24 | IGN | 10 A | Fuel injection, ABS, airbags, seat belt pretensioners, discharge warning light |
+| 25 | DOME | 10 A | Interior lights, personal lights |
+| 26 | AHC-IG | 20 A | No circuit on a US 1999 truck |
+| 27 | DIFF | 20 A | Rear differential lock |
+| 28 | GAUGE | 15 A | Gauges, warning lights and buzzer (not the discharge, open door and SRS lights), back-up lights, air conditioning, automatic transmission control, remote control, daytime running lights |
+| 29 | WIPER | 20 A | Windshield wipers and washer, rear wiper and washer |
+| 30 | I/UP | 7.5 A | Engine idle-up |
+| 31 | FR FOG | 15 A | Front fog lights |
+| 32 | STOP | 15 A | Stop lights, high mounted stop light |
+| 33 | RR A.C | 30 A | Air conditioning |
+| 34 | DEFOG | 20 A | Rear window defogger |
+| 35 | ECU-B | 15 A | Power tilt and telescopic steering, daytime running lights, theft deterrent |
+| 36 | TAIL | 15 A | Tail lights, license plate lights, parking lights, instrument panel lights |
+| 37 | AHC-B | 15 A | No circuit on a US 1999 truck |
+| 38 | OBD | 10 A | On-board diagnosis |
+| 39 | RR HTR | 10 A | Air conditioning |
+| 40 | ECU-IG | 15 A | ABS, shift lock, power seats, power antenna, power tilt and telescopic steering |
+| 41 | PWR OUTLET | 15 A | Power outlets |
+| 47 | POWER | 40 A | Door locks, power windows, moon roof, power seat, power tilt and telescopic steering |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+## 1999 specifications
+
+These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.
+
+### Bulbs
+
+| Item | 1999 US truck |
+|---|---|
+| Headlights, high beam | 9005 (HB3), 60 W |
+| Headlights, low beam | 9006 (HB4), 51 W |
+| Front fog lights | 9006 (HB4), 51 W |
+| Front turn signal and front side marker | 1157NA, 27/8 W, amber |
+| Parking lights | Wedge base, 5 W |
+| Rear turn signal | 7440, 21 W |
+| Stop and tail lights | 7443, 21/5 W |
+| Back-up lights | 7440, 21 W |
+| License plate lights | Wedge base, 5 W |
+| Interior lights | Double end, 8 W |
+| Personal lights | Single end 5 W, or double end 8 W, by type |
+| Glove box light | Wedge base, 1.4 W |
+| Door courtesy lights | Wedge base, 3 W |
+| Vanity lights | Double end, 1.5 W |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 233](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Tires and loads
+
+| Item | 1999 US truck |
+|---|---|
+| Tire pressure, normal driving | 220 kPa (32 psi) front and rear |
+| Tire pressure, trailer towing | 220 kPa (32 psi) front, 240 kPa (35 psi) rear |
+| Tire and wheel | P275/70R16 114S on 16 x 8JJ |
+| Wheel nuts | 131 N·m (96.6 ft·lbf) |
+| Occupants and luggage, most | 590 kg (1,300 lb), or 562 kg (1,240 lb) with the third seats |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 244](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Trailer towing
+
+| Item | 1999 US truck |
+|---|---|
+| Trailer with cargo, most | 2,948 kg (6,500 lb) |
+| Sway control device | Needed over 907 kg (2,000 lb) |
+| Truck, load and trailer together, most | 5,625 kg (12,400 lb) |
+| Tongue load, weight carrying hitch | 9 to 11 % of the trailer weight, at most 295 kg (650 lb) |
+| Tongue load, weight distributing hitch | 15 % of the trailer weight, at most 442 kg (975 lb) |
+| Other limits | The hitch maker's rating, and the GVWR and GAWR on the label of the truck |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 172 and 173](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Fluids and greases
+
+| Item | 1999 US truck |
+|---|---|
+| Engine oil | API SJ "Energy-Conserving" or ILSAC multigrade. 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without |
+| Engine oil viscosity | SAE 5W-30 preferred. 10W-30 above -18 °C (0 °F) |
+| Coolant | Toyota Long Life Coolant or an equal ethylene glycol coolant. 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater |
+| Automatic transmission | ATF D-II or Dexron III (Dexron II). Drain and refill: up to 3.5 L (3.7 qt) |
+| Transfer | Gear oil GL-4 or GL-5, SAE 75W-90. 1.3 L (1.4 qt) |
+| Front differential | Hypoid gear oil GL-5. 1.7 L (1.8 qt) |
+| Rear differential | Hypoid gear oil GL-5. 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock |
+| Differential oil viscosity | SAE 90 above -18 °C (0 °F). SAE 80W or 80W-90 below |
+| Limited slip differential | Hypoid gear oil for limited slip differentials, GL-5 |
+| Brake fluid | DOT 3 (SAE J1703 or FMVSS No. 116) |
+| Power steering fluid | ATF Dexron II or III |
+| Wheel bearings and propeller shafts | Lithium base wheel bearing grease, NLGI No. 2 |
+| Front drive shaft thrust bushings | Synthetic oil and lithium soap base chassis grease, NLGI No. 1 |
+| Fuel | Premium unleaded, 91 octane or higher. 87 octane for a short time if there is no premium. Tank: 96 L (25.4 gal) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 242 and 243](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Engine and battery
+
+| Item | 1999 US truck |
+|---|---|
+| Engine | 2UZ-FE, V8, 4,664 cm³ (284.5 cu in). Bore and stroke 94.0 x 84.0 mm |
+| Valve clearance, engine cold | Intake 0.15 to 0.25 mm (0.006 to 0.010 in). Exhaust 0.25 to 0.35 mm (0.010 to 0.014 in) |
+| Spark plugs | Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in) |
+| Battery, open voltage at 20 °C (68 °F) | 12.6 to 12.8 V fully charged. 12.2 to 12.4 V half charged. 11.8 to 12.0 V discharged. Measure 20 minutes after you take out the key, with all lights off |
+| Battery charging rate | 5 A at most |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 242](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Brakes and steering
+
+| Item | 1999 US truck |
+|---|---|
+| Brake pad wear limit | 1.0 mm (0.04 in) |
+| Lining wear limit | 1.0 mm (0.04 in) |
+| Brake pedal free play | 1 to 6 mm (0.04 to 0.24 in) |
+| Brake pedal clearance when pressed with 490 N (110 lbf), engine running | At least 116 mm (4.6 in) |
+| Parking brake lever | 4 to 6 clicks with a pull of 196 N (44 lbf) |
+| Steering wheel free play | Less than 40 mm (1.6 in) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 243](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Size
+
+| Item | 1999 US truck |
+|---|---|
+| Length | 4,890 mm (192.5 in) |
+| Width | 1,940 mm (76.4 in) |
+| Height, empty truck | 1,875 mm (73.8 in) |
+| Wheelbase | 2,850 mm (112.2 in) |
+| Front tread | 1,620 mm (63.8 in) |
+| Rear tread | 1,615 mm (63.6 in) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 241](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
 
 ## System by system
 
@@ -167,10 +356,76 @@ The 3D model draws these parts as the 1999 part, an estimate. The part number an
 - **Differs on a 1999.** The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no display. The part number and the steps here are for the 2006 radio with navigation. Parts: Radio receiver. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
 - **Differs on a 1999.** The 1999 owner's manual shows an air conditioning panel with three dials. The part number here is for the 2006 panel, which goes with navigation. Parts: A/C control assembly. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
 
+## 1999 part numbers
+
+Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.
+
+Seen on 2026-12-29. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+
+| Part | 1999 | 2006 |
+|---|---|---|
+| Air cleaner element | 17801-50040 | 17801-50040 |
+| Air flow meter | 22204-75020 | 22204-75030 |
+| Alternator | 27060-50250 | 27060-50360 |
+| Alternator brush holder | 27370-75060 | 27370-58460 |
+| Alternator pulley | 27411-50190 | 27411-46080 |
+| Brake master cylinder and booster | 47050-60010 | 47050-60043 |
+| Camshaft position sensor | 19300-50020 | 19300-50010 |
+| Crankshaft position sensor | 90919-A5001 | 90919-05035 |
+| Drive belt | 90916-02586 | 90916-02585 |
+| Drive belt tensioner | 16620-0W101 | 16620-0W101 |
+| Engine coolant temperature sensor | 89422-20010 | 89422-33030 |
+| Front brake disc | 43512-60171 | 43512-60171 |
+| Front brake pads | 04465-60220 | 04465-60230 |
+| Front bumper cover | 52119-6B920 | 52119-60918 |
+| Front hub adjusting nut | 43521-60011 | 43521-60011 |
+| Front shock absorber | 48511-69585 | 48510-69127 |
+| Front washer motor | 85330-35070 | 85330-35070 |
+| Front wheel center cap | 42603-60250 | 42603-60671 |
+| Fuel filter | 23300-50090 | 23300-50090 |
+| Fuel pump | 23221-66040 | 23220-50160 |
+| Headlamp cover to hood seal | 53183-60071 | 53183-60071 |
+| Headlight assembly | left 81050-60072, right 81010-60072 | left 81170-60B10, right 81130-60B20 |
+| Headlight dimmer switch | 84140-33020 | 84140-33020 |
+| Ignition coils | 90919-02230 | 90919-02249 |
+| Knock sensor | 89615-22030 | 89615-20090 |
+| No.1 vehicle speed sensor | 83181-12020 | 83181-12020 |
+| Oil filter | 90915-YZZD3 | 90915-YZZD3 |
+| Oil filter bracket | 15609-50100 | 15609-50100 |
+| Radiator | 16400-50360 | 16400-50290 |
+| Radiator cap | 16401-67150 | 16401-67150 |
+| Radiator grille emblem | 75311-60090 | 90975-02076 |
+| Radiator hose, lower | 16572-50150 | 16572-50150 |
+| Radiator hose, upper | 16571-50150 | 16571-50150 |
+| Rear brake disc | 42431-60281 | 42431-60281 |
+| Rear brake pads | 04466-60070 | 04466-60070 |
+| Rear bumper cover | 52159-6A914 | 52159-60907 |
+| Rear shock absorber | 48531-69835 | 48530-69145 |
+| Rear wheel center cap | 42603-60250 | 42603-60671 |
+| Rear wiper motor and link | 85080-60170 | 85080-60170 |
+| Spare tire carrier | 51900-60194 | 51900-60194 |
+| Spark plugs | 90080-91180 | 90919-01210 |
+| Starter brush holder | 28140-54380 | 28140-54380 |
+| Starter drive housing | 28110-50070 | no number |
+| Starter motor | 28100-50070-84 | 28100-50101 |
+| Starter pinion | 28011-50060 | 28011-50100 |
+| Steering wheel pad screw | 45188-60010 | 45188-60010 |
+| Thermostat | 90916-03100 | 90916-03100 |
+| Thermostat gasket | 16346-50010 | 16346-50010 |
+| Throttle body | 22030-50142 | 22030-50200 |
+| Throttle body gasket | 22271-50042 | 22271-50050 |
+| Tie rod end | left 45047-69100, right 45046-69195 | left 45047-69115, right 45046-69205 |
+| Timing belt | 13568-09070 | 13568-09070 |
+| Timing belt idler No.1 | 13505-0F010 | 13505-50030 |
+| Timing belt idler No.2 | 13503-0F010 | 13503-50011 |
+| Timing belt tensioner | 13540-50030 | 13540-50030 |
+| Water pump | 16100-09201 | 16100-09201 |
+| Water pump gasket | 16271-0F010 | 16271-50010 |
+
 ## Not settled yet
 
 - No repair step, torque or part number was compared with the 1999 repair manual (RM661U).
-- No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.
+- No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The fuse map is the 2006 one. The 1999 fuse list comes from the owner's manual, which names no relay and no wire.
 - The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.
 - The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.
 - Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.
@@ -201,5 +456,6 @@ The 3D model draws these parts as the 1999 part, an estimate. The part number an
 - [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/)
 - [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/)
 - [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/)
+- [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
 
 Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.
