@@ -212,7 +212,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7439768}, {"f": "inside.glb.gz", "n": 9649234}, {"f": "inside2.glb.gz", "n": 9369121}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7436356}, {"f": "inside.glb.gz", "n": 9634950}, {"f": "inside2.glb.gz", "n": 9365574}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19230,9 +19230,12 @@ const Y99 = {
   },
   {
    "k": "step",
-   "fit": "absent",
-   "note": "Toyota's photos of 1998 to 2001 trucks show no side steps.",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure shows running boards as an available accessory, so only a truck with the accessory has side steps. Toyota's press photos of 1998 to 2001 trucks show none. The whole truck leaves them out.",
    "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
      "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
