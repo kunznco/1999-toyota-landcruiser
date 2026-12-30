@@ -7,7 +7,7 @@ The rotor lead lengths, casting details and trim are estimates.
 """
 import math
 import numpy as np
-from lc_lib import part,loft,tube,cut,pipe,fillet
+from lc_lib import part,loft,tube,cut,pipe,fillet,resample
 from lc_frame import turn,rrect
 from lc_mat import DARK,BLACK,CHROME,RUBBER,STEEL,SATIN,mat
 from lc_column import p,AX as D,UP as V,LEFT as U
@@ -53,7 +53,8 @@ def rim(leather):
         return [polar(190+(16.06+relief)*math.cos(k),t,(16.34+.4*relief)*math.sin(k))
             for k in np.linspace(0,T,24,endpoint=False)]
     loft('rim',[hoop(t) for t in np.linspace(0,T,133)],leather,G,caps=False)
-    for angle,upper in [(.054,True),(math.pi-.054,True),(-math.pi/2-.52,False),(-math.pi/2+.52,False)]:
+    low=.715 if Y99 else .52                # 1999: the lower spokes stand further apart. An estimate from photos of a US truck of the 1998 model year
+    for angle,upper in [(.054,True),(math.pi-.054,True),(-math.pi/2-low,False),(-math.pi/2+low,False)]:
         rows=[]
         if upper:
             sections=[(86,28,-16.2,4.94),(102,29,-16.7,5.47),
@@ -64,6 +65,9 @@ def rim(leather):
             sections=[(68,24,-26,12),(89,22,-25,13),(101,21,-23,11),
               (116,19,-21.5,10.25),(125,17,-19,8.2),(137,14,-5,13),
               (157,15,-2,15),(172,20,-1,16),(184,28,0,15)]
+            # 1999: the pad is larger, so the spoke stays below it and rises at its corner
+            if Y99: sections=[(68,24,-26,12),(101,21,-26,12),(128,20,-25,12),(143,19,-23,12),
+                (149,18.5,-14,14),(156,18.5,-5,15),(170,21,-1,16),(184,29,0,15)]
         for a,w,h,d in sections:
             rows.append([polar(a,angle+u/a,h+z)for u,z in rrect(-w,w,-d,d,min(d*.72,w*.78),4)])
         loft('padded spoke',rows,leather,G,sharp=50)
@@ -180,6 +184,9 @@ def pad(leather):
         half=[(0,67),(53,64),(93,56),(123,42),(128.3,26),(124,18),
               (109,6),(97,-7),(88,-22),(83,-37),(80.8,-55),(82,-73),
               (86,-86),(83,-90),(70,-100),(49,-104),(24,-102),(0,-99)]
+        # 1999: a larger pad with an arched top and nearly straight sides. An estimate from the same photos
+        if Y99: half=[(0,68),(40,66),(75,60),(108,48),(127,38),(134,25),(132,9),(122,-9),(115.5,-30),
+                      (112.5,-60),(109,-88),(101,-103),(85,-110.5),(50,-113),(0,-113.6)]
         poly=fillet(np.array(half+[(-a,b)for a,b in half[-2:0:-1]],float),5,4)
         def contour(t,k):
             return [p(a*k,b*k,t)for a,b in poly]
@@ -188,6 +195,12 @@ def pad(leather):
              (19.14,.67),(19.67,.55))],leather,G,sharp=58)
         loft('pad seam',[contour(t,k)for t,k in ((-10,.936),(-9.64,.966),
              (-8.6,.968),(-8.5,.936))],FELT,G)
+        if Y99:                             # the line across the pad below the mark
+            def height(x,y):
+                k=max((abs(a*y-b*x)<1.5*math.hypot(a,b) and a*x+b*y>0)*math.hypot(x,y)/math.hypot(a,b) for a,b in resample(poly,1.))
+                return float(np.interp(k,[.55,.67,.79,.891,.948,.979],[19.67,19.14,17.96,15.2,11.4,6.25]))
+            xs=np.linspace(-90,90,37)
+            pipe('pad line',[p(x,-31+2*(x/90)**2,height(x,-31+2*(x/90)**2)+.02) for x in xs],.45,FELT,G,6,step=5)
         turn('closed cover',p(0,-3,-14),D,[(-3,.36),(-3,37),(-2.6,40),
               (-.72,42.6),(6,42.6),(6,.36)],CASING,38)
         for s in (-1,1):
@@ -196,8 +209,8 @@ def pad(leather):
             drill(p(s*54,0,-31.4),s*U,3.16,-9,9,ear,n=18)
         block('horn terminal',43,36,-11.75,9.34,10.93,5.84,CASING)
         from lc_detail import emblem
-        emblem('em',p(0,22,20.5),66,leather if Y99 else CHROME,G,U,V)      # 1999: the mark is pressed into the pad, with no bright emblem. From the 1999 brochure
-        ctl.label('SRS AIRBAG',p(0,-42,20.1),4.3,56,ctl.PRINT,-U,V)
+        emblem('em',p(0,14 if Y99 else 22,19.9 if Y99 else 20.5),70 if Y99 else 66,leather if Y99 else CHROME,G,U,V)      # 1999: the mark is pressed into the pad, with no bright emblem. From the 1999 brochure
+        ctl.label('SRS AIRBAG',p(0,-64 if Y99 else -42,20 if Y99 else 20.1),4.3,56,ctl.PRINT,-U,V)
         for a in (1,-1):
             pipe('horn mark',[p(a*x,y,19.97)for x,y in
                  ((0,-54.3),(2.2,-54.3),(3.6,-53),(5,-52.6),(5,-55.9),

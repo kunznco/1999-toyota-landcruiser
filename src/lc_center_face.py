@@ -6,7 +6,7 @@ profiles follow the photographed LHD truck. Setbacks are estimates.
 """
 import numpy as np
 import math
-from lc_lib import loft,mesh,box,tube,cut,lathe_x,fillet,ccw,offset,triangulate
+from lc_lib import loft,mesh,box,tube,cut,lathe_x,fillet,ccw,offset,triangulate,resample
 from lc_mat import mat,BLACK,RUBBER,SATIN,STEEL
 from lc_frame import rrect
 import lc_controls as ctl
@@ -91,12 +91,14 @@ def outlets():
     # The air passage continues to the back flange. A black light trap
     # behind the movable vanes lies inside the throat.
     vent=[(129,1066),(176,1066),(173,1132),(164,1168),(154,1178),(129,1178)]
+    if Y99: vent=[(129,1066),(175.4,1066),(175,1096),(172.6,1122),(168,1144),(161.5,1159),(152.5,1169.5),(142,1175),(129,1177)]      # 1999: the outer end is round, as the panel is
     for o in face('duct through port',vent,-52,9,BLACK,4.75,.54,True):cut(o)
     outline=ccw(fillet(np.array(vent,float),4.75,6))
     def mouth(r):
         u,v=offset(outline,r),offset(outline,-r)
         return u if np.ptp(u[:,0])<np.ptp(v[:,0]) else v
     vmask=lambda z:float(np.interp(z,[1066,1132,1168,1178],[176,173,164,154]))
+    if Y99: vmask=lambda z:float(np.interp(z,[1066,1096,1122,1144,1159,1169.5,1175],[175.4,175,172.6,168,161.5,152.5,142]))
     for s in (1,-1):
         side='L' if s>0 else 'R'
         def p(y,z,d):return (XF(z)+d,y,z)
@@ -107,7 +109,7 @@ def outlets():
         face('light trap',vent,-39.6,-38.72,INNER,4.7,.27,side)
         for y in (135,143,151,159,167):
             rows=[]
-            for z in np.linspace(1068.4,np.interp(y,[135,151,159,167],[1174.2,1174.2,1167,1142]),7):
+            for z in np.linspace(1068.4,np.interp(y,[135,143,151,159,167],[1173.5,1171.5,1167.5,1160,1143] if Y99 else [1174.2,1174.2,1174.2,1167,1142]),7):
                 rows.append([p(y+a,z,d)for a,d in
                         ((-.65,-12.9),(-.6,-31),(0,-33.3),(.63,-31),(.67,-12.74),(.04,-12.1))])
             loft('direction vane',rows,INNER,G,mirror=side,sharp=43)
@@ -138,7 +140,7 @@ def outlets():
 
 # Locations estimated from the front-view pointers in the control
 # chapter. The separate pad chapter gives different clip counts.
-TABS=[(132,1186),(176.21,1148),(177.5,1060),(132,1038),(165.4,958),(132,928)]
+TABS=[(132,1186),(173 if Y99 else 176.21,1148),(177.5,1060),(132,1038),(165.4,958),(132,928)]
 
 def cut_slots(shell,s,upper):
     for y,z in TABS:
@@ -170,13 +172,21 @@ def knob99(name,y,z,d,r,h,cap=GUN):
 def frame99():
     # The surround of the radio and the clock strip. It takes the place of the 2006 display frame.
     face('backing',rect(-119.94,119.94,1094.45,1194),-40,-33.5,LINER,5)
-    bezel=roundrect(0,119.9,1094.42,1194.11,5.6)
-    port=roundrect(0,97,1098.4,1190.2,5)
+    def arched(w,lo,top,r):
+        # The frame reaches up to the arched top of the panel
+        import lc_stack as stack
+        y0,z0=np.array(stack.TOP99).T
+        half=[(w,lo+r),*[(w-r+r*math.cos(a),lo+r-r*math.sin(a)) for a in np.linspace(.2,math.pi/2,6)]]
+        crown=[(y,float(np.interp(abs(y),y0,z0))-top) for y in np.linspace(-w,w,31)]
+        side=np.linspace(lo+r,crown[0][1],22)[1:-1]
+        return np.array([(-w,z) for z in side[::-1]]+[(-y,z) for y,z in half]+[(y,z) for y,z in half[::-1]]+[(w,z) for z in side]+crown[::-1])
+    bezel=arched(119.9,1094.42,.9,5.6)
+    port=resample(roundrect(0,97,1098.4,1190.2,5),4.5)
     def d(y,z):
         return .05+.62*(1-(y/120.)**2)+np.minimum(3.48,np.maximum(0,(z-1173)*.21))
     front('radio frame',bezel,[port],d,GUN)
-    reveal('framed edge',[(bezel,d),(roundrect(0,120.47,1094.4,1194.55,4.9),-1.4),
-           (roundrect(0,120.47,1094.4,1194.55,4.9),-31),(bezel,-37)],GUN)
+    lip=arched(120.47,1094.4,.4,4.9)
+    reveal('framed edge',[(bezel,d),(lip,-1.4),(lip,-31),(bezel,-37)],GUN)
     reveal('radio return',[(port,d),(port,-24)],LINER)
     face('clock base',rect(-120.28,120.28,1036.2,1094.1),-30,0,GUN,4.1,1.42)
     face('clock',[(-94,1050.3),(94,1050.3),(98,1051.7),
