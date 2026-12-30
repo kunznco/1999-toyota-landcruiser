@@ -9,7 +9,8 @@ def mat(name, col, metal=0, rough=.5, coat=0, trans=0, ior=1.5, emit=None, alpha
     m.diffuse_color = c[:3]+[alpha]; m.metallic = metal; m.roughness = rough; return m
 # 1999: Riverrock Green Mica, one of the eight colors in the 1999 brochure, which lists no silver. The value is an estimate from the brochure
 PAINT = mat('Paint', (88,96,80) if Y99 else (166,169,172), .85, .3, 1)
-PAINT2 = mat('Lower trim paint', (124,121,117), .8, .36, .8)
+# 1999: the bumpers and the side moldings of a Riverrock Green truck are a dark gray-green. An estimate from the photos in the 1999 brochure.
+PAINT2 = mat('Lower trim paint', (78,82,74) if Y99 else (124,121,117), .8, .36, .8)
 BLACK = mat('Black trim', (14,14,15), 0, .45)
 GLOSSBLK = mat('Black window frame', (9,9,10), 0, .22, .3)
 RUBBER = mat('Rubber', (17,17,18), 0, .82)
