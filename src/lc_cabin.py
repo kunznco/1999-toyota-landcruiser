@@ -382,15 +382,24 @@ def dash():
         cut(face('switch opening',rect(134,168,937,1019),-59,-6,BLACK,3,1,'L')[0])
         if not Y99: cut(face('lamp opening',rect(135,167,991,1017),-49,-9,BLACK,2,1,'R')[0])      # 1999: no lamp for the passenger airbag beside the right vent. View B in OM60850U names none
         for c in box('lead exit',(1037,108,1009),(1073,157,1030),BLACK,G,2,True): cut(c)
-        for z,r,w in ((947,6,13),(970,6,13),(1001,8,16)):
+        # 1999: two switches, the hazard switch above the one for the center differential lock (OM60850U, view B). The antenna switch is in the clock strip
+        for z,r,w in ((960,7.7,14.2),(1001,11.5,13.5)) if Y99 else ((947,6,13),(970,6,13),(1001,8,16)):
             cut(face('switch recess',rect(151-w,151+w,z-r,z+r),-18,12,BLACK,r-.7,1,'L')[0])
         center.outlets()
         center.clips()
         if not Y99: face('airbag lamp', rect(139,167,994,1014), -2, 4, BLACK, 7, 1.5, 'R')
     stack.panel_switch(XF)
-    for label,z in (('Center differential lock switch',947),('Antenna switch knob',970),('Hazard warning switch knob',1001)):
-        with part(label,A,'traced',20,out=(1,0,0),move=stack.SW1):
-            if z==1001:
+    for label,z in (('Center differential lock switch',960 if Y99 else 947),('Antenna switch knob',970),('Hazard warning switch knob',1001)):
+        with part(label,A,'traced',20,out=(1,0,0),move='' if Y99 and z==970 else stack.SW1):
+            if Y99 and z==970:
+                center.antenna99()
+            elif Y99 and z==1001:
+                face('hazard switch',rect(138.1,163.9,990.1,1011.9),-3,4,BLACK,4,1.5)
+                face('hazard mark',[(143.6,994.8),(158.4,994.8),(151,1007.4)],3,4.6,RED,1,.4)
+            elif Y99:
+                face('oval switch',rect(137.4,164.6,z-7.1,z+7.1),-5,4,BLACK,6.4,1.4)
+                ctl.stack_key(z)
+            elif z==1001:
                 face('hazard switch',rect(135.6,166.4,993.6,1008.4),-3,4,BLACK,6,1.5)
                 face('hazard mark',[(145,997),(157,997),(151,1006)],3,4.6,RED,1,.4)
             else:
@@ -508,9 +517,10 @@ def console():
             seats06.heater_switch(s,L,top,zc)
         top('rear lid', [(1404,-108),(1494,-108),(1494,79),(1404,79)], 5, 9.5, BLACK, 8)
     with part('Shift lever knob', A, 'traced', 25, 'threads on', '', (0, 0, 1)):
-        tube('kn', [(1207,41,956),(1204,41,966),(1201,41,985),(1197,41,1010),(1193,41,1030),(1190,41,1040),(1189,41,1045)], [11,14,18,21.5,21.5,16,6], BLEA, G, 22, False, (1, 1.15))
-        ctl.lever_stitch([(1207,41,956,11),(1204,41,966,14),(1201,41,985,18),(1197,41,1010,21.5),(1193,41,1030,21.5),(1190,41,1040,16)])
-        tube('ferrule',[(1208,41,948),(1207,41,957)],[10,11],SATIN,G,24)
+        if Y99: lc_shift.knob99()                  # 1999: a tall leather knob with a flat top, the lock release button and the overdrive switch on the driver's side
+        else: tube('kn', [(1207,41,956),(1204,41,966),(1201,41,985),(1197,41,1010),(1193,41,1030),(1190,41,1040),(1189,41,1045)], [11,14,18,21.5,21.5,16,6], BLEA, G, 22, False, (1, 1.15))
+        if not Y99: ctl.lever_stitch([(1207,41,956,11),(1204,41,966,14),(1201,41,985,18),(1197,41,1010,21.5),(1193,41,1030,21.5),(1190,41,1040,16)])
+        if not Y99: tube('ferrule',[(1208,41,948),(1207,41,957)],[10,11],SATIN,G,24)
     with part('Shift lever', A, 'estimated', 30, '6 bolts', '8.3', (0,0,1),
               'Front console panel; Transmission shift control rod'):
         lc_shift.automatic_lever(zfloor)

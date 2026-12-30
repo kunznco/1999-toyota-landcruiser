@@ -286,7 +286,7 @@ const inspectionViews = {
     p => /^(Diagnostic connector|Connector I|Cowl side junction block|Junction block No.5|Ground point I[FG]|Dash wire|Column wire|AHC control|Translate ECU|Skid control ECU|Tilt and telescopic ECU|AHC main relay|Gateway ECU|Steering (main|column)|Dash panel|Brake pedal|Accelerator pedal|Front floor panel|Engine room No.2 wire, left)/.test(p.d.part), 'Lower dash and kick trim removed.'],
   locks: ['Center lock switch · C28', [1299,169,1000], [1094,151,981], 34,
     p=>/^(Center register|Integration control|Center cluster integration|Center differential lock switch|Hazard warning switch knob|Antenna switch knob|Radio receiver|Center lower cluster finish panel|Multi-display|A\/C control assembly)/.test(p.d.part),
-    'Navigation bezel, driver side. The lower button is the center differential lock. Above it are the antenna rocker and hazard switch.'],
+    'Driver side. The lower button is the center differential lock, and the hazard switch is above it. The antenna switch is in the strip with the clock.'],
   switchlead: ['C28 and the two register leads', [681,300,1110], [1013,8,967], 32,
     p=>/^(Center cluster integration|Center differential lock switch|Hazard warning switch knob|Antenna switch knob|Integration control|Instrument panel wire, to C28)/.test(p.d.part),
     'With navigation. C28 is on the long lead from the board below the radio. The two short leads connect to the registers. Use the EWD for pin numbering. The lead shapes are approximate.'],

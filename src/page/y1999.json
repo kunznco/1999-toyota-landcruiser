@@ -792,7 +792,7 @@
   {
    "k": "radio",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no display. The part number and the steps here are for the 2006 radio with navigation.",
+   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no navigation display. The strip below the radio has one display for the clock and the outside temperature. The model draws the strip as a part of the radio. The part number and the steps here are for the 2006 radio with navigation.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -869,6 +869,61 @@
    "names": [
     "Steering wheel",
     "Steering wheel pad (airbag)"
+   ]
+  },
+  {
+   "k": "antsw",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows the power antenna switch in the strip below the radio, at the left of the clock. On the 2006 truck it is below the left center vent. The model draws it as on a 1999. The part number here is for the 2006 key.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ]
+   ],
+   "names": [
+    "Antenna switch knob"
+   ]
+  },
+  {
+   "k": "panelsw",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows two switches below the left center vent: the emergency flasher switch, and the center differential lock switch below it. The model draws them so. Their shape is an estimate from the 1999 brochure and from photos of a 1998 truck. The part numbers here are those of the 2006 truck.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026"
+    ]
+   ],
+   "names": [
+    "Hazard warning switch knob",
+    "Center differential lock switch"
+   ]
+  },
+  {
+   "k": "shiftknob",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows two buttons on the driver's side of the knob: the lock release button at the top and the overdrive switch below it. The model draws the knob so. Its shape is an estimate from photos of a 1998 truck. The part number here is for the 2006 knob.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026"
+    ]
+   ],
+   "names": [
+    "Shift lever knob"
    ]
   }
  ],
