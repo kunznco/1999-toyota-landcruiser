@@ -84,12 +84,8 @@ function index() {
     const records=PIN[code], title=records[0][0];
     add('Connector',code,title,records.map(v=>v[1]+' '+v[0]).join(' '),()=>pinOpen(code),-.5);
   }
-  for(const [id,zone] of fusePos){
-    const f=fuseRow(id);
-    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1,'06');
-  }
-  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => f99Open(f.n), .4);
-  add('Reference', '1999 fuses', 'Positions, ratings and what each fuse feeds', 'fuse box list block kick panel blown 1999', () => f99Open(), 2);
+  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => fuseOpen(f.n), .4);
+  add('Reference', '1999 fuse map', 'Positions, ratings and what each fuse feeds', 'fuses box list block kick panel blown 1999', () => fuseOpen(), 2);
   add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest
