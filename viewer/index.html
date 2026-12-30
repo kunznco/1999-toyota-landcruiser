@@ -182,6 +182,13 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 .fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
 .y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
+#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p+button{min-height:40px;padding:4px 12px}
+#f99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#f99::backdrop{background:rgba(14,22,27,.5)}#f99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+#f99body{padding:4px 16px 16px;font-size:.9375rem}#f99body h2{margin:18px 0 6px}#f99body p{margin:0 0 8px;max-width:68ch}#f99body a{color:var(--ink)}#f99body summary{cursor:pointer;color:var(--soft)}
+.f99g{display:grid;gap:4px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}.f99g>div{display:flex;gap:4px}.f99g>div>*{flex:0 0 44px;min-width:0}.f99g>div>.gap{flex-basis:16px}.f99g button{display:grid;gap:1px;justify-items:center;min-height:44px;padding:5px 0 3px;background:var(--panel);border-radius:5px;color:var(--ink);font-variant-numeric:tabular-nums}.f99g button span{font-size:.69rem;line-height:1.4}.f99g button.none{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}.f99g button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
+.f99l{list-style:none;margin:8px 0 0;padding:0}.f99l li{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:2px 12px;padding:7px 6px;border-top:1px solid var(--line);scroll-margin-top:72px}.f99l li span{color:var(--soft)}.f99l li.on{background:var(--btn);outline:2px solid var(--act);outline-offset:-2px}
+@media (max-width:520px){.f99l li{grid-template-columns:1fr}.f99g{padding:6px 4px;gap:3px}.f99g>div{gap:2px}.f99g>div>*{flex:1 1 24px;max-width:44px}.f99g>div>.gap{flex:0 0 5px}.f99g button b{font-size:.875rem}.f99g button span{font-size:.625rem}}
+#ql [role=option] span.fit{display:inline-block;margin:2px 0 0;font-size:.8125rem}.wl .fit{margin:2px 0 0 28px;justify-self:start}
 #y99h{margin-top:10px}#y99w{flex:none;margin-inline-start:auto}#y99b{min-height:36px;padding:2px 10px;font-size:.875rem}#y99w+#repo{margin-inline-start:0}
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
@@ -254,9 +261,14 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
   <div class="th"><h1 id="svct">Service plan for a 1999</h1><button id="svcx" type="button">Close</button></div>
   <div id="svcbody"></div>
 </dialog>
+<dialog id="f99" aria-labelledby="f99t" closedby="any">
+  <div class="th"><h1 id="f99t">1999 fuses</h1><button id="f99x" type="button">Close</button></div>
+  <div id="f99body"></div>
+</dialog>
 <dialog id="fuseDialog" aria-labelledby="fuseTitle">
   <div class="fuseInner">
     <div class="pinHead"><h2 id="fuseTitle">Fuse map</h2><button id="fuseClose" type="button">Close</button></div>
+    <div id="fuse99" class="y99n df"></div>
     <div class="fuseBar">
       <label>Number or circuit<input type="search" id="fuseFilter" placeholder="AHC, 45, 7.5" autocomplete="off"></label>
       <label>Location<select id="fuseZone"></select></label>
@@ -18476,7 +18488,10 @@ const Y99 = {
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
   "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
-  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part."
+  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
+  "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
+  "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
+  "fuses": "The fuse map of this manual is the 2006 one. A 1999 has its fuses in other positions."
  },
  "glance": [
   {
@@ -18561,8 +18576,8 @@ const Y99 = {
   },
   {
    "k": "Electrical",
-   "v": "Engine immobilizer with transponder keys. OBD-II. Fuse boxes in the engine compartment and at the left kick panel.",
-   "note": "The 2006 has two more fuse boxes, and all wiring in this manual is 2006 wiring."
+   "v": "Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel.",
+   "note": "The list of 1999 fuses is below. The fuse map and all wiring in this manual are 2006 data."
   },
   {
    "k": "Not on a 1999",
@@ -18572,7 +18587,7 @@ const Y99 = {
   {
    "k": "Toyota books",
    "v": "Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U.",
-   "note": "The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription."
+   "note": "The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. Toyota's file for OM60850U prints the number OM60811U on its last page. Its file for OM60811U prints OM60793U. The fuse list and the specifications are the same in both files."
   },
   {
    "k": "Recalls",
@@ -18928,7 +18943,7 @@ const Y99 = {
  },
  "open": [
   "No repair step, torque or part number was compared with the 1999 repair manual (RM661U).",
-  "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.",
+  "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The fuse map is the 2006 one. The 1999 fuse list comes from the owner's manual, which names no relay and no wire.",
   "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.",
   "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
   "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
@@ -19269,6 +19284,763 @@ const Y99 = {
     "A/C control assembly"
    ]
   }
+ ],
+ "fuses": {
+  "intro": "A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.",
+  "none": "No circuit on a US 1999 truck",
+  "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
+  "old": "This map shows the fuse positions of the 2006 truck. A 1999 has its fuses in other positions, and some fuses differ.",
+  "src": [
+   [
+    "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246",
+    "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+   ]
+  ],
+  "boxes": [
+   {
+    "k": "link",
+    "n": "Engine compartment, small block",
+    "where": "On the driver's side of the engine compartment, next to the main block. It holds one small fuse and three large ones.",
+    "rows": [
+     [
+      1
+     ],
+     [
+      48
+     ],
+     [
+      49
+     ],
+     [
+      50
+     ]
+    ]
+   },
+   {
+    "k": "bay",
+    "n": "Engine compartment, main block",
+    "where": "On the driver's side of the engine compartment, under a lid. The spare fuses are in the lid. The relays sit in the middle of the block.",
+    "rows": [
+     [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      -1,
+      42,
+      43,
+      44
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      51
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      52
+     ],
+     [
+      10,
+      11,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      53
+     ],
+     [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      -1,
+      45,
+      46
+     ]
+    ]
+   },
+   {
+    "k": "kick",
+    "n": "Left kick panel",
+    "where": "Inside the truck, low on the driver's side by the door, behind a cover.",
+    "rows": [
+     [
+      21,
+      22,
+      23,
+      24,
+      47
+     ],
+     [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ],
+     [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    ]
+   }
+  ],
+  "list": [
+   {
+    "n": 1,
+    "name": "ALT-S",
+    "amps": 7.5,
+    "use": "Charging system"
+   },
+   {
+    "n": 2,
+    "name": "AM1 NO.2",
+    "amps": 20,
+    "use": "Starting system, turn signals, hazard flashers, and the fuses CIGAR, ECU-IG, MIRR and SRS"
+   },
+   {
+    "n": 3,
+    "name": "A.C",
+    "amps": 20,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 4,
+    "name": "POWER HTR",
+    "amps": 10,
+    "use": ""
+   },
+   {
+    "n": 5,
+    "name": "SEAT HTR",
+    "amps": 15,
+    "use": "Seat heaters"
+   },
+   {
+    "n": 6,
+    "name": "FUEL HTR",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 7,
+    "name": "MIR HTR",
+    "amps": 15,
+    "use": "Heaters of the outside mirrors"
+   },
+   {
+    "n": 8,
+    "name": "HEAD CLNER",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 9,
+    "name": "CDS FAN",
+    "amps": 20,
+    "use": "Electric cooling fan"
+   },
+   {
+    "n": 10,
+    "name": "EFI or ECD",
+    "amps": 20,
+    "use": "Fuel injection, emission control, fuel pump"
+   },
+   {
+    "n": 11,
+    "name": "HORN",
+    "amps": 10,
+    "use": "Horns"
+   },
+   {
+    "n": 12,
+    "name": "THROTTLE",
+    "amps": 15,
+    "use": "Electronic throttle control"
+   },
+   {
+    "n": 13,
+    "name": "RADIO",
+    "amps": 20,
+    "use": "Audio system"
+   },
+   {
+    "n": 14,
+    "name": "HAZ-TRN",
+    "amps": 15,
+    "use": "Hazard flashers, turn signals"
+   },
+   {
+    "n": 15,
+    "name": "AM2",
+    "amps": 30,
+    "use": "Starting system, fuel injection, and the fuse IGN"
+   },
+   {
+    "n": 16,
+    "name": "ECU-B1",
+    "amps": 10,
+    "use": "Door locks, power windows, rear wiper and washer, illuminated entry, remote control, power mirrors, gauges, air conditioning, automatic lights, theft deterrent"
+   },
+   {
+    "n": 17,
+    "name": "HEAD (LH-UPR)",
+    "amps": 20,
+    "use": "Left headlight, high beam"
+   },
+   {
+    "n": 18,
+    "name": "HEAD (RH-UPR)",
+    "amps": 20,
+    "use": "Right headlight, high beam"
+   },
+   {
+    "n": 19,
+    "name": "HEAD (LH-LWR)",
+    "amps": 10,
+    "use": "Left headlight, low beam, and the front fog lights"
+   },
+   {
+    "n": 20,
+    "name": "HEAD (RH-LWR)",
+    "amps": 10,
+    "use": "Right headlight, low beam"
+   },
+   {
+    "n": 21,
+    "name": "MIRR",
+    "amps": 10,
+    "use": "Power mirrors"
+   },
+   {
+    "n": 22,
+    "name": "SRS",
+    "amps": 15,
+    "use": "Airbags, seat belt pretensioners"
+   },
+   {
+    "n": 23,
+    "name": "CIGAR",
+    "amps": 15,
+    "use": "Cigarette lighter, audio system, power antenna"
+   },
+   {
+    "n": 24,
+    "name": "IGN",
+    "amps": 10,
+    "use": "Fuel injection, ABS, airbags, seat belt pretensioners, discharge warning light"
+   },
+   {
+    "n": 25,
+    "name": "DOME",
+    "amps": 10,
+    "use": "Interior lights, personal lights"
+   },
+   {
+    "n": 26,
+    "name": "AHC-IG",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 27,
+    "name": "DIFF",
+    "amps": 20,
+    "use": "Rear differential lock"
+   },
+   {
+    "n": 28,
+    "name": "GAUGE",
+    "amps": 15,
+    "use": "Gauges, warning lights and buzzer (not the discharge, open door and SRS lights), back-up lights, air conditioning, automatic transmission control, remote control, daytime running lights"
+   },
+   {
+    "n": 29,
+    "name": "WIPER",
+    "amps": 20,
+    "use": "Windshield wipers and washer, rear wiper and washer"
+   },
+   {
+    "n": 30,
+    "name": "I/UP",
+    "amps": 7.5,
+    "use": "Engine idle-up"
+   },
+   {
+    "n": 31,
+    "name": "FR FOG",
+    "amps": 15,
+    "use": "Front fog lights"
+   },
+   {
+    "n": 32,
+    "name": "STOP",
+    "amps": 15,
+    "use": "Stop lights, high mounted stop light"
+   },
+   {
+    "n": 33,
+    "name": "RR A.C",
+    "amps": 30,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 34,
+    "name": "DEFOG",
+    "amps": 20,
+    "use": "Rear window defogger"
+   },
+   {
+    "n": 35,
+    "name": "ECU-B",
+    "amps": 15,
+    "use": "Power tilt and telescopic steering, daytime running lights, theft deterrent"
+   },
+   {
+    "n": 36,
+    "name": "TAIL",
+    "amps": 15,
+    "use": "Tail lights, license plate lights, parking lights, instrument panel lights"
+   },
+   {
+    "n": 37,
+    "name": "AHC-B",
+    "amps": 15,
+    "use": ""
+   },
+   {
+    "n": 38,
+    "name": "OBD",
+    "amps": 10,
+    "use": "On-board diagnosis"
+   },
+   {
+    "n": 39,
+    "name": "RR HTR",
+    "amps": 10,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 40,
+    "name": "ECU-IG",
+    "amps": 15,
+    "use": "ABS, shift lock, power seats, power antenna, power tilt and telescopic steering"
+   },
+   {
+    "n": 41,
+    "name": "PWR OUTLET",
+    "amps": 15,
+    "use": "Power outlets"
+   },
+   {
+    "n": 42,
+    "name": "ABS NO.1",
+    "amps": 40,
+    "use": "ABS"
+   },
+   {
+    "n": 43,
+    "name": "AHC",
+    "amps": 50,
+    "use": ""
+   },
+   {
+    "n": 44,
+    "name": "ACC",
+    "amps": 50,
+    "use": "The fuse PWR OUTLET"
+   },
+   {
+    "n": 45,
+    "name": "ABS NO.2",
+    "amps": 40,
+    "use": "ABS"
+   },
+   {
+    "n": 46,
+    "name": "STARTER",
+    "amps": 30,
+    "use": "Starting system"
+   },
+   {
+    "n": 47,
+    "name": "POWER",
+    "amps": 40,
+    "use": "Door locks, power windows, moon roof, power seat, power tilt and telescopic steering"
+   },
+   {
+    "n": 48,
+    "name": "MAIN",
+    "amps": 100,
+    "use": ""
+   },
+   {
+    "n": 49,
+    "name": "ALT",
+    "amps": 140,
+    "use": "The fuses J/B NO.2, MIR HTR, AM1 NO.1, ACC, CDS FAN, HTR and ABS NO.1"
+   },
+   {
+    "n": 50,
+    "name": "J/B NO.2",
+    "amps": 100,
+    "use": "The fuses ECU-B, FR FOG, DEFOG, AHC-B, TAIL, STOP, DOME, POWER, OBD, RR A.C and RR HTR"
+   },
+   {
+    "n": 51,
+    "name": "AM1 NO.1",
+    "amps": 80,
+    "use": "Charging system, and the fuses AM1 NO.2, GAUGE, WIPER, DIFF, A.C and SEAT HTR"
+   },
+   {
+    "n": 52,
+    "name": "HTR",
+    "amps": 60,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 53,
+    "name": "GLOW",
+    "amps": 80,
+    "use": ""
+   }
+  ]
+ },
+ "specs": [
+  {
+   "h": "Bulbs",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 233",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Headlights, high beam",
+     "9005 (HB3), 60 W"
+    ],
+    [
+     "Headlights, low beam",
+     "9006 (HB4), 51 W"
+    ],
+    [
+     "Front fog lights",
+     "9006 (HB4), 51 W"
+    ],
+    [
+     "Front turn signal and front side marker",
+     "1157NA, 27/8 W, amber"
+    ],
+    [
+     "Parking lights",
+     "Wedge base, 5 W"
+    ],
+    [
+     "Rear turn signal",
+     "7440, 21 W"
+    ],
+    [
+     "Stop and tail lights",
+     "7443, 21/5 W"
+    ],
+    [
+     "Back-up lights",
+     "7440, 21 W"
+    ],
+    [
+     "License plate lights",
+     "Wedge base, 5 W"
+    ],
+    [
+     "Interior lights",
+     "Double end, 8 W"
+    ],
+    [
+     "Personal lights",
+     "Single end 5 W, or double end 8 W, by type"
+    ],
+    [
+     "Glove box light",
+     "Wedge base, 1.4 W"
+    ],
+    [
+     "Door courtesy lights",
+     "Wedge base, 3 W"
+    ],
+    [
+     "Vanity lights",
+     "Double end, 1.5 W"
+    ]
+   ]
+  },
+  {
+   "h": "Tires and loads",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 244",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Tire pressure, normal driving",
+     "220 kPa (32 psi) front and rear"
+    ],
+    [
+     "Tire pressure, trailer towing",
+     "220 kPa (32 psi) front, 240 kPa (35 psi) rear"
+    ],
+    [
+     "Tire and wheel",
+     "P275/70R16 114S on 16 x 8JJ"
+    ],
+    [
+     "Wheel nuts",
+     "131 N·m (96.6 ft·lbf)"
+    ],
+    [
+     "Occupants and luggage, most",
+     "590 kg (1,300 lb), or 562 kg (1,240 lb) with the third seats"
+    ]
+   ]
+  },
+  {
+   "h": "Trailer towing",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 172 and 173",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Trailer with cargo, most",
+     "2,948 kg (6,500 lb)"
+    ],
+    [
+     "Sway control device",
+     "Needed over 907 kg (2,000 lb)"
+    ],
+    [
+     "Truck, load and trailer together, most",
+     "5,625 kg (12,400 lb)"
+    ],
+    [
+     "Tongue load, weight carrying hitch",
+     "9 to 11 % of the trailer weight, at most 295 kg (650 lb)"
+    ],
+    [
+     "Tongue load, weight distributing hitch",
+     "15 % of the trailer weight, at most 442 kg (975 lb)"
+    ],
+    [
+     "Other limits",
+     "The hitch maker's rating, and the GVWR and GAWR on the label of the truck"
+    ]
+   ]
+  },
+  {
+   "h": "Fluids and greases",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 242 and 243",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Engine oil",
+     "API SJ \"Energy-Conserving\" or ILSAC multigrade. 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without"
+    ],
+    [
+     "Coolant",
+     "Toyota Long Life Coolant or an equal ethylene glycol coolant. 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater"
+    ],
+    [
+     "Automatic transmission",
+     "ATF D-II or Dexron III (Dexron II). Drain and refill: up to 3.5 L (3.7 qt)"
+    ],
+    [
+     "Transfer",
+     "Gear oil GL-4 or GL-5, SAE 75W-90. 1.3 L (1.4 qt)"
+    ],
+    [
+     "Front differential",
+     "Hypoid gear oil GL-5. 1.7 L (1.8 qt)"
+    ],
+    [
+     "Rear differential",
+     "Hypoid gear oil GL-5. 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock"
+    ],
+    [
+     "Differential oil viscosity",
+     "SAE 90 above -18 °C (0 °F). SAE 80W or 80W-90 below"
+    ],
+    [
+     "Limited slip differential",
+     "Hypoid gear oil for limited slip differentials, GL-5"
+    ],
+    [
+     "Brake fluid",
+     "DOT 3 (SAE J1703 or FMVSS No. 116)"
+    ],
+    [
+     "Power steering fluid",
+     "ATF Dexron II or III"
+    ],
+    [
+     "Wheel bearings and propeller shafts",
+     "Lithium base wheel bearing grease, NLGI No. 2"
+    ],
+    [
+     "Front drive shaft thrust bushings",
+     "Synthetic oil and lithium soap base chassis grease, NLGI No. 1"
+    ],
+    [
+     "Fuel",
+     "Premium unleaded, 91 octane or higher. 87 octane for a short time if there is no premium. Tank: 96 L (25.4 gal)"
+    ]
+   ]
+  },
+  {
+   "h": "Engine and battery",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 242",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Engine",
+     "2UZ-FE, V8, 4,664 cm³ (284.5 cu in). Bore and stroke 94.0 x 84.0 mm"
+    ],
+    [
+     "Valve clearance, engine cold",
+     "Intake 0.15 to 0.25 mm (0.006 to 0.010 in). Exhaust 0.25 to 0.35 mm (0.010 to 0.014 in)"
+    ],
+    [
+     "Spark plugs",
+     "Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in)"
+    ],
+    [
+     "Battery, open voltage at 20 °C (68 °F)",
+     "12.6 to 12.8 V fully charged. 12.2 to 12.4 V half charged. 11.8 to 12.0 V discharged. Measure 20 minutes after you take out the key, with all lights off"
+    ],
+    [
+     "Battery charging rate",
+     "5 A at most"
+    ]
+   ]
+  },
+  {
+   "h": "Brakes and steering",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 243",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Brake pad wear limit",
+     "1.0 mm (0.04 in)"
+    ],
+    [
+     "Lining wear limit",
+     "1.0 mm (0.04 in)"
+    ],
+    [
+     "Brake pedal free play",
+     "1 to 6 mm (0.04 to 0.24 in)"
+    ],
+    [
+     "Brake pedal clearance when pressed with 490 N (110 lbf), engine running",
+     "At least 116 mm (4.6 in)"
+    ],
+    [
+     "Parking brake lever",
+     "4 to 6 clicks with a pull of 196 N (44 lbf)"
+    ],
+    [
+     "Steering wheel free play",
+     "Less than 40 mm (1.6 in)"
+    ]
+   ]
+  },
+  {
+   "h": "Size",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 241",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Length",
+     "4,890 mm (192.5 in)"
+    ],
+    [
+     "Width",
+     "1,940 mm (76.4 in)"
+    ],
+    [
+     "Height, empty truck",
+     "1,875 mm (73.8 in)"
+    ],
+    [
+     "Wheelbase",
+     "2,850 mm (112.2 in)"
+    ],
+    [
+     "Front tread",
+     "1,620 mm (63.8 in)"
+    ],
+    [
+     "Rear tread",
+     "1,615 mm (63.6 in)"
+    ]
+   ]
+  }
  ]
 }
 , FIT = {same: ['Same on a 1999', 'ok'], check: ['2006 data, not checked for 1999', ''], differs: ['Differs on a 1999', 'df'], option: ['Only with the option', 'df'], absent: ['Not on a 1999', 'no']};
@@ -19294,9 +20066,11 @@ function fitOpen(k) {
     sys.append(li);
   }
   open.append(...Y99.open.map(t => MK('li', t)));
+  const fb = MK('button', 'Open the 1999 fuse list'), fh = MK('h2', '1999 fuses'), sh = MK('h2', '1999 specifications'), specs = [sh, MK('p', E.specs)]; fb.type = 'button'; fb.onclick = () => f99Open(); fh.id = 'y99-fuses'; sh.id = 'y99-specs'; fh.style.scrollMarginTop = sh.style.scrollMarginTop = '72px';
+  for (const g of Y99.specs) { const l = MK('dl'), s = MK('details'); for (const [a, b] of g.rows) l.append(MK('dt', a), MK('dd', b)); s.append(MK('summary', 'Source'), fitSources(g.src)); specs.push(MK('h3', g.h), l, s); }
   const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
   const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => g.fit !== 'absent').map(count)); left.append(...Y99.parts.filter(g => g.fit === 'absent').map(count));
-  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fb, ...specs, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
 // Y99.parts, by part name or by group. An entry with the fit differs is a part that the model draws as the 1999 part: only its card changes.
@@ -19306,8 +20080,26 @@ function fitOpen(k) {
 const P99 = new Map(); for (const g of Y99.parts) { for (const n of g.names || []) P99.set(n, g); for (const n of g.groups || []) P99.set('group '+n, g); }
 const fitPart = p => P99.get(p.d.part) || P99.get('group '+p.d.asm);
 const gone99 = p => (fitPart(p) || {}).fit === 'absent' && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
+// ---- the 1999 fuses, from the 1999 owner's manual. The fuse map of the page stays the 2006 one
+const F99 = Y99.fuses, f99label = f => `#${f.n} · ${f.name} · ${f.amps} A`, f99box = n => F99.boxes.find(b => b.rows.some(r => r.includes(n)));
+function f99Pick(n, go) { for (const e of $('f99body').querySelectorAll('[data-n]')) { const on = +e.dataset.n === n; if (e.tagName === 'BUTTON') e.setAttribute('aria-pressed', on); else { e.classList.toggle('on', on); if (on && go) e.scrollIntoView({block: 'center'}); } } }
+function f99Open(n) {
+  const o = [MK('p', F99.intro)];
+  for (const b of F99.boxes) {
+    const g = MK('div', '', 'f99g'), u = MK('ul', '', 'f99l'); g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Fuse positions, '+b.n);
+    for (const r of b.rows) { const w = MK('div'); for (const i of r) { if (i < 1) { w.append(MK('span', '', i ? 'gap' : '')); continue; } const f = F99.list[i-1], c = MK('button'); c.type = 'button'; c.dataset.n = i; c.title = f99label(f)+' · '+(f.use || F99.none); c.setAttribute('aria-label', c.title); c.setAttribute('aria-pressed', false); if (!f.use) c.className = 'none'; c.append(MK('b', String(i)), MK('span', f.amps+'A')); c.onclick = () => f99Pick(i, true); w.append(c); } g.append(w); }
+    for (const i of b.rows.flat().filter(x => x > 0).sort((x, y) => x-y)) { const f = F99.list[i-1], l = MK('li'); l.dataset.n = i; l.append(MK('b', f99label(f)), MK('span', f.use || F99.none)); u.append(l); }
+    o.push(MK('h2', b.n), MK('p', b.where), g, u);
+  }
+  const s = MK('details'); s.append(MK('summary', 'Source'), fitSources(F99.src)); o.push(MK('p', F99.grid, 'soft'), s); $('f99body').replaceChildren(...o);
+  if (!$('f99').open) $('f99').showModal(); if (n) f99Pick(+n, true); else $('f99').scrollTop = 0;
+}
+// a wire of a system that a 1999 does not have, or with a part that a 1999 does not have at one end
+let G99 = null; const gone99Names = () => { if (G99) return G99; const s = new Set(parts.filter(p => (fitPart(p) || {}).fit === 'absent').flatMap(p => [pid(p), p.d.part])); if (parts.length) G99 = s; return s; };
+const wire99 = (w, k) => !!(k && fitOf(k).fit === 'absent') || [w.a, w.b].some(u => gone99Names().has((WU[u] || [])[1]));
 function fitInit() {
   $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
+  { const b = MK('button', '1999 fuses'); b.type = 'button'; b.onclick = () => f99Open(); $('fuse99').replaceChildren(MK('b', FIT.differs[0]), MK('p', F99.old), b); $('f99x').onclick = () => $('f99').close(); if (!('closedBy' in HTMLDialogElement.prototype)) $('f99').addEventListener('click', e => { if (e.target === $('f99')) $('f99').close(); }); }
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
   for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close();
 }
@@ -21157,7 +21949,7 @@ function wireText() {
     const path=w.k.length?' through '+w.k.map(wlong).join(', '):'';
     const {runs,missing}=wireRuns(w);
     const location=missing?' Part of this route has no modeled loom.':!runs.length?' Both ends are at this block. The orange marker locates the block.':'';
-    text=(w.s?w.s+' · ':'')+colors+'. From '+WU[w.a][0]+', '+w.p+path+' to '+WU[w.b][0]+', '+w.e+'.'+(w.note?' '+w.note:'')+location;
+    text=(w.s?w.s+' · ':'')+colors+'. From '+WU[w.a][0]+', '+w.p+path+' to '+WU[w.b][0]+', '+w.e+'.'+(w.note?' '+w.note:'')+location+(wire99(w,SY)?' '+Y99.edition.wire:'');
   }
   $('wplain').hidden=!w; $('wplain').textContent=w?plainWire(w):'';
   $('wsay').textContent=text; $('wsay').classList.toggle('soft',!!w);
@@ -21641,7 +22433,7 @@ const plugWords = code => {                                              // the 
   const m = /^(.+?) and (.+?)(?: \((.+)\))?$/.exec(t); return m ? `Joins the ${low(m[1])} and the ${low(m[2])}.${m[3] ? ` You find it here: ${low(m[3])}.` : ''}` : `Plug of the ${low(t)}.`;
 };
 const swatch = w => { const s = MK('i', '', 'sw'), l = wireSwatches(w)[0]; if (l) { const [a, b] = l.split('-').map(q => (WC[q] || WC.GR)[1]); s.style.background = b ? `linear-gradient(${a} 0 34%,${b} 34% 66%,${a} 66%)` : a; } else s.classList.add('no'); s.setAttribute('aria-hidden', 'true'); return s; };
-const wireRow = (e, f) => { const l = MK('li'), b = MK('button'), t = MK('span', plainWire(e.w)); b.type = 'button'; const c = wireSwatches(e.w)[0]; if (c) t.append(MK('small', cap(wname(c)))); b.append(swatch(e.w), t); b.onclick = f || (() => wireOpen(e)); l.append(b); return l; };
+const wireRow = (e, f) => { const l = MK('li'), b = MK('button'), t = MK('span', plainWire(e.w)); b.type = 'button'; const c = wireSwatches(e.w)[0]; if (c) t.append(MK('small', cap(wname(c)))); b.append(swatch(e.w), t); b.onclick = f || (() => wireOpen(e)); if (wire99(e.w, e.k)) b.append(MK('span', FIT.absent[0], 'fit no')); l.append(b); return l; };
 function wireOpen(e) { jump = true; stopApart(); nav(e.k); openTab('wire'); wireSet(e.c, true); wirePick(e.i); if (innerWidth < 900) scrollTo(0, 0); }
 function wirePick(i) { ww = ww === i ? -1 : i; wire3d(); wireText(); }
 function wireList(h, l, note) {                                          // a short list, the rest folded
@@ -27193,14 +27985,15 @@ const SAME = {rotor: 'disc', rotors: 'disc', shock: 'absorber', shocks: 'absorbe
 const norm = t => t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''), words = t => norm(t).split(/[^a-z0-9./-]+/).filter(Boolean), SKIP = new Set(['the', 'a', 'of', 'how', 'do', 'i', 'to', 'is', 'my', 'for', 'and', 'in', 'on']);
 let QX = [], qQR = [], qi = -1, qt = 0;
 function index() {
-  const add = (k, t, s, kw, f, b = 0) => QX.push({k, t, s, a: words(t), w: words(kw), f, b});
+  const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
   add('System', 'Whole truck', '', 'home overview', wholeTruck); add('System', 'Suspension', 'Arms, springs, shock absorbers', 'torsion bar height', () => nav('sus'));
   for (const [k, D] of Object.entries(VW)) {
-    add('System', D.n, '', D.h, () => nav(k), 1);
-    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2);
-    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1);
-    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); });
-    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }); }
+    const y = fitOf(k).fit === 'absent' ? 'no' : '';                      // a system that a 1999 does not have: its entries get the tag
+    add('System', D.n, '', D.h, () => nav(k), 1, y);
+    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2, y);
+    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1, y);
+    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0, y);
+    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }, 0, y || (C.l.length && C.l.every(w => wire99(w)) ? 'no' : '')); }
   }
   for (const a of AREAS) {
     add('Area', a.name, a.groups.map(g => g.n).join(', '), a.kw, () => browse(a.id), 2);
@@ -27216,11 +28009,14 @@ function index() {
   }
   for(const [id,zone] of fusePos){
     const f=fuseRow(id);
-    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1);
+    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1,'06');
   }
+  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => f99Open(f.n), .4);
+  add('Reference', '1999 fuses', 'Positions, ratings and what each fuse feeds', 'fuse box list block kick panel blown 1999', () => f99Open(), 2);
+  add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest
-  const add = (k, t, s, kw, f, b = 0) => QX.push({k, t, s, a: words(t), w: words(kw), f, b});
+  const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
   const synonyms = {
     'Solar sensor':'A18 sunload sun sensor solar radiation A/C code 21 windshield',
     'Automatic light control sensor':'A31 automatic lights headlamp headlight sun sensor windshield',
@@ -27246,7 +28042,7 @@ function indexParts() {                                                  // the 
     add('Part',label(p),[p.d.asm,n].filter(Boolean).join(', '),kw.join(' '),()=>{
       goPart(p);
       if(innerWidth>=900)$('part').scrollIntoView({block:'nearest'});
-    });
+    },0,(fitPart(p)||{}).fit==='absent'?'no':'');
     if(alt.length)QX[QX.length-1].also=new Set(alt.map(x=>x.toLowerCase().replaceAll('-','')));
   }
 }
@@ -27274,7 +28070,7 @@ function lookup(t) {
 function results() {
   const t = $('q').value.trim(), {l, all} = lookup(t), K = {}; l.forEach(r => { (K[r.e.k] ||= []).push(r); }); qQR = []; qi = -1; const box = [], best = g => Math.max(...g.map(r => r.s));
   if (t && !l.length) box.push(MK('li', 'Nothing found. Try fewer words, a trouble code or a plug pin such as E5-21.', 'g')); else if (t && !all) box.push(MK('li', 'No result has all the words. These are close.', 'g'));
-  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
+  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', e.y === 'no' ? FIT.absent[0] : '2006 map', 'fit '+(e.y === 'no' ? 'no' : 'df'))); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
   if (t && !parts.length) box.push(MK('li', 'Parts are added when the 3D model is ready.', 'g'));
   $('ql').replaceChildren(...box); $('ql').scrollTop = 0; listOpen(!!t); if (qQR.length) mark(0); clearTimeout(qt); qt = setTimeout(() => { $('qs').textContent = t ? `${qQR.length} results` : ''; }, 700);
 }

@@ -9,6 +9,7 @@ This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](h
 - A mark shows how a system or a repair fits a 1999: same on a 1999, differs on a 1999, not on a 1999, or only with an option. With no mark, nobody compared the 2006 data with a 1999 source yet.
 - Each mark on a system has a note and its sources.
 - [What differs on a 1999](knowledge/1999-DIFFERENCES.md) lists them all, with the facts of a 1999 truck at a glance.
+- The 1999 fuse list and the 1999 owner values (bulbs, fluids, tire pressures, towing limits) come from the 1999 owner's manual, each with its page. The search marks the trouble codes, circuits, wires and parts that a 1999 does not have.
 - The [service plan for a 1999](knowledge/1999-SERVICE.md) says what Toyota asks for at each mileage. Type the miles on the truck, and the page shows the next stop and opens each repair.
 - The page keeps a copy of itself on the phone or computer after the first visit, about 30 MB. Then the manual opens with no network, and it can be added to the home screen.
 - The service plan keeps your miles and your done marks in your browser only. A button removes them.

@@ -20,7 +20,19 @@ out = ['# What differs on a 1999', '', E['intro'], '', '> **Warning:** ' + E['wa
        'This file is made from `src/page/y1999.json`. Change the data there, then run `python3 -X utf8 src/knowledge/y1999_md.py`.', '',
        '## A 1999 at a glance', '', '| Item | 1999 US truck | Note |', '|---|---|---|']
 out += [f"| {g['k']} | {g['v']} | {g.get('note', '')} |" for g in Y['glance']]
-out += ['', '## System by system', '']
+F = Y['fuses']
+out += ['', '## 1999 fuses', '', F['intro'], '']
+for b in F['boxes']:
+    out += ['### ' + b['n'], '', b['where'], '', '| No. | Fuse | Rating | What it feeds |', '|---|---|---|---|']
+    for n in sorted(x for r in b['rows'] for x in r if x > 0):
+        f = F['list'][n - 1]
+        out.append(f"| {f['n']} | {f['name']} | {f['amps']} A | {f['use'] or F['none']} |")
+    out.append('')
+out += ['Source: ' + ' · '.join(source(s) for s in F['src']), '', '## 1999 specifications', '', E['specs'], '']
+for g in Y['specs']:
+    out += ['### ' + g['h'], '', '| Item | 1999 US truck |', '|---|---|'] + [f'| {a} | {b} |' for a, b in g['rows']]
+    out += ['', 'Source: ' + ' · '.join(source(s) for s in g['src']), '']
+out += ['## System by system', '']
 order = sorted(NAMES, key=lambda k: Y['systems'].get(k, {}).get('fit') == 'absent')
 for k in order:
     S = Y['systems'].get(k, {'fit': 'check'})

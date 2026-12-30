@@ -62,14 +62,15 @@ const SAME = {rotor: 'disc', rotors: 'disc', shock: 'absorber', shocks: 'absorbe
 const norm = t => t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''), words = t => norm(t).split(/[^a-z0-9./-]+/).filter(Boolean), SKIP = new Set(['the', 'a', 'of', 'how', 'do', 'i', 'to', 'is', 'my', 'for', 'and', 'in', 'on']);
 let QX = [], qQR = [], qi = -1, qt = 0;
 function index() {
-  const add = (k, t, s, kw, f, b = 0) => QX.push({k, t, s, a: words(t), w: words(kw), f, b});
+  const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
   add('System', 'Whole truck', '', 'home overview', wholeTruck); add('System', 'Suspension', 'Arms, springs, shock absorbers', 'torsion bar height', () => nav('sus'));
   for (const [k, D] of Object.entries(VW)) {
-    add('System', D.n, '', D.h, () => nav(k), 1);
-    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2);
-    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1);
-    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); });
-    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }); }
+    const y = fitOf(k).fit === 'absent' ? 'no' : '';                      // a system that a 1999 does not have: its entries get the tag
+    add('System', D.n, '', D.h, () => nav(k), 1, y);
+    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2, y);
+    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1, y);
+    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0, y);
+    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }, 0, y || (C.l.length && C.l.every(w => wire99(w)) ? 'no' : '')); }
   }
   for (const a of AREAS) {
     add('Area', a.name, a.groups.map(g => g.n).join(', '), a.kw, () => browse(a.id), 2);
@@ -85,11 +86,14 @@ function index() {
   }
   for(const [id,zone] of fusePos){
     const f=fuseRow(id);
-    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1);
+    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1,'06');
   }
+  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => f99Open(f.n), .4);
+  add('Reference', '1999 fuses', 'Positions, ratings and what each fuse feeds', 'fuse box list block kick panel blown 1999', () => f99Open(), 2);
+  add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest
-  const add = (k, t, s, kw, f, b = 0) => QX.push({k, t, s, a: words(t), w: words(kw), f, b});
+  const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
   const synonyms = {
     'Solar sensor':'A18 sunload sun sensor solar radiation A/C code 21 windshield',
     'Automatic light control sensor':'A31 automatic lights headlamp headlight sun sensor windshield',
@@ -115,7 +119,7 @@ function indexParts() {                                                  // the 
     add('Part',label(p),[p.d.asm,n].filter(Boolean).join(', '),kw.join(' '),()=>{
       goPart(p);
       if(innerWidth>=900)$('part').scrollIntoView({block:'nearest'});
-    });
+    },0,(fitPart(p)||{}).fit==='absent'?'no':'');
     if(alt.length)QX[QX.length-1].also=new Set(alt.map(x=>x.toLowerCase().replaceAll('-','')));
   }
 }
@@ -143,7 +147,7 @@ function lookup(t) {
 function results() {
   const t = $('q').value.trim(), {l, all} = lookup(t), K = {}; l.forEach(r => { (K[r.e.k] ||= []).push(r); }); qQR = []; qi = -1; const box = [], best = g => Math.max(...g.map(r => r.s));
   if (t && !l.length) box.push(MK('li', 'Nothing found. Try fewer words, a trouble code or a plug pin such as E5-21.', 'g')); else if (t && !all) box.push(MK('li', 'No result has all the words. These are close.', 'g'));
-  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
+  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', e.y === 'no' ? FIT.absent[0] : '2006 map', 'fit '+(e.y === 'no' ? 'no' : 'df'))); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
   if (t && !parts.length) box.push(MK('li', 'Parts are added when the 3D model is ready.', 'g'));
   $('ql').replaceChildren(...box); $('ql').scrollTop = 0; listOpen(!!t); if (qQR.length) mark(0); clearTimeout(qt); qt = setTimeout(() => { $('qs').textContent = t ? `${qQR.length} results` : ''; }, 700);
 }
