@@ -13,7 +13,7 @@ function pnText(p) {
   return [where,e.x,'Check the VIN and fitted equipment before ordering.'].filter(Boolean).join(' ');
 }
 function card(p) {
-  $('pl').hidden = !p; if (!p) return; const n = pnOf(p), e = PN[p.d.part] || {}, s = document.createElement('span'); s.className = 'num'; s.textContent = n;
-  $('pln').textContent = p.d.part; $('pls').textContent = [p.d.side ? p.d.side[0].toUpperCase()+p.d.side.slice(1)+' side' : '', p.d.asm].filter(Boolean).join(', '); $('plp').replaceChildren(...(n ? [e.in ? `Part of the ${e.in}, number ` : 'Toyota part number ', s] : [e.in ? 'Part of the '+e.in+'. See Part details.' : 'No number selected. See Part details.']));
+  $('pl').hidden = !p; if (!p) return; const n9 = pn99(p), n = n9 || pnOf(p), e = n9 ? {} : PN[p.d.part] || {}, s = document.createElement('span'); s.className = 'num'; s.textContent = n;
+  $('pln').textContent = p.d.part; $('pls').textContent = [p.d.side ? p.d.side[0].toUpperCase()+p.d.side.slice(1)+' side' : '', p.d.asm].filter(Boolean).join(', '); $('plp').replaceChildren(...(n ? [e.in ? `Part of the ${e.in}, number ` : n9 ? 'Toyota part number for a 1999 ' : 'Toyota part number for a 2006 ', s] : [e.in ? 'Part of the '+e.in+'. See Part details.' : 'No number selected. See Part details.']));
   $('pld').onclick = () => { document.body.classList.add('part'); if (innerWidth < 900) scrollTo({top: $('part').getBoundingClientRect().top+scrollY-stage.clientHeight, behavior: calm.matches ? 'auto' : 'smooth'}); else $('part').closest('aside').scrollTop = 0; };
 }

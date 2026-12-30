@@ -493,8 +493,9 @@ def tail():
     from lc_mat import mat as newmat
     prism=newmat('Clear prismatic lens',(205,211,214),.54,.23)
     zb = ((1016,1088),(936,1006),(815,926))
-    # 1999 lamps have bulbs: a clear band at the top, an amber turn signal band below it and a red lamp below that. The shape comes from photos of 1998 to 2002 trucks of other markets (Wikimedia Commons), so it is not confirmed for a US truck.
-    if Y99: band('Reverse lamp outer', O, *zb[0], prism); band('Turn signal rear', O, *zb[1], AMBER); band('Reverse lamp inner', Il, *zb[0], prism); band('Tail lamp body inner turn', Il, *zb[1], AMBER)
+    # 1999 lamps have bulbs. The 1999 owner's manual gives the order in the body lamp, from the top: back-up light, rear turn signal light, stop and tail light. Toyota's 1999 brochure and a photo of the rear of a US truck show a clear band inside a red frame, an amber band below it and a red lamp below that, across the body lamp and the lamp in the back door. The heights of the bands are estimates from the photo.
+    z99 = ((1024,1074),(954,1010)); white = newmat('Clear back-up lens',(238,240,236),.1,.3)
+    if Y99: band('Reverse lamp outer', O, *z99[0], white, 14); band('Turn signal rear', O, *z99[1], AMBER, 14); band('Reverse lamp inner', Il, *z99[0], white, 14); band('Tail lamp body inner turn', Il, *z99[1], AMBER, 14)
     else: band('Turn signal rear', O, *zb[0], RED); band('Reverse lamp outer', O, *zb[1], prism); band('Reverse lamp inner', Il, *zb[1], prism)
     for lname, L, rows in (() if Y99 else (('outer', O, (840, 868, 896)), ('inner', Il, (840, 868, 896, 1034, 1062)))):
         V, F = [], []; k = 0; hexa = np.linspace(0, TAU, 20, endpoint=False); dome = ((7, 5), (6.8, 6.6), (5.6, 8), (3.4, 8.9))

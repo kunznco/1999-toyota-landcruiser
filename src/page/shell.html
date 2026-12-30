@@ -182,6 +182,13 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 .fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
 .y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
+#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p+button{min-height:40px;padding:4px 12px}
+#f99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#f99::backdrop{background:rgba(14,22,27,.5)}#f99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+#f99body{padding:4px 16px 16px;font-size:.9375rem}#f99body h2{margin:18px 0 6px}#f99body p{margin:0 0 8px;max-width:68ch}#f99body a{color:var(--ink)}#f99body summary{cursor:pointer;color:var(--soft)}
+.f99g{display:grid;gap:4px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}.f99g>div{display:flex;gap:4px}.f99g>div>*{flex:0 0 44px;min-width:0}.f99g>div>.gap{flex-basis:16px}.f99g button{display:grid;gap:1px;justify-items:center;min-height:44px;padding:5px 0 3px;background:var(--panel);border-radius:5px;color:var(--ink);font-variant-numeric:tabular-nums}.f99g button span{font-size:.69rem;line-height:1.4}.f99g button.none{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}.f99g button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
+.f99l{list-style:none;margin:8px 0 0;padding:0}.f99l li{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:2px 12px;padding:7px 6px;border-top:1px solid var(--line);scroll-margin-top:72px}.f99l li span{color:var(--soft)}.f99l li.on{background:var(--btn);outline:2px solid var(--act);outline-offset:-2px}
+@media (max-width:520px){.f99l li{grid-template-columns:1fr}.f99g{padding:6px 4px;gap:3px}.f99g>div{gap:2px}.f99g>div>*{flex:1 1 24px;max-width:44px}.f99g>div>.gap{flex:0 0 5px}.f99g button b{font-size:.875rem}.f99g button span{font-size:.625rem}}
+#ql [role=option] span.fit{display:inline-block;margin:2px 0 0;font-size:.8125rem}.wl .fit{margin:2px 0 0 28px;justify-self:start}
 #y99h{margin-top:10px}#y99w{flex:none;margin-inline-start:auto}#y99b{min-height:36px;padding:2px 10px;font-size:.875rem}#y99w+#repo{margin-inline-start:0}
 #y99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#y99::backdrop{background:rgba(14,22,27,.5)}#y99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #y99body{padding:4px 16px 16px;font-size:.9375rem}#y99body h2{margin:18px 0 6px}#y99body p{margin:0 0 8px;max-width:68ch}#y99body dl{display:grid;grid-template-columns:minmax(110px,28%) 1fr;gap:6px 12px;margin:0}#y99body dt{color:var(--soft)}#y99body dd{margin:0}#y99body small{color:var(--soft)}
@@ -254,9 +261,14 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
   <div class="th"><h1 id="svct">Service plan for a 1999</h1><button id="svcx" type="button">Close</button></div>
   <div id="svcbody"></div>
 </dialog>
+<dialog id="f99" aria-labelledby="f99t" closedby="any">
+  <div class="th"><h1 id="f99t">1999 fuses</h1><button id="f99x" type="button">Close</button></div>
+  <div id="f99body"></div>
+</dialog>
 <dialog id="fuseDialog" aria-labelledby="fuseTitle">
   <div class="fuseInner">
     <div class="pinHead"><h2 id="fuseTitle">Fuse map</h2><button id="fuseClose" type="button">Close</button></div>
+    <div id="fuse99" class="y99n df"></div>
     <div class="fuseBar">
       <label>Number or circuit<input type="search" id="fuseFilter" placeholder="AHC, 45, 7.5" autocomplete="off"></label>
       <label>Location<select id="fuseZone"></select></label>
@@ -521,7 +533,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
       <li>Fasteners: solid marks show fasteners in the model. Dashed marks show estimated places. Most counts come from Toyota manuals.</li>
       <li>Estimated: no drawing with a scale was found. Measure the truck before you make a part that must fit.</li>
       <li>Some small parts are plain shapes that show the place and rough size only.</li>
-      <li>Part numbers refer to the 2006 U.S. catalog. Some refer to the complete assembly. Confirm the VIN, installed options and build month before ordering. The exact month in 2005 is unknown.</li>
+      <li>A part number marked 1999 comes from Toyota's parts site for a 1999 truck. Every other part number refers to the 2006 U.S. catalog. Some refer to the complete assembly. Confirm the VIN, installed options and build month before ordering. The exact month in 2005 is unknown.</li>
       <li>Torque links identify steps, drawings and tables in the 2006 U.S. repair manual. Follow the complete procedure for tools, sequence, angles, seals and new hardware. An entry on hold needs current Toyota confirmation before work begins.</li>
       <li>The exploded view hides nearby parts to reveal your selection. Use the Repair tab for service instructions and sources.</li>
     </ul></details>
@@ -755,7 +767,7 @@ function pick(p) {
   selAt = null; if (AP && p !== AP.p && !AP.kit.has(p)) stopApart(); if (p !== seek) unseek();
   const was99 = sel && fitPart(sel); if (sel) paint(sel, false); sel = p; if (was99 || p && fitPart(p)) show(); $('info').hidden = $('acts').hidden = !p; $('hint').hidden = !!p; $('pname').textContent = p ? label(p) : 'No part selected'; $('what').textContent = p ? what(p.d.part) : ''; if (!p) document.body.classList.remove('part'); $$('#dia .el, #wdia .el').forEach(g => g.classList.toggle('on', !!p && (g.dataset.p === pid(p))));
   if (p) {
-    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, f99 = fitPart(p), rows = [[f99 && f99.fit === 'differs' ? 'Part number (2006)' : 'Part number', pnText(p)], ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
+    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, f99 = fitPart(p), rows = [...pnRows(p), ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
     const jointPage=jointReview(joint.p).source || jd.page;
     if (f99) rows.unshift(['On a 1999', (FIT[f99.fit] || FIT.absent)[0]+'. '+f99.note]);
     if (jointPage) rows.push(['Source', tqBook(jointPage)]); if (d.first) rows.push(['In the way', d.first.replaceAll(';', ',')]);

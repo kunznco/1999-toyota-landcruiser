@@ -7,8 +7,11 @@
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
-  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
-  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part."
+  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts. A 1999 does not have them, or it has them only with an option. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
+  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
+  "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
+  "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
+  "fuses": "The fuse map of this manual is the 2006 one. A 1999 has its fuses in other positions."
  },
  "glance": [
   {
@@ -93,8 +96,8 @@
   },
   {
    "k": "Electrical",
-   "v": "Engine immobilizer with transponder keys. OBD-II. Fuse boxes in the engine compartment and at the left kick panel.",
-   "note": "The 2006 has two more fuse boxes, and all wiring in this manual is 2006 wiring."
+   "v": "Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel.",
+   "note": "The list of 1999 fuses is below. The fuse map and all wiring in this manual are 2006 data."
   },
   {
    "k": "Not on a 1999",
@@ -104,7 +107,7 @@
   {
    "k": "Toyota books",
    "v": "Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U.",
-   "note": "The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription."
+   "note": "The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. Toyota's file for OM60850U prints the number OM60811U on its last page. Its file for OM60811U prints OM60793U. The fuse list and the specifications are the same in both files."
   },
   {
    "k": "Recalls",
@@ -460,7 +463,7 @@
  },
  "open": [
   "No repair step, torque or part number was compared with the 1999 repair manual (RM661U).",
-  "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.",
+  "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The fuse map is the 2006 one. The 1999 fuse list comes from the owner's manual, which names no relay and no wire.",
   "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.",
   "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
   "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
@@ -487,6 +490,9 @@
   [
    "Toyota 1999 scheduled maintenance guide",
    "https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf"
+  ],
+  [
+   "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
   ],
   [
    "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
@@ -542,6 +548,10 @@
   [
    "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
    "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+  ],
+  [
+   "Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser",
+   "https://autoparts.toyota.com/"
   ]
  ],
  "parts": [
@@ -725,9 +735,12 @@
   },
   {
    "k": "rack",
-   "fit": "absent",
-   "note": "Toyota's photos of 1998 to 2001 trucks show no roof rack, and the 1999 owner's manual names no roof luggage carrier. The 2006 owner's manual describes one.",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure shows a roof rack as an available accessory, so only a truck with the accessory has one. Toyota's press photos of 1998 to 2001 trucks show none, and the 1999 owner's manual names no roof luggage carrier. The whole truck leaves it out.",
    "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
      "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
@@ -801,5 +814,954 @@
     "A/C control assembly"
    ]
   }
- ]
+ ],
+ "fuses": {
+  "intro": "A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.",
+  "none": "No circuit on a US 1999 truck",
+  "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
+  "old": "This map shows the fuse positions of the 2006 truck. A 1999 has its fuses in other positions, and some fuses differ.",
+  "src": [
+   [
+    "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246",
+    "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+   ]
+  ],
+  "boxes": [
+   {
+    "k": "link",
+    "n": "Engine compartment, small block",
+    "where": "On the driver's side of the engine compartment, next to the main block. It holds one small fuse and three large ones.",
+    "rows": [
+     [
+      1
+     ],
+     [
+      48
+     ],
+     [
+      49
+     ],
+     [
+      50
+     ]
+    ]
+   },
+   {
+    "k": "bay",
+    "n": "Engine compartment, main block",
+    "where": "On the driver's side of the engine compartment, under a lid. The spare fuses are in the lid. The relays sit in the middle of the block.",
+    "rows": [
+     [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      -1,
+      42,
+      43,
+      44
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      51
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      52
+     ],
+     [
+      10,
+      11,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -1,
+      53
+     ],
+     [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      -1,
+      45,
+      46
+     ]
+    ]
+   },
+   {
+    "k": "kick",
+    "n": "Left kick panel",
+    "where": "Inside the truck, low on the driver's side by the door, behind a cover.",
+    "rows": [
+     [
+      21,
+      22,
+      23,
+      24,
+      47
+     ],
+     [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+     ],
+     [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    ]
+   }
+  ],
+  "list": [
+   {
+    "n": 1,
+    "name": "ALT-S",
+    "amps": 7.5,
+    "use": "Charging system"
+   },
+   {
+    "n": 2,
+    "name": "AM1 NO.2",
+    "amps": 20,
+    "use": "Starting system, turn signals, hazard flashers, and the fuses CIGAR, ECU-IG, MIRR and SRS"
+   },
+   {
+    "n": 3,
+    "name": "A.C",
+    "amps": 20,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 4,
+    "name": "POWER HTR",
+    "amps": 10,
+    "use": ""
+   },
+   {
+    "n": 5,
+    "name": "SEAT HTR",
+    "amps": 15,
+    "use": "Seat heaters"
+   },
+   {
+    "n": 6,
+    "name": "FUEL HTR",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 7,
+    "name": "MIR HTR",
+    "amps": 15,
+    "use": "Heaters of the outside mirrors"
+   },
+   {
+    "n": 8,
+    "name": "HEAD CLNER",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 9,
+    "name": "CDS FAN",
+    "amps": 20,
+    "use": "Electric cooling fan"
+   },
+   {
+    "n": 10,
+    "name": "EFI or ECD",
+    "amps": 20,
+    "use": "Fuel injection, emission control, fuel pump"
+   },
+   {
+    "n": 11,
+    "name": "HORN",
+    "amps": 10,
+    "use": "Horns"
+   },
+   {
+    "n": 12,
+    "name": "THROTTLE",
+    "amps": 15,
+    "use": "Electronic throttle control"
+   },
+   {
+    "n": 13,
+    "name": "RADIO",
+    "amps": 20,
+    "use": "Audio system"
+   },
+   {
+    "n": 14,
+    "name": "HAZ-TRN",
+    "amps": 15,
+    "use": "Hazard flashers, turn signals"
+   },
+   {
+    "n": 15,
+    "name": "AM2",
+    "amps": 30,
+    "use": "Starting system, fuel injection, and the fuse IGN"
+   },
+   {
+    "n": 16,
+    "name": "ECU-B1",
+    "amps": 10,
+    "use": "Door locks, power windows, rear wiper and washer, illuminated entry, remote control, power mirrors, gauges, air conditioning, automatic lights, theft deterrent"
+   },
+   {
+    "n": 17,
+    "name": "HEAD (LH-UPR)",
+    "amps": 20,
+    "use": "Left headlight, high beam"
+   },
+   {
+    "n": 18,
+    "name": "HEAD (RH-UPR)",
+    "amps": 20,
+    "use": "Right headlight, high beam"
+   },
+   {
+    "n": 19,
+    "name": "HEAD (LH-LWR)",
+    "amps": 10,
+    "use": "Left headlight, low beam, and the front fog lights"
+   },
+   {
+    "n": 20,
+    "name": "HEAD (RH-LWR)",
+    "amps": 10,
+    "use": "Right headlight, low beam"
+   },
+   {
+    "n": 21,
+    "name": "MIRR",
+    "amps": 10,
+    "use": "Power mirrors"
+   },
+   {
+    "n": 22,
+    "name": "SRS",
+    "amps": 15,
+    "use": "Airbags, seat belt pretensioners"
+   },
+   {
+    "n": 23,
+    "name": "CIGAR",
+    "amps": 15,
+    "use": "Cigarette lighter, audio system, power antenna"
+   },
+   {
+    "n": 24,
+    "name": "IGN",
+    "amps": 10,
+    "use": "Fuel injection, ABS, airbags, seat belt pretensioners, discharge warning light"
+   },
+   {
+    "n": 25,
+    "name": "DOME",
+    "amps": 10,
+    "use": "Interior lights, personal lights"
+   },
+   {
+    "n": 26,
+    "name": "AHC-IG",
+    "amps": 20,
+    "use": ""
+   },
+   {
+    "n": 27,
+    "name": "DIFF",
+    "amps": 20,
+    "use": "Rear differential lock"
+   },
+   {
+    "n": 28,
+    "name": "GAUGE",
+    "amps": 15,
+    "use": "Gauges, warning lights and buzzer (not the discharge, open door and SRS lights), back-up lights, air conditioning, automatic transmission control, remote control, daytime running lights"
+   },
+   {
+    "n": 29,
+    "name": "WIPER",
+    "amps": 20,
+    "use": "Windshield wipers and washer, rear wiper and washer"
+   },
+   {
+    "n": 30,
+    "name": "I/UP",
+    "amps": 7.5,
+    "use": "Engine idle-up"
+   },
+   {
+    "n": 31,
+    "name": "FR FOG",
+    "amps": 15,
+    "use": "Front fog lights"
+   },
+   {
+    "n": 32,
+    "name": "STOP",
+    "amps": 15,
+    "use": "Stop lights, high mounted stop light"
+   },
+   {
+    "n": 33,
+    "name": "RR A.C",
+    "amps": 30,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 34,
+    "name": "DEFOG",
+    "amps": 20,
+    "use": "Rear window defogger"
+   },
+   {
+    "n": 35,
+    "name": "ECU-B",
+    "amps": 15,
+    "use": "Power tilt and telescopic steering, daytime running lights, theft deterrent"
+   },
+   {
+    "n": 36,
+    "name": "TAIL",
+    "amps": 15,
+    "use": "Tail lights, license plate lights, parking lights, instrument panel lights"
+   },
+   {
+    "n": 37,
+    "name": "AHC-B",
+    "amps": 15,
+    "use": ""
+   },
+   {
+    "n": 38,
+    "name": "OBD",
+    "amps": 10,
+    "use": "On-board diagnosis"
+   },
+   {
+    "n": 39,
+    "name": "RR HTR",
+    "amps": 10,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 40,
+    "name": "ECU-IG",
+    "amps": 15,
+    "use": "ABS, shift lock, power seats, power antenna, power tilt and telescopic steering"
+   },
+   {
+    "n": 41,
+    "name": "PWR OUTLET",
+    "amps": 15,
+    "use": "Power outlets"
+   },
+   {
+    "n": 42,
+    "name": "ABS NO.1",
+    "amps": 40,
+    "use": "ABS"
+   },
+   {
+    "n": 43,
+    "name": "AHC",
+    "amps": 50,
+    "use": ""
+   },
+   {
+    "n": 44,
+    "name": "ACC",
+    "amps": 50,
+    "use": "The fuse PWR OUTLET"
+   },
+   {
+    "n": 45,
+    "name": "ABS NO.2",
+    "amps": 40,
+    "use": "ABS"
+   },
+   {
+    "n": 46,
+    "name": "STARTER",
+    "amps": 30,
+    "use": "Starting system"
+   },
+   {
+    "n": 47,
+    "name": "POWER",
+    "amps": 40,
+    "use": "Door locks, power windows, moon roof, power seat, power tilt and telescopic steering"
+   },
+   {
+    "n": 48,
+    "name": "MAIN",
+    "amps": 100,
+    "use": ""
+   },
+   {
+    "n": 49,
+    "name": "ALT",
+    "amps": 140,
+    "use": "The fuses J/B NO.2, MIR HTR, AM1 NO.1, ACC, CDS FAN, HTR and ABS NO.1"
+   },
+   {
+    "n": 50,
+    "name": "J/B NO.2",
+    "amps": 100,
+    "use": "The fuses ECU-B, FR FOG, DEFOG, AHC-B, TAIL, STOP, DOME, POWER, OBD, RR A.C and RR HTR"
+   },
+   {
+    "n": 51,
+    "name": "AM1 NO.1",
+    "amps": 80,
+    "use": "Charging system, and the fuses AM1 NO.2, GAUGE, WIPER, DIFF, A.C and SEAT HTR"
+   },
+   {
+    "n": 52,
+    "name": "HTR",
+    "amps": 60,
+    "use": "Air conditioning"
+   },
+   {
+    "n": 53,
+    "name": "GLOW",
+    "amps": 80,
+    "use": ""
+   }
+  ]
+ },
+ "specs": [
+  {
+   "h": "Bulbs",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 233",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Headlights, high beam",
+     "9005 (HB3), 60 W"
+    ],
+    [
+     "Headlights, low beam",
+     "9006 (HB4), 51 W"
+    ],
+    [
+     "Front fog lights",
+     "9006 (HB4), 51 W"
+    ],
+    [
+     "Front turn signal and front side marker",
+     "1157NA, 27/8 W, amber"
+    ],
+    [
+     "Parking lights",
+     "Wedge base, 5 W"
+    ],
+    [
+     "Rear turn signal",
+     "7440, 21 W"
+    ],
+    [
+     "Stop and tail lights",
+     "7443, 21/5 W"
+    ],
+    [
+     "Back-up lights",
+     "7440, 21 W"
+    ],
+    [
+     "License plate lights",
+     "Wedge base, 5 W"
+    ],
+    [
+     "Interior lights",
+     "Double end, 8 W"
+    ],
+    [
+     "Personal lights",
+     "Single end 5 W, or double end 8 W, by type"
+    ],
+    [
+     "Glove box light",
+     "Wedge base, 1.4 W"
+    ],
+    [
+     "Door courtesy lights",
+     "Wedge base, 3 W"
+    ],
+    [
+     "Vanity lights",
+     "Double end, 1.5 W"
+    ]
+   ]
+  },
+  {
+   "h": "Tires and loads",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 244",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Tire pressure, normal driving",
+     "220 kPa (32 psi) front and rear"
+    ],
+    [
+     "Tire pressure, trailer towing",
+     "220 kPa (32 psi) front, 240 kPa (35 psi) rear"
+    ],
+    [
+     "Tire and wheel",
+     "P275/70R16 114S on 16 x 8JJ"
+    ],
+    [
+     "Wheel nuts",
+     "131 N·m (96.6 ft·lbf)"
+    ],
+    [
+     "Occupants and luggage, most",
+     "590 kg (1,300 lb), or 562 kg (1,240 lb) with the third seats"
+    ]
+   ]
+  },
+  {
+   "h": "Trailer towing",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 172 and 173",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Trailer with cargo, most",
+     "2,948 kg (6,500 lb)"
+    ],
+    [
+     "Sway control device",
+     "Needed over 907 kg (2,000 lb)"
+    ],
+    [
+     "Truck, load and trailer together, most",
+     "5,625 kg (12,400 lb)"
+    ],
+    [
+     "Tongue load, weight carrying hitch",
+     "9 to 11 % of the trailer weight, at most 295 kg (650 lb)"
+    ],
+    [
+     "Tongue load, weight distributing hitch",
+     "15 % of the trailer weight, at most 442 kg (975 lb)"
+    ],
+    [
+     "Other limits",
+     "The hitch maker's rating, and the GVWR and GAWR on the label of the truck"
+    ]
+   ]
+  },
+  {
+   "h": "Fluids and greases",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 242 and 243",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Engine oil",
+     "API SJ \"Energy-Conserving\" or ILSAC multigrade. 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without"
+    ],
+    [
+     "Engine oil viscosity",
+     "SAE 5W-30 preferred. 10W-30 above -18 °C (0 °F)"
+    ],
+    [
+     "Coolant",
+     "Toyota Long Life Coolant or an equal ethylene glycol coolant. 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater"
+    ],
+    [
+     "Automatic transmission",
+     "ATF D-II or Dexron III (Dexron II). Drain and refill: up to 3.5 L (3.7 qt)"
+    ],
+    [
+     "Transfer",
+     "Gear oil GL-4 or GL-5, SAE 75W-90. 1.3 L (1.4 qt)"
+    ],
+    [
+     "Front differential",
+     "Hypoid gear oil GL-5. 1.7 L (1.8 qt)"
+    ],
+    [
+     "Rear differential",
+     "Hypoid gear oil GL-5. 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock"
+    ],
+    [
+     "Differential oil viscosity",
+     "SAE 90 above -18 °C (0 °F). SAE 80W or 80W-90 below"
+    ],
+    [
+     "Limited slip differential",
+     "Hypoid gear oil for limited slip differentials, GL-5"
+    ],
+    [
+     "Brake fluid",
+     "DOT 3 (SAE J1703 or FMVSS No. 116)"
+    ],
+    [
+     "Power steering fluid",
+     "ATF Dexron II or III"
+    ],
+    [
+     "Wheel bearings and propeller shafts",
+     "Lithium base wheel bearing grease, NLGI No. 2"
+    ],
+    [
+     "Front drive shaft thrust bushings",
+     "Synthetic oil and lithium soap base chassis grease, NLGI No. 1"
+    ],
+    [
+     "Fuel",
+     "Premium unleaded, 91 octane or higher. 87 octane for a short time if there is no premium. Tank: 96 L (25.4 gal)"
+    ]
+   ]
+  },
+  {
+   "h": "Engine and battery",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 242",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Engine",
+     "2UZ-FE, V8, 4,664 cm³ (284.5 cu in). Bore and stroke 94.0 x 84.0 mm"
+    ],
+    [
+     "Valve clearance, engine cold",
+     "Intake 0.15 to 0.25 mm (0.006 to 0.010 in). Exhaust 0.25 to 0.35 mm (0.010 to 0.014 in)"
+    ],
+    [
+     "Spark plugs",
+     "Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in)"
+    ],
+    [
+     "Battery, open voltage at 20 °C (68 °F)",
+     "12.6 to 12.8 V fully charged. 12.2 to 12.4 V half charged. 11.8 to 12.0 V discharged. Measure 20 minutes after you take out the key, with all lights off"
+    ],
+    [
+     "Battery charging rate",
+     "5 A at most"
+    ]
+   ]
+  },
+  {
+   "h": "Brakes and steering",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 243",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Brake pad wear limit",
+     "1.0 mm (0.04 in)"
+    ],
+    [
+     "Lining wear limit",
+     "1.0 mm (0.04 in)"
+    ],
+    [
+     "Brake pedal free play",
+     "1 to 6 mm (0.04 to 0.24 in)"
+    ],
+    [
+     "Brake pedal clearance when pressed with 490 N (110 lbf), engine running",
+     "At least 116 mm (4.6 in)"
+    ],
+    [
+     "Parking brake lever",
+     "4 to 6 clicks with a pull of 196 N (44 lbf)"
+    ],
+    [
+     "Steering wheel free play",
+     "Less than 40 mm (1.6 in)"
+    ]
+   ]
+  },
+  {
+   "h": "Size",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, page 241",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "rows": [
+    [
+     "Length",
+     "4,890 mm (192.5 in)"
+    ],
+    [
+     "Width",
+     "1,940 mm (76.4 in)"
+    ],
+    [
+     "Height, empty truck",
+     "1,875 mm (73.8 in)"
+    ],
+    [
+     "Wheelbase",
+     "2,850 mm (112.2 in)"
+    ],
+    [
+     "Front tread",
+     "1,620 mm (63.8 in)"
+    ],
+    [
+     "Rear tread",
+     "1,615 mm (63.6 in)"
+    ]
+   ]
+  }
+ ],
+ "pn": {
+  "seen": "2026-12-29",
+  "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.",
+  "src": [
+   [
+    "Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser",
+    "https://autoparts.toyota.com/"
+   ]
+  ],
+  "list": {
+   "Air cleaner element": {
+    "n": "17801-50040"
+   },
+   "Air flow meter": {
+    "n": "22204-75020"
+   },
+   "Alternator": {
+    "n": "27060-50250"
+   },
+   "Alternator brush holder": {
+    "n": "27370-75060"
+   },
+   "Alternator pulley": {
+    "n": "27411-50190"
+   },
+   "Brake master cylinder and booster": {
+    "n": "47050-60010"
+   },
+   "Camshaft position sensor": {
+    "n": "19300-50020"
+   },
+   "Crankshaft position sensor": {
+    "n": "90919-A5001"
+   },
+   "Drive belt": {
+    "n": "90916-02586"
+   },
+   "Drive belt tensioner": {
+    "n": "16620-0W101"
+   },
+   "Engine coolant temperature sensor": {
+    "n": "89422-20010"
+   },
+   "Front brake disc": {
+    "n": "43512-60171"
+   },
+   "Front brake pads": {
+    "n": "04465-60220"
+   },
+   "Front bumper cover": {
+    "n": "52119-6B920"
+   },
+   "Front hub adjusting nut": {
+    "n": "43521-60011"
+   },
+   "Front shock absorber": {
+    "n": "48511-69585",
+    "x": "Toyota lists the front shock absorbers as a set under this number."
+   },
+   "Front washer motor": {
+    "n": "85330-35070"
+   },
+   "Front wheel center cap": {
+    "n": "42603-60250"
+   },
+   "Fuel filter": {
+    "n": "23300-50090"
+   },
+   "Fuel pump": {
+    "n": "23221-66040"
+   },
+   "Headlamp cover to hood seal": {
+    "n": "53183-60071"
+   },
+   "Headlight assembly": {
+    "L": "81050-60072",
+    "R": "81010-60072"
+   },
+   "Headlight dimmer switch": {
+    "n": "84140-33020"
+   },
+   "Ignition coils": {
+    "n": "90919-02230"
+   },
+   "Knock sensor": {
+    "n": "89615-22030"
+   },
+   "No.1 vehicle speed sensor": {
+    "n": "83181-12020"
+   },
+   "Oil filter": {
+    "n": "90915-YZZD3"
+   },
+   "Oil filter bracket": {
+    "n": "15609-50100"
+   },
+   "Radiator": {
+    "n": "16400-50360"
+   },
+   "Radiator cap": {
+    "n": "16401-67150"
+   },
+   "Radiator grille emblem": {
+    "n": "75311-60090"
+   },
+   "Radiator hose, lower": {
+    "n": "16572-50150"
+   },
+   "Radiator hose, upper": {
+    "n": "16571-50150"
+   },
+   "Rear brake disc": {
+    "n": "42431-60281"
+   },
+   "Rear brake pads": {
+    "n": "04466-60070"
+   },
+   "Rear bumper cover": {
+    "n": "52159-6A914"
+   },
+   "Rear shock absorber": {
+    "n": "48531-69835",
+    "x": "Toyota lists the rear shock absorbers as a set under this number."
+   },
+   "Rear wheel center cap": {
+    "n": "42603-60250"
+   },
+   "Rear wiper motor and link": {
+    "n": "85080-60170"
+   },
+   "Spare tire carrier": {
+    "n": "51900-60194"
+   },
+   "Spark plugs": {
+    "n": "90080-91180"
+   },
+   "Starter brush holder": {
+    "n": "28140-54380"
+   },
+   "Starter drive housing": {
+    "n": "28110-50070"
+   },
+   "Starter motor": {
+    "n": "28100-50070-84",
+    "x": "Toyota lists a rebuilt starter under this number."
+   },
+   "Starter pinion": {
+    "n": "28011-50060"
+   },
+   "Steering wheel pad screw": {
+    "n": "45188-60010"
+   },
+   "Thermostat": {
+    "n": "90916-03100"
+   },
+   "Thermostat gasket": {
+    "n": "16346-50010"
+   },
+   "Throttle body": {
+    "n": "22030-50142"
+   },
+   "Throttle body gasket": {
+    "n": "22271-50042"
+   },
+   "Tie rod end": {
+    "L": "45047-69100",
+    "R": "45046-69195"
+   },
+   "Timing belt": {
+    "n": "13568-09070"
+   },
+   "Timing belt idler No.1": {
+    "n": "13505-0F010"
+   },
+   "Timing belt idler No.2": {
+    "n": "13503-0F010"
+   },
+   "Timing belt tensioner": {
+    "n": "13540-50030"
+   },
+   "Water pump": {
+    "n": "16100-09201"
+   },
+   "Water pump gasket": {
+    "n": "16271-0F010"
+   }
+  }
+ }
 }
