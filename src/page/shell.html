@@ -755,9 +755,9 @@ function pick(p) {
   selAt = null; if (AP && p !== AP.p && !AP.kit.has(p)) stopApart(); if (p !== seek) unseek();
   const was99 = sel && fitPart(sel); if (sel) paint(sel, false); sel = p; if (was99 || p && fitPart(p)) show(); $('info').hidden = $('acts').hidden = !p; $('hint').hidden = !!p; $('pname').textContent = p ? label(p) : 'No part selected'; $('what').textContent = p ? what(p.d.part) : ''; if (!p) document.body.classList.remove('part'); $$('#dia .el, #wdia .el').forEach(g => g.classList.toggle('on', !!p && (g.dataset.p === pid(p))));
   if (p) {
-    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, rows = [['Part number', pnText(p)], ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
+    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, f99 = fitPart(p), rows = [[f99 && f99.fit === 'differs' ? 'Part number (2006)' : 'Part number', pnText(p)], ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
     const jointPage=jointReview(joint.p).source || jd.page;
-    const f99 = fitPart(p); if (f99) rows.unshift(['On a 1999', (FIT[f99.fit] || FIT.absent)[0]+'. '+f99.note]);
+    if (f99) rows.unshift(['On a 1999', (FIT[f99.fit] || FIT.absent)[0]+'. '+f99.note]);
     if (jointPage) rows.push(['Source', tqBook(jointPage)]); if (d.first) rows.push(['In the way', d.first.replaceAll(';', ',')]);
     $('info').replaceChildren(...rows.flatMap(([a, b]) => { const t = document.createElement('dt'), e = document.createElement('dd'); t.textContent = a; e.textContent = b;
       if (a==='Source' && (/RM[0-9A-Z]{13}/.test(jointPage)||jointPage.split(/\s*·\s*/).some(k=>DOCS[k]))){

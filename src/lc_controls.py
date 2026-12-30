@@ -77,6 +77,130 @@ def bezel_label(text, y, z, d, size, width, color=INK):
 def ring(name, x, y, z, radius, gauge, color, arc=(0,T), sides=64):
     tube(name, [(x,y+radius*math.cos(t),z+radius*math.sin(t)) for t in np.linspace(*arc,sides+1)],gauge,color,G,7)
 
+def face06(x, zc, needle):
+    """The 2006 face: 5 speed selector, height control lamps in the tachometer."""
+    for sg,y in ((1,512),(-1,232)):
+        lathe_x('minor face',(x,y,zc-1),[(.31,1),(40,1),(40,0)], FACE,G,48)
+        ring('minor bezel',x+1.6,y,zc-1,39.7,.8,SATIN)
+        for h,labels in ((16,('19V','14','9') if sg>0 else ('H','','L')),(-16,('F','','E') if sg>0 else ('H','','C'))):
+            yc=y-7*sg
+            z=zc+h
+            for k,ang in enumerate(np.linspace(.59,-.59,9)):
+                c,s=math.cos(ang)*sg,math.sin(ang)
+                u=lambda r,d:(x+d,yc+r*c,z+r*s)
+                tube('tick',[u(14,1.5),u(17.7 if k%2==0 else 16,1.5)],.36 if k%2==0 else .24,INK,G,4)
+                if k%4==0 and labels[k//4]:
+                    label(labels[k//4],u(22,1.6),3.25,9,INK)
+            needle(yc,z,19,(-.42 if sg>0 else math.pi+.42),3)
+    box('selector bridge',(x,340,1096),(x+1.75,404,1166),DIAL,G,1)
+    for i,t in enumerate('PRNDL432'):
+        y=367 if i<5 else 377
+        z=[1158,1147.5,1137,1126.5,1105.5,1126.5,1116,1105.5][i]
+        lathe_x('indicator',(x,y,z),[(.05,2.3),(4.7,2.3),(4.8,1.8)],BLACK,G,16)
+        label(t,(x+2.65,y,z),4,6,GEAR if t=='P' else DIAL)
+    for y,speed in ((435,True),(309,False)):
+        radius=53
+        lathe_x('dial',(x,y,zc),[(.29,3.5),(radius,3.5),(radius,1.5),(.29,1.5)], FACE,G,80)
+        ring('rolled bezel',x+4.2,y,zc,radius,1.12,CHROME)
+        angle=lambda k: -.44+k*(math.pi+.83)
+        n=26 if speed else 35
+        for i in range(n+1):
+            t=angle(i/n)
+            at=lambda r,d:(x+d,y+r*math.cos(t),zc+r*math.sin(t))
+            major=i%(2 if speed else 5)==0
+            tube('gauge tick',[at(43 if major else 46.4,3.94),at(49,3.94)],.59 if major else .35,
+                 NEEDLE if not speed and i>=30 else GLOW,G,5)
+            if major:
+                label(str(i*5 if speed else i//5),at(37.4,4.12),5.25,11,GLOW)
+        if speed:
+            for v in range(20,201,20):
+                t=angle(v/1.609344/130)
+                label(str(v),at(26.8,4.1),3.15,7.5,BLUE)
+            label('MPH',(x+4.2,y+21,zc-17),3,11,GLOW)
+            label('km/h',(x+4.2,y-20,zc-12.5),2.5,9,BLUE)
+            box('odo window',(x+3.5,y-20,zc-32),(x+4.3,y+20,zc-24),LCD,G,.35)
+            label('ODO',(x+4.65,y+14,zc-28),2.6,8,PRINT)
+            lathe_x('reset',(x,y,zc-49),[(.1,17),(3.3,17),(4,15),(3.6,4)],BLACK,G,18)
+        else:
+            label('x1000RPM',(x+4.3,y+19,zc-16),2.65,20,INK)
+            label('HEIGHT CONTROL',(x+4.3,y-10,zc-16),2.4,25,INK)
+            for j,mode in enumerate(('HI','N','LO')):
+                label(mode,(x+4.2,y+5,zc-16-j*6),3.3,5.5,INK)
+                lathe_x('lamp',(x,y+11,zc-16-j*6),[(.1,4.2),(1.3,4.2),(1.3,3.6)],GEAR if j==1 else BLACK,G,10)
+            body=[(-6,0),(-4,1),(-2,3),(4,3),(6,0),(6,-1),(4,-1),(3,-2),(-2,-2),(-3,-1),(-6,-1),(-6,0)]
+            tube('height symbol',[(x+4.1,y-11+a,zc-24+b) for a,b in body],.45,INK,G,5)
+        needle(y,zc,46,angle(0),6.2)
+    for i in range(6):
+        y=351+i*8.4
+        box('tell-tale',(x+1,y-3,1171),(x+1.7,y+3,1177),PRINT,G,.28)
+    for y,d in ((364,-1),(380,1)):
+        p=[(-3,1),(0,1),(0,3),(3,0),(0,-3),(0,-1),(-3,-1)]
+        mesh('arrow',[(x+2.1,y+a*d,1174+b) for a,b in p],[tuple(range(len(p)))],DIAL,G)
+
+def face99(x, zc, needle):
+    """The 1999 face, an estimate after the drawings in the 1999 owner's manual
+    OM60850U, printed pp. 5 and 91 to 94. Speedometer left and tachometer right,
+    a column of six selector lamps between them with the turn arrows above and
+    three lamps below, a strip of warning lamps under the dials, voltmeter over
+    fuel in the left pod, oil pressure over coolant in the right pod. No height
+    control lamps. The drawings give no numbers for the two large scales, so
+    the numbers are those of the 2006 face. Nobody measured a 1999 meter."""
+    zd, R = zc+6, 46
+    f = R/53
+    pod = [(54.6,36),(59.5,37.4),(80,33),(97,21),(104.2,2.3),(107.6,-18),(106.6,-31.5),(99.2,-36),
+           (57,-36),(53.1,-29),(57,-15.8),(58.5,0),(56,15.8),(53.1,29.3)]
+    edge = fillet(np.array(pod, float), 5, 5)
+    for sg,yd,gauges in ((1,435,((12,('18V','','')),(-20,('F','','E')))),
+                         (-1,309,((12,('H','','L')),(-20,('H','','C'))))):
+        at = lambda o,dz,d: (x+d, yd+sg*o, zd+dz)
+        loft('minor face', [[at(o,dz,d) for o,dz in (edge if sg>0 else edge[::-1])] for d in (0,1)], FACE, G)
+        tube('minor bezel', [at(o,dz,1.6) for o,dz in list(edge)+[tuple(edge[0])]], .8, SATIN, G, 7)
+        for dz,labels in gauges:
+            yc, z = yd+sg*64.5, zd+dz
+            for k,ang in enumerate(np.linspace(.59,-.59,9)):
+                c,s = math.cos(ang)*sg, math.sin(ang)
+                u = lambda r,d: (x+d, yc+r*c, z+r*s)
+                tube('tick', [u(15,1.5), u(18.5 if k%2==0 else 17,1.5)], .36 if k%2==0 else .24, INK, G, 4)
+                if k%4==0 and labels[k//4]:
+                    label(labels[k//4], u(22.5,1.6), 3, 8, INK)
+            needle(yc, z, 19, (-.42 if sg>0 else math.pi+.42), 3)
+    for i,t in enumerate('PRND2L'):
+        z = zd+29-i*9.4
+        box('indicator', (x,368,z-3.3), (x+2.3,376,z+3.3), BLACK, G, 1)
+        label(t, (x+2.65,372,z), 4, 6, GEAR if t=='P' else DIAL)
+    for y in (385,372,359):
+        box('tell-tale', (x,y-4.5,zd-35), (x+1.7,y+4.5,zd-28.5), PRINT, G, .28)
+    box('tell-tale', (x,368,zd+38.7), (x+1.7,376,zd+45.3), PRINT, G, .28)
+    for y,d in ((387,1),(357,-1)):
+        a = [(-3,1),(0,1),(0,3),(3,0),(0,-3),(0,-1),(-3,-1)]
+        mesh('arrow', [(x+2.1,y+q*d,zd+42+b) for q,b in a], [tuple(range(len(a)))], DIAL, G)
+    for y0,y1,lamps in ((375.5,537,(528,513,498.5,470,411,397,383)), (207,369.5,(362,332,318.5,274,245.5,217))):
+        box('lamp strip', (x,y0,zc-53.5), (x+1,y1,zc-43.5), BLACK, G, .3)
+        for y in lamps:
+            box('tell-tale', (x+.6,y-4.5,zc-51.5), (x+1.5,y+4.5,zc-45.5), PRINT, G, .28)
+    for y,speed in ((435,True),(309,False)):
+        lathe_x('dial', (x,y,zd), [(.29,3.5),(R,3.5),(R,1.5),(.29,1.5)], FACE, G, 80)
+        ring('rolled bezel', x+4.2, y, zd, R, 1.12, CHROME)
+        angle = lambda k: -.44+k*(math.pi+.83)
+        n = 26 if speed else 35
+        for i in range(n+1):
+            t = angle(i/n)
+            at = lambda r,d: (x+d, y+r*f*math.cos(t), zd+r*f*math.sin(t))
+            major = i%(2 if speed else 5)==0
+            tube('gauge tick', [at(43 if major else 46.4,3.94), at(49,3.94)], .55 if major else .32,
+                 NEEDLE if not speed and i>=30 else GLOW, G, 5)
+            if major:
+                label(str(i*5 if speed else i//5), at(37.4,4.12), 4.6, 9.5, GLOW)
+        if speed:
+            for v in range(20,201,20):
+                t = angle(v/1.609344/130)
+                label(str(v), at(26.8,4.1), 2.75, 6.5, BLUE)
+            label('MPH', (x+4.2,y+12,zd-9), 2.6, 9.5, GLOW)
+            label('km/h', (x+4.2,y-12,zd-9), 2.2, 8, BLUE)
+            box('odo window', (x+3.5,y-23,zd-30), (x+4.3,y+19,zd-22), LCD, G, .35)
+            lathe_x('reset', (x,y+29,zd-26), [(.1,17),(3.3,17),(4,15),(3.6,4)], BLACK, G, 18)
+        needle(y, zd, 40, angle(0), 6.2)
+
 def cluster():
     """Nested dials with a bridged shift indicator in the gap, US face."""
     x, zc = 1078,1130
@@ -107,63 +231,7 @@ def cluster():
             loft('needle',[[(x+q,y-s*w,z+c*w),(x+q,*tip),(x+q,y+s*w,z-c*w)]
                            for q,w in ((d,1.4),(d+.75,1.15))], NEEDLE, G)
             lathe_x('pivot',(x,y,z),[(.05,d+1.9),(r*.122,d+1.9),(r*.16,d+.5),(r*.17,1)],PRINT,G,18)
-        for sg,y in ((1,512),(-1,232)):
-            lathe_x('minor face',(x,y,zc-1),[(.31,1),(40,1),(40,0)], FACE,G,48)
-            ring('minor bezel',x+1.6,y,zc-1,39.7,.8,SATIN)
-            for h,labels in ((16,('19V','14','9') if sg>0 else ('H','','L')),(-16,('F','','E') if sg>0 else ('H','','C'))):
-                yc=y-7*sg
-                z=zc+h
-                for k,ang in enumerate(np.linspace(.59,-.59,9)):
-                    c,s=math.cos(ang)*sg,math.sin(ang)
-                    u=lambda r,d:(x+d,yc+r*c,z+r*s)
-                    tube('tick',[u(14,1.5),u(17.7 if k%2==0 else 16,1.5)],.36 if k%2==0 else .24,INK,G,4)
-                    if k%4==0 and labels[k//4]:
-                        label(labels[k//4],u(22,1.6),3.25,9,INK)
-                needle(yc,z,19,(-.42 if sg>0 else math.pi+.42),3)
-        box('selector bridge',(x,340,1096),(x+1.75,404,1166),DIAL,G,1)
-        for i,t in enumerate('PRNDL432'):
-            y=367 if i<5 else 377
-            z=[1158,1147.5,1137,1126.5,1105.5,1126.5,1116,1105.5][i]
-            lathe_x('indicator',(x,y,z),[(.05,2.3),(4.7,2.3),(4.8,1.8)],BLACK,G,16)
-            label(t,(x+2.65,y,z),4,6,GEAR if t=='P' else DIAL)
-        for y,speed in ((435,True),(309,False)):
-            radius=53
-            lathe_x('dial',(x,y,zc),[(.29,3.5),(radius,3.5),(radius,1.5),(.29,1.5)], FACE,G,80)
-            ring('rolled bezel',x+4.2,y,zc,radius,1.12,CHROME)
-            angle=lambda k: -.44+k*(math.pi+.83)
-            n=26 if speed else 35
-            for i in range(n+1):
-                t=angle(i/n)
-                at=lambda r,d:(x+d,y+r*math.cos(t),zc+r*math.sin(t))
-                major=i%(2 if speed else 5)==0
-                tube('gauge tick',[at(43 if major else 46.4,3.94),at(49,3.94)],.59 if major else .35,
-                     NEEDLE if not speed and i>=30 else GLOW,G,5)
-                if major:
-                    label(str(i*5 if speed else i//5),at(37.4,4.12),5.25,11,GLOW)
-            if speed:
-                for v in range(20,201,20):
-                    t=angle(v/1.609344/130)
-                    label(str(v),at(26.8,4.1),3.15,7.5,BLUE)
-                label('MPH',(x+4.2,y+21,zc-17),3,11,GLOW)
-                label('km/h',(x+4.2,y-20,zc-12.5),2.5,9,BLUE)
-                box('odo window',(x+3.5,y-20,zc-32),(x+4.3,y+20,zc-24),LCD,G,.35)
-                label('ODO',(x+4.65,y+14,zc-28),2.6,8,PRINT)
-                lathe_x('reset',(x,y,zc-49),[(.1,17),(3.3,17),(4,15),(3.6,4)],BLACK,G,18)
-            else:
-                label('x1000RPM',(x+4.3,y+19,zc-16),2.65,20,INK)
-                label('HEIGHT CONTROL',(x+4.3,y-10,zc-16),2.4,25,INK)
-                for j,mode in enumerate(('HI','N','LO')):
-                    label(mode,(x+4.2,y+5,zc-16-j*6),3.3,5.5,INK)
-                    lathe_x('lamp',(x,y+11,zc-16-j*6),[(.1,4.2),(1.3,4.2),(1.3,3.6)],GEAR if j==1 else BLACK,G,10)
-                body=[(-6,0),(-4,1),(-2,3),(4,3),(6,0),(6,-1),(4,-1),(3,-2),(-2,-2),(-3,-1),(-6,-1),(-6,0)]
-                tube('height symbol',[(x+4.1,y-11+a,zc-24+b) for a,b in body],.45,INK,G,5)
-            needle(y,zc,46,angle(0),6.2)
-        for i in range(6):
-            y=351+i*8.4
-            box('tell-tale',(x+1,y-3,1171),(x+1.7,y+3,1177),PRINT,G,.28)
-        for y,d in ((364,-1),(380,1)):
-            p=[(-3,1),(0,1),(0,3),(3,0),(0,-3),(0,-1),(-3,-1)]
-            mesh('arrow',[(x+2.1,y+a*d,1174+b) for a,b in p],[tuple(range(len(p)))],DIAL,G)
+        (face99 if Y99 else face06)(x, zc, needle)
     with part('Meter lens','Instrument panel','estimated',30,'clips','',(1,0,0)):
         loft('lens',[[(x0,372+y*.99,zc+z*.99) for y,z in edge] for x0 in (1090,1090.9)],CLEAR,G)
     with part('Cluster finish panel','Instrument panel','estimated',25,'clips','',(1,0,0)):

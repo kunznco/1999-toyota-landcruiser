@@ -7,7 +7,8 @@
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
-  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first."
+  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
+  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part."
  },
  "glance": [
   {
@@ -460,7 +461,7 @@
  "open": [
   "No repair step, torque or part number was compared with the 1999 repair manual (RM661U).",
   "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.",
-  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The engine, the transmission, the instrument cluster and the parts under the truck are still drawn as the 2006 parts.",
+  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.",
   "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
   "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
   "The refrigerant amount, the battery size and the OBD protocol of a 1999 are not confirmed.",
@@ -756,6 +757,48 @@
    ],
    "names": [
     "Side step"
+   ]
+  },
+  {
+   "k": "meter",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, a strip of warning lamps under the dials and no height control lamps. The part number here is for the 2006 meter with AHC.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Combination meter"
+   ]
+  },
+  {
+   "k": "radio",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no display. The part number and the steps here are for the 2006 radio with navigation.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Radio receiver"
+   ]
+  },
+  {
+   "k": "heat",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows an air conditioning panel with three dials. The part number here is for the 2006 panel, which goes with navigation.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "A/C control assembly"
    ]
   }
  ]

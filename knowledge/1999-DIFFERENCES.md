@@ -159,11 +159,19 @@ The 3D model started as the 2006 truck. The whole truck leaves out these parts, 
 - **Not on a 1999.** Toyota's photos of 1998 to 2001 trucks show no roof rack, and the 1999 owner's manual names no roof luggage carrier. The 2006 owner's manual describes one. Parts: group Roof rack. Sources: [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/) · [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf)
 - **Not on a 1999.** Toyota's photos of 1998 to 2001 trucks show no side steps. Parts: Side step. Sources: [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/)
 
+## Drawn as the 1999 part
+
+The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.
+
+- **Differs on a 1999.** The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, a strip of warning lamps under the dials and no height control lamps. The part number here is for the 2006 meter with AHC. Parts: Combination meter. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- **Differs on a 1999.** The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no display. The part number and the steps here are for the 2006 radio with navigation. Parts: Radio receiver. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- **Differs on a 1999.** The 1999 owner's manual shows an air conditioning panel with three dials. The part number here is for the 2006 panel, which goes with navigation. Parts: A/C control assembly. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
 ## Not settled yet
 
 - No repair step, torque or part number was compared with the 1999 repair manual (RM661U).
 - No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.
-- The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The engine, the transmission, the instrument cluster and the parts under the truck are still drawn as the 2006 parts.
+- The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.
 - The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.
 - Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.
 - The refrigerant amount, the battery size and the OBD protocol of a 1999 are not confirmed.
