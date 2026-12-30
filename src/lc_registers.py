@@ -9,11 +9,13 @@ import math
 from lc_frame import rrect
 from lc_lib import part,mesh,tube,loft,pchip,smooth,triangulate
 from lc_mat import mat,BLACK,DARK,SATIN
+from lc_year import Y99
 G='Cabin'
 Y0=646.
 Z0=1111.
 FACE=mat('Side register frame',(79,72,66),0,.5)
-SLAT=mat('Side vanes',(75,68,62),0,.67)
+# 1999: photos of a US truck of this body show darker vanes in a frame of the dash color. The shape stays the 2006 one
+SLAT=mat('Side vanes',(46,43,41) if Y99 else (75,68,62),0,.67)
 INNER=mat('Inside the air outlet',(17,16,15),0,.92)
 WHEEL=mat('Vent roller',(125,114,104),0,.47)
 INK=mat('Vent marks',(194,186,177),0,.53)

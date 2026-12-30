@@ -293,6 +293,7 @@ def vent_symbols(s):
 def center_switches(side):
     if side=='R':
         vent_symbols(-1)
+        if Y99: return                            # 1999: no lamp for the passenger airbag here
         bezel_label('PASSENGER',-153,1005,4.34,2.35,22)
         for z in (1000,998): mark(-153,z,4.3,[(-7,0),(7,0)],DIAL,.22)
         return
@@ -377,8 +378,8 @@ def steering_details(c,ax,e1,e2,p):
                 rings.append([q(l,b,z0),q(r,b,z0),q(r,b,z1-1.7),
                               q(r-1.8,b,z1),q(l+1.8,b,z1),q(l,b,z1-1.7)])
             loft(name,rings,col,G,sharp=44)
+        if Y99: continue                          # 1999: no audio switches on the wheel (OM60850U). The space between the spokes is open, as the photo of the dash in the 1999 brochure shows
         panel('switch housing',-90,23,-10,4.6,-1.2,HOOD)
-        if Y99: continue                          # 1999: no audio switches on the wheel (OM60850U). The pad keeps a plain cover
         for a,b in ((-88,-56),(-53,-18),(-15,21.5)):
             panel('rocker',a,b,3.6,8.8,.65,PRINT if a==-53 and sg<0 else TRIM)
         def mark(path,r=.72):

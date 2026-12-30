@@ -9,6 +9,7 @@ import numpy as np
 from lc_lib import part, loft, box, bolt, pipe, tube, lathe_x
 from lc_mat import mat, BLACK, STEEL, SATIN, RUBBER
 import lc_connectors as plugs
+from lc_year import Y99
 
 G='Cabin'
 AL=mat('Head unit aluminum',(151,152,148),.68,.47)
@@ -39,8 +40,9 @@ def panel_switch(xf):
             housing('plunger',(xf(z)-stop-9.52,151,z),(19.04,15,9),BLACK,2)
         short_lead(1)
     with part('Center register R','Instrument panel','traced',25,out=(1,0,0)):
-        housing('passenger lamp',(1077,-151,1003),(21,27,21),ABS,3)
-        short_lead(-1)
+        if not Y99:                               # 1999: no lamp for the passenger airbag, so no lamp body and no lead behind the right register
+            housing('passenger lamp',(1077,-151,1003),(21,27,21),ABS,3)
+            short_lead(-1)
 
 def short_lead(s):
     P=lambda x,y,z:(x,s*y,z)
