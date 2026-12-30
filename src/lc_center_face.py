@@ -180,47 +180,62 @@ def frame99():
         crown=[(y,float(np.interp(abs(y),y0,z0))-top) for y in np.linspace(-w,w,31)]
         side=np.linspace(lo+r,crown[0][1],22)[1:-1]
         return np.array([(-w,z) for z in side[::-1]]+[(-y,z) for y,z in half]+[(y,z) for y,z in half[::-1]]+[(w,z) for z in side]+crown[::-1])
-    bezel=arched(119.9,1094.42,.9,5.6)
-    port=resample(roundrect(0,97,1098.4,1190.2,5),4.5)
+    bezel=arched(119.9,1072.62,.9,5.6)
+    port=resample(roundrect(0,97,1076.4,1168.2,5),4.5)
     def d(y,z):
         return .05+.62*(1-(y/120.)**2)+np.minimum(3.48,np.maximum(0,(z-1173)*.21))
     front('radio frame',bezel,[port],d,GUN)
-    lip=arched(120.47,1094.4,.4,4.9)
+    lip=arched(120.47,1072.6,.4,4.9)
     reveal('framed edge',[(bezel,d),(lip,-1.4),(lip,-31),(bezel,-37)],GUN)
     reveal('radio return',[(port,d),(port,-24)],LINER)
-    face('clock base',rect(-120.28,120.28,1036.2,1094.1),-30,0,GUN,4.1,1.42)
-    face('clock',[(-94,1050.3),(94,1050.3),(98,1051.7),
-         (99,1081.58),(-99,1081.58),(-98,1051.7)],-2,1.67,LENS,4.8,.67)
-    face('clock display',rect(-88,-8,1056,1076),1.2,1.9,LCD99,2,.3)
-    for y in (-58,-72,-86):
-        face('time adjuster',rect(y-3,y+3,1042.2,1045.2),1.2,2.54,ctl.DIAL,1.08,.38)
+    # The strip: the antenna switch at the left end, then one display for the outside temperature and the clock, then the H, M and :00 buttons
+    # (OM60850U, view B and pages 113, 137 and 138; 1999 brochure, the photo of the dash)
+    face('clock base',rect(-120.28,120.28,1036.2,1072.3),-30,0,GUN,4.1,1.42)
+    cut(face('antenna switch recess',rect(*ANT99,1042.4,1063.6),-18,12,BLACK,5.6,1))
+    face('clock',rect(-61,65,1042.6,1063.4),-2,1.67,LENS,3.4,.67)
+    face('clock display',rect(-8,61,1045.6,1060.4),1.2,1.9,LCD99,2,.3)
+    face('clock buttons',rect(-104,-67,1042.6,1063.4),-2,1.2,LENS,4,.67)
+    for y,h in ((-74,'H'),(-85.5,'M'),(-97,':00')):
+        face('time adjuster',rect(y-3.4,y+3.4,1045.6,1050.2),.8,3,CAP,1.3,.38)
+        ctl.bezel_label(h,y,1056.4,1.5,3.2,9)
+
+ANT99=(71,103)
+def antenna99():
+    # Push the left end for down, the right end for up (OM60850U, page 113)
+    a,b=ANT99; m=(a+b)/2; z=1053
+    face('antenna switch',rect(a+.5,b-.5,z-10.1,z+10.1),-5,4,BLACK,5.2,1.4)
+    ctl.mark(m,z,4.44,[(-3,3.6),(0,0),(3,3.6),(-3,3.6)],r=.42)
+    ctl.mark(m,z,4.44,[(0,3.6),(0,-4)],r=.42)
+    for y,k in ((m+9.5,1),(m-9.5,-1)):
+        ctl.mark(y,z,4.43,[(-2.4,1.3*k),(0,-1.3*k),(2.4,1.3*k)],r=.45)
 
 def receiver99():
+    # The radio opening is near the middle of the space above the clock strip, with a wide black band above it (view B, brochure)
     # Compact disc slot at the top, the display, the cassette door, six station keys in the lowest row
     d=-4.2
-    face('case',rect(-92.75,92.75,1113,1187),-40,-12,STEEL,8.6,1.05)
-    face('receiver bezel',rect(-95.6,95.6,1099.8,1188.8),-17,d,CONS,6,2.11)
-    face('disc frame',rect(-64,58,1175.6,1183.6),d-2,d+1.1,GUN,3,1.08)
-    face('disc slot',rect(-61,55,1179,1180.5),d+.7,d+1.5,BLACK,.66,.27)
-    face('disc eject key',rect(70,84,1174.6,1184.4),d-.6,d+3.2,CAP,2.4,1.1)
-    face('display frame',rect(-52,40,1148.5,1170.5),d-2,d+1.1,GUN,3,1.08)
-    face('display',rect(-50,38,1150.3,1168.7),d-.2,d+1.34,LCD99,2.2,.85)
-    face('tape frame',rect(-52,40,1123.4,1142.6),d-2,d+1.11,GUN,4.07,1.08)
-    face('tape door',rect(-50.4,38.4,1124.6,1141.4),d-.2,d+1.34,SCREEN,3.2,.85)
-    face('tape slot',rect(-47,35,1138.6,1140),d+.71,d+1.52,BLACK,.66,.27)
-    face('tape eject key',rect(46,58,1124,1142),d-.6,d+3.2,CAP,2.4,1.1)
-    knob99('volume knob',74,1158,d,10.8,13)
+    face('case',rect(-92.75,92.75,1113,1165),-40,-12,STEEL,8.6,1.05)
+    face('receiver bezel',rect(-95.6,95.6,1077.8,1166.8),-17,d,CONS,6,2.11)
+    face('disc frame',rect(-64,58,1153.6,1161.6),d-2,d+1.1,GUN,3,1.08)
+    face('disc slot',rect(-61,55,1157,1158.5),d+.7,d+1.5,BLACK,.66,.27)
+    face('disc eject key',rect(70,84,1152.6,1162.4),d-.6,d+3.2,CAP,2.4,1.1)
+    face('display frame',rect(-52,52,1126.5,1148.5),d-2,d+1.1,GUN,3,1.08)
+    face('display',rect(-46,46,1128.3,1146.7),d-.2,d+1.34,LCD99,2.2,.85)
+    face('tape frame',rect(-37,37,1101.4,1120.6),d-2,d+1.11,GUN,4.07,1.08)
+    face('tape door',rect(-35.4,35.4,1102.6,1119.4),d-.2,d+1.34,SCREEN,3.2,.85)
+    face('tape slot',rect(-32,32,1116.6,1118),d+.71,d+1.52,BLACK,.66,.27)
+    for y in (47.5,-47.5): face('tape key',rect(y-5.5,y+5.5,1102,1120),d-.6,d+3.2,CAP,2.4,1.1)
+    knob99('volume knob',74,1136,d,10.8,13)
     for a in np.linspace(0,math.tau,46,endpoint=False):
-        tube('knurl',[(XF(1158)+d+v,74+10.9*math.cos(a),1158+10.9*math.sin(a)) for v in (2.36,11.4)],.28,GUN,G,6)
-    for z in (1164,1148,1132):
+        tube('knurl',[(XF(1136)+d+v,74+10.9*math.cos(a),1136+10.9*math.sin(a)) for v in (2.36,11.4)],.28,GUN,G,6)
+    for z in (1142,1126,1110):
         face('source surround',rect(-86.9,-62.1,z-6.6,z+6.6),d-.7,d+.65,BLACK,4.4,.7)
         face('source key',rect(-86.4,-62.6,z-6,z+6),d-.52,d+3.22,CAP,4.87,1.3)
-    face('seek rim',rect(66.6,81.4,1104.6,1137.4),d-.7,d+.48,BLACK,3.1,.71)
-    face('seek rocker',rect(67,81,1105,1137),d-.68,d+3.22,CAP,3.5,1.23)
-    for y in np.linspace(46,-42,6):
-        face('station surround',rect(y-7.6,y+7.6,1103.5,1117.5),d-.7,d+.65,BLACK,3,.7)
-        face('station key',rect(y-7.1,y+7.1,1104,1117),d-.52,d+3.22,CAP,3.4,1.3)
-    knob99('tone knob',-74,1111,d,7.2,10)
+    face('seek rim',rect(66.6,81.4,1082.6,1115.4),d-.7,d+.48,BLACK,3.1,.71)
+    face('seek rocker',rect(67,81,1083,1115),d-.68,d+3.22,CAP,3.5,1.23)
+    for y in np.linspace(44,-44,6):
+        face('station surround',rect(y-8.7,y+8.7,1081.5,1095.5),d-.7,d+.65,BLACK,3,.7)
+        face('station key',rect(y-8.3,y+8.3,1082,1095),d-.52,d+3.22,CAP,3.4,1.3)
+    knob99('tone knob',-74,1089,d,7.2,10)
 
 def control_panel99():
     # The same surround as in 2006. A closed face with three dials takes the place of the radio opening.
@@ -248,7 +263,7 @@ def control_panel99():
         knob99('dial',y,968,dz,20.5,15,CAP)
         face('dial grip',rect(y-3.4,y+3.4,950,986),dz+14.5,dz+21,ctl.DIAL,3,1.2)
         ridges('scale',y,968,25.6,dz+.3,-.5,math.pi+.5,ctl.DIAL)
-    for y0,y1 in ((62,84),(36,58),(-74,-46)):            # two air intake keys and the A/C key
+    for y0,y1 in ((42.4,62),(22,41.6),(-58,-18)):         # two air intake keys and the A/C key (OM60850U, view B)
         dz=float(slope(0,1002))
         face('key surround',rect(y0-.5,y1+.5,996.4,1007.6),dz-.7,dz+.65,BLACK,3,.7)
         face('key',rect(y0,y1,997,1007),dz-.52,dz+2.6,CAP,3.4,1.2)

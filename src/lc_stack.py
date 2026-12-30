@@ -42,7 +42,7 @@ def panel_switch(xf):
         for y in (137,165):
             housing('clip',(1078,y,982),(12,2,30),BLACK,1)
             for z in (961,997):housing('claw',(1083,y,z),(8,4,5),SATIN,1)
-        for z in (947,970,1001):
+        for z in (960,1001) if Y99 else (947,970,1001):
             # Stay behind the cap on each switch. The hazard cap has
             # a shorter skirt than the two oval ones below it.
             stop=3.71 if z==1001 else 5.71
