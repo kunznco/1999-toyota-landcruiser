@@ -84,7 +84,12 @@ def pad(rows,left,right,finish):
         # A section at the two edges of the raised and returning surfaces.
         zz=[row[4][2],1188-14*f*f,1172-14*f*f,1152-14*f*f,
             1130-14*f*f,1112-14*f*f,1084,1066,1052,1046]
-        row[4:]=xform(y,np.array(zz)).tolist()
+        fresh=xform(y,np.array(zz))
+        if Y99 and y<0:
+            # 1999: the round corner of the center panel needs an even surface here, so the rows change slowly from those beside it
+            t=float(smooth(226,300,-y))
+            fresh=np.array(row[4:])*(1-t)+fresh*t
+        row[4:]=fresh.tolist()
     # One continuous surface with shared normals along the returns.
     # Separate strips leave a hard lighting seam at the change in curvature.
     pts=[]
