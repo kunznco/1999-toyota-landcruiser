@@ -359,7 +359,7 @@ def steering_details(c,ax,e1,e2,p):
     for t in (.64,math.pi-.64,4.32,5.10):
         v=e1*math.cos(t)+e2*math.sin(t)
         tube('rim welt',[p(190,t)+15.97*(v*math.cos(a)+ax*math.sin(a)) for a in np.linspace(0,T,26)],.57,PRINT,G,5)
-    for a0,a1 in ((.19,math.pi-.19),(3.35,4.05),(4.4,5.01),(5.4,6.1)):
+    for a0,a1 in ((.19,math.pi-.19),(3.35,3.82),(4.19,5.24),(5.61,6.1)) if Y99 else ((.19,math.pi-.19),(3.35,4.05),(4.4,5.01),(5.4,6.1)):       # 1999: the lower spokes stand further apart
         for t in np.arange(a0,a1,.0395):
             tube('rim stitch',[p(175.8,t,7.5),p(174.6,t+.018,4.9)],.61,THREAD,G,5)
     # The arc follows the cut-outs in the airbag pad. Three separated

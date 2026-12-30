@@ -25,6 +25,15 @@ BOARD='Integration control board'
 HOUSING='Integration control housing'
 PANEL='A/C control assembly'
 KNOBS='Integration control knobs'
+# 1999: right half of the outline of the black center panel, from the top center down (y, z). The upper corners are round and the top is a low arch.
+# An estimate from photos of a US truck of the 1998 model year. TOP99 is the part above the radio frame.
+TOP99=[(0,1203.5),(60,1203.1),(100,1202),(122,1200.5)]
+RIM99=TOP99+[(130,1199.5),(138,1198),(146,1195.6),(153,1192.6),(159,1188.9),(164,1184.6),(169,1178.6),(173,1171.5),(176.4,1163),
+       (179.2,1152),(181.7,1138),(183.8,1120),(185.2,1100),(186,1078),(186,1058),(185.3,1038),(183.4,1018),(180.4,998),(176.2,976),
+       (170.6,954),(164.4,937),(158,925.6),(150,916.4),(141,909.8),(131,905.6),(122,904)]
+def rim99(z):
+    # outer half width of the panel at the height z, below its top corner
+    return float(np.interp(z,[b for a,b in RIM99[:3:-1]],[a for a,b in RIM99[:3:-1]]))
 def panel_switch(xf):
     # The short leads come off with the registers. The long 24-way lead
     # belongs to the panel below the radio (RM0000018T3000X fig 1).
@@ -202,7 +211,7 @@ def aperture(name,profile,slot,d0,d1,finish,xf):
 
 # The lower panel curls inward beside the center stack. The glovebox
 # aperture, cluster and driver knee trim impose three different edges.
-def cheeks(xf,glove_edge,lower,upper):
+def cheeks(xf,glove_edge,lower,upper,pad=None):
     # z, inside width, driver edge, passenger edge. The center register
     # itself is a separate clip-on part. Leave a small reveal at the seam.
     low=[(863.5,115,152,167),(878,124,160,184),(893,133,164,202),
@@ -213,9 +222,14 @@ def cheeks(xf,glove_edge,lower,upper):
           (1107,183.63,184.1,232.9),(1130,181.92,185.55,233.1),
           (1172,170.95,179,233.5),(1184,161.22,177,233.6),
           (1194,152.95,175,233.6),(1196,132,174,233.6)]
+    if Y99:
+        # The lower corners follow the 1999 outline. The frame around the panel has the color of the dash pad.
+        low=[(863.5,115,152,167),(878,124,160,184),(893,133,164,202),(900,133.5,166,213),(904,134,168,226),(906,139,169,227)]
+        low+=[(z,rim99(z)+1.2,v,w) for z,v,w in [(910,170,228),(916,173,229.5),(925,178,230.4),(937,182,230.5),(954,189,230.55),
+              (976,197,230.55),(998,203,230.55),(1023,207,231),(1045.5,207,232.3)]]
     for s in (-1,1):
         for rows,m in [(low,lower),(high,upper)]:
-            if s==1 and rows is high:
+            if rows is high and (s==1 or Y99):
                 # The near-vertical LH wall is the cluster jamb.
                 continue
             q=[]
@@ -235,12 +249,23 @@ def cheeks(xf,glove_edge,lower,upper):
                        (front-.51,u+n*.28),(front+(out-front)*.31,u+n*.56),
                        (out+(front-out)*.148,end-min(5,.08*n)),(out,end)]
                 q.append([(x,s*y,z)for x,y in (strip if s<0 else strip[::-1])])
+            if Y99:
+                k=3 if s<0 else 4           # the seam between the frame and the light lower panel. On the driver's side the whole strip belongs to the frame
+                if s<0:
+                    loft('center reveal',[r[:k+1] for r in q],upper,G,caps=False,closed=False,sharp=43)
+                    loft('center reveal',[r[k:] for r in q],lower,G,caps=False,closed=False,sharp=43)
+                else: loft('center reveal',q,upper,G,caps=False,closed=False,sharp=43)
+                continue
             loft('center reveal',q,m,G,caps=False,closed=False,sharp=43)
     # Swept edge between the controls and the ash receiver.
     z=[892.42,894.5,898,902.3,903.42]
     loft('control panel lower reveal',[[(xf(h)+d,k,h) for h,d in
          zip(z,(-5,-2.2,-.62,-.68,-2.1))] for k in (-134,-116,-91,0,91,116,134)],
-         lower,G,caps=False,closed=False,sharp=50)
+         upper if Y99 else lower,G,caps=False,closed=False,sharp=50)
+    if Y99:
+        frame99(xf,upper,pad)
+        corners(xf,upper)
+        return
     # A rolled hood wraps the upper corners and joins the meter hood.
     # Both returns meet the pad without exposing the cavities beside
     # the display to a viewer sitting in the front seats.
@@ -270,6 +295,10 @@ def cheeks(xf,glove_edge,lower,upper):
             pts.extend([(end-11,land),(end-31,land-2.6)])
             panels.append([(x,s*y,h) for x,h in pts])
         loft('cap return',panels,upper,G,caps=False,closed=False,sharp=51)
+    corners(xf,lower)
+
+def corners(xf,finish):
+    for s in (1,-1):
         # Lower corner of the radio surround.
         corner=[]
         for z,y,w in [(893,128,143),(900,120.94,143),(903.6,120.91,141),
@@ -278,4 +307,42 @@ def cheeks(xf,glove_edge,lower,upper):
             d=-5.1 if z>903.6 else -1.84
             corner.append([(xf(z)+dd,s*u,z)for dd,u in
                        [(-18,y),(d,y),(d-.32,w),(-19,w)]])
-        loft('corner infill',corner,lower,G,caps=False,closed=False,sharp=45)
+        loft('corner infill',corner,finish,G,caps=False,closed=False,sharp=45)
+
+def frame99(xf,finish,pad):
+    """1999: the frame of the dash color around the upper half of the black panel. It rolls out of the opening and runs into the dash pad.
+    pad holds the rows of the dash pad. Its lower edge, column 11, is the outer end of this frame. The driver's side meets the hood of the meter instead."""
+    def walk(p,n):
+        p=np.asarray(p,float); t=np.r_[0,np.cumsum(np.linalg.norm(np.diff(p,axis=0),axis=1))]; u=np.linspace(0,t[-1],n)
+        return np.stack([np.interp(u,t,p[:,k]) for k in range(p.shape[1])],1)
+    rim=[q for q in RIM99 if q[1]>=1058]+[(rim99(1046),1046)]
+    rows=sorted((r for r in pad if -225.5<r[6][1]<.5),key=lambda r:-r[6][1])
+    edge=[(r[11][0],-r[11][1],r[11][2]) for r in rows]
+    side=[(x,-y,z) for x,y,z in rows[-1][11:14]]
+    # top, corner and side: the two curves get the same number of points in each stretch
+    A=[walk([q for q in rim if q[0]<=138 and q[1]>1190],24),walk([q for q in rim if 1120<=q[1] and q[0]>=138],70),walk([q for q in rim if q[1]<=1120],20)]
+    B=[walk([q for q in edge if q[1]<=151],24),walk([q for q in edge if q[1]>=149],70),walk(side,20)]
+    P=np.vstack([A[0],A[1][1:],A[2][1:]]); T=np.vstack([B[0],B[1][1:],B[2][1:]])
+    n=np.gradient(P,axis=0); n=np.c_[-n[:,1],n[:,0]]; n/=np.linalg.norm(n,axis=1,keepdims=True); n*=np.sign(n[0,1])
+    def section(p,m,t,s):
+        out=[(xf(p[1])+d,*(p+m*e)) for d,e in ((-28,.5),(-3,.5),(.4,.9),(1.7,1.9))]
+        x,y,z=out[-1]
+        for k in np.linspace(0,1,10)[1:]:
+            h=k*k*(3-2*k)
+            out.append((x+(t[0]-x)*h,y+(t[1]-y)*k,z+(t[2]-z)*k))
+        return [(x,s*y,z) for x,y,z in out]
+    loft('center frame',[section(p,m,t,-1) for p,m,t in zip(P,n,T)],finish,G,caps=False,closed=False,sharp=52)
+    # Driver's side: the frame ends under the hood of the meter, as the 2006 one does.
+    panels=[]
+    for y,z in walk([q for q in RIM99 if q[1]>=1078],52):
+        w=max(0.,(y-152)/34)
+        outer=1218.85-max(0.,y-152)*.22
+        land=1217.-max(0.,y-152)*.19
+        end=1070.+15*w
+        pts=[(xf(z)-28,z+.5),(xf(z)-3,z+.5),(xf(z)+.4,z+.9)]
+        for t1,d in [(.15,3.2),(.305,4.2),(.513,3.24),(.714,-1.4),(.909,-7.85),(1,-15)]:
+            u=z+(outer-z)*t1
+            pts.append(((1-t1*w)*(xf(u)+d)+t1*w*end,u))
+        pts.extend([(end-11,land),(end-31,land-2.6)])
+        panels.append([(x,y,h) for x,h in pts])
+    loft('cap return',panels,finish,G,caps=False,closed=False,sharp=51)

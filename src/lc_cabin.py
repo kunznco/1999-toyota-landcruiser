@@ -360,9 +360,9 @@ def dash():
         xx=lc_registers.surface(yz[:,0],yz[:,1])
         for p,u in zip(legend.data.vertices,xx):p.co.y=(u+.39)*.001
         stack.aperture('surround, upper',[(1046,184),(1120,184),(1172,183),(1204,166)],121,-57,-40.5,UPPER,XF)
-        stack.aperture('surround, lower',[(858,142),(896,150),(901,153),(930,172),(988,198),(1045,206)],lambda z:139 if z>=930 else (130 if z<900 else 121),-90,-5,DASH,XF)
-        stack.cheeks(XF,glove.front_x,DASH,UPPER)
-        face('display hood',rect(-124,124,1195,1205),-92,-5,UPPER,3)
+        stack.aperture('surround, lower',[(858,142),(896,150),(901,153),(930,172),(988,198),(1045,206)],lambda z:139 if z>=930 else (130 if z<900 else 121),-90,-5,UPPER if Y99 else DASH,XF)
+        stack.cheeks(XF,glove.front_x,DASH,UPPER,upper)
+        face('display hood',rect(-124,124,1195,1205),-92,-42 if Y99 else -5,UPPER,3)
     stack.brackets()
     stack.amplifier()
     import lc_defrost as demist
@@ -375,7 +375,8 @@ def dash():
         if not Y99: center.screen()               # 1999: no display. Only the 2006 housing behind the dash stays in this part
         stack.display()
     with part('Center register', A, 'traced', 25, 'clips', '', (1, 0, 0)):
-        face('side', [(122,904),(151,920),(170,948),(181,994),(186,1060),(181,1130),(170,1172),(152,1194),(122,1194)], -40, 0, CONS, 6, 3, True)
+        # 1999: round upper corners, an estimate from photos of a US truck of the 1998 model year
+        face('side', stack.RIM99[3:] if Y99 else [(122,904),(151,920),(170,948),(181,994),(186,1060),(181,1130),(170,1172),(152,1194),(122,1194)], -40, 0, CONS, 6, 3, True)
         # Short coupler leads from both registers to the lower panel.
         from lc_lib import cut
         cut(face('switch opening',rect(134,168,937,1019),-59,-6,BLACK,3,1,'L')[0])
@@ -406,8 +407,8 @@ def dash():
         [face('oval key', rect(y-15.5,y+15.5,921,936), -8.45, .25, center.CAP, 6, 1.4) for y in (63, 20, -23, -67)]
         ctl.lower_controls()
     with part('Center lower cluster finish panel', A, 'traced', 25, 'clips', '', (1, 0, 0)):
-        face('bay', [(-108,862),(108,862),(132,892),(-132,892)], -40, -4, BLACK, 7, 2); [lathe_x('o', (XF(876)-4,y,876), [(.1,6),(10,6),(13,3),(13,0)], SATIN, G, 22) for y in (-16, -88)]
-        face('ash tray',rect(15,91,864,888),-7,-.6,BLACK,5,1)
+        face('bay', [(-108,862),(108,862),(132,892),(-132,892)], -40, -4, UPPER if Y99 else BLACK, 7, 2); [lathe_x('o', (XF(876)-4,y,876), [(.1,6),(10,6),(13,3),(13,0)], SATIN, G, 22) for y in (-16, -88)]
+        face('ash tray',rect(15,91,864,888),-7,-.6,UPPER if Y99 else BLACK,5,1)
         face('handle',rect(30,76,871,877),-1,3,ctl.PRINT,1,.3)
         lathe_x('lighter',(XF(876),-16,876),[(.05,7),(7,7),(8,4),(8,0)],BLACK,G,20)
         lathe_x('12V cover',(XF(876),-88,876),[(.05,4),(10,4),(11,3),(11,1)],BLACK,G,20)
