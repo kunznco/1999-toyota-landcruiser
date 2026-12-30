@@ -760,9 +760,12 @@
   },
   {
    "k": "step",
-   "fit": "absent",
-   "note": "Toyota's photos of 1998 to 2001 trucks show no side steps.",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure shows running boards as an available accessory, so only a truck with the accessory has side steps. Toyota's press photos of 1998 to 2001 trucks show none. The whole truck leaves them out.",
    "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
      "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
