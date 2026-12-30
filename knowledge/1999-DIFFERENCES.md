@@ -363,7 +363,7 @@ The 3D model draws these parts as the 1999 part, an estimate. The part number an
 
 Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.
 
-Seen on 2026-12-29. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
 
 | Part | 1999 | 2006 |
 |---|---|---|
@@ -375,36 +375,84 @@ Seen on 2026-12-29. Source: [Toyota Parts Center Online, with the vehicle set to
 | Brake master cylinder and booster | 47050-60010 | 47050-60043 |
 | Camshaft position sensor | 19300-50020 | 19300-50010 |
 | Crankshaft position sensor | 90919-A5001 | 90919-05035 |
+| Cylinder head cover gasket | left 11214-50011, right 11213-50031 | left 11214-50011, right 11213-50031 |
+| Cylinder head gasket | left 11116-50070, right 11115-50080 | left 11116-50070, right 11115-50080 |
 | Drive belt | 90916-02586 | 90916-02585 |
 | Drive belt tensioner | 16620-0W101 | 16620-0W101 |
 | Engine coolant temperature sensor | 89422-20010 | 89422-33030 |
+| Engine mount | 12361-50121 | 12361-50121 |
+| Engine mount bracket | 12311-50090 | 12311-50090 |
+| Engine oil drain plug gasket | 90430-12031 | 90430-12031 |
+| Exhaust manifold gasket | 17173-50021 | left 17198-50010, right 17173-50030 |
+| Exhaust pipe gasket, front | 90080-43036 | 90917-06065 |
+| Exhaust pipe gasket, rear | 90080-43028 | 90917-06045 |
+| Exhaust pipe gasket, tail | 17451-50050 | 17451-50050 |
+| Fan shroud | 16711-50090 | 16711-50090 |
+| Fog lamp bulb (9006) | 90981-13047 | 90981-13047 |
+| Front axle hub | 43503-69035 | 43503-69015 |
+| Front brake caliper | left 47750-60080, right 47730-60080 | left 47750-60090, right 47730-60090 |
 | Front brake disc | 43512-60171 | 43512-60171 |
 | Front brake pads | 04465-60220 | 04465-60230 |
 | Front bumper cover | 52119-6B920 | 52119-60918 |
+| Front crankshaft oil seal | 90311-A0001 | 90311-43006 |
+| Front differential side gear oil seal | left 90311-47013, right 90311-47027 | left 90311-47013, right 90311-47012 |
+| Front drive shaft inboard boot | right 04437-60081 | 04437-60080 |
+| Front drive shaft outboard boot | right 04427-60121 | 04427-60120 |
 | Front hub adjusting nut | 43521-60011 | 43521-60011 |
+| Front hub inner bearing | 90080-36098 | 90080-36098 |
+| Front hub inner bearing cup | 90080-36098 | 90080-36098 |
+| Front hub oil seal | 90311-70011 | 90311-70011 |
+| Front hub outer bearing | 90368-45087 | 90080-36067 |
+| Front hub outer bearing cup | 90368-45087 | 90080-36067 |
+| Front lower arm bushing No.1 | 48654-60010 | 48654-60010 |
+| Front lower arm bushing No.2 | 48655-60010 | 48655-60010 |
+| Front lower ball joint dust cover | 43345-69015 | 43345-69045 |
+| Front lower suspension arm | left 48640-60010, right 48620-60010 | left 48640-60010, right 48620-60010 |
 | Front shock absorber | 48511-69585 | 48510-69127 |
+| Front stabilizer bar bracket | left 48824-60110, right 48824-60100 | left 48824-60110, right 48824-60100 |
+| Front stabilizer link | 48820-60032 | 48820-60032 |
+| Front upper ball joint dust cover | 43324-69085 | 43324-69035 |
+| Front upper suspension arm | left 48630-60010, right 48610-60030 | left 48630-60010, right 48610-60030 |
 | Front washer motor | 85330-35070 | 85330-35070 |
 | Front wheel center cap | 42603-60250 | 42603-60671 |
+| Front wiper, driver | 85221-60210 | 85221-60210 |
+| Front wiper, passenger | 85211-60200 | 85211-60200 |
 | Fuel filter | 23300-50090 | 23300-50090 |
 | Fuel pump | 23221-66040 | 23220-50160 |
 | Headlamp cover to hood seal | 53183-60071 | 53183-60071 |
 | Headlight assembly | left 81050-60072, right 81010-60072 | left 81170-60B10, right 81130-60B20 |
 | Headlight dimmer switch | 84140-33020 | 84140-33020 |
+| High beam bulb (9005) | 90981-13046 | 90981-13046 |
 | Ignition coils | 90919-02230 | 90919-02249 |
+| Intake manifold gasket | 17171-50020 | 17171-50030 |
 | Knock sensor | 89615-22030 | 89615-20090 |
+| Low beam bulb (9006) | 90981-13047 | 90981-13047 |
 | No.1 vehicle speed sensor | 83181-12020 | 83181-12020 |
 | Oil filter | 90915-YZZD3 | 90915-YZZD3 |
 | Oil filter bracket | 15609-50100 | 15609-50100 |
+| Parking brake shoe lever | left 47612-60030, right 47611-60030 | left 47612-60030, right 47611-60030 |
+| Parking brake shoe strut and adjuster | 47613-60020 | 47613-60020 |
+| Parking brake shoes | left 46580-60050, right 46540-60050 | left 46580-60050, right 46540-60050 |
 | Radiator | 16400-50360 | 16400-50290 |
 | Radiator cap | 16401-67150 | 16401-67150 |
 | Radiator grille emblem | 75311-60090 | 90975-02076 |
 | Radiator hose, lower | 16572-50150 | 16572-50150 |
 | Radiator hose, upper | 16571-50150 | 16571-50150 |
+| Radiator reserve tank | 16470-50100 | 16470-50100 |
+| Rear axle brake tube | left 47325-60180, right 47324-60240 | left 47325-60252, right 47324-60322 |
+| Rear brake caliper | left 47750-60101, right 47730-60101 | left 47750-60101, right 47730-60101 |
 | Rear brake disc | 42431-60281 | 42431-60281 |
 | Rear brake pads | 04466-60070 | 04466-60070 |
 | Rear bumper cover | 52159-6A914 | 52159-60907 |
+| Rear caliper hose | left 90947-02F26, right 90947-02F25 | left 90947-02A10, right 90947-02A09 |
+| Rear crankshaft oil seal | 90311-95013 | 90311-95012 |
+| Rear lower control arm | 48720-60040 | 48720-60040 |
 | Rear shock absorber | 48531-69835 | 48530-69145 |
+| Rear stabilizer bar bracket | 48824-06020 | 48824-26210 |
+| Rear turn signal bulb (7440) | 90981-13043 | 90981-13043 |
+| Rear upper control arm | left 48710-60080, right 48710-60070 | left 48710-60080, right 48710-60070 |
 | Rear wheel center cap | 42603-60250 | 42603-60671 |
+| Rear wiper | 85241-60070 | 85241-60070 |
 | Rear wiper motor and link | 85080-60170 | 85080-60170 |
 | Spare tire carrier | 51900-60194 | 51900-60194 |
 | Spark plugs | 90080-91180 | 90919-01210 |
@@ -412,16 +460,23 @@ Seen on 2026-12-29. Source: [Toyota Parts Center Online, with the vehicle set to
 | Starter drive housing | 28110-50070 | no number |
 | Starter motor | 28100-50070-84 | 28100-50101 |
 | Starter pinion | 28011-50060 | 28011-50100 |
+| Steering gear | 44250-60050 | 44200-60100 |
+| Steering knuckle needle bearing | 90364-33011 | 90364-33011 |
+| Steering knuckle oil seal | 90316-72001 | 90316-72001 |
+| Steering rack boot | 45535-60010 | 45535-60010 |
 | Steering wheel pad screw | 45188-60010 | 45188-60010 |
+| Stop light switch | 84340-06010 | 84340-47020 |
 | Thermostat | 90916-03100 | 90916-03100 |
 | Thermostat gasket | 16346-50010 | 16346-50010 |
 | Throttle body | 22030-50142 | 22030-50200 |
 | Throttle body gasket | 22271-50042 | 22271-50050 |
+| Throttle body water hose, joint | 16261-50090 | 16261-50140 |
 | Tie rod end | left 45047-69100, right 45046-69195 | left 45047-69115, right 45046-69205 |
 | Timing belt | 13568-09070 | 13568-09070 |
 | Timing belt idler No.1 | 13505-0F010 | 13505-50030 |
 | Timing belt idler No.2 | 13503-0F010 | 13503-50011 |
 | Timing belt tensioner | 13540-50030 | 13540-50030 |
+| Ventilation hose | 12261-50050 | 12261-50070 |
 | Water pump | 16100-09201 | 16100-09201 |
 | Water pump gasket | 16271-0F010 | 16271-50010 |
 
