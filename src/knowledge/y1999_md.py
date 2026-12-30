@@ -36,7 +36,7 @@ for k in order:
 for head, text, absent in (('Left out of the 1999 truck', E['left'], True), ('Drawn as the 1999 part', E['drawn'], False)):
     out += ['## ' + head, '', text, '']
     for g in Y['parts']:
-        if (g['fit'] == 'absent') != absent:
+        if (g['fit'] in ('absent', 'option')) != absent:
             continue
         what = ['group ' + n for n in g.get('groups', [])] + g.get('names', [])
         out += [f"- **{FIT[g['fit']]}.** {g['note']} Parts: {', '.join(what)}. Sources: " + ' · '.join(source(s) for s in g['src'])]

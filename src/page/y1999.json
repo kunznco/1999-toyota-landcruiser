@@ -7,7 +7,7 @@
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
-  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
+  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts. A 1999 does not have them, or it has them only with an option. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
   "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part."
  },
  "glance": [
@@ -489,6 +489,9 @@
    "https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf"
   ],
   [
+   "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+  ],
+  [
    "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
   ],
   [
@@ -725,9 +728,12 @@
   },
   {
    "k": "rack",
-   "fit": "absent",
-   "note": "Toyota's photos of 1998 to 2001 trucks show no roof rack, and the 1999 owner's manual names no roof luggage carrier. The 2006 owner's manual describes one.",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure shows a roof rack as an available accessory, so only a truck with the accessory has one. Toyota's press photos of 1998 to 2001 trucks show none, and the 1999 owner's manual names no roof luggage carrier. The whole truck leaves it out.",
    "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
      "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"

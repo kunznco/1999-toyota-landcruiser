@@ -14,6 +14,7 @@ from lc_column import p,AX as D,UP as V,LEFT as U
 from lc_rack import drill,flats,WC
 import lc_controls as ctl
 import lc_srs as srs
+from lc_year import Y99
 G='Cabin'
 WHEEL='Steering wheel'
 PAD=WHEEL+' pad (airbag)'
@@ -195,7 +196,7 @@ def pad(leather):
             drill(p(s*54,0,-31.4),s*U,3.16,-9,9,ear,n=18)
         block('horn terminal',43,36,-11.75,9.34,10.93,5.84,CASING)
         from lc_detail import emblem
-        emblem('em',p(0,22,20.5),66,CHROME,G,U,V)
+        emblem('em',p(0,22,20.5),66,leather if Y99 else CHROME,G,U,V)      # 1999: the mark is pressed into the pad, with no bright emblem. From the 1999 brochure
         ctl.label('SRS AIRBAG',p(0,-42,20.1),4.3,56,ctl.PRINT,-U,V)
         for a in (1,-1):
             pipe('horn mark',[p(a*x,y,19.97)for x,y in

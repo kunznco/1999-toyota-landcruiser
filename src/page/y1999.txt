@@ -27,7 +27,7 @@ function fitOpen(k) {
   }
   open.append(...Y99.open.map(t => MK('li', t)));
   const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
-  const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => g.fit !== 'absent').map(count)); left.append(...Y99.parts.filter(g => g.fit === 'absent').map(count));
+  const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => !out99(g)).map(count)); left.append(...Y99.parts.filter(out99).map(count));
   B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
@@ -37,7 +37,8 @@ function fitOpen(k) {
 // in a close-up view and when the reader opens the part itself
 const P99 = new Map(); for (const g of Y99.parts) { for (const n of g.names || []) P99.set(n, g); for (const n of g.groups || []) P99.set('group '+n, g); }
 const fitPart = p => P99.get(p.d.part) || P99.get('group '+p.d.asm);
-const gone99 = p => (fitPart(p) || {}).fit === 'absent' && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
+const out99 = g => !!g && (g.fit === 'absent' || g.fit === 'option');      // an option is not on the stock truck, so the whole truck leaves it out too
+const gone99 = p => out99(fitPart(p)) && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
 function fitInit() {
   $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers

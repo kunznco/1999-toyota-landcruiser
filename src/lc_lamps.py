@@ -236,7 +236,8 @@ def reflector(kind):
     x,y,z=MOUNT[kind]
     wide=kind=='low'
     sy,sz= (72,76) if wide else (53,66)
-    if Y99: sy,sz=(50,88) if wide else (52,88)      # 1999: two cells with square corners behind one rectangular lens. Estimated from Toyota's press photo
+    cy=cz=0
+    if Y99: sy,sz,cy,cz=(68,92,-10,0) if wide else (53,94,1,3)      # 1999: two cells with square corners that meet behind one rectangular lens, the low beam cell wider. cy and cz move the rim of a cell, not its bulb. Estimated from Toyota's press photo and the 1999 brochure
     ns=96
     rings=[]
     for r in [.18,.20,.26,.35,.45,.55,.65,.75,.85,.94,.986,1]:
@@ -245,7 +246,7 @@ def reflector(kind):
             a,b=math.cos(t),math.sin(t)
             k=2+((7. if Y99 else .32 if wide else 3.1)*r*r)
             k=(abs(a)**k+abs(b)**k)**(-1/k)
-            v=sz*b*r*k;u=sy*a*r*k+v*(.105 if not wide else 0)
+            v=sz*b*r*k+cz*r;u=sy*a*r*k+(v-cz*r)*(.105 if not wide and not Y99 else 0)+cy*r
             d=67 if wide else 66
             # Flutes change the optical normals on the outer wall.
             ripple=(1.18 if j%4==2 else (.5 if j%2 else 0))*r

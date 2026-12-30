@@ -14,7 +14,9 @@ from lc_hatch import (H,T,G,hp,rx,PLATE,SHOE,TAB,STEEL,BLACK,RUBBER,
                       DARK,CHROME,SATIN)
 import lc_gate_shell as shell
 import lc_points as M
-from lc_mat import mat
+from lc_mat import mat, PAINT
+from lc_year import Y99
+GARNISH=PAINT if Y99 else SATIN      # 1999: a photo of the rear of a US truck of 1998 or 1999 shows no bright strip over the license plate, and the small rear view in the 1999 brochure agrees. So the strip has the body color, an estimate. Its shape is still the 2006 shape
 CABLE=mat('Tail gate stay cable',(34,35,34),.04,.58)
 
 def zplate(name,p,z0,z1,m,r=.5,mirror=False):
@@ -302,7 +304,7 @@ def garnish():
                 (rx(y,1065)+1,y,1064),(r-5,y,1062),
                 (r-2,y,1060),(q-2.1,y,1040),(p-1.9,y,1019),(p-5,y,1016)]
     loft('Tailgate garnish',[shape(y)for y in np.linspace(-436,436,67)],
-         SATIN,'Trim',sharp=47)
+         GARNISH,'Trim',sharp=47)
     # Lower folded return with apertures for the camera, both license
     # plate lights and the outer handle. Raised relief on the RH end.
     for a,b in [(-435,-351.3),(-212.6,-130.36),(-61.62,-27.1),(27.1,61.62),
@@ -313,7 +315,7 @@ def garnish():
             e=8*smooth(412.,436.,abs(y))
             sections.append([(x+.45,y,1014.35),(x+13-e,y,1014.35),
                              (x+13.9-e,y,1016.2),(x+.45,y,1016.2)])
-        loft('Tailgate garnish underside',sections,SATIN,'Trim',sharp=40)
+        loft('Tailgate garnish underside',sections,GARNISH,'Trim',sharp=40)
 
 
 def trim(pill,carpet,fc):
