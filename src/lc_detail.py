@@ -218,8 +218,9 @@ def front():
     def rad(p, tight): a, b = p-np.roll(p, 1, 0), np.roll(p, -1, 0)-p; c = (a*b).sum(1)/np.linalg.norm(a, axis=1)/np.linalg.norm(b, axis=1); return np.where(c > .9, 300, tight)      # gentle bends get a long curve
     outer = sym([(0,1090),(342,1089),(440,1085),(503,1072),(508,1062),(478,840),(468,815),(436,800),(0,799)]); outer = fillet(outer, rad(outer, 42), 14)
     inner = sym([(0,1064),(400,1062),(470,1040),(486,1018),(462,888),(440,858),(405,845),(0,843)])
-    # 1999 grille, from Toyota's press photo of the 1999 truck: a thin bright frame, five dark bars and a small emblem. The sizes are estimates from the photo.
-    if Y99: inner = sym([(0,1076),(340,1075),(437,1071),(489,1060),(493,1052),(464,843),(456,826),(431,814),(0,813)])
+    # 1999 grille, from Toyota's press photo of the 1999 truck: a bright frame with a wider top band, a black field, three slim black bars
+    # with round ends that stop short of the frame, and a small emblem on the middle bar. The sizes are estimates from the photo.
+    if Y99: inner = sym([(0,1070),(340,1069),(435,1065),(486,1055),(491,1047),(464,843),(456,826),(431,814),(0,813)])
     inner = fillet(inner, rad(inner, 34), 14)
     def gpanel(name, loops, mat, dx, hem, crown=0, sp=14):
         L = [resample(ccw(q), 8) for q in loops]; P, F = triangulate(L, sp); d = np.minimum.reduce([dist(P, q) for q in L]); X = GX(P[:, 0], P[:, 1])+dx-crown*np.sqrt(1-(1-np.clip(d/16, 0, 1))**2); V = [np.c_[X, P]]; k = len(P)
@@ -247,20 +248,28 @@ def front():
     # each upright to follow the curved face between the horizontal bars.
     border = inner[inner[:,0]>365]
     border = border[np.argsort(border[:,1])]
-    def bar(name,z,h,dx,mat,th):
+    def bar(name,z,h,dx,mat,th,inset=-.7):
         def node(u,a,v):
-            b=z+h*v
-            y=u*(np.interp(b,border[:,1],border[:,0])+.7)
+            w=np.interp(z,border[:,1],border[:,0])-inset
+            e=h/2/w                                   # a positive inset gives a bar that stops short of the frame, with round ends
+            k=1 if inset<0 else math.sqrt(max(1e-4,1-max(0,(abs(u)-1+e)/e)**2))
+            b=z+h*v*k
+            y=u*(np.interp(b,border[:,1],border[:,0])-inset if inset<0 else w)
             return GX(y,b)+dx+a,y,b
+        U=np.linspace(-1,1,63)
+        if inset>0:
+            e=h/2/(np.interp(z,border[:,1],border[:,0])-inset); t=1-e*(1-np.cos(np.linspace(0,math.pi/2,7)))[::-1]; U=np.r_[-t,np.linspace(-1+e,1-e,61)[1:-1],t[::-1]]
         R=[[node(u,a,v) for a,v in [(th,-.42),(4,-.5),(0,-.3),(-2,0),
-                                    (0,.3),(4,.5),(th,.42)]] for u in np.linspace(-1,1,63)]
+                                    (0,.3),(4,.5),(th,.42)]] for u in U]
         loft(name,R,mat,'Grille')
     # U.S. 05/2005-on grille. The seven fine ribs run vertically
     # behind the three horizontal bars. Service views RM000000X2A003X
     # and RM000000X3S003X show the emblem as an adhesive-backed part.
-    for i,z in enumerate((1050,997,944,892,839) if Y99 else (1010,953,896)):
-        bar(f'Grille bar {i+1}',z,(30 if Y99 else 19 if i==1 else 35),6,DARK if Y99 else SATIN,23)
-    for i,y in enumerate((0,) if Y99 else (0,-130,130,-257,257,-374,374)):
+    for i,z in enumerate((1016,946,874) if Y99 else (1010,953,896)):
+        if Y99: bar(f'Grille bar {i+1}',z,15,6,BLACK,23,26)
+        else: bar(f'Grille bar {i+1}',z,19 if i==1 else 35,6,SATIN,23)
+    if Y99: gpanel('Grille screen',[offset(resample(ccw(inner),8),-6)],DARK,30,2,0,22)       # the black field behind the bars
+    for i,y in enumerate(() if Y99 else (0,-130,130,-257,257,-374,374)):
         loft(f'Grille upright {i+1}',[[(GX(y+a,z)+b,y+a,z) for a,b in
              ((-1.3,23),(1.3,23),(1.7,41),(-1.7,41))]
              for z in np.linspace(841,1064,37)],DARK,'Grille')
@@ -273,7 +282,7 @@ def front():
         return np.c_[GX(y,z)+d,y,z]
     r=[(109,81,19),(108,80,3),(103,77,-2),(97,70,-6),
        (94,66,-7),(92,64,-5),(91,63,7)]
-    EK,EZ=(.76,944) if Y99 else (1,953)      # the 1999 emblem is smaller and has no rim. It sits on the middle bar
+    EK,EZ=(.76,946) if Y99 else (1,953)      # the 1999 emblem is smaller and has no rim. It sits on the middle bar
     if not Y99:
         loft('Grille badge rim',[oval(*a) for a in r],SATIN,'Grille',caps=False,sharp=28)
         e=ell((0,953),92,64,96)

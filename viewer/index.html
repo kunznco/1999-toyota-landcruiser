@@ -222,7 +222,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7413841}, {"f": "inside.glb.gz", "n": 9724755}, {"f": "inside2.glb.gz", "n": 9315728}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7415437}, {"f": "inside.glb.gz", "n": 9722054}, {"f": "inside2.glb.gz", "n": 9312387}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19889,6 +19889,10 @@ const Y99 = {
     [
      "Engine oil",
      "API SJ \"Energy-Conserving\" or ILSAC multigrade. 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without"
+    ],
+    [
+     "Engine oil viscosity",
+     "SAE 5W-30 preferred. 10W-30 above -18 °C (0 °F)"
     ],
     [
      "Coolant",
