@@ -510,9 +510,15 @@ def tail():
     X = lambda y, z: float(REAR(REAR.inv([(y, z)], (1, 2)))[0, 0])
     import lc_gate_locks
     lc_gate_locks.garnish()
-    gx = X(0, 1040)+21; tx_ = text('LAND CRUISER lettering', 'LAND CRUISER', (gx, 0, 1040), 31, CHROME, 'Trim', space=1.3, depth=5)
+    # 1999: the back door reads "TOYOTA LAND CRUISER", the first word in smaller letters. Photos of a US truck of the 1998 model year
+    # show this. The sizes and the places are estimates from those photos. The "V8" mark at the left end is in lc_hatch.py.
+    gy = -62 if Y99 else 0
+    gx = X(gy, 1040)+21; tx_ = text('LAND CRUISER lettering', 'LAND CRUISER', (gx, gy, 1040), 31, CHROME, 'Trim', space=1.3, depth=5)
     import lc_hatch
-    lc_hatch.curve_text(tx_,0,1040,gx,True)
+    lc_hatch.curve_text(tx_,gy,1040,gx,True)
+    if Y99:
+        ty = 272; tx2 = X(ty, 1040)+21; t2 = text('LAND CRUISER name, TOYOTA', 'TOYOTA', (tx2, ty, 1040), 19, CHROME, 'Trim', space=1.3, depth=5)
+        lc_hatch.curve_text(t2,ty,1040,tx2,True)
     emblem('Tailgate emblem', (X(0, 1168)+6, 0, 1168), 104, CHROME, 'Trim', (0, 1, 0), (-.12, 0, .993))
     x=X(0,915)-25
     box('Rear plate bracket',(x-5,-156,831),(x+6,156,989),BLACK,'Trim',3)
