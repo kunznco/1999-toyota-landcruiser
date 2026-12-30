@@ -7,7 +7,7 @@ const SLID = /^(Front seat (cushion|cushion frame|cushion shield|inner shields|h
 const ROW2B = /^Rear No\.1 seat (back|back board|headrest|armrest bushings|armrest hinge|armrest hinge covers|center armrest|center belt)$/, ROW2C = /^Rear No\.1 seat (cushion|hook cover (inner|outer)|inner belt|lock|lock cover|lower anchor(s| cover))$/, ROW2F = /^Rear No\.1 seat (hinge|leg cover)$/;
 const seatOf = p => { const n = p.d.part, s = p.d.side === 'right' || n.startsWith('Passenger') ? 'R' : 'L'; return SLID.test(n) || LEAN.test(n) || n === 'Front seat adjuster' || n === 'Front seat track covers' ? s+1 : ROW2B.test(n) || ROW2C.test(n) || ROW2F.test(n) ? s+2 : rowThree(p) ? s+3 : ''; };
 // The third row can also be out of the truck. The outer belts and the floor hooks belong to the body and stay
-const OUT3 = {L: false, R: false}, side3 = p => p.d.side === 'right' ? 'R' : 'L', gone = p => (OUT3.L || OUT3.R) && !SY && !SU && !job && !inspection && rowThree(p) && OUT3[side3(p)];
+const OUT3 = {L: false, R: false}, side3 = p => p.d.side === 'right' ? 'R' : 'L', gone = p => gone99(p) || (OUT3.L || OUT3.R) && !SY && !SU && !job && !inspection && rowThree(p) && OUT3[side3(p)];
 function rowOut(l, r) {
   OUT3.L = l; OUT3.R = r; if (sel && gone(sel)) pick(null); show(); if (seek && gone(seek)) seek = null; clear();
   seatDraw(l && r ? 'The third row is out of the truck. Its outer belts and floor hooks stay.' : l || r ? `The ${l ? 'left' : 'right'} half of the third row is out of the truck.` : 'The third row is back in the truck.');

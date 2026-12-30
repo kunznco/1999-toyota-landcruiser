@@ -64,6 +64,14 @@ def valve(name,c,axis):
         tube('vent',[pt(0,-77,226),pt(0,-77,230)],3,STEEL,G,10,name!='Spare')
         tube('vent hole',[pt(0,-77,229),pt(0,-77,230.2)],1.6,BLACK,G,10,name!='Spare')
 
+    from lc_year import Y99
+    if Y99 and name!='Spare':      # 1999: a plain rubber valve in the rim. It belongs to the wheel, and the 2006 valve and transmitter stay out of the 1999 truck
+        t=(v*rim.B+r*rim.A)
+        loft(name+' rim valve',[[tip+h*stem+rad*(u*math.sin(a)+t*math.cos(a))
+            for a in np.linspace(0,math.tau,16,endpoint=False)] for rad,h in
+            [(.1,-9),(9.6,-9),(9.6,-6),(6.2,-4.4),(5.7,2.6),(7.6,3.6),(7.6,5.6),(5.2,8.6),(4.3,23),(3.7,25),(3.7,34),(.1,34)]],
+            SEAL,G,sharp=25,mirror=True)
+
 def wheels(wz):
     valve('Front',(0,810+98.5,wz),(0,1,0))
     valve('Rear',(2850,807.5+98.5,wz),(0,1,0))

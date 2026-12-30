@@ -8,6 +8,7 @@ import math
 import bpy
 import numpy as np
 from lc_lib import mesh, box, loft, tube, lathe_x, lathe_v, fillet, part
+from lc_year import Y99
 from lc_mat import mat, BLACK, SATIN, CHROME, DARK, RUBBER, LED, STEEL
 
 G = 'Cabin'
@@ -309,6 +310,7 @@ def steering_details(c,ax,e1,e2,p):
                               q(r-1.8,b,z1),q(l+1.8,b,z1),q(l,b,z1-1.7)])
             loft(name,rings,col,G,sharp=44)
         panel('switch housing',-90,23,-10,4.6,-1.2,HOOD)
+        if Y99: continue                          # 1999: no audio switches on the wheel (OM60850U). The pad keeps a plain cover
         for a,b in ((-88,-56),(-53,-18),(-15,21.5)):
             panel('rocker',a,b,3.6,8.8,.65,PRINT if a==-53 and sg<0 else TRIM)
         def mark(path,r=.72):

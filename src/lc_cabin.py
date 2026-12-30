@@ -371,7 +371,7 @@ def dash():
     ctl.cluster()
     with part('Multi-display (navigation)', 'Audio', 'traced', 25, '2 screws and 2 bolts', '', (1, 0, 0), 'Front A/C amplifier'):
         import lc_center_face as center
-        center.screen()
+        if not Y99: center.screen()               # 1999: no display. Only the 2006 housing behind the dash stays in this part
         stack.display()
     with part('Center register', A, 'traced', 25, 'clips', '', (1, 0, 0)):
         face('side', [(122,904),(151,920),(170,948),(181,994),(186,1060),(181,1130),(170,1172),(152,1194),(122,1194)], -40, 0, CONS, 6, 3, True)
@@ -400,7 +400,7 @@ def dash():
             ctl.center_switches(side)
     stack.integration()
     with part(stack.PANEL, 'Air conditioning', 'traced', 25, out=(1,0,0),move='Radio receiver bracket R'):
-        center.control_panel()
+        center.control_panel99() if Y99 else center.control_panel()
     with part(stack.KNOBS, 'Air conditioning','traced',28,out=(1,0,0),move=stack.PANEL):
         [face('oval key', rect(y-15.5,y+15.5,921,936), -8.45, .25, center.CAP, 6, 1.4) for y in (63, 20, -23, -67)]
         ctl.lower_controls()
@@ -412,8 +412,8 @@ def dash():
         lathe_x('12V cover',(XF(876),-88,876),[(.05,4),(10,4),(11,3),(11,1)],BLACK,G,20)
         ctl.bezel_label('12V',-88,876,4.57,3,14)
     with part('Radio receiver', 'Audio', 'traced', 25, '4 bolts', '', (1, 0, 0), stack.PANEL):
-        center.receiver()
-        stack.receiver()
+        if Y99: center.frame99(); center.receiver99()               # 1999: the radio sits between the center vents. Its surround and the clock strip belong to this part
+        else: center.receiver(); stack.receiver()
     lc_registers.registers()
     overhead.nr.gps()
     glove.assembly(DASH)
@@ -490,9 +490,11 @@ def console():
         top('brake recess',[(1395,83),(1496,83),(1496,110),(1395,110)],5,9,BLACK,11,1)
         handle_opening()
         top('plate rim', [(1122,-92),(1392,-100),(1392,100),(1122,92)], 4, 9, SATIN, 34); top('plate', [(1129,-85),(1385,-93),(1385,93),(1129,85)], 5, 10.4, SILV, 30)
-        top('gate frame', [(1184,2),(1334,2),(1334,80),(1184,80)], 8, 13.5, CHROME, 12, 2.5); top('gate plate', [(1192,10),(1326,10),(1326,72),(1192,72)], 11, 14.4, SATIN, 8, .6); W = [(1200,32),(1222,32),(1222,24),(1250,24),(1250,32),(1272,32),(1272,40),(1294,40),(1294,42),(1318,42),(1318,54),(1282,54),(1282,50),(1262,52),(1262,46),(1236,46),(1236,50),(1200,50)]; top('gate slot', W, 13.6, 15, BLACK, 2, .3)
+        top('gate frame', [(1184,2),(1334,2),(1334,80),(1184,80)], 8, 13.5, CHROME, 12, 2.5); top('gate plate', [(1192,10),(1326,10),(1326,72),(1192,72)], 11, 14.4, SATIN, 8, .6); W = [(1200,32),(1222,32),(1222,24),(1250,24),(1250,32),(1272,32),(1272,40),(1294,40),(1294,42),(1318,42),(1318,54),(1282,54),(1282,50),(1262,52),(1262,46),(1236,46),(1236,50),(1200,50)]
+        if Y99: W = [(1200,35),(1318,35),(1318,47),(1200,47)]               # 1999: a straight slot, P R N D 2 L (OM60850U)
+        top('gate slot', W, 13.6, 15, BLACK, 2, .3)
         lc_shift.gate(W)
-        for x,word in zip((1208,1233,1251,1270,1290,1309),('P','R','N','4-D','3','2-L')):
+        for x,word in zip((1208,1233,1251,1270,1290,1309),('P','R','N','D','2','L') if Y99 else ('P','R','N','4-D','3','2-L')):
             top('range',[(x-4,56),(x+4,56),(x+4,70),(x-4,70)],14,15.2,BLACK,1.2,.25)
             ctl.top_label(word,x,63,zc(x)+15.6,5.3,12,ctl.NEEDLE if word=='R' else ctl.GEAR if word=='N' else ctl.INK)
         top('release',[(1196,57),(1201,57),(1201,69),(1196,69)],14,16,BLACK,2,.3)

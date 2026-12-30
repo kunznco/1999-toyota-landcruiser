@@ -2,9 +2,9 @@
 
 A 3D manual for the 1999 US Toyota Land Cruiser 100 (UZJ100). It shows the systems, the repairs and the wiring of the truck, and it says how each one fits a 1999.
 
-![The 3D model, which still has the 2006 body](docs/truck.webp)
+![The 3D model of the 1999 truck](docs/truck.webp)
 
-This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](https://github.com/guthriealexander/land-cruiser-100), which describes a 2006 truck. The 3D model, the repair steps, the torques and the wiring in this edition still come from that 2006 work. This edition adds the 1999 layer on top:
+This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](https://github.com/guthriealexander/land-cruiser-100), which describes a 2006 truck. The repair steps, the torques and the wiring in this edition still come from that 2006 work. The 3D model shows a stock 1999 truck where a source gives the shape. This edition adds the 1999 layer on top:
 
 - A mark shows how a system or a repair fits a 1999: same on a 1999, differs on a 1999, not on a 1999, or only with an option. With no mark, nobody compared the 2006 data with a 1999 source yet.
 - Each mark on a system has a note and its sources.
@@ -52,11 +52,11 @@ The manual opens in your browser. Keep the terminal window open while you use it
 | Facts of a 1999 truck, with sources | Started. See [What differs on a 1999](knowledge/1999-DIFFERENCES.md) |
 | Repair steps, torques and part numbers from a 1999 source | Not started. They are 2006 values |
 | Wiring from the 1999 wiring book | Not started. It is the 2006 wiring |
-| 3D model with the 1999 body, dash, engine and transmission | Not started. It is the 2006 model |
+| 3D model with the 1999 body, dash, engine and transmission | Started. The body, the center of the dash and the shift gate are estimates of a 1999, and the page leaves out the parts that a 1999 does not have. The engine and the transmission are still the 2006 parts. See [the 1999 body](knowledge/1999-BODY.md) |
 
 ## How accurate it is
 
-The 3D model is the 2006 truck. Its main body and frame points come from published dimensions, and other shapes come from drawings and photos, so they are estimates. Do not make parts from this model without your own measurements.
+The 3D model started as the 2006 truck. Its 1999 parts are estimates from Toyota's photos and from the drawings in the owner's manual. Its main body and frame points come from published dimensions, and other shapes come from drawings and photos, so they are estimates. Do not make parts from this model without your own measurements.
 
 A 1999 fact in this project counts only when it has a source. A mark of "not checked" means that nobody compared the 2006 value with a 1999 source yet. It does not mean that the value is wrong, and it does not mean that it is right.
 
