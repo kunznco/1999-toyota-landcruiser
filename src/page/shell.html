@@ -135,27 +135,17 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 @media(max-width:525px){#bar{flex-wrap:nowrap;gap:4px}#gbox{position:absolute;right:0;bottom:calc(100% + 6px)}body.play #gbox{bottom:0}#stage:has(#gbox:not([hidden])){--bar:94px!important}#bar .w{display:none}#bar button{white-space:nowrap;padding-inline:9px}#shotHint{font-size:.8125rem;padding:5px 8px}}
 #fuseDialog .fuseInner{padding:0 16px 16px}
 #fuseDialog .fuseInner p{margin:8px 0}
-#fuseDialog .fuseBar{display:grid;gap:8px;grid-template-columns:1.1fr 1fr 1.55fr}
+#fuseDialog .fuseBar{display:grid;gap:8px;grid-template-columns:1fr 1.15fr 1.5fr}
 #fuseDialog .fuseBar label,#fuseDialog .fuseBar select,#fuseDialog .fuseBar input{min-width:0;width:100%}
 #fuseDialog .fuseBar select,#fuseDialog .fuseBar input{margin-top:5px}
-#fuseGrid{display:grid;gap:5px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}
-#fuseGrid .fuseRow{display:flex;gap:4px}
-#fuseGrid .fuseRow>*{flex:1 0 29px;min-width:0}
-#fuseGrid button{display:grid;gap:1px;align-items:start;justify-items:center;padding:5px 0 2px;background:var(--panel);border-radius:5px;border-bottom:5px solid var(--rating,transparent);color:var(--ink);font-variant-numeric:tabular-nums}
-#fuseGrid button b{font-size:.96rem}
-#fuseGrid button span{font-size:.69rem;line-height:1.4}
-#fuseGrid button.emptySlot{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}
-#fuseGrid button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
-#fuseGrid button:focus-visible{outline-offset:-4px}
-#fuseGrid[data-zone=aux] .fuseRow{max-width:208px}
+#fuseGrid button{border-bottom:5px solid var(--rating,transparent)}#fuseGrid button.none{border-bottom-width:1px}#fuseGrid button:focus-visible{outline-offset:-4px}
+#fuseSrc{font-size:.875rem}#fuseSrc ul{margin:0;padding-left:18px}#fuseSrc a{color:var(--ink)}
 #fuseName{margin:14px 0 0;font-size:1.14rem}
 #fuseCatalog,#partFuse,#fuseCircuit{margin-top:9px}
 @media(max-width:610px){
-#fuseDialog .fuseBar{grid-template-columns:1fr 1fr}
+#fuseDialog .fuseBar{grid-template-columns:.9fr 1.1fr}
 #fuseDialog .fuseBar label:last-of-type{grid-column:span 2}
 #fuseDialog .fuseInner{padding:0 10px 12px}
-#fuseGrid{padding:5px;gap:4px}
-#fuseGrid .fuseRow>*{flex-basis:26px}
 }
 #fuseDialog,#pinDialog{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);padding:0;width:min(740px,calc(100vw - 20px));max-height:92dvh;overflow:auto;overscroll-behavior:contain}
 #fuseDialog::backdrop,#pinDialog::backdrop{background:rgba(14,22,27,.5)}
@@ -182,7 +172,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 .fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
 .y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
-#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p+button{min-height:40px;padding:4px 12px}
+#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p~button{min-height:40px;padding:4px 12px}
 #f99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#f99::backdrop{background:rgba(14,22,27,.5)}#f99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #f99body{padding:4px 16px 16px;font-size:.9375rem}#f99body h2{margin:18px 0 6px}#f99body p{margin:0 0 8px;max-width:68ch}#f99body a{color:var(--ink)}#f99body summary{cursor:pointer;color:var(--soft)}
 .f99g{display:grid;gap:4px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}.f99g>div{display:flex;gap:4px}.f99g>div>*{flex:0 0 44px;min-width:0}.f99g>div>.gap{flex-basis:16px}.f99g button{display:grid;gap:1px;justify-items:center;min-height:44px;padding:5px 0 3px;background:var(--panel);border-radius:5px;color:var(--ink);font-variant-numeric:tabular-nums}.f99g button span{font-size:.69rem;line-height:1.4}.f99g button.none{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}.f99g button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
@@ -267,22 +257,22 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 </dialog>
 <dialog id="fuseDialog" aria-labelledby="fuseTitle">
   <div class="fuseInner">
-    <div class="pinHead"><h2 id="fuseTitle">Fuse map</h2><button id="fuseClose" type="button">Close</button></div>
-    <div id="fuse99" class="y99n df"></div>
+    <div class="pinHead"><h2 id="fuseTitle">1999 fuse map</h2><button id="fuseClose" type="button">Close</button></div>
     <div class="fuseBar">
-      <label>Number or circuit<input type="search" id="fuseFilter" placeholder="AHC, 45, 7.5" autocomplete="off"></label>
-      <label>Location<select id="fuseZone"></select></label>
+      <label>Number or circuit<input type="search" id="fuseFilter" placeholder="HORN, 32, 7.5" autocomplete="off"></label>
       <label>Fuse<select id="fuseList"></select></label>
+      <label>Location<select id="fuseZone"></select></label>
     </div>
     <p id="fuseResult" role="status" hidden></p>
     <div id="fuseBody">
       <p class="soft" id="fuseAbout"></p>
-      <div id="fuseGrid" role="group" aria-label="Fuse positions"></div>
+      <div id="fuseGrid" class="f99g" role="group" aria-label="Fuse positions"></div>
+      <p class="soft" id="fuseGridNote"></p>
       <div aria-live="polite"><h3 id="fuseName"></h3><p id="fuseDuty"></p></div>
-      <p id="fuseNote" class="warn" hidden></p>
-      <button id="fuseLocate" type="button" hidden>Show in 3D</button>
+      <button id="fuseLocate" type="button" hidden>Show in 3D</button> <button id="fuseAll" type="button">Open the 1999 fuse list</button>
+      <p id="fuseNote" class="soft" hidden></p>
       <p>Turn the ignition and affected circuit off first. Confirm the lid legend. Use the specified type and rating. If it blows again, stop and diagnose the fault.</p>
-      <p id="fuseSrc" class="soft"></p>
+      <div id="fuseSrc" class="soft"></div>
     </div>
   </div>
 </dialog>
