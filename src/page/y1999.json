@@ -1665,6 +1665,9 @@
    ]
   ],
   "list": {
+   "A/C condenser": {
+    "n": "88460-60903"
+   },
    "Air cleaner element": {
     "n": "17801-50040"
    },
@@ -1680,14 +1683,64 @@
    "Alternator pulley": {
     "n": "27411-50190"
    },
+   "Back door lock": {
+    "n": "69350-60120"
+   },
+   "Back door opening trim (seal)": {
+    "n": "67881-60111"
+   },
+   "Back door striker": {
+    "L": "69460-60021",
+    "R": "69450-60021"
+   },
+   "Blower motor controller": {
+    "n": "87165-22050"
+   },
+   "Brake booster accumulator": {
+    "n": "47950-60010"
+   },
+   "Brake fluid reservoir cap": {
+    "n": "47230-47090"
+   },
    "Brake master cylinder and booster": {
     "n": "47050-60010"
+   },
+   "Camshaft housing plug": {
+    "n": "11188-50010"
    },
    "Camshaft position sensor": {
     "n": "19300-50020"
    },
+   "Camshaft sub gear": {
+    "n": "13529-50900"
+   },
+   "Camshaft timing pulley": {
+    "L": "13056-50030",
+    "R": "13523-50040"
+   },
+   "Camshaft, exhaust": {
+    "L": "13054-50030",
+    "R": "13502-50030"
+   },
+   "Camshaft, intake": {
+    "L": "13053-50050",
+    "R": "13501-50050"
+   },
+   "Crankshaft": {
+    "n": "13411-50070"
+   },
    "Crankshaft position sensor": {
     "n": "90919-A5001"
+   },
+   "Crankshaft pulley": {
+    "n": "13407-50090"
+   },
+   "Crankshaft timing pulley": {
+    "n": "13521-0F010"
+   },
+   "Cylinder head cover": {
+    "L": "11202-0F020",
+    "R": "11201-50041"
    },
    "Cylinder head cover gasket": {
     "L": "11214-50011",
@@ -1700,11 +1753,32 @@
    "Drive belt": {
     "n": "90916-02586"
    },
+   "Drive belt idler cover plate": {
+    "n": "16659-50022"
+   },
+   "Drive belt idler pulley": {
+    "n": "16604-0F010"
+   },
    "Drive belt tensioner": {
     "n": "16620-0W101"
    },
+   "Drive plate and ring gear": {
+    "n": "32101-0C010"
+   },
+   "Drive plate front spacer": {
+    "n": "32116-50010"
+   },
+   "Drive plate rear spacer": {
+    "n": "32117-50010"
+   },
    "Engine coolant temperature sensor": {
     "n": "89422-20010"
+   },
+   "Engine drain cock": {
+    "n": "90910-09095"
+   },
+   "Engine drain plug": {
+    "n": "90910-09087"
    },
    "Engine mount": {
     "n": "12361-50121"
@@ -1712,12 +1786,38 @@
    "Engine mount bracket": {
     "n": "12311-50090"
    },
+   "Engine oil dipstick": {
+    "n": "15301-50080"
+   },
    "Engine oil drain plug gasket": {
     "n": "90430-12031"
+   },
+   "Engine under cover": {
+    "n": "51410-60020"
+   },
+   "Engine under cover No.2": {
+    "n": "51420-60010"
+   },
+   "Engine under cover No.3": {
+    "n": "51443-60170"
+   },
+   "Exhaust center pipe": {
+    "n": "17403-50151"
+   },
+   "Exhaust front pipe No.2": {
+    "n": "17450-50070"
+   },
+   "Exhaust manifold": {
+    "L": "17105-50121",
+    "R": "17104-50121"
    },
    "Exhaust manifold gasket": {
     "n": "17173-50021",
     "x": "Toyota's parts site lists one gasket and names no side."
+   },
+   "Exhaust manifold heat insulator": {
+    "L": "17168-50090",
+    "R": "17167-50100"
    },
    "Exhaust pipe gasket, front": {
     "n": "90080-43036"
@@ -1728,14 +1828,29 @@
    "Exhaust pipe gasket, tail": {
     "n": "17451-50050"
    },
+   "Exhaust tail pipe": {
+    "n": "17405-50030"
+   },
    "Fan shroud": {
     "n": "16711-50090"
+   },
+   "Fender to hood bumper": {
+    "n": "53384-35010"
+   },
+   "Fluid coupling": {
+    "n": "16210-50051"
    },
    "Fog lamp bulb (9006)": {
     "n": "90981-13047"
    },
    "Front axle hub": {
     "n": "43503-69035"
+   },
+   "Front blower motor": {
+    "n": "87103-60250"
+   },
+   "Front brake bleeder cap": {
+    "n": "31478-30010"
    },
    "Front brake caliper": {
     "L": "47750-60080",
@@ -1757,12 +1872,46 @@
     "L": "90311-47013",
     "R": "90311-47027"
    },
+   "Front door belt moulding": {
+    "L": "75720-60061",
+    "R": "75710-60061"
+   },
+   "Front door check": {
+    "L": "68620-60050",
+    "R": "68610-60051"
+   },
+   "Front door hinge, upper": {
+    "L": "68720-22071",
+    "R": "68710-22081"
+   },
+   "Front door lock": {
+    "L": "69040-60081"
+   },
+   "Front door lock striker": {
+    "n": "69410-20110"
+   },
+   "Front door outside handle": {
+    "L": "69220-60071-A0",
+    "R": "69210-60071-A0",
+    "x": "Toyota lists this handle by color. The last two characters are the color code, so yours can differ."
+   },
+   "Front door weatherstrip": {
+    "L": "67862-60101",
+    "R": "67861-60101"
+   },
+   "Front door window regulator": {
+    "L": "69802-60070",
+    "R": "69801-60070"
+   },
    "Front drive shaft inboard boot": {
     "R": "04437-60081"
    },
    "Front drive shaft outboard boot": {
     "R": "04427-60121",
     "x": "This kit has the boots for both ends of the shaft."
+   },
+   "Front evaporator": {
+    "n": "88501-60190"
    },
    "Front hub adjusting nut": {
     "n": "43521-60011"
@@ -1795,9 +1944,23 @@
     "L": "48640-60010",
     "R": "48620-60010"
    },
+   "Front mud guard": {
+    "L": "76622-60060",
+    "R": "76621-60070"
+   },
+   "Front propeller shaft": {
+    "n": "37140-60370"
+   },
    "Front shock absorber": {
     "n": "48511-69585",
     "x": "Toyota lists the front shock absorbers as a set under this number."
+   },
+   "Front speed sensor": {
+    "L": "89543-60010",
+    "R": "89542-60040"
+   },
+   "Front stabilizer bar": {
+    "n": "48811-60180"
    },
    "Front stabilizer bar bracket": {
     "L": "48824-60110",
@@ -1830,8 +1993,22 @@
    "Fuel filter": {
     "n": "23300-50090"
    },
+   "Fuel pressure pulsation damper": {
+    "n": "23270-50012"
+   },
+   "Fuel pressure regulator": {
+    "n": "23280-50050"
+   },
    "Fuel pump": {
     "n": "23221-66040"
+   },
+   "Hatch hinge": {
+    "L": "68820-95J02",
+    "R": "68810-95J02"
+   },
+   "Hatch support (damper stay)": {
+    "L": "68960-69017",
+    "R": "68950-69057"
    },
    "Headlamp cover to hood seal": {
     "n": "53183-60071"
@@ -1843,8 +2020,36 @@
    "Headlight dimmer switch": {
     "n": "84140-33020"
    },
+   "Heater radiator (heater core)": {
+    "n": "87107-60350"
+   },
    "High beam bulb (9005)": {
     "n": "90981-13046"
+   },
+   "Hood hinge": {
+    "L": "53420-60040",
+    "R": "53410-60050"
+   },
+   "Hood lock": {
+    "n": "53510-60130"
+   },
+   "Hood lock support": {
+    "n": "53209-60051"
+   },
+   "Hood release cable": {
+    "n": "53630-60060"
+   },
+   "Hood support": {
+    "L": "53450-69026",
+    "R": "53440-69026"
+   },
+   "Hood support rod": {
+    "L": "53450-69026",
+    "R": "53440-69026",
+    "x": "This is the number of the whole hood support."
+   },
+   "Hood to radiator support seal": {
+    "n": "53381-60041"
    },
    "Ignition coils": {
     "n": "90919-02230"
@@ -1861,11 +2066,47 @@
    "No.1 vehicle speed sensor": {
     "n": "83181-12020"
    },
+   "No.2 oil pan": {
+    "n": "12102-50090"
+   },
+   "Oil cooler hose, block side": {
+    "n": "15777-50030"
+   },
+   "Oil dipstick guide": {
+    "n": "11452-50121"
+   },
+   "Oil filler cap": {
+    "n": "12180-50031"
+   },
+   "Oil filler cap housing": {
+    "n": "12185-50020"
+   },
+   "Oil filler housing gasket": {
+    "n": "12196-50010"
+   },
    "Oil filter": {
     "n": "90915-YZZD3"
    },
    "Oil filter bracket": {
     "n": "15609-50100"
+   },
+   "Oil filter service cover": {
+    "n": "51456-60060"
+   },
+   "Oil pressure sender": {
+    "n": "83520-60051"
+   },
+   "Oil strainer": {
+    "n": "15104-50160"
+   },
+   "Oil strainer gasket": {
+    "n": "15147-50011"
+   },
+   "Parking brake cable": {
+    "L": "46410-60711"
+   },
+   "Parking brake cable, front": {
+    "n": "46410-60711"
    },
    "Parking brake shoe lever": {
     "L": "47612-60030",
@@ -1879,6 +2120,15 @@
     "L": "46580-60050",
     "R": "46540-60050",
     "x": "This is the No.1 shoe. The No.2 shoe is 46550-60060."
+   },
+   "Power steering reservoir": {
+    "n": "44360-60210"
+   },
+   "Power steering reservoir cap": {
+    "n": "44305-32040"
+   },
+   "Power steering suction hose": {
+    "n": "44348-60240"
    },
    "Radiator": {
     "n": "16400-50360"
@@ -1895,12 +2145,24 @@
    "Radiator hose, upper": {
     "n": "16571-50150"
    },
+   "Radiator lower collar": {
+    "n": "16549-61010"
+   },
    "Radiator reserve tank": {
     "n": "16470-50100"
+   },
+   "Radiator support": {
+    "R": "53202-60062"
+   },
+   "Radiator upper collar": {
+    "n": "16549-50010"
    },
    "Rear axle brake tube": {
     "L": "47325-60180",
     "R": "47324-60240"
+   },
+   "Rear brake bleeder cap": {
+    "n": "31478-30010"
    },
    "Rear brake caliper": {
     "L": "47750-60101",
@@ -1922,12 +2184,64 @@
    "Rear crankshaft oil seal": {
     "n": "90311-95013"
    },
+   "Rear door belt moulding": {
+    "L": "75740-60041",
+    "R": "75730-60041"
+   },
+   "Rear door check": {
+    "L": "68640-60050",
+    "R": "68630-60051"
+   },
+   "Rear door hinge, lower": {
+    "L": "68780-60031",
+    "R": "68770-60031"
+   },
+   "Rear door hinge, upper": {
+    "L": "68760-60071",
+    "R": "68750-60071"
+   },
+   "Rear door lock": {
+    "L": "69060-60062",
+    "R": "69050-60062"
+   },
+   "Rear door lock striker": {
+    "n": "69410-20110"
+   },
+   "Rear door outside handle": {
+    "L": "69240-60081-A0",
+    "R": "69230-60081-A0",
+    "x": "Toyota lists this handle by color. The last two characters are the color code, so yours can differ."
+   },
+   "Rear door weatherstrip": {
+    "L": "67872-60070",
+    "R": "67871-60070"
+   },
+   "Rear door window regulator": {
+    "L": "69804-60060",
+    "R": "69803-60060"
+   },
+   "Rear evaporator": {
+    "n": "88501-60150"
+   },
+   "Rear lateral control rod": {
+    "n": "48740-60080"
+   },
    "Rear lower control arm": {
     "n": "48720-60040"
+   },
+   "Rear propeller shaft": {
+    "n": "37110-6A610"
    },
    "Rear shock absorber": {
     "n": "48531-69835",
     "x": "Toyota lists the rear shock absorbers as a set under this number."
+   },
+   "Rear speed sensor": {
+    "L": "89546-60030",
+    "R": "89545-60030"
+   },
+   "Rear stabilizer bar": {
+    "n": "48805-60060"
    },
    "Rear stabilizer bar bracket": {
     "n": "48824-06020"
@@ -1986,6 +2300,9 @@
    "Stop light switch": {
     "n": "84340-06010"
    },
+   "Tail gate lower torsion bar": {
+    "n": "68870-60010"
+   },
    "Thermostat": {
     "n": "90916-03100"
    },
@@ -2008,6 +2325,16 @@
    "Timing belt": {
     "n": "13568-09070"
    },
+   "Timing belt cover No.1": {
+    "n": "11302-50040"
+   },
+   "Timing belt cover No.2": {
+    "n": "11303-50030"
+   },
+   "Timing belt cover No.3": {
+    "L": "11308-AC010",
+    "R": "11304-50020"
+   },
    "Timing belt idler No.1": {
     "n": "13505-0F010"
    },
@@ -2017,14 +2344,33 @@
    "Timing belt tensioner": {
     "n": "13540-50030"
    },
+   "Torsion bar spring": {
+    "L": "48162-60030",
+    "R": "48161-60030"
+   },
+   "Transmission oil pan": {
+    "n": "35106-60110"
+   },
+   "Transmission oil strainer": {
+    "n": "35330-60030"
+   },
    "Ventilation hose": {
     "n": "12261-50050"
+   },
+   "Water inlet": {
+    "n": "16321-0F010"
+   },
+   "Water inlet housing": {
+    "n": "16032-50110"
    },
    "Water pump": {
     "n": "16100-09201"
    },
    "Water pump gasket": {
     "n": "16271-0F010"
+   },
+   "Windshield wiper link": {
+    "n": "85150-60240"
    }
   }
  }
