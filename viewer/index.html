@@ -215,7 +215,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7425352}, {"f": "inside.glb.gz", "n": 9693716}, {"f": "inside2.glb.gz", "n": 9348706}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7413841}, {"f": "inside.glb.gz", "n": 9724755}, {"f": "inside2.glb.gz", "n": 9315728}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -2625,9 +2625,9 @@ function pick(p) {
   selAt = null; if (AP && p !== AP.p && !AP.kit.has(p)) stopApart(); if (p !== seek) unseek();
   const was99 = sel && fitPart(sel); if (sel) paint(sel, false); sel = p; if (was99 || p && fitPart(p)) show(); $('info').hidden = $('acts').hidden = !p; $('hint').hidden = !!p; $('pname').textContent = p ? label(p) : 'No part selected'; $('what').textContent = p ? what(p.d.part) : ''; if (!p) document.body.classList.remove('part'); $$('#dia .el, #wdia .el').forEach(g => g.classList.toggle('on', !!p && (g.dataset.p === pid(p))));
   if (p) {
-    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, rows = [['Part number', pnText(p)], ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
+    paint(p, true); const d = p.d, joint = fastOf(p), jd = joint.p.d, f99 = fitPart(p), rows = [[f99 && f99.fit === 'differs' ? 'Part number (2006)' : 'Part number', pnText(p)], ['Group', d.asm], ['Shape source', d.src[0].toUpperCase()+d.src.slice(1)], ['Tolerance', `\u00b1${d.tol} mm`], ['Fasteners', fastText(joint,false) || 'None on file'], ['Torque', jointValue(joint.p)]];
     const jointPage=jointReview(joint.p).source || jd.page;
-    const f99 = fitPart(p); if (f99) rows.unshift(['On a 1999', (FIT[f99.fit] || FIT.absent)[0]+'. '+f99.note]);
+    if (f99) rows.unshift(['On a 1999', (FIT[f99.fit] || FIT.absent)[0]+'. '+f99.note]);
     if (jointPage) rows.push(['Source', tqBook(jointPage)]); if (d.first) rows.push(['In the way', d.first.replaceAll(';', ',')]);
     $('info').replaceChildren(...rows.flatMap(([a, b]) => { const t = document.createElement('dt'), e = document.createElement('dd'); t.textContent = a; e.textContent = b;
       if (a==='Source' && (/RM[0-9A-Z]{13}/.test(jointPage)||jointPage.split(/\s*·\s*/).some(k=>DOCS[k]))){
@@ -18475,7 +18475,8 @@ const Y99 = {
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
   "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
-  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first."
+  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts, which a stock 1999 does not have. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
+  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part."
  },
  "glance": [
   {
@@ -18928,7 +18929,7 @@ const Y99 = {
  "open": [
   "No repair step, torque or part number was compared with the 1999 repair manual (RM661U).",
   "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). A 1999 has two fuse boxes and the 2006 has four, so the fuse map here is not a 1999 fuse map.",
-  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The engine, the transmission, the instrument cluster and the parts under the truck are still drawn as the 2006 parts.",
+  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.",
   "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
   "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
   "The refrigerant amount, the battery size and the OBD protocol of a 1999 are not confirmed.",
@@ -19225,6 +19226,48 @@ const Y99 = {
    "names": [
     "Side step"
    ]
+  },
+  {
+   "k": "meter",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, a strip of warning lamps under the dials and no height control lamps. The part number here is for the 2006 meter with AHC.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Combination meter"
+   ]
+  },
+  {
+   "k": "radio",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no display. The part number and the steps here are for the 2006 radio with navigation.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Radio receiver"
+   ]
+  },
+  {
+   "k": "heat",
+   "fit": "differs",
+   "note": "The 1999 owner's manual shows an air conditioning panel with three dials. The part number here is for the 2006 panel, which goes with navigation.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "A/C control assembly"
+   ]
   }
  ]
 }
@@ -19251,16 +19294,18 @@ function fitOpen(k) {
     sys.append(li);
   }
   open.append(...Y99.open.map(t => MK('li', t)));
-  const left = MK('ul'); left.append(...Y99.parts.map(g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; }));
-  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
+  const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => g.fit !== 'absent').map(count)); left.append(...Y99.parts.filter(g => g.fit === 'absent').map(count));
+  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
-// Parts of the 2006 model that a stock 1999 truck does not have: Y99.parts, by part name or by group. The whole truck and the views of the
+// Y99.parts, by part name or by group. An entry with the fit differs is a part that the model draws as the 1999 part: only its card changes.
+// An entry with the fit absent is a part of the 2006 model that a stock 1999 truck does not have. The whole truck and the views of the
 // other systems leave them out. They show in a system that a 1999 does not have, in the suspension view, in a repair, in a removal plan,
 // in a close-up view and when the reader opens the part itself
 const P99 = new Map(); for (const g of Y99.parts) { for (const n of g.names || []) P99.set(n, g); for (const n of g.groups || []) P99.set('group '+n, g); }
 const fitPart = p => P99.get(p.d.part) || P99.get('group '+p.d.asm);
-const gone99 = p => !!fitPart(p) && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
+const gone99 = p => (fitPart(p) || {}).fit === 'absent' && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
 function fitInit() {
   $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
