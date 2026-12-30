@@ -11,7 +11,7 @@
   "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
   "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
   "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
-  "fuses": "The fuse map of this manual is the 2006 one. A 1999 has its fuses in other positions."
+  "fuses": "The fuse map shows the position of each fuse in a 1999 truck. The fuse list has all of them on one page."
  },
  "glance": [
   {
@@ -873,7 +873,29 @@
   "intro": "A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.",
   "none": "No circuit on a US 1999 truck",
   "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
-  "old": "This map shows the fuse positions of the 2006 truck. A 1999 has its fuses in other positions, and some fuses differ.",
+  "lid": "The lid of each box has the map for your truck, and the lid comes first.",
+  "model": "The 3D model still has the 2006 fuse boxes. On a 1999 this fuse can sit in another place in the box.",
+  "same": {
+   "1": 45,
+   "6": 7,
+   "7": 39,
+   "8": 14,
+   "9": 1,
+   "11": 31,
+   "17": 36,
+   "24": 11,
+   "25": 20,
+   "26": 19,
+   "27": 18,
+   "28": 17,
+   "29": 41,
+   "33": 34,
+   "44": 32,
+   "55": 25,
+   "61": 5,
+   "70": 33,
+   "75": 46
+  },
   "src": [
    [
     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246",
@@ -1631,7 +1653,7 @@
   }
  ],
  "pn": {
-  "seen": "2026-12-29",
+  "seen": "2026-12-30",
   "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.",
   "src": [
    [
@@ -1664,6 +1686,14 @@
    "Crankshaft position sensor": {
     "n": "90919-A5001"
    },
+   "Cylinder head cover gasket": {
+    "L": "11214-50011",
+    "R": "11213-50031"
+   },
+   "Cylinder head gasket": {
+    "L": "11116-50070",
+    "R": "11115-50080"
+   },
    "Drive belt": {
     "n": "90916-02586"
    },
@@ -1672,6 +1702,41 @@
    },
    "Engine coolant temperature sensor": {
     "n": "89422-20010"
+   },
+   "Engine mount": {
+    "n": "12361-50121"
+   },
+   "Engine mount bracket": {
+    "n": "12311-50090"
+   },
+   "Engine oil drain plug gasket": {
+    "n": "90430-12031"
+   },
+   "Exhaust manifold gasket": {
+    "n": "17173-50021",
+    "x": "Toyota's parts site lists one gasket and names no side."
+   },
+   "Exhaust pipe gasket, front": {
+    "n": "90080-43036"
+   },
+   "Exhaust pipe gasket, rear": {
+    "n": "90080-43028"
+   },
+   "Exhaust pipe gasket, tail": {
+    "n": "17451-50050"
+   },
+   "Fan shroud": {
+    "n": "16711-50090"
+   },
+   "Fog lamp bulb (9006)": {
+    "n": "90981-13047"
+   },
+   "Front axle hub": {
+    "n": "43503-69035"
+   },
+   "Front brake caliper": {
+    "L": "47750-60080",
+    "R": "47730-60080"
    },
    "Front brake disc": {
     "n": "43512-60171"
@@ -1682,18 +1747,82 @@
    "Front bumper cover": {
     "n": "52119-6B920"
    },
+   "Front crankshaft oil seal": {
+    "n": "90311-A0001"
+   },
+   "Front differential side gear oil seal": {
+    "L": "90311-47013",
+    "R": "90311-47027"
+   },
+   "Front drive shaft inboard boot": {
+    "R": "04437-60081"
+   },
+   "Front drive shaft outboard boot": {
+    "R": "04427-60121",
+    "x": "This kit has the boots for both ends of the shaft."
+   },
    "Front hub adjusting nut": {
     "n": "43521-60011"
+   },
+   "Front hub inner bearing": {
+    "n": "90080-36098"
+   },
+   "Front hub inner bearing cup": {
+    "n": "90080-36098"
+   },
+   "Front hub oil seal": {
+    "n": "90311-70011"
+   },
+   "Front hub outer bearing": {
+    "n": "90368-45087"
+   },
+   "Front hub outer bearing cup": {
+    "n": "90368-45087"
+   },
+   "Front lower arm bushing No.1": {
+    "n": "48654-60010"
+   },
+   "Front lower arm bushing No.2": {
+    "n": "48655-60010"
+   },
+   "Front lower ball joint dust cover": {
+    "n": "43345-69015"
+   },
+   "Front lower suspension arm": {
+    "L": "48640-60010",
+    "R": "48620-60010"
    },
    "Front shock absorber": {
     "n": "48511-69585",
     "x": "Toyota lists the front shock absorbers as a set under this number."
+   },
+   "Front stabilizer bar bracket": {
+    "L": "48824-60110",
+    "R": "48824-60100"
+   },
+   "Front stabilizer link": {
+    "n": "48820-60032"
+   },
+   "Front upper ball joint dust cover": {
+    "n": "43324-69085"
+   },
+   "Front upper suspension arm": {
+    "L": "48630-60010",
+    "R": "48610-60030"
    },
    "Front washer motor": {
     "n": "85330-35070"
    },
    "Front wheel center cap": {
     "n": "42603-60250"
+   },
+   "Front wiper, driver": {
+    "n": "85221-60210",
+    "x": "This is the number of the arm."
+   },
+   "Front wiper, passenger": {
+    "n": "85211-60200",
+    "x": "This is the number of the arm."
    },
    "Fuel filter": {
     "n": "23300-50090"
@@ -1711,11 +1840,20 @@
    "Headlight dimmer switch": {
     "n": "84140-33020"
    },
+   "High beam bulb (9005)": {
+    "n": "90981-13046"
+   },
    "Ignition coils": {
     "n": "90919-02230"
    },
+   "Intake manifold gasket": {
+    "n": "17171-50020"
+   },
    "Knock sensor": {
     "n": "89615-22030"
+   },
+   "Low beam bulb (9006)": {
+    "n": "90981-13047"
    },
    "No.1 vehicle speed sensor": {
     "n": "83181-12020"
@@ -1725,6 +1863,19 @@
    },
    "Oil filter bracket": {
     "n": "15609-50100"
+   },
+   "Parking brake shoe lever": {
+    "L": "47612-60030",
+    "R": "47611-60030"
+   },
+   "Parking brake shoe strut and adjuster": {
+    "n": "47613-60020",
+    "x": "This is the number of the strut."
+   },
+   "Parking brake shoes": {
+    "L": "46580-60050",
+    "R": "46540-60050",
+    "x": "This is the No.1 shoe. The No.2 shoe is 46550-60060."
    },
    "Radiator": {
     "n": "16400-50360"
@@ -1741,6 +1892,17 @@
    "Radiator hose, upper": {
     "n": "16571-50150"
    },
+   "Radiator reserve tank": {
+    "n": "16470-50100"
+   },
+   "Rear axle brake tube": {
+    "L": "47325-60180",
+    "R": "47324-60240"
+   },
+   "Rear brake caliper": {
+    "L": "47750-60101",
+    "R": "47730-60101"
+   },
    "Rear brake disc": {
     "n": "42431-60281"
    },
@@ -1750,12 +1912,36 @@
    "Rear bumper cover": {
     "n": "52159-6A914"
    },
+   "Rear caliper hose": {
+    "L": "90947-02F26",
+    "R": "90947-02F25"
+   },
+   "Rear crankshaft oil seal": {
+    "n": "90311-95013"
+   },
+   "Rear lower control arm": {
+    "n": "48720-60040"
+   },
    "Rear shock absorber": {
     "n": "48531-69835",
     "x": "Toyota lists the rear shock absorbers as a set under this number."
    },
+   "Rear stabilizer bar bracket": {
+    "n": "48824-06020"
+   },
+   "Rear turn signal bulb (7440)": {
+    "n": "90981-13043"
+   },
+   "Rear upper control arm": {
+    "L": "48710-60080",
+    "R": "48710-60070"
+   },
    "Rear wheel center cap": {
     "n": "42603-60250"
+   },
+   "Rear wiper": {
+    "n": "85241-60070",
+    "x": "This is the number of the arm."
    },
    "Rear wiper motor and link": {
     "n": "85080-60170"
@@ -1779,8 +1965,23 @@
    "Starter pinion": {
     "n": "28011-50060"
    },
+   "Steering gear": {
+    "n": "44250-60050"
+   },
+   "Steering knuckle needle bearing": {
+    "n": "90364-33011"
+   },
+   "Steering knuckle oil seal": {
+    "n": "90316-72001"
+   },
+   "Steering rack boot": {
+    "n": "45535-60010"
+   },
    "Steering wheel pad screw": {
     "n": "45188-60010"
+   },
+   "Stop light switch": {
+    "n": "84340-06010"
    },
    "Thermostat": {
     "n": "90916-03100"
@@ -1793,6 +1994,9 @@
    },
    "Throttle body gasket": {
     "n": "22271-50042"
+   },
+   "Throttle body water hose, joint": {
+    "n": "16261-50090"
    },
    "Tie rod end": {
     "L": "45047-69100",
@@ -1809,6 +2013,9 @@
    },
    "Timing belt tensioner": {
     "n": "13540-50030"
+   },
+   "Ventilation hose": {
+    "n": "12261-50050"
    },
    "Water pump": {
     "n": "16100-09201"
