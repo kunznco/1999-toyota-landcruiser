@@ -373,8 +373,11 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Alternator | 27060-50250 | 27060-50360 |
 | Alternator brush holder | 27370-75060 | 27370-58460 |
 | Alternator pulley | 27411-50190 | 27411-46080 |
+| Back door emblem | 75471-24131 | 75471-24131 |
+| Back door inside handle | 69209-60040-B0 | 69209-60040-B1 |
 | Back door lock | 69350-60120 | 69350-60120 |
 | Back door opening trim (seal) | 67881-60111 | 67881-60111 |
+| Back door outside handle | 69090-60020 | 69090-60020 |
 | Back door striker | left 69460-60021, right 69450-60021 | left 69460-60021, right 69450-60021 |
 | Blower motor controller | 87165-22050 | 87165-22050 |
 | Brake booster accumulator | 47950-60010 | 47950-60010 |
@@ -430,10 +433,16 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front brake disc | 43512-60171 | 43512-60171 |
 | Front brake pads | 04465-60220 | 04465-60230 |
 | Front bumper cover | 52119-6B920 | 52119-60918 |
+| Front bumper reinforcement | 52110-60010 | 52021-60120 |
 | Front crankshaft oil seal | 90311-A0001 | 90311-43006 |
 | Front differential side gear oil seal | left 90311-47013, right 90311-47027 | left 90311-47013, right 90311-47012 |
+| Front differential support, left | 52380-60040 | 52380-60040 |
+| Front differential support, right | 52380-60030 | 52380-60030 |
 | Front door belt moulding | left 75720-60061, right 75710-60061 | left 75720-60061, right 75710-60061 |
 | Front door check | left 68620-60050, right 68610-60051 | left 68620-60080, right 68610-60090 |
+| Front door check bracket | left 68620-60050, right 68610-60051 | left 68620-60080, right 68610-60090 |
+| Front door check guide | left 68620-60050, right 68610-60051 | left 68620-60080, right 68610-60090 |
+| Front door glass | left 68102-60241, right 68101-60241 | left 68102-60231, right 68101-60231 |
 | Front door hinge, upper | left 68720-22071, right 68710-22081 | left 68720-22071, right 68710-22081 |
 | Front door lock | left 69040-60081 | left 69040-60191, right 69030-60221 |
 | Front door lock striker | 69410-20110 | 69410-20110 |
@@ -463,6 +472,7 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front upper ball joint dust cover | 43324-69085 | 43324-69035 |
 | Front upper suspension arm | left 48630-60010, right 48610-60030 | left 48630-60010, right 48610-60030 |
 | Front washer motor | 85330-35070 | 85330-35070 |
+| Front water bypass joint gaskets | 16341-50020 | 16341-50020 |
 | Front wheel center cap | 42603-60250 | 42603-60671 |
 | Front wiper, driver | 85221-60210 | 85221-60210 |
 | Front wiper, passenger | 85211-60200 | 85211-60200 |
@@ -470,14 +480,18 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Fuel pressure pulsation damper | 23270-50012 | 23270-50010 |
 | Fuel pressure regulator | 23280-50050 | 23280-50050 |
 | Fuel pump | 23221-66040 | 23220-50160 |
+| Fuel return hose, to the frame | 23273-50020 | 23273-50050 |
 | Hatch hinge | left 68820-95J02, right 68810-95J02 | left 68820-95J02, right 68810-95J02 |
 | Hatch support (damper stay) | left 68960-69017, right 68950-69057 | left 68960-69017, right 68950-69057 |
 | Headlamp cover to hood seal | 53183-60071 | 53183-60071 |
 | Headlight assembly | left 81050-60072, right 81010-60072 | left 81170-60B10, right 81130-60B20 |
 | Headlight dimmer switch | 84140-33020 | 84140-33020 |
+| Heater inlet tee | 87248-60460 | 87248-60460 |
+| Heater outlet tee | 87248-60460 | 87248-60460 |
 | Heater radiator (heater core) | 87107-60350 | 87107-60351 |
 | High beam bulb (9005) | 90981-13046 | 90981-13046 |
 | Hood hinge | left 53420-60040, right 53410-60050 | left 53420-60040, right 53410-60050 |
+| Hood insulator | 53341-60180 | 53341-60180 |
 | Hood lock | 53510-60130 | 53510-60210 |
 | Hood lock support | 53209-60051 | 53209-60091 |
 | Hood release cable | 53630-60060 | 53630-60110 |
@@ -491,6 +505,7 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | No.1 vehicle speed sensor | 83181-12020 | 83181-12020 |
 | No.2 oil pan | 12102-50090 | 12102-50090 |
 | Oil cooler hose, block side | 15777-50030 | 15777-50030 |
+| Oil cooler union bolt | 15695-50010 | 15695-50010 |
 | Oil dipstick guide | 11452-50121 | 11452-50121 |
 | Oil filler cap | 12180-50031 | 12180-50031 |
 | Oil filler cap housing | 12185-50020 | 12185-50020 |
@@ -498,6 +513,7 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Oil filter | 90915-YZZD3 | 90915-YZZD3 |
 | Oil filter bracket | 15609-50100 | 15609-50100 |
 | Oil filter service cover | 51456-60060 | 51456-60060 |
+| Oil pan baffle plate | 12121-50100 | 12121-50100 |
 | Oil pressure sender | 83520-60051 | 83520-60050 |
 | Oil strainer | 15104-50160 | 15104-50160 |
 | Oil strainer gasket | 15147-50011 | 15147-50011 |
@@ -528,6 +544,11 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear crankshaft oil seal | 90311-95013 | 90311-95012 |
 | Rear door belt moulding | left 75740-60041, right 75730-60041 | left 75740-60041, right 75730-60041 |
 | Rear door check | left 68640-60050, right 68630-60051 | left 68640-60081, right 68630-60091 |
+| Rear door check bracket | left 68640-60050, right 68630-60051 | left 68640-60081, right 68630-60091 |
+| Rear door check guide | left 68640-60050, right 68630-60051 | left 68640-60081, right 68630-60091 |
+| Rear door glass channel | left 69906-60040, right 69905-60050 | left 69906-60040, right 69905-60050 |
+| Rear door hinge leaf, lower | left 68780-60031, right 68770-60031 | left 68780-60031, right 68770-60031 |
+| Rear door hinge leaf, upper | left 68760-60071, right 68750-60071 | left 68760-60071, right 68750-60071 |
 | Rear door hinge, lower | left 68780-60031, right 68770-60031 | left 68780-60031, right 68770-60031 |
 | Rear door hinge, upper | left 68760-60071, right 68750-60071 | left 68760-60071, right 68750-60071 |
 | Rear door lock | left 69060-60062, right 69050-60062 | left 69060-60062, right 69050-60062 |
@@ -538,16 +559,20 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear evaporator | 88501-60150 | 88501-60150 |
 | Rear lateral control rod | 48740-60080 | 48740-60080 |
 | Rear lower control arm | 48720-60040 | 48720-60040 |
+| Rear oil seal retainer | 11381-50021 | 11381-50021 |
 | Rear propeller shaft | 37110-6A610 | 37110-6A650 |
 | Rear shock absorber | 48531-69835 | 48530-69145 |
 | Rear speed sensor | left 89546-60030, right 89545-60030 | left 89546-60030, right 89545-60030 |
+| Rear spring insulator | 48257-60020 | 48257-60020 |
 | Rear stabilizer bar | 48805-60060 | 48805-60090 |
 | Rear stabilizer bar bracket | 48824-06020 | 48824-26210 |
 | Rear turn signal bulb (7440) | 90981-13043 | 90981-13043 |
 | Rear upper control arm | left 48710-60080, right 48710-60070 | left 48710-60080, right 48710-60070 |
+| Rear water bypass joint gaskets | 16341-50020 | 16341-50020 |
 | Rear wheel center cap | 42603-60250 | 42603-60671 |
 | Rear wiper | 85241-60070 | 85241-60070 |
 | Rear wiper motor and link | 85080-60170 | 85080-60170 |
+| Sliding roof side garnish | left 63218-60040, right 63217-60040 | left 63218-60040, right 63217-60040 |
 | Spare tire carrier | 51900-60194 | 51900-60194 |
 | Spark plugs | 90080-91180 | 90919-01210 |
 | Starter brush holder | 28140-54380 | 28140-54380 |
@@ -555,12 +580,25 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Starter motor | 28100-50070-84 | 28100-50101 |
 | Starter pinion | 28011-50060 | 28011-50100 |
 | Steering gear | 44250-60050 | 44200-60100 |
+| Steering intermediate shaft | 45203-60090 | 45203-60090 |
+| Steering knuckle | left 43202-60020, right 43201-60020 | left 43202-60020, right 43201-60020 |
+| Steering knuckle arm | left 45612-60120, right 45611-60120 | left 45612-60120, right 45611-60120 |
 | Steering knuckle needle bearing | 90364-33011 | 90364-33011 |
 | Steering knuckle oil seal | 90316-72001 | 90316-72001 |
+| Steering lock and ignition switch | 84450-12200 | 84450-12200 |
+| Steering lower joint cross | 45203-60090 | 45203-60090 |
 | Steering rack boot | 45535-60010 | 45535-60010 |
+| Steering rack end | 45503-69015 | 45503-69025 |
+| Steering shaft lower joint | 45203-60090 | 45203-60090 |
+| Steering upper intermediate shaft | 45220-60110 | 45220-60110 |
+| Steering upper joint cross | 45220-60110 | 45220-60110 |
 | Steering wheel pad screw | 45188-60010 | 45188-60010 |
 | Stop light switch | 84340-06010 | 84340-47020 |
+| Tail gate hinge | left 66120-60010, right 66110-60020 | left 66120-60010, right 66110-60020 |
+| Tail gate lock | left 69390-60040, right 69380-60040 | left 69390-60040, right 69380-60040 |
 | Tail gate lower torsion bar | 68870-60010 | 68870-60010 |
+| Tail gate panel | 65061-60231 | 65061-60231 |
+| Tail gate stay | right 65706-60021 | 65706-60021 |
 | Thermostat | 90916-03100 | 90916-03100 |
 | Thermostat gasket | 16346-50010 | 16346-50010 |
 | Throttle body | 22030-50142 | 22030-50200 |
@@ -575,13 +613,28 @@ Seen on 2026-12-30. Source: [Toyota Parts Center Online, with the vehicle set to
 | Timing belt idler No.2 | 13503-0F010 | 13503-50011 |
 | Timing belt tensioner | 13540-50030 | 13540-50030 |
 | Torsion bar spring | left 48162-60030, right 48161-60030 | left 48162-60040, right 48161-60040 |
+| Torsion bar torque arm | left 48167-60020, right 48167-60010 | left 48167-60020, right 48167-60010 |
+| Transfer case cover | 36122-36010 | 36122-36010 |
+| Transfer front extension housing | 36105-60010 | 36105-60010 |
+| Transfer oil strainer | 36187-60010 | 36187-60010 |
+| Transfer rear extension housing | 36109-60061 | 36109-60061 |
+| Transfer shift fork No.1 | 36311-60120 | 36311-60120 |
+| Transfer shift fork No.2 | 36312-60050 | 36312-60050 |
+| Transmission oil cooler hose, from radiator | 32943-60210 | 32943-60210 |
+| Transmission oil cooler hose, return | 32942-60290 | 32942-60290 |
 | Transmission oil pan | 35106-60110 | 35106-60180 |
 | Transmission oil strainer | 35330-60030 | 35330-60050 |
+| V-bank cover | 11209-50080 | 11209-50210 |
+| V-bank cover bracket No.1 | 11254-50030 | 11254-50060 |
+| V-bank cover bracket No.2 | 11256-50020 | 11256-50050 |
+| V-bank cover bracket No.3 | 11257-50020 | 11257-50070 |
 | Ventilation hose | 12261-50050 | 12261-50070 |
 | Water inlet | 16321-0F010 | 16321-50020 |
 | Water inlet housing | 16032-50110 | 16032-50110 |
 | Water pump | 16100-09201 | 16100-09201 |
 | Water pump gasket | 16271-0F010 | 16271-50010 |
+| Water pump rotor | 16100-09201 | 16100-09201 |
+| Windshield washer jar | 85325-60100 | 85325-60140 |
 | Windshield wiper link | 85150-60240 | 85150-60240 |
 
 ## Not settled yet
