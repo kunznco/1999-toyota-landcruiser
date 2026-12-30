@@ -135,27 +135,17 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 @media(max-width:525px){#bar{flex-wrap:nowrap;gap:4px}#gbox{position:absolute;right:0;bottom:calc(100% + 6px)}body.play #gbox{bottom:0}#stage:has(#gbox:not([hidden])){--bar:94px!important}#bar .w{display:none}#bar button{white-space:nowrap;padding-inline:9px}#shotHint{font-size:.8125rem;padding:5px 8px}}
 #fuseDialog .fuseInner{padding:0 16px 16px}
 #fuseDialog .fuseInner p{margin:8px 0}
-#fuseDialog .fuseBar{display:grid;gap:8px;grid-template-columns:1.1fr 1fr 1.55fr}
+#fuseDialog .fuseBar{display:grid;gap:8px;grid-template-columns:1fr 1.15fr 1.5fr}
 #fuseDialog .fuseBar label,#fuseDialog .fuseBar select,#fuseDialog .fuseBar input{min-width:0;width:100%}
 #fuseDialog .fuseBar select,#fuseDialog .fuseBar input{margin-top:5px}
-#fuseGrid{display:grid;gap:5px;padding:10px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}
-#fuseGrid .fuseRow{display:flex;gap:4px}
-#fuseGrid .fuseRow>*{flex:1 0 29px;min-width:0}
-#fuseGrid button{display:grid;gap:1px;align-items:start;justify-items:center;padding:5px 0 2px;background:var(--panel);border-radius:5px;border-bottom:5px solid var(--rating,transparent);color:var(--ink);font-variant-numeric:tabular-nums}
-#fuseGrid button b{font-size:.96rem}
-#fuseGrid button span{font-size:.69rem;line-height:1.4}
-#fuseGrid button.emptySlot{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}
-#fuseGrid button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
-#fuseGrid button:focus-visible{outline-offset:-4px}
-#fuseGrid[data-zone=aux] .fuseRow{max-width:208px}
+#fuseGrid button{border-bottom:5px solid var(--rating,transparent)}#fuseGrid button.none{border-bottom-width:1px}#fuseGrid button:focus-visible{outline-offset:-4px}
+#fuseSrc{font-size:.875rem}#fuseSrc ul{margin:0;padding-left:18px}#fuseSrc a{color:var(--ink)}
 #fuseName{margin:14px 0 0;font-size:1.14rem}
 #fuseCatalog,#partFuse,#fuseCircuit{margin-top:9px}
 @media(max-width:610px){
-#fuseDialog .fuseBar{grid-template-columns:1fr 1fr}
+#fuseDialog .fuseBar{grid-template-columns:.8fr 1.2fr}
 #fuseDialog .fuseBar label:last-of-type{grid-column:span 2}
 #fuseDialog .fuseInner{padding:0 10px 12px}
-#fuseGrid{padding:5px;gap:4px}
-#fuseGrid .fuseRow>*{flex-basis:26px}
 }
 #fuseDialog,#pinDialog{border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);padding:0;width:min(740px,calc(100vw - 20px));max-height:92dvh;overflow:auto;overscroll-behavior:contain}
 #fuseDialog::backdrop,#pinDialog::backdrop{background:rgba(14,22,27,.5)}
@@ -182,7 +172,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 .fit{flex:none;margin-inline-start:auto;padding:1px 8px;border:1px solid var(--line);border-radius:999px;font-size:.8125rem;line-height:1.4;color:var(--soft);white-space:nowrap}.fit.df{border-color:var(--md);color:var(--act)}.fit.no{border-style:dashed}.fit.ok{border-color:var(--fa);color:var(--fa)}
 #go button:has(.fit){display:grid;grid-template-columns:1fr auto;row-gap:4px}#go .fit{grid-row:2;grid-column:1/-1;justify-self:start;margin:0}.list button.gone{color:var(--soft)}#jb button .fit{margin:4px 0 0}
 .y99n{margin:0 0 12px;padding:8px 12px;border:1px solid var(--line);border-inline-start:4px solid var(--soft);border-radius:6px;font-size:.9375rem}.y99n.df,.y99n.no{border-inline-start-color:var(--md)}.y99n.ok{border-inline-start-color:var(--fa)}.y99n p{margin:4px 0 0}.y99n ul{margin:6px 0 0;padding-inline-start:18px}.y99n details{margin:6px 0 0}.y99n summary{cursor:pointer;color:var(--soft)}.y99n a,#y99body a{color:var(--act);text-underline-offset:3px;overflow-wrap:anywhere}.y99n button{margin-top:8px;min-height:36px;padding:2px 10px;font-size:.875rem}
-#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p+button{min-height:40px;padding:4px 12px}
+#y99body h3{margin:14px 0 4px;font-size:1rem}#y99body details{margin:4px 0 0}#y99body summary{cursor:pointer;color:var(--soft)}#y99-fuses+p~button{min-height:40px;padding:4px 12px}
 #f99{width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}#f99::backdrop{background:rgba(14,22,27,.5)}#f99 .th{display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:1;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
 #f99body{padding:4px 16px 16px;font-size:.9375rem}#f99body h2{margin:18px 0 6px}#f99body p{margin:0 0 8px;max-width:68ch}#f99body a{color:var(--ink)}#f99body summary{cursor:pointer;color:var(--soft)}
 .f99g{display:grid;gap:4px;padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:9px;overflow-x:auto}.f99g>div{display:flex;gap:4px}.f99g>div>*{flex:0 0 44px;min-width:0}.f99g>div>.gap{flex-basis:16px}.f99g button{display:grid;gap:1px;justify-items:center;min-height:44px;padding:5px 0 3px;background:var(--panel);border-radius:5px;color:var(--ink);font-variant-numeric:tabular-nums}.f99g button span{font-size:.69rem;line-height:1.4}.f99g button.none{background:var(--btn);border:1px dashed var(--soft);color:var(--soft)}.f99g button[aria-pressed=true]{box-shadow:0 0 0 2px var(--act);background:var(--act);color:var(--acton)}
@@ -267,22 +257,22 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
 </dialog>
 <dialog id="fuseDialog" aria-labelledby="fuseTitle">
   <div class="fuseInner">
-    <div class="pinHead"><h2 id="fuseTitle">Fuse map</h2><button id="fuseClose" type="button">Close</button></div>
-    <div id="fuse99" class="y99n df"></div>
+    <div class="pinHead"><h2 id="fuseTitle">1999 fuse map</h2><button id="fuseClose" type="button">Close</button></div>
     <div class="fuseBar">
-      <label>Number or circuit<input type="search" id="fuseFilter" placeholder="AHC, 45, 7.5" autocomplete="off"></label>
-      <label>Location<select id="fuseZone"></select></label>
+      <label>Number or circuit<input type="search" id="fuseFilter" placeholder="HORN, 32, 7.5" autocomplete="off"></label>
       <label>Fuse<select id="fuseList"></select></label>
+      <label>Location<select id="fuseZone"></select></label>
     </div>
     <p id="fuseResult" role="status" hidden></p>
     <div id="fuseBody">
       <p class="soft" id="fuseAbout"></p>
-      <div id="fuseGrid" role="group" aria-label="Fuse positions"></div>
+      <div id="fuseGrid" class="f99g" role="group" aria-label="Fuse positions"></div>
+      <p class="soft" id="fuseGridNote"></p>
       <div aria-live="polite"><h3 id="fuseName"></h3><p id="fuseDuty"></p></div>
-      <p id="fuseNote" class="warn" hidden></p>
-      <button id="fuseLocate" type="button" hidden>Show in 3D</button>
+      <button id="fuseLocate" type="button" hidden>Show in 3D</button> <button id="fuseAll" type="button">Open the 1999 fuse list</button>
+      <p id="fuseNote" class="soft" hidden></p>
       <p>Turn the ignition and affected circuit off first. Confirm the lid legend. Use the specified type and rating. If it blows again, stop and diagnose the fault.</p>
-      <p id="fuseSrc" class="soft"></p>
+      <div id="fuseSrc" class="soft"></div>
     </div>
   </div>
 </dialog>
@@ -18491,7 +18481,7 @@ const Y99 = {
   "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
   "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
   "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
-  "fuses": "The fuse map of this manual is the 2006 one. A 1999 has its fuses in other positions."
+  "fuses": "The fuse map shows the position of each fuse in a 1999 truck. The fuse list has all of them on one page."
  },
  "glance": [
   {
@@ -19347,7 +19337,29 @@ const Y99 = {
   "intro": "A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.",
   "none": "No circuit on a US 1999 truck",
   "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
-  "old": "This map shows the fuse positions of the 2006 truck. A 1999 has its fuses in other positions, and some fuses differ.",
+  "lid": "The lid of each box has the map for your truck, and the lid comes first.",
+  "model": "The 3D model still has the 2006 fuse boxes. On a 1999 this fuse can sit in another place in the box.",
+  "same": {
+   "1": 45,
+   "6": 7,
+   "7": 39,
+   "8": 14,
+   "9": 1,
+   "11": 31,
+   "17": 36,
+   "24": 11,
+   "25": 20,
+   "26": 19,
+   "27": 18,
+   "28": 17,
+   "29": 41,
+   "33": 34,
+   "44": 32,
+   "55": 25,
+   "61": 5,
+   "70": 33,
+   "75": 46
+  },
   "src": [
    [
     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246",
@@ -20316,12 +20328,12 @@ function fitOpen(k) {
     sys.append(li);
   }
   open.append(...Y99.open.map(t => MK('li', t)));
-  const fb = MK('button', 'Open the 1999 fuse list'), fh = MK('h2', '1999 fuses'), sh = MK('h2', '1999 specifications'), specs = [sh, MK('p', E.specs)]; fb.type = 'button'; fb.onclick = () => f99Open(); fh.id = 'y99-fuses'; sh.id = 'y99-specs'; fh.style.scrollMarginTop = sh.style.scrollMarginTop = '72px';
+  const fm = MK('button', 'Open the fuse map'), fb = MK('button', 'Open the 1999 fuse list'), fh = MK('h2', '1999 fuses'), sh = MK('h2', '1999 specifications'), specs = [sh, MK('p', E.specs)]; fb.type = 'button'; fb.onclick = () => f99Open(); fm.type = 'button'; fm.onclick = () => fuseOpen(); fh.id = 'y99-fuses'; sh.id = 'y99-specs'; fh.style.scrollMarginTop = sh.style.scrollMarginTop = '72px';
   for (const g of Y99.specs) { const l = MK('dl'), s = MK('details'); for (const [a, b] of g.rows) l.append(MK('dt', a), MK('dd', b)); s.append(MK('summary', 'Source'), fitSources(g.src)); specs.push(MK('h3', g.h), l, s); }
   const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
   const pnl = MK('ul'); pnl.append(...Object.entries(Y99.pn.list).map(([k, e]) => { const o = PN[k] || {}, same = ['n', 'L', 'R'].every(s => !e[s] || e[s] === o[s]); return MK('li', k+': '+[e.n, e.L && 'left '+e.L, e.R && 'right '+e.R].filter(Boolean).join(', ')+(same ? '. The same number as on a 2006.' : '.')); }));
   const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => !out99(g)).map(count)); left.append(...Y99.parts.filter(out99).map(count));
-  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fb, ...specs, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', '1999 part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fm, ' ', fb, ...specs, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', '1999 part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
 // Y99.parts, by part name or by group. An entry with the fit differs is a part that the model draws as the 1999 part: only its card changes.
@@ -20340,14 +20352,18 @@ function pnRows(p) {                                                     // one 
 }
 const out99 = g => !!g && (g.fit === 'absent' || g.fit === 'option');      // an option is not on the stock truck, so the whole truck leaves it out too
 const gone99 = p => out99(fitPart(p)) && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
-// ---- the 1999 fuses, from the 1999 owner's manual. The fuse map of the page stays the 2006 one
+// ---- the 1999 fuses, from the 1999 owner's manual. fuse.txt shows them one by one in the fuse map, and f99Open shows the list
 const F99 = Y99.fuses, f99label = f => `#${f.n} · ${f.name} · ${f.amps} A`, f99box = n => F99.boxes.find(b => b.rows.some(r => r.includes(n)));
 function f99Pick(n, go) { for (const e of $('f99body').querySelectorAll('[data-n]')) { const on = +e.dataset.n === n; if (e.tagName === 'BUTTON') e.setAttribute('aria-pressed', on); else { e.classList.toggle('on', on); if (on && go) e.scrollIntoView({block: 'center'}); } } }
+function f99Rows(b, go) {                                                // the positions of one block, for the fuse map and for the list. Short rows get empty places at the end, so the columns stay in line on a phone
+  const long = Math.max(...b.rows.map(r => r.length));
+  return b.rows.map(r => { const w = MK('div'); for (const i of [...r, ...Array(long-r.length).fill(0)]) { if (i < 1) { w.append(MK('span', '', i ? 'gap' : '')); continue; } const f = F99.list[i-1], c = MK('button'); c.type = 'button'; c.dataset.n = i; c.title = f99label(f)+' · '+(f.use || F99.none); c.setAttribute('aria-label', c.title); c.setAttribute('aria-pressed', false); if (!f.use) c.className = 'none'; c.append(MK('b', String(i)), MK('span', f.amps+'A')); c.onclick = () => go(i); w.append(c); } return w; });
+}
 function f99Open(n) {
   const o = [MK('p', F99.intro)];
   for (const b of F99.boxes) {
     const g = MK('div', '', 'f99g'), u = MK('ul', '', 'f99l'); g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Fuse positions, '+b.n);
-    for (const r of b.rows) { const w = MK('div'); for (const i of r) { if (i < 1) { w.append(MK('span', '', i ? 'gap' : '')); continue; } const f = F99.list[i-1], c = MK('button'); c.type = 'button'; c.dataset.n = i; c.title = f99label(f)+' · '+(f.use || F99.none); c.setAttribute('aria-label', c.title); c.setAttribute('aria-pressed', false); if (!f.use) c.className = 'none'; c.append(MK('b', String(i)), MK('span', f.amps+'A')); c.onclick = () => f99Pick(i, true); w.append(c); } g.append(w); }
+    g.append(...f99Rows(b, i => f99Pick(i, true)));
     for (const i of b.rows.flat().filter(x => x > 0).sort((x, y) => x-y)) { const f = F99.list[i-1], l = MK('li'); l.dataset.n = i; l.append(MK('b', f99label(f)), MK('span', f.use || F99.none)); u.append(l); }
     o.push(MK('h2', b.n), MK('p', b.where), g, u);
   }
@@ -20359,7 +20375,7 @@ let G99 = null; const gone99Names = () => { if (G99) return G99; const s = new S
 const wire99 = (w, k) => !!(k && fitOf(k).fit === 'absent') || [w.a, w.b].some(u => gone99Names().has((WU[u] || [])[1]));
 function fitInit() {
   $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
-  { const b = MK('button', '1999 fuses'); b.type = 'button'; b.onclick = () => f99Open(); $('fuse99').replaceChildren(MK('b', FIT.differs[0]), MK('p', F99.old), b); $('f99x').onclick = () => $('f99').close(); if (!('closedBy' in HTMLDialogElement.prototype)) $('f99').addEventListener('click', e => { if (e.target === $('f99')) $('f99').close(); }); }
+  $('f99x').onclick = () => $('f99').close(); if (!('closedBy' in HTMLDialogElement.prototype)) $('f99').addEventListener('click', e => { if (e.target === $('f99')) $('f99').close(); });
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
   for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close();
 }
@@ -22750,7 +22766,9 @@ function loomClick(h) {                                                  // in a
   if (!h || !isLoom(h.object.userData.p)) return false; const at = rest(h.object.userData.p, h.point), l = C.l.map((w, i) => { let m = 9; const s = new THREE.Line3(), q = new THREE.Vector3(); for (const {P} of wireRuns(w).runs) for (let j = 1; j < P.length; j++) { s.set(P[j-1], P[j]); s.closestPointToPoint(at, true, q); m = Math.min(m, q.distanceTo(at)); } return [m, i]; }).sort((a, b) => a[0]-b[0]);
   if (l[0]?.[0] > .05) return false; const near = l.filter(a => a[0] < l[0][0]+.012).map(a => a[1]); wirePick(near[(near.indexOf(ww)+1) % near.length]); return true;
 }
-// EM0011U F (local EM0010U) plus the position numbers from OM60B63U.
+// The fuse map shows the 1999 fuses: F99 in y1999.txt, from the 1999 owner's manual. A number in the map is a 1999 number.
+// fuses.json holds the 2006 fuses (EM0011U F and OM60B63U). The 3D parts and the wires still use them.
+// F99.same links a 2006 fuse to the 1999 fuse with the same name, the same rating and the same use. No other fuse gets a link.
 // A rating alone cannot identify a fuse. Do not infer a circuit by color.
 const fuseData={
  "slots": {
@@ -23275,25 +23293,18 @@ const fuseData={
  }
 }
 ;
-const fuseBoxes={
-  bay:['Main engine box','mainfuses',22,1],
-  left:['Driver kick panel','leftfuses',28,34],
-  right:['Passenger kick panel','rightfuses',40,53],
-  aux:['No. 8 engine box','auxfuses',68,72]
-};
-const fusePos=new Map();
-const fuseName=f=>'Fuse '+f.name+' '+f.amps+' A';
+const fuseView={bay:['bay','mainfuses'],kick:['left','leftfuses']};    // 1999 block: the same block on the 2006 truck and its close-up view
+const fuseFirst=b=>b.rows.flat().find(n=>n>0);
 const fuseRow=n=>fuseData.fuses[n];
-const fuseNum=n=>n<74?'#'+n:'EWD';
-const fuseLabel=n=>fuseNum(n)+' · '+fuseRow(n).name+' · '+fuseRow(n).amps+' A';
-for(const [k,slots] of Object.entries(fuseData.slots)){
-  for(const n of slots.flat())if(n>0)fusePos.set(n,k);
+const fuseName=f=>'Fuse '+f.name+' '+f.amps+' A';
+const fuseParts=new Map(Object.values(fuseData.slots).flat(2).filter(n=>n>0&&!fuseRow(n).blank).map(n=>[fuseName(fuseRow(n)),n]));
+const fuse99=n=>F99.same[n];
+const fuseBox=p=>({'Engine room relay block (R/B)':'bay','Fuses, engine room':'bay','Engine room R/B cover':'bay',
+  'Cowl side junction block, left':'kick','Cowl fuse access cover L':'kick'})[p?pid(p):''];
+function fusePart3(n){                                                   // the 3D part of a 1999 fuse, only when the 2006 truck has it in the same block
+  const old=Object.keys(F99.same).find(k=>F99.same[k]===n),v=fuseView[f99box(n).k];
+  return old&&v&&fuseData.slots[v[0]].flat().includes(+old)?find(fuseName(fuseRow(old)))[0]:null;
 }
-const fuseParts=new Map([...fusePos.keys()].filter(n=>!fuseRow(n).blank).map(n=>[fuseName(fuseRow(n)),n]));
-const fuseByPart=p=>fuseParts.get(p?.d.part)||
-  ({'Engine room relay block (R/B)':1,'Fuses, engine room':1,'Engine room relay block No.8':72,
-    'Engine room R/B cover':1,'Cowl side junction block, left':34,
-    'Cowl side junction block, right':53,'Cowl fuse access cover L':34,'Cowl fuse access cover R':53})[p?pid(p):''];
 function fuseOf(u,ref){
   const byName=fuseParts.get(WU[u]?.[1]);
   if(byName)return byName;
@@ -23305,124 +23316,99 @@ function fuseOf(u,ref){
     if(fuseRow(n).name.toUpperCase().replace(' NO.','').replace(/[^A-Z0-9]/g,'')===key)return n;
   }
 }
-function fuseIds(w){
+function fuseIds(w){                                                     // the 2006 numbers
   return [...new Set([fuseOf(w.a,w.p),fuseOf(w.b,w.e)].filter(Boolean))];
 }
 function fuseLinks(w) {
   const panel=$('wireFuses');
-  const ids=w?fuseIds(w):[];
+  const ids=w?fuseIds(w).map(fuse99).filter(Boolean):[];
   panel.hidden=!ids.length;
   panel.replaceChildren(...ids.map(n=>{
     const b=document.createElement('button');
-    b.type='button';b.textContent='Locate '+fuseLabel(n);b.onclick=()=>fuseOpen(n);
+    b.type='button';b.textContent='Locate '+f99label(F99.list[n-1]);b.onclick=()=>fuseOpen(n);
     return b;
   }));
 }
 function fusePart(p) {
-  const n=fuseByPart(p),b=$('partFuse');
-  b.hidden=!n;if(!n)return;
-  b.textContent=fuseParts.has(p.d.part)?'Fuse map · '+fuseLabel(n):'Open fuse map';
-  b.onclick=()=>fuseOpen(n);
+  const n=fuse99(fuseParts.get(p?.d.part)),k=fuseBox(p),b=$('partFuse');
+  b.hidden=!n&&!k;if(b.hidden)return;
+  b.textContent=n?'Fuse map · '+f99label(F99.list[n-1]):'Open fuse map';
+  b.onclick=()=>fuseOpen(n||fuseFirst(F99.boxes.find(x=>x.k===k)));
 }
 function fuseFind(input) {
   const words=input.toLowerCase().replace(/[ #.-]+/g,' ').trim().split(/ +/).filter(Boolean);
-  const rank=n=>{
-    const f=fuseRow(n),ref=String(n);
-    const text=(ref+' '+f.name+' '+f.use+' '+f.amps+' A '+fuseBoxes[fusePos.get(n)][0]).toLowerCase().replace(/[.\-]+/g,' ');
+  const rank=f=>{
+    const ref=String(f.n);
+    const text=(ref+' '+f.name+' '+f.use+' '+f.amps+' A '+f99box(f.n).n).toLowerCase().replace(/[.\-]+/g,' ');
     const flat=text.replace(/\W/g,'');
     if(!words.every(w=>text.includes(w)||flat.includes(w)))return -1;
-    return !words.length?0:ref===words[0]?4:f.name.toLowerCase()===input.toLowerCase()?3:text.split(/\s+/).includes(words[0])?2:1;
+    return !words.length?0:ref===words[0]?4:f.name.toLowerCase()===input.trim().toLowerCase()?3:text.split(/\s+/).includes(words[0])?2:1;
   };
-  return [...fusePos.keys()].sort((a,b)=>rank(b)-rank(a)||a-b).filter(n=>rank(n)>=0);
+  return F99.list.map(f=>[rank(f),f.n]).filter(r=>r[0]>=0).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(r=>r[1]);
 }
 function fuseShow(n,focusSlot=false){
   n=Number(n);
-  if(!fusePos.has(n))return;
-  const f=fuseRow(n),key=fusePos.get(n),[zone,view,pg]=fuseBoxes[key];
-  const grid=$('fuseGrid');
-  $('fuseZone').value=key;
+  const f=F99.list[n-1];
+  if(!f)return;
+  const box=f99box(n),grid=$('fuseGrid');
+  $('fuseZone').value=box.k;
   $('fuseList').value=n;
-  $('fuseName').textContent=fuseLabel(n);
-  $('fuseDuty').textContent=zone+' · '+f.use+(f.blank?' · Unassigned in this EWD':'');
-  $('fuseNote').hidden=!f.note;$('fuseNote').textContent=f.note||'';
-  $('fuseSrc').textContent='Toyota U.S. 2006 EWD, EM0011U p. '+pg+
-      (n<74?' · Owner’s manual OM60B63U pp. 345 to 347':'')+
-      ' · Equipment and vehicle label take precedence.';
-  $('fuseAbout').textContent=key==='bay'?'Rows grouped by function. Use the 3D view and lid to orient the main block.':
-    key==='aux'?'Auxiliary box near the left front suspension tower.':
-    'Viewed from the cabin, facing the '+(key==='left'?'driver':'passenger')+' side of the truck.';
-  const c=fuseData.slots[key];
-  const same=grid.dataset.zone===key;
-  if(!same){
-    grid.dataset.zone=key;
-    grid.replaceChildren();
-    for(const row of c){
-      const wrap=document.createElement('div');
-      wrap.className='fuseRow';
-      for(const id of row){
-        if(id===-1)continue;
-        if(!id){wrap.append(document.createElement('span'));continue}
-        const item=fuseRow(id),b=document.createElement('button');
-        b.type='button';b.dataset.slot=id;
-        b.className=item.blank?'emptySlot':'';
-        if(id===56)b.style.flexGrow=2;
-        const number=document.createElement('b'),amps=document.createElement('span');
-        number.textContent=id===74?'M2':id===75?'ST':String(id);
-        amps.textContent=item.blank?'-':item.amps+'A';
-        b.title=fuseLabel(id)+' · '+item.use;
-        b.setAttribute('aria-label',b.title+(item.blank?' · Unassigned':''));
-        if(!item.blank)b.style.setProperty('--rating',({7.5:'#885745',10:'#ca3e38',15:'#356bb5',20:'#daaa22',25:'#a5a6aa',30:'#378a57',40:'#bd682e',50:'#b73e3e',80:'#656064'})[item.amps]);
-        b.onclick=()=>{
-          if($('fuseFilter').value){$('fuseFilter').value='';fuseMenu()}
-          fuseShow(id,true);
-        };
-        b.append(number,amps);wrap.append(b);
-      }
-      grid.append(wrap);
-    }
+  $('fuseName').textContent=f99label(f);
+  $('fuseDuty').textContent=box.n+' · '+(f.use||F99.none);
+  $('fuseAbout').textContent=box.where;
+  if(grid.dataset.zone!==box.k){
+    grid.dataset.zone=box.k;
+    grid.replaceChildren(...f99Rows(box,id=>{
+      if($('fuseFilter').value){$('fuseFilter').value='';fuseMenu()}
+      fuseShow(id,true);
+    }));
+    // the standard blade colors, for the blade fuses only (type A in the owner's manual, numbers 1 to 41)
+    for(const b of grid.querySelectorAll('button:not(.none)'))if(+b.dataset.n<42)b.style.setProperty('--rating',({7.5:'#885745',10:'#ca3e38',15:'#356bb5',20:'#daaa22',30:'#378a57'})[F99.list[b.dataset.n-1].amps]);
   }
   for(const b of grid.querySelectorAll('button')){
-    const yes=Number(b.dataset.slot)===n;
+    const yes=Number(b.dataset.n)===n;
     b.setAttribute('aria-pressed',String(yes));
     if(yes && focusSlot)b.focus({preventScroll:true});
   }
-  const p=f.blank?null:find(fuseName(f))[0];
-  const show=$('fuseLocate');
-  show.hidden=!p||!!job||!!steps;
+  const p=fusePart3(n),show=$('fuseLocate');
+  show.hidden=$('fuseNote').hidden=!p||!!job||!!steps;
   show.textContent='Show '+f.name+' in 3D';
   show.onclick=()=>{
     if(!p||job||steps)return;
     $('fuseDialog').close();end();nav('');p.hid=p.hid0=false;off.delete(p.sys);
-    boxes();inspectView(view);pick(p);
+    boxes();inspectView(fuseView[box.k][1]);pick(p);
   };
 }
 function fuseMenu(){
   const ids=fuseFind($('fuseFilter').value);
-  $('fuseList').replaceChildren(...ids.map(n=>new Option(fuseLabel(n),n)));
+  $('fuseList').replaceChildren(...ids.map(n=>new Option(f99label(F99.list[n-1]),n)));
   $('fuseResult').textContent=ids.length?'':'No match. Try a number, circuit or rating.';
   $('fuseResult').hidden=!!ids.length;
   $('fuseBody').hidden=!ids.length;
   if(ids.length)fuseShow(ids[0]);
 }
-function fuseOpen(n=34){
-  if(!fusePos.has(+n))return;
+function fuseOpen(n=fuseFirst(F99.boxes.find(b=>b.k==='kick'))){
+  if(!F99.list[n-1])return;
   const d=$('fuseDialog');
   $('fuseFilter').value='';fuseMenu();fuseShow(n);
   if(!d.open)d.showModal();
   $('fuseFilter').focus({preventScroll:true});
 }
 function fuseInit(){
-  for(const [key,[zone]] of Object.entries(fuseBoxes))$('fuseZone').add(new Option(zone,key));
+  for(const b of F99.boxes)$('fuseZone').add(new Option(b.n,b.k));
   $('fuseZone').onchange=()=>{
     const k=$('fuseZone').value;
-    $('fuseFilter').value='';fuseMenu();fuseShow(fuseBoxes[k][3]);
+    $('fuseFilter').value='';fuseMenu();fuseShow(fuseFirst(F99.boxes.find(b=>b.k===k)));
   };
   $('fuseList').onchange=()=>fuseShow($('fuseList').value);
   $('fuseFilter').oninput=fuseMenu;
-  $('fuseCircuit').onclick=()=>fuseOpen(fuseIds(WIR[SY]?.[wc]?.l?.[ww]||{a:'',b:'',p:'',e:''})[0] || 34);
+  $('fuseCircuit').onclick=()=>{const w=WIR[SY]?.[wc]?.l?.[ww];fuseOpen(w&&fuseIds(w).map(fuse99).find(Boolean)||undefined)};
   $('fuseClose').onclick=()=>$('fuseDialog').close();
+  $('fuseAll').onclick=()=>f99Open(+$('fuseList').value);
+  $('fuseGridNote').textContent=F99.grid;$('fuseNote').textContent=F99.model;
+  $('fuseSrc').replaceChildren(F99.lid,fitSources(F99.src));
   const n=Number(new URLSearchParams(window.location.search).get('fuse'));
-  if(n&&fusePos.has(n))fuseOpen(n);
+  if(n&&F99.list[n-1])fuseOpen(n);
 }
 // ---- brakes
 const BX = [70, 160, 290, 380], BW = ['Rear left', 'Rear right', 'Front left', 'Front right'], BN = ['Rear brake caliper L', 'Rear brake caliper R', 'Front brake caliper L', 'Front brake caliper R'];
@@ -28267,12 +28253,8 @@ function index() {
     const records=PIN[code], title=records[0][0];
     add('Connector',code,title,records.map(v=>v[1]+' '+v[0]).join(' '),()=>pinOpen(code),-.5);
   }
-  for(const [id,zone] of fusePos){
-    const f=fuseRow(id);
-    add('Fuse map',fuseLabel(id),f.use+' · '+fuseBoxes[zone][0],f.name+' fuse '+f.use+' '+id+' '+f.amps+'A',()=>fuseOpen(id),.1,'06');
-  }
-  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => f99Open(f.n), .4);
-  add('Reference', '1999 fuses', 'Positions, ratings and what each fuse feeds', 'fuse box list block kick panel blown 1999', () => f99Open(), 2);
+  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => fuseOpen(f.n), .4);
+  add('Reference', '1999 fuse map', 'Positions, ratings and what each fuse feeds', 'fuses box list block kick panel blown 1999', () => fuseOpen(), 2);
   add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest

@@ -11,7 +11,7 @@
   "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
   "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
   "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
-  "fuses": "The fuse map of this manual is the 2006 one. A 1999 has its fuses in other positions."
+  "fuses": "The fuse map shows the position of each fuse in a 1999 truck. The fuse list has all of them on one page."
  },
  "glance": [
   {
@@ -867,7 +867,29 @@
   "intro": "A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.",
   "none": "No circuit on a US 1999 truck",
   "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
-  "old": "This map shows the fuse positions of the 2006 truck. A 1999 has its fuses in other positions, and some fuses differ.",
+  "lid": "The lid of each box has the map for your truck, and the lid comes first.",
+  "model": "The 3D model still has the 2006 fuse boxes. On a 1999 this fuse can sit in another place in the box.",
+  "same": {
+   "1": 45,
+   "6": 7,
+   "7": 39,
+   "8": 14,
+   "9": 1,
+   "11": 31,
+   "17": 36,
+   "24": 11,
+   "25": 20,
+   "26": 19,
+   "27": 18,
+   "28": 17,
+   "29": 41,
+   "33": 34,
+   "44": 32,
+   "55": 25,
+   "61": 5,
+   "70": 33,
+   "75": 46
+  },
   "src": [
    [
     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246",

@@ -1,25 +1,20 @@
-// EM0011U F (local EM0010U) plus the position numbers from OM60B63U.
+// The fuse map shows the 1999 fuses: F99 in y1999.txt, from the 1999 owner's manual. A number in the map is a 1999 number.
+// fuses.json holds the 2006 fuses (EM0011U F and OM60B63U). The 3D parts and the wires still use them.
+// F99.same links a 2006 fuse to the 1999 fuse with the same name, the same rating and the same use. No other fuse gets a link.
 // A rating alone cannot identify a fuse. Do not infer a circuit by color.
 const fuseData=@@FUSES@@;
-const fuseBoxes={
-  bay:['Main engine box','mainfuses',22,1],
-  left:['Driver kick panel','leftfuses',28,34],
-  right:['Passenger kick panel','rightfuses',40,53],
-  aux:['No. 8 engine box','auxfuses',68,72]
-};
-const fusePos=new Map();
-const fuseName=f=>'Fuse '+f.name+' '+f.amps+' A';
+const fuseView={bay:['bay','mainfuses'],kick:['left','leftfuses']};    // 1999 block: the same block on the 2006 truck and its close-up view
+const fuseFirst=b=>b.rows.flat().find(n=>n>0);
 const fuseRow=n=>fuseData.fuses[n];
-const fuseNum=n=>n<74?'#'+n:'EWD';
-const fuseLabel=n=>fuseNum(n)+' · '+fuseRow(n).name+' · '+fuseRow(n).amps+' A';
-for(const [k,slots] of Object.entries(fuseData.slots)){
-  for(const n of slots.flat())if(n>0)fusePos.set(n,k);
+const fuseName=f=>'Fuse '+f.name+' '+f.amps+' A';
+const fuseParts=new Map(Object.values(fuseData.slots).flat(2).filter(n=>n>0&&!fuseRow(n).blank).map(n=>[fuseName(fuseRow(n)),n]));
+const fuse99=n=>F99.same[n];
+const fuseBox=p=>({'Engine room relay block (R/B)':'bay','Fuses, engine room':'bay','Engine room R/B cover':'bay',
+  'Cowl side junction block, left':'kick','Cowl fuse access cover L':'kick'})[p?pid(p):''];
+function fusePart3(n){                                                   // the 3D part of a 1999 fuse, only when the 2006 truck has it in the same block
+  const old=Object.keys(F99.same).find(k=>F99.same[k]===n),v=fuseView[f99box(n).k];
+  return old&&v&&fuseData.slots[v[0]].flat().includes(+old)?find(fuseName(fuseRow(old)))[0]:null;
 }
-const fuseParts=new Map([...fusePos.keys()].filter(n=>!fuseRow(n).blank).map(n=>[fuseName(fuseRow(n)),n]));
-const fuseByPart=p=>fuseParts.get(p?.d.part)||
-  ({'Engine room relay block (R/B)':1,'Fuses, engine room':1,'Engine room relay block No.8':72,
-    'Engine room R/B cover':1,'Cowl side junction block, left':34,
-    'Cowl side junction block, right':53,'Cowl fuse access cover L':34,'Cowl fuse access cover R':53})[p?pid(p):''];
 function fuseOf(u,ref){
   const byName=fuseParts.get(WU[u]?.[1]);
   if(byName)return byName;
@@ -31,122 +26,97 @@ function fuseOf(u,ref){
     if(fuseRow(n).name.toUpperCase().replace(' NO.','').replace(/[^A-Z0-9]/g,'')===key)return n;
   }
 }
-function fuseIds(w){
+function fuseIds(w){                                                     // the 2006 numbers
   return [...new Set([fuseOf(w.a,w.p),fuseOf(w.b,w.e)].filter(Boolean))];
 }
 function fuseLinks(w) {
   const panel=$('wireFuses');
-  const ids=w?fuseIds(w):[];
+  const ids=w?fuseIds(w).map(fuse99).filter(Boolean):[];
   panel.hidden=!ids.length;
   panel.replaceChildren(...ids.map(n=>{
     const b=document.createElement('button');
-    b.type='button';b.textContent='Locate '+fuseLabel(n);b.onclick=()=>fuseOpen(n);
+    b.type='button';b.textContent='Locate '+f99label(F99.list[n-1]);b.onclick=()=>fuseOpen(n);
     return b;
   }));
 }
 function fusePart(p) {
-  const n=fuseByPart(p),b=$('partFuse');
-  b.hidden=!n;if(!n)return;
-  b.textContent=fuseParts.has(p.d.part)?'Fuse map · '+fuseLabel(n):'Open fuse map';
-  b.onclick=()=>fuseOpen(n);
+  const n=fuse99(fuseParts.get(p?.d.part)),k=fuseBox(p),b=$('partFuse');
+  b.hidden=!n&&!k;if(b.hidden)return;
+  b.textContent=n?'Fuse map · '+f99label(F99.list[n-1]):'Open fuse map';
+  b.onclick=()=>fuseOpen(n||fuseFirst(F99.boxes.find(x=>x.k===k)));
 }
 function fuseFind(input) {
   const words=input.toLowerCase().replace(/[ #.-]+/g,' ').trim().split(/ +/).filter(Boolean);
-  const rank=n=>{
-    const f=fuseRow(n),ref=String(n);
-    const text=(ref+' '+f.name+' '+f.use+' '+f.amps+' A '+fuseBoxes[fusePos.get(n)][0]).toLowerCase().replace(/[.\-]+/g,' ');
+  const rank=f=>{
+    const ref=String(f.n);
+    const text=(ref+' '+f.name+' '+f.use+' '+f.amps+' A '+f99box(f.n).n).toLowerCase().replace(/[.\-]+/g,' ');
     const flat=text.replace(/\W/g,'');
     if(!words.every(w=>text.includes(w)||flat.includes(w)))return -1;
-    return !words.length?0:ref===words[0]?4:f.name.toLowerCase()===input.toLowerCase()?3:text.split(/\s+/).includes(words[0])?2:1;
+    return !words.length?0:ref===words[0]?4:f.name.toLowerCase()===input.trim().toLowerCase()?3:text.split(/\s+/).includes(words[0])?2:1;
   };
-  return [...fusePos.keys()].sort((a,b)=>rank(b)-rank(a)||a-b).filter(n=>rank(n)>=0);
+  return F99.list.map(f=>[rank(f),f.n]).filter(r=>r[0]>=0).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(r=>r[1]);
 }
 function fuseShow(n,focusSlot=false){
   n=Number(n);
-  if(!fusePos.has(n))return;
-  const f=fuseRow(n),key=fusePos.get(n),[zone,view,pg]=fuseBoxes[key];
-  const grid=$('fuseGrid');
-  $('fuseZone').value=key;
+  const f=F99.list[n-1];
+  if(!f)return;
+  const box=f99box(n),grid=$('fuseGrid');
+  $('fuseZone').value=box.k;
   $('fuseList').value=n;
-  $('fuseName').textContent=fuseLabel(n);
-  $('fuseDuty').textContent=zone+' · '+f.use+(f.blank?' · Unassigned in this EWD':'');
-  $('fuseNote').hidden=!f.note;$('fuseNote').textContent=f.note||'';
-  $('fuseSrc').textContent='Toyota U.S. 2006 EWD, EM0011U p. '+pg+
-      (n<74?' · Owner’s manual OM60B63U pp. 345 to 347':'')+
-      ' · Equipment and vehicle label take precedence.';
-  $('fuseAbout').textContent=key==='bay'?'Rows grouped by function. Use the 3D view and lid to orient the main block.':
-    key==='aux'?'Auxiliary box near the left front suspension tower.':
-    'Viewed from the cabin, facing the '+(key==='left'?'driver':'passenger')+' side of the truck.';
-  const c=fuseData.slots[key];
-  const same=grid.dataset.zone===key;
-  if(!same){
-    grid.dataset.zone=key;
-    grid.replaceChildren();
-    for(const row of c){
-      const wrap=document.createElement('div');
-      wrap.className='fuseRow';
-      for(const id of row){
-        if(id===-1)continue;
-        if(!id){wrap.append(document.createElement('span'));continue}
-        const item=fuseRow(id),b=document.createElement('button');
-        b.type='button';b.dataset.slot=id;
-        b.className=item.blank?'emptySlot':'';
-        if(id===56)b.style.flexGrow=2;
-        const number=document.createElement('b'),amps=document.createElement('span');
-        number.textContent=id===74?'M2':id===75?'ST':String(id);
-        amps.textContent=item.blank?'-':item.amps+'A';
-        b.title=fuseLabel(id)+' · '+item.use;
-        b.setAttribute('aria-label',b.title+(item.blank?' · Unassigned':''));
-        if(!item.blank)b.style.setProperty('--rating',({7.5:'#885745',10:'#ca3e38',15:'#356bb5',20:'#daaa22',25:'#a5a6aa',30:'#378a57',40:'#bd682e',50:'#b73e3e',80:'#656064'})[item.amps]);
-        b.onclick=()=>{
-          if($('fuseFilter').value){$('fuseFilter').value='';fuseMenu()}
-          fuseShow(id,true);
-        };
-        b.append(number,amps);wrap.append(b);
-      }
-      grid.append(wrap);
-    }
+  $('fuseName').textContent=f99label(f);
+  $('fuseDuty').textContent=box.n+' · '+(f.use||F99.none);
+  $('fuseAbout').textContent=box.where;
+  if(grid.dataset.zone!==box.k){
+    grid.dataset.zone=box.k;
+    grid.replaceChildren(...f99Rows(box,id=>{
+      if($('fuseFilter').value){$('fuseFilter').value='';fuseMenu()}
+      fuseShow(id,true);
+    }));
+    // the standard blade colors, for the blade fuses only (type A in the owner's manual, numbers 1 to 41)
+    for(const b of grid.querySelectorAll('button:not(.none)'))if(+b.dataset.n<42)b.style.setProperty('--rating',({7.5:'#885745',10:'#ca3e38',15:'#356bb5',20:'#daaa22',30:'#378a57'})[F99.list[b.dataset.n-1].amps]);
   }
   for(const b of grid.querySelectorAll('button')){
-    const yes=Number(b.dataset.slot)===n;
+    const yes=Number(b.dataset.n)===n;
     b.setAttribute('aria-pressed',String(yes));
     if(yes && focusSlot)b.focus({preventScroll:true});
   }
-  const p=f.blank?null:find(fuseName(f))[0];
-  const show=$('fuseLocate');
-  show.hidden=!p||!!job||!!steps;
+  const p=fusePart3(n),show=$('fuseLocate');
+  show.hidden=$('fuseNote').hidden=!p||!!job||!!steps;
   show.textContent='Show '+f.name+' in 3D';
   show.onclick=()=>{
     if(!p||job||steps)return;
     $('fuseDialog').close();end();nav('');p.hid=p.hid0=false;off.delete(p.sys);
-    boxes();inspectView(view);pick(p);
+    boxes();inspectView(fuseView[box.k][1]);pick(p);
   };
 }
 function fuseMenu(){
   const ids=fuseFind($('fuseFilter').value);
-  $('fuseList').replaceChildren(...ids.map(n=>new Option(fuseLabel(n),n)));
+  $('fuseList').replaceChildren(...ids.map(n=>new Option(f99label(F99.list[n-1]),n)));
   $('fuseResult').textContent=ids.length?'':'No match. Try a number, circuit or rating.';
   $('fuseResult').hidden=!!ids.length;
   $('fuseBody').hidden=!ids.length;
   if(ids.length)fuseShow(ids[0]);
 }
-function fuseOpen(n=34){
-  if(!fusePos.has(+n))return;
+function fuseOpen(n=fuseFirst(F99.boxes.find(b=>b.k==='kick'))){
+  if(!F99.list[n-1])return;
   const d=$('fuseDialog');
   $('fuseFilter').value='';fuseMenu();fuseShow(n);
   if(!d.open)d.showModal();
   $('fuseFilter').focus({preventScroll:true});
 }
 function fuseInit(){
-  for(const [key,[zone]] of Object.entries(fuseBoxes))$('fuseZone').add(new Option(zone,key));
+  for(const b of F99.boxes)$('fuseZone').add(new Option(b.n,b.k));
   $('fuseZone').onchange=()=>{
     const k=$('fuseZone').value;
-    $('fuseFilter').value='';fuseMenu();fuseShow(fuseBoxes[k][3]);
+    $('fuseFilter').value='';fuseMenu();fuseShow(fuseFirst(F99.boxes.find(b=>b.k===k)));
   };
   $('fuseList').onchange=()=>fuseShow($('fuseList').value);
   $('fuseFilter').oninput=fuseMenu;
-  $('fuseCircuit').onclick=()=>fuseOpen(fuseIds(WIR[SY]?.[wc]?.l?.[ww]||{a:'',b:'',p:'',e:''})[0] || 34);
+  $('fuseCircuit').onclick=()=>{const w=WIR[SY]?.[wc]?.l?.[ww];fuseOpen(w&&fuseIds(w).map(fuse99).find(Boolean)||undefined)};
   $('fuseClose').onclick=()=>$('fuseDialog').close();
+  $('fuseAll').onclick=()=>f99Open(+$('fuseList').value);
+  $('fuseGridNote').textContent=F99.grid;$('fuseNote').textContent=F99.model;
+  $('fuseSrc').replaceChildren(F99.lid,fitSources(F99.src));
   const n=Number(new URLSearchParams(window.location.search).get('fuse'));
-  if(n&&fusePos.has(n))fuseOpen(n);
+  if(n&&F99.list[n-1])fuseOpen(n);
 }
