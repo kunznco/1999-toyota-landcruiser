@@ -103,3 +103,27 @@ The page is at https://1999-toyota-landcruiser.vercel.app. Vercel serves the `vi
 Each pull request gets a preview link from Vercel. A merge to `main` puts the page on the web. Do not deploy by hand.
 
 `wrangler.jsonc` and `viewer/_headers` come from the 2006 project, which uses Cloudflare. This edition does not use them.
+
+## Work in several sessions at once
+
+More than one session can work on this repository at the same time. Each session takes one lane. It works in its own worktree and branch, and it opens its own pull request. Two sessions never take the same lane.
+
+| Lane | What it changes | Its files | Test port |
+|---|---|---|---|
+| Model, outside | The outer body and the parts under the truck | The `src/lc_*.py` files of the body, `knowledge/1999-BODY.md` | 4196 |
+| Model, cabin | The dash, the seats, the trim and the controls | The `src/lc_*.py` files of the cabin, `knowledge/1999-BODY.md` | 4195 |
+| Part numbers | 1999 part numbers | `pn` in `src/page/y1999.json` | 4194 |
+| Fuse map | The 1999 fuse positions on the page | `src/page/fuse.txt`, `src/page/fuses.json`, `fuses` in `src/page/y1999.json` | 4193 |
+| Systems and repairs | The fit of each system and repair | `systems`, `glance`, `open` and `sources` in `src/page/y1999.json` | 4192 |
+
+Rules for all lanes:
+
+- Change only the files of your lane. If you need a change in another lane, say so in your pull request and do not make it.
+- `src/lc_mat.py`, `src/lc_year.py`, `src/lc_parts.py` and `src/ids.py` belong to both model lanes. Add lines to them, and do not rearrange them.
+- In `src/page/y1999.json`, change only the keys of your lane, and add each `parts` entry at the end of the list. If a merge shows a conflict there, keep both sides. For `edition.checked`, keep the later date.
+- Never merge a built file by hand. The built files are `viewer/index.html`, `viewer/sw.js`, `knowledge/1999-DIFFERENCES.md` and `knowledge/1999-SERVICE.md`. After you merge `main` into your branch, take either side and build them again.
+- Only a model lane runs `src/tools/realtime.sh` and commits `viewer/*.glb.gz`. A build makes all three files new each time, so two model branches always conflict there. The model lane that merges second merges `main`, takes the three files from `main`, runs the full build again and runs the tests again.
+- A full build uses the whole processor. Look with `pgrep -il blender` first, and wait if another full build runs. The quick builds of `src/tools/body_only.py` and `src/tools/cabin_only.py` can run at any time.
+- Only the lane of the part numbers opens Toyota's parts site. Two sessions on the site at the same time are not "by hand, a few at a time".
+- Before you ask for the owner's OK: merge `main`, build the page, and run `y1999_test.js`, `fuse_test.js` and `page_test.js` again.
+- Use the test port of your lane. Port 4199 is the owner's own copy of the manual.
