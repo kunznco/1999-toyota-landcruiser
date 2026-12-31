@@ -308,12 +308,12 @@ def front():
     top = [(507,1073),(640,1074),(785,1074)]; lam = FRW.inv(resample(np.array(top, float), 9, False), (1, 2), (0, FRW.uk[7]))
     lampT = [(66,233),(80,234.5),(95,237),(104,242),(107,248),(105.5,255),(97,265),(80,282),(66,296),(59,300)]; sd = s_poly(FRW, lampT, 0, (FRW.uk[5], FRW.uk[14]), close=False)
     bot = FRW.inv(resample(np.array([(853,858),(700,857),(468,857)], float), 9, False), (1, 2), (0, FRW.uk[9])); lens = offset(resample(ccw(np.vstack([lam, sd, bot])), 8), 2)
-    # 1999 lamps, from Toyota's press photo of the 1999 truck: a clear rectangular headlamp and an amber corner lamp with a joint between them. YD is the place of the joint, an estimate.
-    YD = 742 if Y99 else 785; inv = lambda pts, k: FRW.inv(resample(np.array(pts, float), 9, False), (1, 2), (0, FRW.uk[k]))
+    # 1999 lamps, from Toyota's press photo of the 1999 truck: a clear rectangular headlamp and an amber corner lamp with a joint between them. YD is the place of the joint, an estimate: the headlamp takes about 0.6 of the width of the two lamps.
+    YD = 772 if Y99 else 785; inv = lambda pts, k: FRW.inv(resample(np.array(pts, float), 9, False), (1, 2), (0, FRW.uk[k]))
     if Y99:
         clear = offset(resample(ccw(np.vstack([inv([(507,1073),(640,1074),(YD,1074)], 7), inv([(YD,1066),(YD+3,868)], 9), inv([(YD+3,858),(600,857),(468,857)], 9)])), 8), 2)
         amber = offset(resample(ccw(np.vstack([inv([(YD+2,1074),(785,1074)], 7), sd, inv([(853,858),(YD+5,858)], 9), inv([(YD+5,868),(YD+2,1066)], 9)])), 8), 2)
-        panel('Headlamp lens', FRW, [clear], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3); panel('Headlamp lens corner', FRW, [amber], AMBER, 'Lights', off=1, spacing=18, hem=8, crown=3)
+        panel('Headlamp lens', FRW, [clear], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3); panel('Headlamp lens corner', FRW, [amber], AMBER99, 'Lights', off=1, spacing=18, hem=8, crown=3)
     else: panel('Headlamp lens', FRW, [lens], LENS, 'Lights', off=1, spacing=18, hem=8, crown=3)
     body = offset(lens, 3)
     # Lamp wells and connector clearances are part of the rear molding.
@@ -329,23 +329,23 @@ def front():
     # two captive plate nuts molded into the bumper opening.
     from lc_lib import lathe_x
     if Y99:
-        # 1999: two horizontal bars and three webs in a low slot. Estimated from Toyota's press photo
-        ys=np.linspace(-436,436,85)
-        for zc in (647,675):
+        # 1999: two horizontal bars and three webs in the slot. Estimated from Toyota's press photos
+        ys=np.linspace(-446,446,87)
+        for zc in (624,663):
             loft('Intake vane',[[(X(y)+t,y,zc+d) for t,d in [
-                (49,-4),(29,-5.5),(21,-5.5),(17,-4),(16,-1.5),(16,2),
-                (18,4.5),(21,5.5),(33,5.5),(49,4)]]
+                (49,-5),(29,-7),(21,-7),(17,-5),(16,-2),(16,3),
+                (18,6),(21,7.5),(33,7),(49,5)]]
                 for y in ys],BLACK,'Bumpers',sharp=32)
         for y in (-240,0,240):
             loft('Intake upright',[[(X(y)+t,y+d,z) for t,d in
                 [(20,-2.3),(19,-1),(19,1),(20,2.3),(46,2.6),(46,-2.6)]]
-                for z in (621,633,647,661,675,689,702)],BLACK,'Bumpers',sharp=30)
-        rim=fillet(sym([(0,702),(442,702),(434,626),(0,626)]),
+                for z in (586,600,624,644,663,683,702)],BLACK,'Bumpers',sharp=30)
+        rim=fillet(sym([(0,702),(454,702),(445,591),(0,591)]),
                    [0,14,14,0,14,14],9)
         def surround(d,depth):
             y,z=rim.T
-            y=y*(1-d/436.)
-            return np.c_[X(y)+depth,y,664+(z-664)*(1-d/38.)]
+            y=y*(1-d/448.)
+            return np.c_[X(y)+depth,y,646.5+(z-646.5)*(1-d/55.)]
         loft('Intake edging',[surround(d,t) for d,t in
             [(0,21),(2,19),(5,19),(9,22),(10,38),(10,48),(7,48),(7,29),(0,29)]],
             BLACK,'Bumpers',caps=False,sharp=28)
@@ -373,7 +373,7 @@ def front():
     # Integral crosspiece and two captive nuts.
     import lc_impact
     lc_impact.plate_trim(X)
-    for z,h,depth in [(640,30,25) if Y99 else (614,40,25)]:
+    for z,h,depth in [(648,56,25) if Y99 else (614,40,25)]:
         loft('Intake plinth',[[(X(y)+depth+t,y,z+d) for t,d in [
              (0,3-h/2),(2,-h/2),(27,-h/2),(30,1-h/2),(30,h/2-1),
              (27,h/2),(3,h/2),(0,h/2-3)]]
