@@ -237,7 +237,7 @@ def reflector(kind):
     wide=kind=='low'
     sy,sz= (72,76) if wide else (53,66)
     cy=cz=0
-    if Y99: sy,sz,cy,cz=(68,92,-10,0) if wide else (53,94,1,3)      # 1999: two cells with square corners that meet behind one rectangular lens, the low beam cell wider. cy and cz move the rim of a cell, not its bulb. Estimated from Toyota's press photo and the 1999 brochure
+    if Y99: sy,sz,cy,cz=(60,92,-18,0) if wide else (53,94,1,3)      # 1999: two cells with square corners that meet behind one rectangular lens, the low beam cell wider. cy and cz move the rim of a cell, not its bulb. Estimated from Toyota's press photo and the 1999 brochure
     ns=96
     rings=[]
     for r in [.18,.20,.26,.35,.45,.55,.65,.75,.85,.94,.986,1]:
@@ -276,7 +276,7 @@ def corner(sd,outline):
     edges=np.array(FRW(sd))
     ys=np.interp(z,edges[::-1,2],edges[::-1,1])
     # The two rails span the angled corner. Work in patch parameters.
-    a=FRW.inv([((755 if Y99 else 798)-3*u,z1) for z1,u in zip(z,v)],(1,2),(0,FRW.uk[10]))
+    a=FRW.inv([((785 if Y99 else 798)-3*u,z1) for z1,u in zip(z,v)],(1,2),(0,FRW.uk[10]))
     b=FRW.inv([(y1-6,z1) for y1,z1 in zip(ys,z)],(1,2),(FRW.uk[6],FRW.uk[15]))
     def wave(u,offset):
         q=a+(b-a)*u
@@ -291,8 +291,29 @@ def corner(sd,outline):
         tube('Turn signal reflector',p,.86,ORANGE,G,6,True)
     turn_socket()
 
+def parking99():
+    """1999: the parking light, a narrow cell at the outer end of the headlamp with one small wedge bulb
+    (OM60850U, page 233). Its place and size are estimates from Toyota's press photo."""
+    x,y,z=-652,747,964
+    rings=[]
+    for r in [.2,.3,.45,.6,.75,.88,.96,1]:
+        ring=[]
+        for j,t in enumerate(np.arange(64)*(TAU/64)):
+            a,b=math.cos(t),math.sin(t)
+            k=2+7.*r*r
+            k=(abs(a)**k+abs(b)**k)**(-1/k)
+            u,v=23*a*r*k,88*b*r*k
+            ring.append((x+28*(1-r*r)+.2*u+(.5 if j%2 else 0)*r,y+u,z+v))
+        rings.append(ring)
+    edge=np.asarray(rings[-1])
+    rings.append(edge+[-2,0,0])
+    loft('Headlamp parking light reflector',rings,REFL,G,caps=False,mirror=True,sharp=3.1)
+    lathe_x('Headlamp parking light bulb',(x+26,y,z),[(.1,-22),(3.2,-21),(4.6,-17),(4.6,-7),(3.6,-4),(.1,-4)],LENS,G,14,True)
+    lathe_x('Headlamp parking light bulb base',(x+26,y,z),[(.1,-4),(5.2,-4),(5.2,2),(.1,2)],BLACK,G,14,True)
+
 def details(rim,sd,outline):
     reflector('high');reflector('low');corner(sd,outline)
+    if Y99: parking99()
     tube('Headlamp gasket',np.vstack([rim,rim[:1]]),2.15,RUBBER,G,7,True)
     # B7U000X uses the upper opening for one vertical aim adjuster.
     # The remaining protrusions on the replacement case are capped.

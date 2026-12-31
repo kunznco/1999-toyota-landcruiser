@@ -30,11 +30,15 @@ BELT = lambda px: float(np.interp(px, [470,560,799,1064,1300], [192,190,187,184.
 SEAM = [(143,516),(141,490),(140.5,450),(140,400),(141.5,364),(144,340),(150,300),(160,250),(175,196),(190,150),(200,122)]
 LAMP_IN = [(98,484.5),(222,484),(231,478),(234,468),(232,458),(222,430),(212,400),(205,384),(196,374),(186,367),(176,365),(110,364)]
 from lc_year import Y99
-FK = .74 if Y99 else 1.      # 1999: smaller fog lamps in the bumper. Estimated from Toyota's press photo
+FK = 1.
 fk = lambda pts: [(153+(u-153)*FK, 518+(v-518)*FK) for u, v in pts]
-# The opening in the front bumper, as y and z of its right half. 1999: a low slot with two bars. Estimated from Toyota's press photo
-INTAKE = [(0,702),(446,702),(438,620),(0,620)] if Y99 else [(0,712),(481,712),(468.8,571),(0,571)]
+# The opening in the front bumper, as y and z of its right half. 1999: a slot with two bars, about 0.4 of the height of the grille. Estimated from Toyota's press photos
+INTAKE = [(0,702),(458,702),(449,585),(0,585)] if Y99 else [(0,712),(481,712),(468.8,571),(0,571)]
 FOG = rcorner(fk([(104.5,496),(191.6,496),(203.8,541),(110.5,538)]), [r*FK for r in [7,8,5,27]]); FOG_LENS = rcorner(fk([(107.3,498),(183.6,498),(187.6,536),(111.5,534.8)]), [r*FK for r in [6,6,6,24]])      # front drawing
+if Y99:
+    # 1999: wide fog lamps with round corners beside the slot, about as tall as the slot. Estimated from Toyota's press photos. fq: millimeters -> front drawing
+    fq = lambda pts: [(435-y/FS, float(np.interp(z, [415,571,712,793,858,1077,1098], [593,541,494,467,452,375,364]))) for y, z in pts]
+    FOG = rcorner(fq([(817,688),(617,688),(617,590),(817,590)]), [5,5,5,5]); FOG_LENS = rcorner(fq([(809,680),(625,680),(625,598),(809,598)]), [4,4,4,4])
 def arch_rim(kind):
     """the wheel opening as x, y, z points on the body skin, from its rear end over the top to its front end"""
     p, reg, a = (FRW, (FRW.uk[8], FRW.U), ARCH_F) if kind == 'Front' else (CAB, (0, float(CAB.uk[17])), ARCH_R)
