@@ -14,6 +14,7 @@ from lc_lib import part,loft,box,tube,bolt,lathe_v,lathe,lathe_x,curve,fillet
 from lc_mat import mat,BLACK,DASH,STEEL,BRASS,LEATHER,RUBBER,DARK,SATIN
 import lc_controls as ctl
 import lc_av as av
+from lc_year import Y99
 
 A,G='Console','Cabin'
 X,Y,Z=np.eye(3)
@@ -221,6 +222,10 @@ def endpanel(charcoal,silver,screen):
             plate('control reveal',(1896,lo,789),(1913,hi,925),DASH,4)
         for z0,z1 in ((681,697),(778,835),(905,938)):
             plate('end rail',(1896,-106,z0),(1913,106,z1),DASH,4)
+        if Y99:
+            # 1999: no rear seat audio. A plain panel with a dark rectangle is above the cup holder (OM60850U page 147, 1999 brochure). The sizes are estimates.
+            plate('rear panel',(1898,-57,835),(1913,57,905),DASH,2)
+            plate('rear panel lid',(1911.5,-49,843),(1914.4,49,897),BLACK,2.5)
         for y in (-95,95):
             plate('slide channel',(1774,y-3,732),(1907,y+3,746),FACE,1.4)
             plate('shoe',(1773,y-2,746),(1905,y+2,752),BLACK,.8)
@@ -244,15 +249,17 @@ def endpanel(charcoal,silver,screen):
              (1844,-10,854),(1842,18,851),(1848,32,848),(1858,32,848)],4),
              3.65,BLACK,G,11,transport=True)
         tube('strain relief',[(1852,32,848),(1857,32,848)],4.4,FACE,G,11)
-        plate('rear case',(1856,-55,836),(1911,55,904),SHEET,3)
-        plate('face',(1910,-56.8,835.4),(1916,56.8,904.6),silver,2.8)
-        plate('display surround',(1915,-52,880),(1917,52,902),FACE,.8)
-        plate('display',(1916.8,-49,883),(1917.8,49,900),screen,.42)
-        for y in (-43,43):
+        # 1999: only the 2006 case behind the panel stays in this part. The 1999 panel of the console end is in its place.
+        plate('rear case',(1856,-55,836),(1896 if Y99 else 1911,55,904),SHEET,3)
+        if not Y99:
+            plate('face',(1910,-56.8,835.4),(1916,56.8,904.6),silver,2.8)
+            plate('display surround',(1915,-52,880),(1917,52,902),FACE,.8)
+            plate('display',(1916.8,-49,883),(1917.8,49,900),screen,.42)
+        for y in (() if Y99 else (-43,43)):
             lathe_x('volume',(1916,y,867),[(.1,12),(7,12),(8,11),(9,9),(9,0)],BLACK,G,26)
             lathe_x('bezel',(1916,y,867),[(8,11),(9,11),(9,10),(8,10)],SATIN,G,26)
             lathe_x('jack',(1916,y,844),[(1.7,0),(1.7,3),(3.3,3),(4.1,1),(4.1,0)],ctl.PRINT,G,18)
-        for y,z,t in ((15,848,'MODE'),(-15,848,'AUDIO'),(15,864,'<'),(-15,864,'>')):
+        for y,z,t in (() if Y99 else ((15,848,'MODE'),(-15,848,'AUDIO'),(15,864,'<'),(-15,864,'>'))):
             plate('key',(1916,y-13,z-6),(1921,y+13,z+6),FACE,2.1)
             ctl.label(t,(1921.25,y,z),3.5,19)
         for y,z in ((46,896),(-46,896),(0,842)):
