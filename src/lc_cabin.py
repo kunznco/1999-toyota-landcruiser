@@ -509,6 +509,11 @@ def console():
             top('range',[(x-4,56),(x+4,56),(x+4,70),(x-4,70)],14,15.2,BLACK,1.2,.25)
             ctl.top_label(word,x,63,zc(x)+15.6,5.3,12,ctl.NEEDLE if word=='R' else ctl.GEAR if word=='N' else ctl.INK)
         top('release',[(1196,57),(1201,57),(1201,69),(1196,69)],14,16,BLACK,2,.3)
+        if Y99:                                    # 1999: the driving pattern button and, behind it, the second start button, on the driver's side of the front end of the gate (OM60850U, pages 2 and 100). The word 2nd is in the drawing of page 100. The base and the sizes are estimates
+            top('button base', [(1187,82),(1237,82),(1237,103),(1187,103)], 4, 12.4, BLACK, 6, 1)
+            for x, word in ((1201,''),(1223,'2nd')):
+                top('button', [(x-8,86),(x+8,86),(x+8,99),(x-8,99)], 12, 14.8, ctl.PRINT, 2.6, .5)
+                if word: ctl.top_label(word, x, 92.5, zc(x)+15.1, 4.2, 11)
         top('transfer opening', [(1148,-84),(1266,-84),(1266,-14),(1148,-14)], 9, 11.4, BLACK, 14, .6)
         lc_shift.opening(lc_shift.rail(1161,1253,-74,-27,12),840,896)
         lc_shift.transfer_boot(BLEA,zc)
