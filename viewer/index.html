@@ -18472,7 +18472,7 @@ const CPA = {
 const Y99 = {
  "edition": {
   "year": 1999,
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "short": "The repair steps, the torques and the wiring come from the 2006 truck. The 3D model shows a stock 1999 truck where a source gives the shape, and it leaves out the parts that a 1999 does not have. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
   "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
@@ -20182,7 +20182,7 @@ const Y99 = {
   }
  ],
  "pn": {
-  "seen": "2026-12-30",
+  "seen": "2026-12-31",
   "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.",
   "src": [
    [
@@ -20193,6 +20193,10 @@ const Y99 = {
   "list": {
    "A/C condenser": {
     "n": "88460-60903"
+   },
+   "ABS solenoid relay": {
+    "n": "88263-24030",
+    "x": "Toyota names it the skid control relay."
    },
    "Air cleaner case": {
     "n": "17700-50170",
@@ -20212,6 +20216,10 @@ const Y99 = {
    },
    "Alternator pulley": {
     "n": "27411-50190"
+   },
+   "Assist grip, third row": {
+    "n": "74610-60080-B2",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Back door emblem": {
     "n": "75471-24131"
@@ -20248,6 +20256,9 @@ const Y99 = {
    "Camshaft housing plug": {
     "n": "11188-50010"
    },
+   "Camshaft oil feed pipe": {
+    "n": "15044-50020"
+   },
    "Camshaft position sensor": {
     "n": "19300-50020"
    },
@@ -20265,6 +20276,14 @@ const Y99 = {
    "Camshaft, intake": {
     "L": "13053-50050",
     "R": "13501-50050"
+   },
+   "Center differential lock motor": {
+    "n": "36410-60061",
+    "x": "Toyota names it the transfer shift actuator."
+   },
+   "Center differential lock sleeve": {
+    "n": "36236-60060",
+    "x": "Toyota names it the front drive clutch sleeve."
    },
    "Connecting rod 1": {
     "n": "13201-50032"
@@ -20289,6 +20308,13 @@ const Y99 = {
    },
    "Connecting rod 8": {
     "n": "13201-50032"
+   },
+   "Console box lock": {
+    "n": "58908-32050"
+   },
+   "Cowl side trim": {
+    "L": "62112-60112-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Cowl top ventilator louver": {
     "n": "55781-60130",
@@ -20338,6 +20364,10 @@ const Y99 = {
    },
    "Drive plate rear spacer": {
     "n": "32117-50010"
+   },
+   "EFI relay": {
+    "n": "85915-30050",
+    "x": "Toyota names it the main relay."
    },
    "Engine coolant temperature sensor": {
     "n": "89422-20010"
@@ -20435,6 +20465,10 @@ const Y99 = {
    "Front brake disc": {
     "n": "43512-60171"
    },
+   "Front brake dust cover": {
+    "L": "47782-60110",
+    "R": "47781-60110"
+   },
    "Front brake pads": {
     "n": "04465-60220"
    },
@@ -20524,8 +20558,16 @@ const Y99 = {
    "Front evaporator": {
     "n": "88501-60190"
    },
+   "Front fender outside moulding": {
+    "L": "75612-60120-E1",
+    "R": "75611-60120-E1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Front hub adjusting nut": {
     "n": "43521-60011"
+   },
+   "Front hub claw washer": {
+    "n": "90214-42030"
    },
    "Front hub inner bearing": {
     "n": "90080-36098"
@@ -20536,6 +20578,9 @@ const Y99 = {
    "Front hub lock nut": {
     "n": "43521-60011",
     "x": "Toyota lists one nut here, by the name front wheel adjusting nut."
+   },
+   "Front hub lock washer": {
+    "n": "90215-42025"
    },
    "Front hub nuts": {
     "n": "90942-01103"
@@ -20636,6 +20681,70 @@ const Y99 = {
    "Fuel return hose, to the frame": {
     "n": "23273-50020"
    },
+   "Fuse ALT-S 7.5 A": {
+    "n": "90080-82020",
+    "x": "This is the 7.5 A mini fuse. It replaces the number 90982-09008. Read the rating on the fuse before you fit it."
+   },
+   "Fuse DEFOG 20 A": {
+    "n": "90080-82023",
+    "x": "This is the 20 A mini fuse. It replaces the number 90982-09011. Read the rating on the fuse before you fit it."
+   },
+   "Fuse DOME 10 A": {
+    "n": "90080-82021",
+    "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
+   },
+   "Fuse FR FOG 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HAZ-TRN 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HEAD LH-LWR 10 A": {
+    "n": "90080-82021",
+    "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HEAD LH-UPR 20 A": {
+    "n": "90080-82023",
+    "x": "This is the 20 A mini fuse. It replaces the number 90982-09011. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HEAD RH-LWR 10 A": {
+    "n": "90080-82021",
+    "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HEAD RH-UPR 20 A": {
+    "n": "90080-82023",
+    "x": "This is the 20 A mini fuse. It replaces the number 90982-09011. Read the rating on the fuse before you fit it."
+   },
+   "Fuse HORN 10 A": {
+    "n": "90080-82021",
+    "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
+   },
+   "Fuse MIR HTR 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse PWR OUTLET 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse RR HTR 10 A": {
+    "n": "90080-82021",
+    "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
+   },
+   "Fuse SEAT HTR 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse STOP 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse TAIL 15 A": {
+    "n": "90080-82022",
+    "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
    "Hatch hinge": {
     "L": "68820-95J02",
     "R": "68810-95J02"
@@ -20662,6 +20771,9 @@ const Y99 = {
    },
    "Heater radiator (heater core)": {
     "n": "87107-60350"
+   },
+   "High and low clutch sleeve": {
+    "n": "36235-60040"
    },
    "High beam bulb (9005)": {
     "n": "90981-13046"
@@ -20702,11 +20814,38 @@ const Y99 = {
    "Hood to radiator support seal": {
     "n": "53381-60041"
    },
+   "Horn relay": {
+    "n": "86530-20070"
+   },
    "Ignition coils": {
     "n": "90919-02230"
    },
    "Intake manifold gasket": {
     "n": "17171-50020"
+   },
+   "Intake valves, cylinder 1": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 2": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 3": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 4": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 5": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 6": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 7": {
+    "n": "13711-50060"
+   },
+   "Intake valves, cylinder 8": {
+    "n": "13711-50060"
    },
    "Knock sensor": {
     "n": "89615-22030"
@@ -20789,6 +20928,10 @@ const Y99 = {
     "R": "46540-60050",
     "x": "This is the No.1 shoe. The No.2 shoe is 46550-60060."
    },
+   "Pillar assist grip": {
+    "n": "74610-60070-A1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Power steering reservoir": {
     "n": "44360-60210"
    },
@@ -20797,6 +20940,11 @@ const Y99 = {
    },
    "Power steering suction hose": {
     "n": "44348-60240"
+   },
+   "Quarter outside moulding": {
+    "L": "75652-60170-E1",
+    "R": "75651-60180-E1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Radiator": {
     "n": "16400-50360"
@@ -20824,6 +20972,10 @@ const Y99 = {
    },
    "Radiator upper collar": {
     "n": "16549-50010"
+   },
+   "Rear No.2 seat release handle": {
+    "n": "74610-17020-A1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ. Toyota names it an assist grip."
    },
    "Rear axle brake tube": {
     "L": "47325-60180",
@@ -21170,6 +21322,10 @@ const Y99 = {
     "L": "48167-60020",
     "R": "48167-60010"
    },
+   "Transfer case (HF2A)": {
+    "n": "36130-6A221",
+    "x": "This is the number of the whole transfer."
+   },
    "Transfer case cover": {
     "n": "36122-36010"
    },
@@ -21178,6 +21334,9 @@ const Y99 = {
    },
    "Transfer front output shaft": {
     "n": "36209-60020"
+   },
+   "Transfer idler clutch sleeve": {
+    "n": "36235-60050"
    },
    "Transfer idler gear": {
     "n": "36221-60140"
@@ -21191,6 +21350,12 @@ const Y99 = {
    "Transfer low gear": {
     "n": "36242-60170"
    },
+   "Transfer oil pump cover": {
+    "n": "36182-60011"
+   },
+   "Transfer oil pump plate": {
+    "n": "36183-60012"
+   },
    "Transfer oil strainer": {
     "n": "36187-60010"
    },
@@ -21202,6 +21367,16 @@ const Y99 = {
    },
    "Transfer shift fork No.2": {
     "n": "36312-60050"
+   },
+   "Transfer shift lever": {
+    "n": "36360-60640"
+   },
+   "Transfer shift lever knob": {
+    "n": "36303-60240-C0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Transfer shift lever rod": {
+    "n": "36308-60240"
    },
    "Transmission crossmember": {
     "n": "51204-60150"
@@ -21237,8 +21412,15 @@ const Y99 = {
    "Ventilation hose": {
     "n": "12261-50050"
    },
+   "Visor holder": {
+    "n": "74348-50020-A1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Washer nozzles": {
     "n": "85382-60050"
+   },
+   "Water bypass joint, rear": {
+    "n": "16356-50120"
    },
    "Water inlet": {
     "n": "16321-0F010"
