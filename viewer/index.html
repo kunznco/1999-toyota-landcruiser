@@ -212,7 +212,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7467358}, {"f": "inside.glb.gz", "n": 9640502}, {"f": "inside2.glb.gz", "n": 9361640}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7460279}, {"f": "inside.glb.gz", "n": 9716461}, {"f": "inside2.glb.gz", "n": 9290458}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19395,6 +19395,23 @@ const Y99 = {
    ],
    "names": [
     "Shift lever knob"
+   ]
+  },
+  {
+   "k": "consend",
+   "fit": "differs",
+   "note": "The 1999 owner's manual names no rear seat audio. Its drawing of the cup holder for the second seats shows a plain panel above the cup holder, where the 2006 truck has the rear seat audio controls. A photo in the 1999 brochure shows a dark rectangle in that panel. The model draws the panel so. Its sizes are estimates, and the sources do not say what the dark rectangle is. The part number here is for the 2006 panel.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ]
+   ],
+   "names": [
+    "Console rear end panel"
    ]
   }
  ],
