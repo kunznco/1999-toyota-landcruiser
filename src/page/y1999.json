@@ -329,16 +329,12 @@
     "Change the oil and the filter": {
      "fit": "check",
      "note": "The oil amount and SAE 5W-30 are the same in both owner's manuals: 6.8 L with the filter, 6.4 L without. Dealer catalogs list the same oil filter for both years, now 90915-YZZD3. The torques are not checked."
-    },
-    "Replace the timing belt": {
-     "fit": "differs",
-     "note": "The steps are for the VVT-i engine. The camshaft parts of a 1999 engine differ. Not checked in a 1999 book."
     }
    }
   },
   "ign": {
    "fit": "differs",
-   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The sensors, the codes and the engine ECU pins here are for the VVT-i engine.",
+   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The engine ECU pins in the wiring view are for the VVT-i engine.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -609,10 +605,6 @@
     "Replace the thermostat": {
      "fit": "differs",
      "note": "Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book."
-    },
-    "Replace the water pump": {
-     "fit": "differs",
-     "note": "Dealer catalogs list water pump 16100-59275 for both years. The steps here are for the VVT-i engine with the 5-speed: the way to hold the camshafts, the coolant and the transmission fluid differ on a 1999."
     }
    }
   },

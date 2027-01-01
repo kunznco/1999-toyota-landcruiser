@@ -3461,75 +3461,6 @@ const PROC = {
      ]
     ]
    }
-  ],
-  "Replace the water pump": [
-   "A",
-   "RM0010U · Water pump and timing drive",
-   "Interference engine. Use the illustrated 2006 timing articles for the actual marks. Stop if the timing is uncertain, a holding tool is missing or a compressor hose is under tension.",
-   {
-    "docs": [
-     "RM000000V28003X",
-     "RM000000V26003X",
-     "RM000000V25003X",
-     "RM000000V27003X",
-     "RM000000SLE004X",
-     "RM000000SLC004X",
-     "RM000000SLB004X",
-     "RM000000SM9003X",
-     "RM000000V2L003X",
-     "RM000000V2H003X",
-     "RM000001BL0000X",
-     "RM000001BKZ000X",
-     "RM0000018QI000X",
-     "RM0000018QG000X",
-     "RM000001A4O000X",
-     "RM000000V1Q009X",
-     "RM0000018UQ000X",
-     "RM000001F96000X",
-     "RM000000W6S003X",
-     "RM000000W6P003X",
-     "RM0000017FM001X",
-     "RM0000017FJ001X",
-     "RM0000018NZ000X",
-     "RM0000018NW000X",
-     "RM00000188Z000X",
-     "RM00000188W000X",
-     "RM0000013BU004X",
-     "RM000000SMJ003X",
-     "RM000000SM0004X",
-     "RM000000SM1004X",
-     "OM60B63U",
-     "T-SB-0129-08",
-     "RM0000018UO000X",
-     "RM0000018UP000X"
-    ],
-    "checks": "Combined shared access in the timing belt order. The pump links only to compressor removal step 7 and installation step 1, for the mountings. Leave the circuit sealed. Pump stud bolts and nut are 18 N·m on both the plate and installation text. The alternate units in step 1(d) conflict with the plate. Use SI. A fresh O-ring and a separate 1282B bead seal the housing.",
-    "safety": [
-     "shop",
-     "cool",
-     "jack",
-     "battery",
-     "run"
-    ],
-    "related": [
-     [
-      "eng",
-      "Replace the timing belt"
-     ],
-     [
-      "coo",
-      "Change the coolant"
-     ],
-     [
-      "coo",
-      "Find a leak with pressure"
-     ],
-     [
-      "trn",
-      "Look at the fluid level"
-     ]
-    ]
-   }
   ]
  },
  "fue": {
@@ -3748,8 +3679,8 @@ const PROC = {
  "ign": {
   "Replace the spark plugs": [
    "A",
-   "RM0010U · Coil and plug service with the U.S. maintenance schedule",
-   "Replace at 120,000 miles or 144 months, whichever comes first. Use iridium plugs with dry threads. Never adjust the gap or wire-brush the tips.",
+   "RM0010U · Coil and plug service",
+   "Replace the plugs every 90,000 miles. Use iridium plugs with dry threads. Never change the gap and never clean the tips.",
    {
     "docs": [
      "RM0000017P6001X",
@@ -3769,19 +3700,18 @@ const PROC = {
      "RM0000018UO000X",
      "RM000000PDK00EX"
     ],
-    "checks": "Checked the U.S. 2006 interval against the dated guide. Toyota gives a nominal 1.1 mm in the owner’s manual and a 1.0 to 1.1 mm new range in the inspection. The used limit is 1.3 mm. The coil bolt takes 66 inch-pounds.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "battery",
      "power",
      "run"
-    ],
-    "section": "Ignition inspection §§1 to 2 and both coil articles. Access torques from OCV installation. Owner’s manual pp. 231, 311, 341. Schedule sheet 24, footnote 6."
+    ]
    }
   ],
   "Test for a spark": [
    "A",
-   "RM0010U · Grounded spark check and P0351 to P0358 diagnosis",
-   "Trained shop test. Secure a ground fixture, disable all eight injectors and control the key manually. Turn OFF within two seconds. Releasing to ON can leave the starter engaged.",
+   "RM0010U · Grounded spark check",
+   "This is a test for a person with training. Clamp the plug to a good ground, unplug all eight injectors and keep each crank short.",
    {
     "docs": [
      "RM000000TL0006X",
@@ -3804,21 +3734,20 @@ const PROC = {
      "RM0000018R8000X",
      "EW-IS"
     ],
-    "checks": "The ignition text gives conflicting cranking times. Its two-second limit agrees with both misfire spark tests, so the longer statement was rejected. Sensor values follow the individual DTC and inspection articles.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "battery",
      "run",
      "power",
      "fuel",
      "shop"
-    ],
-    "section": "P0300 to P0308 steps 7 and 9, ignition §1, P0351 to P0358 steps 1 to 8, crank-hold circuit and owner’s manual p. 252."
+    ]
    }
   ],
   "Find a misfire": [
    "A",
    "RM0010U · SFI misfire decision tree",
-   "A flashing check-engine light warns of catalyst damage. Get to safety and shut down. Never perform cylinder fuel cut while moving.",
+   "If the check engine light flashes, the converters can be damaged. Stop in a safe place and stop the engine. Never unplug an injector while you drive.",
    {
     "docs": [
      "RM000000TL0006X",
@@ -3840,7 +3769,7 @@ const PROC = {
      "RM0000018UO000X",
      "EW-2UZFEL-P2"
     ],
-    "checks": "Replaced the coil-swap road test with freeze frames, cylinder counts and the two Toyota branches. Checked plug, compression, injector, valve, air, timing, pressure, coolant and MAF tests. The no-load MAF check has a specific selector position and temperature.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "shop",
      "power",
@@ -3848,7 +3777,6 @@ const PROC = {
      "run",
      "battery"
     ],
-    "section": "P0300 to P0308 steps 1 to 18 and Confirmation Driving Pattern. Use the linked inspection procedures for setup and safety.",
     "related": [
      [
       "ign",
@@ -3869,58 +3797,10 @@ const PROC = {
     ]
    }
   ],
-  "Replace the camshaft position sensor": [
-   "A",
-   "RM0010U · C31 at the LH cam pulley and Toyota EG052-06",
-   "Confirm the code, restart history and G2 circuit. Allow the engine and radiator to cool fully. Protect the belt from coolant. Never run the engine with the timing covers off.",
-   {
-    "docs": [
-     "RM0000018KC000X",
-     "RM0000017FQ001X",
-     "RM0000017FN001X",
-     "EG052-06",
-     "RM000000TMH005X",
-     "RM000000TCW00GX",
-     "RM000000YE1005X",
-     "RM000000SXP005X",
-     "RM0000017FM001X",
-     "RM0000017FJ001X",
-     "RM000000V2L003X",
-     "RM000000V2H003X",
-     "RM000000SLE004X",
-     "RM000000SLB004X",
-     "RM000001A4O000X",
-     "RM000000V1Q009X",
-     "RM0000018UP000X",
-     "RM0000018UQ000X",
-     "OM60B63U",
-     "MUD-C35",
-     "RM0000018UO000X",
-     "RM000000PDK00EX",
-     "EW-2UZFEL-P1"
-    ],
-    "checks": "Verified the bulletin’s diagnostic branches, the linked LH four-bolt cover, two engine-wire clips, sensor holder, separate sensor lead, bolt and stud. The sensor article jumps directly to the LH cover. The full timing service separately releases the oil cooler pipe first. Inspect that attachment before moving the cover. The IH8MUD LX470 report concerns the separate VVT pickup and its plug.",
-    "safety": [
-     "battery",
-     "power",
-     "cool",
-     "jack",
-     "run",
-     "shop"
-    ],
-    "section": "EG052-06 pp. 1 to 3. C31 removal §§1 to 7 and installation §§1 to 9. Timing §§18 to 19 and §§9 to 10. Coolant §§1 to 3. Cooling system §1.",
-    "related": [
-     [
-      "eng",
-      "Replace the timing belt"
-     ]
-    ]
-   }
-  ],
   "Replace the crankshaft position sensor": [
    "A",
-   "RM0010U · C3 crank pickup at the oil pump",
-   "Save codes first. A hot restart complaint with P0335 or P1340 can direct service to C31. Use the Toyota lift and support diagram before going underneath.",
+   "RM0010U · Crankshaft sensor at the oil pump",
+   "Write down the codes first. Put the truck on stands before you go under it. Look up the resistance of the sensor and the torques in the 1999 repair manual.",
    {
     "docs": [
      "RM0000018KE000X",
@@ -3930,7 +3810,6 @@ const PROC = {
      "RM000000TCW00GX",
      "RM000000TMH005X",
      "RM000000SXP005X",
-     "EG052-06",
      "RM000000SLE004X",
      "RM000000SLB004X",
      "RM000000PXQ002X",
@@ -3941,15 +3820,14 @@ const PROC = {
      "RM000000PDK00EX",
      "EW-2UZFEL-P1"
     ],
-    "checks": "Checked the two C3 coil-temperature ranges, E7 signal pair, 34-tooth rotor, single 6.5 N·m sensor bolt and five No.1 under-cover bolts. The main guard value is shown on the crankshaft sensor and oil pump component plates. The two small access doors have different fasteners.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "battery",
      "power",
      "jack",
      "run",
      "shop"
-    ],
-    "section": "C3 removal §§1 to 3, inspection §1 and installation §§1 to 4. Timing removal §3 and installation §28. Oil pump plate 1. EG052-06 pp. 1 to 3."
+    ]
    }
   ]
  },
@@ -4204,7 +4082,7 @@ const PROC = {
   "Change the oil and the filter": [
    "A",
    "RM0010U · Engine oil and filter",
-   "Use the two service doors. Protect yourself from hot oil. Choose one filter tightening method.",
+   "Keep away from hot oil. The engine takes 6.8 L (7.2 US qt) with a new filter. Look up the torques of the drain plug and the filter in the 1999 repair manual.",
    {
     "docs": [
      "RM000000PXT002X",
@@ -4213,18 +4091,17 @@ const PROC = {
      "RM000001F9W000X",
      "OM60B63U"
     ],
-    "checks": "Corrected door hardware, tightening alternatives, plug gasket and refill check. No torque inferred for either service door.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "jack",
      "run"
-    ],
-    "section": "Replacement steps 1 to 8. See the owner’s manual for the dipstick check and oil grade."
+    ]
    }
   ],
   "Measure the oil pressure": [
    "A",
    "RM0010U · Lubrication system",
-   "Check the sender type before applying the switch specification. Allow at least one hour for the thread adhesive before starting.",
+   "You need a pressure gauge with an adapter for the thread of the sender. Look up the limits at idle and at the higher engine speed in the 1999 repair manual before you start.",
    {
     "docs": [
      "RM000000PX6002X",
@@ -4235,13 +4112,12 @@ const PROC = {
      "EW-CM",
      "EPC-83520"
     ],
-    "checks": "Used the on-vehicle test for the two speed conditions. The switch tooling is conditional on the fitted sender. Added 1344 and the one-hour hold.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "jack",
      "run",
      "shop"
     ],
-    "section": "Use on-vehicle inspection step 6 for engine speeds. The summary repeats the idle label. The inspection gives a range at 3,000 rpm and also appends “or more”. Confirm an out-of-range result with Toyota. O2 in EM0011U CM sheet 3 is the sender connector. Match the unit before removal.",
     "related": [
      [
       "eng",
@@ -4253,7 +4129,7 @@ const PROC = {
   "Measure the compression": [
    "A",
    "RM0010U · Engine on-vehicle inspection",
-   "Disable all eight coils and injectors, disconnect the electronic throttle and keep clear of the bore. Use equal conditions and a fully charged battery.",
+   "Unplug all eight coils, all eight injectors and the throttle body first. Use a fully charged battery. Look up the limits, and the way to hold the throttle open, in the 1999 repair manual before you start.",
    {
     "docs": [
      "RM0000013K8001X",
@@ -4270,76 +4146,11 @@ const PROC = {
      "RM000000PDK00EX",
      "EW-2UZFEL-P2"
     ],
-    "checks": "Replaced non-VVT pressures and pedal advice with the 2006 test, including the guide, connector, minimum cranking speed and cylinder spread.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "shop",
      "run",
      "power"
-    ],
-    "section": "Engine inspection step 3. Guide seal and bolt in cylinder head installation step 25. See the mechanical torque table."
-   }
-  ],
-  "Replace the timing belt": [
-   "A",
-   "RM0010U · 2UZ-FE timing belt",
-   "Valve contact risk. Set No. 1 to about 45° BTDC on compression before releasing the timing belt. Use Toyota’s illustrations for the actual marks. Do not use the starter to position or check the engine.",
-   {
-    "docs": [
-     "RM000000SLE004X",
-     "RM000000SLC004X",
-     "RM000000SLB004X",
-     "RM000000SM9003X",
-     "RM000001F96000X",
-     "RM000000W6S003X",
-     "RM000000W6P003X",
-     "RM000000V2L003X",
-     "RM000000V2H003X",
-     "RM000001BKZ000X",
-     "RM0000017FM001X",
-     "RM0000017FJ001X",
-     "RM0000018NZ000X",
-     "RM0000018NW000X",
-     "RM00000188Z000X",
-     "RM00000188W000X",
-     "RM0000018QI000X",
-     "RM0000018QG000X",
-     "RM000001A4O000X",
-     "RM000000V1Q009X",
-     "RM0000013BU004X",
-     "RM000000SMJ003X",
-     "RM000000SM0004X",
-     "RM000000SM1004X",
-     "RM0000018UO000X",
-     "RM0000018UP000X",
-     "RM0000018UQ000X",
-     "T-SB-0129-08"
-    ],
-    "checks": "Replaced the cross-model procedure with Land Cruiser removal step 27 and installation step 1. Cross-checked belt, mounting torques, fan and fluids. The compressor and pump are set aside with their lines attached.",
-    "safety": [
-     "shop",
-     "battery",
-     "jack",
-     "cool",
-     "run"
-    ],
-    "section": "Use the detailed radiator procedure for the combined shroud, fan and drive belt sequence. Use pump removal step 8 and compressor removal step 7 for the mountings only. Fan pulley nuts follow fan installation step 2 and generator installation step 3. Compressor-to-block fasteners follow compressor installation step 1 and the engine torque table. See engine unit reassembly steps 23 to 24 if renewing idlers. Cylinder head disassembly step 5 identifies the screw plug and the cam hex separately.",
-    "related": [
-     [
-      "coo",
-      "Replace the water pump"
-     ],
-     [
-      "coo",
-      "Change the coolant"
-     ],
-     [
-      "vvt",
-      "Remove a camshaft timing tube"
-     ],
-     [
-      "trn",
-      "Look at the fluid level"
-     ]
     ]
    }
   ]
@@ -4609,10 +4420,6 @@ const PROC = {
      [
       "vvt",
       "Remove a camshaft timing tube"
-     ],
-     [
-      "eng",
-      "Replace the timing belt"
      ]
     ]
    }
@@ -4672,10 +4479,6 @@ const PROC = {
     ],
     "section": "Head removal 1 to 37, disassembly 5, inspection 12 to 15, reassembly 1 to 2 and installation 9 to 46. See belt removal 27 and installation 1. The camshaft steps assume access under the full Toyota teardown. Use component drawing 8 and the installation drawings together. The two rear stampings and the pulley bolt circle are selectable separately.",
     "related": [
-     [
-      "eng",
-      "Replace the timing belt"
-     ],
      [
       "vvt",
       "Test an oil control valve"
@@ -18800,16 +18603,12 @@ const Y99 = {
     "Change the oil and the filter": {
      "fit": "check",
      "note": "The oil amount and SAE 5W-30 are the same in both owner's manuals: 6.8 L with the filter, 6.4 L without. Dealer catalogs list the same oil filter for both years, now 90915-YZZD3. The torques are not checked."
-    },
-    "Replace the timing belt": {
-     "fit": "differs",
-     "note": "The steps are for the VVT-i engine. The camshaft parts of a 1999 engine differ. Not checked in a 1999 book."
     }
    }
   },
   "ign": {
    "fit": "differs",
-   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The sensors, the codes and the engine ECU pins here are for the VVT-i engine.",
+   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The engine ECU pins in the wiring view are for the VVT-i engine.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -19080,10 +18879,6 @@ const Y99 = {
     "Replace the thermostat": {
      "fit": "differs",
      "note": "Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book."
-    },
-    "Replace the water pump": {
-     "fit": "differs",
-     "note": "Dealer catalogs list water pump 16100-59275 for both years. The steps here are for the VVT-i engine with the 5-speed: the way to hold the camshafts, the coolant and the transmission fluid differ on a 1999."
     }
    }
   },
@@ -23497,7 +23292,7 @@ const SVC = {
   {"kind": "do", "t": "Replace the engine coolant", "n": 30000, "h": 30000, "sys": "coo", "job": "Change the coolant", "spec": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant."},
   {"kind": "do", "t": "Replace the oil of a limited-slip differential", "n": 30000, "h": 30000, "note": "Only if the truck has a limited-slip differential. The rear differential lock is not one."},
   {"kind": "do", "t": "Replace the spark plugs", "n": 90000, "h": 90000, "sys": "ign", "job": "Replace the spark plugs", "spec": "Iridium plugs: Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).", "note": "The emission control warranty requires this."},
-  {"kind": "do", "t": "Replace the timing belt", "n": 90000, "h": 90000, "sys": "eng", "job": "Replace the timing belt"},
+  {"kind": "do", "t": "Replace the timing belt", "n": 90000, "h": 90000, "sys": "eng"},
   {"kind": "do", "t": "Replace the automatic transmission fluid", "n": 0, "h": 15000, "sys": "trn", "spec": "ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt).", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
   {"kind": "do", "t": "Replace the oil of both differentials", "n": 0, "h": 15000, "sys": "drv", "job": "Change the oil of both differentials", "spec": "Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5.", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
   {"kind": "do", "t": "Replace the transfer case oil", "n": 0, "h": 30000, "sys": "drv", "job": "Change the transfer case oil", "spec": "1.3 L of 75W-90, GL-4 or GL-5.", "note": "Toyota asks for this with a trailer, a camper or a roof carrier."},
@@ -27424,36 +27219,7 @@ VW.coo = plain({
       ...coolantWork('close', 'check'),
       {t: 'When cold, restore the reservoir to FULL if needed. Inspect the system, including the new thermostat gasket, for leaks.',see:'RM000000V29003X',section:'Steps 3 to 4', s: ['Water inlet', 'Radiator reserve tank']},
       {t: 'Once safe to work underneath, refit the No. 1 under cover. Confirm the hardware is secure. Restore normal height control after lowering.',see:'RM000000V29003X',section:'Step 5', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
-      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
-    'Replace the water pump': () => [
-      {t: 'Read all pump and timing figures. This sequence combines the shared access. Stop if the engine has lost timing or the correct tools are unavailable.',see:'RM000000V28003X',section:'Steps 1 to 10 · shared access and timing belt', s: ['Water pump', 'Timing belt'], a: 0},
-      ...timingWork('check', 'drain'),
-      ...coolantWork('open', 'close'),
-      ...timingWork('intake', 'inspect'),
-      {t: 'Check both idlers for leakage and roughness. Inspect the belt for wear, damaged teeth and contamination. Correct the cause. Leave the crank at the verified removal angle.',see:'RM000000SLC004X',section:'Step 1 and 3 · idlers and belt', s: ['Timing belt idler No.2', 'Timing belt idler No.1']},
-      ...timingWork('pump inspection', 'align'),
-      {t: 'Check the fan bracket pulley for smooth rotation. Check the fluid coupling for damage or silicone oil leakage. Renew faulty parts.',see:'RM000000V26003X',section:'Step 2 · also see fan inspection step 1', s: ['Fan bracket', 'Fan pulley', 'Fluid coupling']},
-      {t: 'With the belt off, remove the No. 2 timing idler bolt and pulley. Keep the timing drive dry.',see:'RM000000V28003X',section:'Step 11(a)', m: {'Timing belt idler No.2': [-0.13, 0, 0]}, o: ['Timing belt idler No.2']},
-      {t: 'Disconnect the remaining water bypass hose from the inlet housing. Distinguish the two housing bolts from the three thermostat inlet nuts.',see:'RM000000V28003X',section:'Step 12(a)', s: ['Oil cooler hose, upper', 'Water inlet housing'], o: ['Oil cooler hose, upper']},
-      {t: 'Identify bolt A, 76 mm, and bolt B, 22 mm, in the pump installation figure. Remove both housing bolts. Separate the housing from the pump without damaging either sealing surface.',see:'RM000000V28003X',section:'Step 12(b) · bolt lengths in installation 2(f)', s: ['Water inlet housing']},
-      {t: 'Withdraw the inlet and housing assembly from the front water bypass joint. Leave the inlet and thermostat together. Remove the old round seal and packing.',see:'RM000000V28003X',section:'Step 12(c)', m: {'Water inlet housing': [-0.18, 0, 0.08], 'Water inlet': [-0.18, 0, 0.08], 'Thermostat': [-0.18, 0, 0.08], 'Thermostat gasket': [-0.18, 0, 0.08], 'Water inlet housing seal packing': [-0.18, 0, 0.08], 'Water inlet housing O-ring': [-0.18, 0, 0.08]}, o: ['Water inlet housing', 'Water inlet', 'Thermostat', 'Thermostat gasket', 'Water inlet housing seal packing', 'Water inlet housing O-ring']},
-      {t: 'Use the pump figure to identify five bolts, two stud bolts and one nut. Support the pump and remove its fasteners.',see:'RM000000V28003X',section:'Step 13(a) · fasteners', s: ['Water pump'], 'eye': [-1, 0.05, 0]},
-      {t: 'Separate the pump from the block and bypass pipe. Discard the pump gasket.',see:'RM000000V28003X',section:'Step 13(a) · pump and gasket', m: {'Water pump': [-0.22, 0, 0], 'Water pump gasket': [-0.22, 0, 0]}, o: ['Water pump', 'Water pump gasket']},
-      {t: 'Remove the old O-ring from the long bypass pipe. Keep debris out. Inspect the pipe end and block face for damage.',see:'RM000000V28003X',section:'Step 13(b) · pipe seal', m: {'Water bypass pipe O-ring': [-0.04, 0, 0]}, o: ['Water bypass pipe O-ring']},
-      {t: 'Fit a new O-ring to the bypass pipe. Wet the O-ring with soapy water. This small ring seals at the back of the pump.',see:'RM000000V25003X',section:'Steps 1(a) to (b)', s: ['Water bypass pipe O-ring', 'Water bypass pipe'], r: ['Water bypass pipe O-ring', 'Water bypass pipe'], 'isolated': true},
-      {t: 'Set a new pump gasket in place. Engage the pipe squarely without rolling its O-ring. Seat the pump against the block.',see:'RM000000V25003X',section:'Steps 1(c) to (d)', s: ['Water pump', 'Water pump gasket', 'Water pump rotor'], r: ['Water pump', 'Water pump gasket', 'Water pump rotor']},
-      {t: 'Fit all five 35 mm bolts, both stud bolts and the nut. Tighten evenly in several passes. Bolts take 21 N·m. Stud bolts and nut take 18 N·m. Use the SI values on the component drawing. The alternate units in step 1(d) conflict.',see:'RM000000V25003X',section:'Step 1(d) · follow N·m and verify on the plate', s: ['Water pump'], 'eye': [-1, 0, 0]},
-      {t: 'Clean the housing groove and both mating faces. Remove packing residue and debris. Use non-residue solvent and keep oil off both faces. Have the new O-ring, tools and bolts ready.',see:'RM000000V25003X',section:'Step 2(a)', s: ['Water inlet housing', 'Water pump']},
-      {t: 'Follow the illustrated groove at the pump face. Apply a 2 to 3 mm bead of Toyota or Three Bond 1282B, or equivalent. Assemble within five minutes. If that time elapses, remove it and reapply fresh material.',see:'RM000000V25003X',section:'Step 2(b) · bead and assembly time', s: ['Water inlet housing', 'Water inlet housing seal packing'], 'isolated': true, 'eye': [1, 0, 0.06]},
-      {t: 'Fit the other new O-ring to the round housing end. Wet it with soapy water and slide that end into the front bypass joint. Protect the bead beside it.',see:'RM000000V25003X',section:'Steps 2(c) to (e) · housing seal', s: ['Water inlet housing', 'Water inlet housing O-ring', 'Water bypass joint, front']},
-      {t: 'Seat the inlet and housing. Install A and B in the illustrated positions. Tighten alternately to 18 N·m. Reconnect the housing hose and secure the clip.',see:'RM000000V25003X',section:'Step 2(f) · bolt A and B lengths', s: ['Water inlet housing', 'Water inlet', 'Thermostat', 'Thermostat gasket', 'Water inlet housing O-ring', 'Water inlet housing seal packing', 'Oil cooler hose, upper'], r: ['Water inlet housing', 'Water inlet', 'Thermostat', 'Thermostat gasket', 'Water inlet housing O-ring', 'Water inlet housing seal packing', 'Oil cooler hose, upper']},
-      {t: 'Install the No. 2 timing idler with its bolt at 34.5 N·m (25 ft·lbf). Check for smooth rotation. Confirm the timing pulleys are dry.',see:'RM000000V25003X',section:'Step 3(a)', s: ['Timing belt idler No.2'], r: ['Timing belt idler No.2']},
-      ...timingWork('align', 'reconnect'),
-      {t: 'Confirm the timing checks, full mechanical installation, clamp locations, wiring and any sealant requirements. Account for lost ATF and prepare the WS level check before running.',see:'RM000000V25003X',section:'Steps 4 to 11 · reassembly and fluid checks', s: ['Water pump', 'Radiator', 'Timing belt']},
-      ...coolantWork('close', 'bleed'),
-      ...timingWork('reconnect', 'fill'),
-      ...coolantWork('bleed'),
-      ...timingWork('ATF')]
+      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}]
   },
   SYM:{
     'The gauge climbs or steam appears':[
@@ -27729,258 +27495,164 @@ function fuelCheck() {
 }
 // ---- ignition and engine control: sensors, engine ECU, coils, injectors, electronic throttle
 const IGN = {t: 0, i: -1};
-const SEN = [['Air flow meter', 'Air flow meter', 'a'], ['Throttle body', 'Throttle sensor', 'b'], ['Accelerator pedal with position sensor', 'Pedal sensor', 'c'], ['Engine coolant temperature sensor', 'Coolant sensor', 'd'], ['Crankshaft position sensor', 'Crank sensor', 'e'], ['Camshaft position sensor', 'Cam, VVT sensors', 'f'], ['Knock sensor L', 'Knock sensors', 'g'], ['Air-fuel ratio sensor L', 'Exhaust sensors', 'h'], ['Neutral start switch', 'Neutral switch', 'i']];
-const ACT = [['Ignition coils L', 'Coils and plugs', 'j'], ['Fuel delivery pipe and injectors L', 'Injectors', 'k'], ['Throttle body', 'Throttle motor', 'l'], ['Circuit opening relay (C/OPN)', 'Fuel pump relays', 'm'], ['Purge valve (VSV for EVAP)', 'Purge valve', 'n'], ['Starter relay', 'Starter relay', 'o'], ['Combination meter', 'Check light', 'p']], FIO = [1, 8, 4, 3, 6, 5, 7, 2];
+const SEN = [['Air flow meter', 'Air flow meter', 'a'], ['Throttle body', 'Throttle sensor', 'b'], ['Throttle body', 'Pedal sensor', 'c'], ['Engine coolant temperature sensor', 'Coolant sensor', 'd'], ['Crankshaft position sensor', 'Crank sensor', 'e'], ['Camshaft position sensor', 'Cam sensor', 'f'], ['Knock sensor L', 'Knock sensors', 'g'], ['Oxygen sensor, between catalyst bricks L', 'Oxygen sensors', 'h'], ['Neutral start switch', 'Neutral switch', 'i']];
+const ACT = [['Ignition coils L', 'Coils and plugs', 'j'], ['Fuel delivery pipe and injectors L', 'Injectors', 'k'], ['Throttle body', 'Throttle motor', 'l'], ['Fuel pump', 'Fuel pump', 'm'], ['Purge valve (VSV for EVAP)', 'Purge valve', 'n'], ['Combination meter', 'Check light', 'p']], FIO = [1, 8, 4, 3, 6, 5, 7, 2];
 const sig = (s, c) => Object.fromEntries([...s].map(k => [k, c])), sgn = s => ({f: sig(s, 1), c: Object.fromEntries([...s].map(k => [k, k < 'j' ? 'lo' : 'md']))});
 VW.ign = plain({
-  n: 'Ignition and engine control', h: 'How the engine is controlled', i: 'The engine control module (ECM) uses speed, position, temperature and air signals to control fuel, ignition and throttle angle. Each cylinder has its own coil and spark plug. Cylinder 1 is at the front of the driver’s bank.',
-  key: [['--lo', 'Signal from a sensor'], ['--md', 'ECM control or output'], ['#5b83b0', 'Sensors in the 3D view'], ['#c2913a', 'Coils, plugs and other units that the ECU controls']], fc: 'Bright lines show selected signals and commands. The firing display is slowed down. Select a unit to locate it on the truck.',
-  own: p => ['Ignition', 'Engine electrical'].includes(p.d.asm) && !/^Oil |R\/B|Fuses|driver|heater relay/.test(p.d.part) || /^(Air flow meter|Throttle body|Fuel delivery pipe and|Engine coolant temperature|Oxygen sensor|Air-fuel ratio|Purge valve|Circuit opening relay|Fuel pump relay|Starter relay)/.test(p.d.part), keep: /^Cylinder (block|head)|^Intake manifold|^Air cleaner|^Accelerator pedal with position sensor$|^Exhaust (manifold|front|catalytic)|^Combination meter|^Engine room relay|^Automatic trans/, veil: p => p.sys === 'Interior' || p.sys === 'Outside body' || p.sys === 'Engine and engine bay' || /Fuel|Exhaust|Underbody|Driveline|Height|Brakes|suspension|Wheels/.test(p.d.asm) || !/^Frame side/.test(p.d.part),
+  n: 'Ignition and engine control', h: 'How the engine is controlled', i: 'The engine computer reads the engine speed, the temperature, the air flow and the position of the pedal. With these signals it controls the fuel, the spark and the throttle. Each cylinder has its own coil and its own iridium spark plug. Cylinder 1 is at the front of the driver’s bank.',
+  key: [['--lo', 'Signal from a sensor'], ['--md', 'Command of the engine computer'], ['#5b83b0', 'Sensors in the 3D view'], ['#c2913a', 'Coils, plugs and other units that the computer controls']], fc: 'Bright lines show selected signals and commands. The firing display is slowed down. Select a unit to locate it on the truck.',
+  own: p => ['Ignition', 'Engine electrical'].includes(p.d.asm) && !/^Oil |R\/B|Fuses|driver|heater relay/.test(p.d.part) || /^(Air flow meter|Throttle body|Fuel delivery pipe and|Engine coolant temperature|Oxygen sensor|Air-fuel ratio|Purge valve|Fuel pump$)/.test(p.d.part), keep: /^Cylinder (block|head)|^Intake manifold|^Air cleaner|^Exhaust (manifold|front|catalytic)|^Combination meter|^Engine room relay|^Automatic trans/, veil: p => p.sys === 'Interior' || p.sys === 'Outside body' || p.sys === 'Engine and engine bay' || /Fuel|Exhaust|Underbody|Driveline|Height|Brakes|suspension|Wheels/.test(p.d.asm) || !/^Frame side/.test(p.d.part),
   tg: [0, .85, -.25], cm: [1.7, 1.2, 1.5], mat: {co: 0x5b83b0, sh: 0xc2913a, ec: 0xc22b47}, H: 384, al: 'Sensors, engine ECU and the units that it controls', map: {},
   P: {...Object.fromEntries(SEN.map(([, , k], i) => [k, `M128 ${25+i*34}H186`])), ...Object.fromEntries(ACT.map(([, , k], i) => [k, `M256 ${42+i*41}H312`]))}, am: {}, c0: {},
   S: {
-    on: {n: 'Ignition on', on: ['p'], ...sgn('abcdilp'), t: 'The ignition switch wakes the ECM. MREL closes the EFI relay for the main ECM feeds. IG2 supplies the coils and injectors. Look for a check-engine lamp test and check the MIL and power circuits if it stays dark.'},
-    crank: {n: 'Starting', on: ['o', 'p'], fire: 1, ...sgn('abcdefijklmop'), t: 'The ECM receives the start request. With the neutral-start circuit closed in P or N, the starter turns the engine. The ECM uses crank angle NE and cam signal G2 for timing. Releasing the key to ON can leave the starter engaged.'},
-    warm: {n: 'Idle, warm', on: [], fire: 1, ...sgn('abcdefghijklm'), t: 'At warm idle, the upstream air-fuel sensors guide mixture correction. Downstream heated oxygen sensors help the ECM monitor the converters. Purge runs only under suitable conditions.'},
-    load: {n: 'You press the pedal', on: [], fire: 1, ...sgn('abcdefghjklm'), t: 'Two pedal signals request torque. The ECM powers a motor to move the throttle and compares both position signals. If combustion knock is detected, it retards ignition timing.'},
-    limp: {n: 'Throttle fault', on: ['p'], fire: 1, ...sgn('acdefghijkmp'), t: 'For the ETCS faults in Toyota’s fail-safe chart the ECM cuts motor current. A spring returns the plate to about 7°. Fuel cut and ignition timing limit output. Pedal sensor failures have separate responses. Stop safely and diagnose before driving.'}
+    on: {n: 'Ignition on', on: ['p'], ...sgn('abcdilp'), t: 'With the key at ON the engine computer gets power and reads its sensors. The check engine light must come on. If it stays dark, look at the fuses and at the power of the computer. The fuses EFI 20 A, IGN 10 A and AM2 30 A feed the fuel injection.'},
+    crank: {n: 'Starting', on: ['p'], fire: 1, ...sgn('abcdefijklmp'), t: 'The starter turns the engine only while you hold the key at START. Release the key when the engine starts. The signals of the crankshaft and camshaft sensors tell the computer when each cylinder needs fuel and a spark.'},
+    warm: {n: 'Idle, warm', on: [], fire: 1, ...sgn('abcdefghijklm'), t: 'Each bank has one heated oxygen sensor in front of a converter and one behind it. The front sensor tells the computer whether the mixture is rich or lean, and the computer corrects the fuel. The rear sensor shows whether the converter works.'},
+    load: {n: 'You press the pedal', on: [], fire: 1, ...sgn('abcdefghjklm'), t: 'The pedal pulls a cable to a sensor at the throttle body. The computer reads this sensor and moves the throttle with a motor. If the knock sensors hear the engine knock, the computer makes the spark later.'},
+    limp: {n: 'Throttle fault', on: ['p'], fire: 1, ...sgn('abcdefghijkmp'), t: 'If the electronic throttle has a fault, the check engine light comes on. The engine can lose power and answer slowly to the pedal. Stop in a safe place and read the trouble codes before you drive on. The throttle has a fuse of its own, THROTTLE 15 A.'}
   },
   E: () => el('Engine ECU', 'Engine ECU', '<rect class="bx" x="186" y="8" width="70" height="306" rx="8"/>')+tx(221, 154, 'Engine', 'b')+tx(221, 170, 'ECU', 'b')+SEN.map(([p, t], i) => el(p, t, `<rect class="bx" x="4" y="${11+i*34}" width="124" height="28" rx="6"/>`+tx(66, 29+i*34, t, 'b'))).join('')+
     ACT.map(([p, t, k], i) => el(p, t, `<rect class="bx" data-on="${k}" x="312" y="${28+i*41}" width="124" height="28" rx="6"/>`+tx(374, 46+i*41, t, 'b'))).join('')+tx(4, 340, 'Firing order', 'b', 'start')+FIO.map((n, i) => `<circle class="bx" id="fo${i}" cx="${22+i*56}" cy="362" r="15"/>`+tx(22+i*56, 367, n, 'b')).join(''),
   set: (k, s) => { IGN.s = s; IGN.i = -1; IGN.t = 0; if (!s.fire) FIO.forEach((_, i) => $('fo'+i).classList.remove('lampon')); }, tick: (dt, s) => { if (!s.fire || calm.matches) return; IGN.t += dt; const i = Math.floor(IGN.t/260) % 8; if (i !== IGN.i) { IGN.i = i; FIO.forEach((_, j) => $('fo'+j).classList.toggle('lampon', j === i)); } },
   tint: n => n === 'Engine ECU' ? 'ec' : /sensor|meter|switch/i.test(n) ? 'co' : 'sh',
-  x: '<section><h2>Ignition and sensor checks</h2><div class="scr"><table><thead><tr><th>Check</th><th>2006 U.S. reference</th></tr></thead><tbody><tr><td>Cylinders, front to rear</td><td>Left 1, 3, 5, 7 · Right 2, 4, 6, 8</td></tr><tr><td>Firing order</td><td>1, 8, 4, 3, 6, 5, 7, 2</td></tr><tr><td>Iridium plugs, eight</td><td>DENSO SK20R11 or NGK IFR6A11</td></tr><tr><td>U.S. replacement interval</td><td>120,000 miles or 144 months, whichever comes first</td></tr><tr><td>New gap</td><td>1.0 to 1.1 mm (0.039 to 0.043 in) · Nominal 1.1 mm</td></tr><tr><td>Used gap limit</td><td>1.3 mm (0.051 in) maximum. Do not regap.</td></tr><tr><td>Spark plug to ground</td><td>At least 10 MΩ with a plug insulation tester on a removed plug</td></tr><tr><td>Plug, 16 mm socket</td><td>17.5 N·m (13 ft·lbf)</td></tr><tr><td>Coil bolt</td><td>7.5 N·m (66 in·lbf)</td></tr><tr><td>IGF1 shared feedback</td><td>Cylinders 1, 4, 6, 7 · E5-24</td></tr><tr><td>IGF2 shared feedback</td><td>Cylinders 2, 3, 5, 8 · E5-25</td></tr><tr><td>Crank pickup NE, cold / hot</td><td>1,630 to 2,740 Ω / 2,065 to 3,225 Ω</td></tr><tr><td>VVT pickups VV1, VV2, cold / hot</td><td>835 to 1,400 Ω / 1,060 to 1,645 Ω</td></tr><tr><td>Cam sensor G2, powered</td><td>C31-3 to ground, unplugged harness with key ON · 4.5 to 5.0 V</td></tr><tr><td>Knock sensor</td><td>120 to 280 kΩ at 20 °C (68 °F)</td></tr><tr><td>Air meter, THA 4 to E2 5</td><td>2.19 to 2.67 kΩ at 20 °C (68 °F)</td></tr><tr><td>Throttle motor 2 to 1</td><td>0.3 to 100 Ω at 20 °C (68 °F)</td></tr><tr><td>Throttle VC 5 to E2 3</td><td>1.2 to 3.2 kΩ at 20 °C (68 °F)</td></tr><tr><td>Upstream air-fuel heater 1 to 2</td><td>1.8 to 3.4 Ω at 20 °C (68 °F)</td></tr><tr><td>Downstream oxygen heater 1 to 2</td><td>11 to 16 Ω at 20 °C (68 °F)</td></tr></tbody></table></div><p>Measure resistance only on isolated components with power off. Cold and hot refer to pickup temperature, about −10 to 50 °C and 50 to 100 °C. Test the powered cam sensor by its supply and waveform. Keep fingers out of the electronic throttle, including after key-off.</p><h3>Hard to restart when hot</h3><p>Save codes and freeze frames. Toyota EG052-06 covers P0335 or P1340 with hot restart difficulty. It identifies the single powered C31 sensor at the LH timing cover. If a code repeats after clearing and the hot no-start cannot be duplicated, compare the G2 waveform with the P1340 trace before replacing the sensor. See “Replace the camshaft position sensor”.</p></section>',
-  warn: 'High voltage and automatic cranking. Never hold a plug or coil during a spark test. Secure the ground, disconnect all eight injectors and turn the key OFF within two seconds. Shut down for a flashing check-engine light.',
+  x: '<section><h2>Ignition and sensor checks</h2><div class="scr"><table><thead><tr><th>Check</th><th>1999 value</th></tr></thead><tbody><tr><td>Cylinders, front to rear</td><td>Left 1, 3, 5, 7 · Right 2, 4, 6, 8</td></tr><tr><td>Firing order</td><td>1, 8, 4, 3, 6, 5, 7, 2</td></tr><tr><td>Iridium spark plugs, eight</td><td>DENSO SK20R11 or NGK IFR6A11</td></tr><tr><td>Plug gap</td><td>1.1 mm (0.043 in). Do not change it.</td></tr><tr><td>Replace the plugs</td><td>Every 90,000 miles</td></tr><tr><td>Plug socket</td><td>16 mm</td></tr><tr><td>Oxygen sensors</td><td>Four, all heated. Two on each bank.</td></tr><tr><td>Fuses</td><td>EFI 20 A, THROTTLE 15 A, IGN 10 A, AM2 30 A, OBD 10 A</td></tr><tr><td>Torques of the plugs, the coils and the sensors</td><td>Look up in the 1999 repair manual</td></tr><tr><td>Resistance and voltage of the sensors</td><td>Look up in the 1999 repair manual</td></tr></tbody></table></div><p>Measure the resistance of a part only when it is unplugged and the key is off. Keep your fingers out of the throttle body: its motor can move the plate. Do not clean an iridium plug to use it again.</p></section>',
+  warn: 'The ignition has a high voltage. Never hold a plug or a coil while the engine turns. For a spark test, clamp the plug to a clean ground, unplug all eight injectors and keep each crank short. If the check engine light flashes, stop the engine as soon as it is safe.',
   J: {
     'Replace the spark plugs': () => [
-      {t: 'Park in P with the parking brake set and let both aluminum heads cool completely. Gather eight matching iridium plugs and a torque wrench suitable for low settings.',see:'OM60B63U',section:'Pages 231, 310 to 311 and 341 · iridium, no gap adjustment, hot parts and plug selection', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Save codes, freeze-frame data and settings. Switch the ignition and lights off. Disconnect and isolate the negative battery cable, then wait at least 90 seconds for the SRS reserve power to discharge.',see:'RM0000017P6001X',section:'Step 1 and caution · isolate and wait at least 90 seconds', s: ['Battery']},
-      {t: 'Remove the two nuts and two bolts. Lift off the V-bank cover.',see:'RM0000017FM001X',section:'Step 2(a) · cover fasteners', m: {'V-bank cover': [0, 0, 0.27]}, o: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Label and disconnect the three hoses at the intake connector. Remove both mounting bolts and loosen both clamps. Lift the assembly clear and protect the openings from debris.',see:'RM0000017FM001X',section:'Step 3(a) to (c) · hoses, bolts and clamps', m: {'Intake air connector': [0, 0, 0.3]}, o: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Release both engine wire clamps from the left cylinder head cover. Label each coil and connector by cylinder. Pull connectors by the housing after releasing the latch.',see:'RM0000017P6001X',section:'Step 4(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
-      {t: 'Disconnect all eight coil plugs. Remove the single bolt from each coil. Lift each coil straight out and keep them in cylinder order. Replace any struck or dropped coil.',see:'RM0000017P6001X',section:'Step 5(a) to (b) · dropped coil notice in RM0000017P7001X step 1(b)', m: {'Ignition coils': [0, 0.13, 0.16]}, o: ['Ignition coils'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Protect the open intake. Inspect the plug wells for oil and water. Clear all debris before loosening a plug. If a well is wet, find and address the source.',see:'DENSO-plugs',section:'Spark plug installation · keeping debris out of the cylinder', s: ['Cylinder head cover', 'Spark plugs'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Use a 16 mm spark plug socket and extension. Remove each plug squarely, protecting the porcelain and stopping if it binds. Keep debris out of each open cylinder.',see:'RM0000017P7001X',section:'Step 1(b)(2) and tool in step 1(d)', m: {'Spark plugs': [0, 0.17, 0.2]}, o: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Compare the plugs by cylinder for fouling, cracks and damage. Replace a damaged plug or any used plug wider than 1.3 mm (0.051 in). Investigate recurring fouling before installing new parts.',see:'RM0000017P7001X',section:'Step 2(c) to (d) · damage and used plug limit', s: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Use DENSO SK20R11 or NGK IFR6A11. The new gap is 1.0 to 1.1 mm (0.039 to 0.043 in). Replace an out-of-range plug. Do not bend, file or brush the electrodes. Keep the threads dry and free of anti-seize.',see:'RM0000017P7001X',section:'Step 2(c) to (d) · specified plugs and new gap', s: ['Spark plugs'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Start each plug straight by hand in the clean, cool head. Stop at any resistance and check the threads. Seat with a 16 mm plug socket and tighten to 17.5 N·m (13 ft·lbf).',see:'RM0000017P7001X',section:'Step 1(d) · 16 mm wrench and spark plug torque', s: ['Spark plugs', 'Cylinder head'], r: ['Spark plugs', 'Cylinder head'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Check the boots for damage and seat each coil fully. Tighten its bolt to 7.5 N·m (66 in·lbf) and lock the connector.',see:'RM0000017P3001X',section:'Step 1(a) to (b) · bolt torque and connector', s: ['Ignition coils'], r: ['Ignition coils'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Check all coil plugs are locked. Refit both wire clamps to the left head cover. Route the harness clear of hot or moving parts.',see:'RM0000017P3001X',section:'Step 2(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
-      {t: 'Remove the opening covers. Seat the intake connector, tighten both clamp bolts and both mounting bolts to 5.0 N·m (44 in·lbf), then reconnect all three hoses.',see:'RM0000017FJ001X',section:'Step 3(a) to (b) · clamps, mounting bolts and hoses', s: ['Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Refit the V-bank cover with its two bolts and two nuts at 7.5 N·m (66 in·lbf).',see:'RM0000017FJ001X',section:'Step 4(a) · cover nuts and bolts', s: ['V-bank cover'], r: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'With the ignition off, reconnect the negative battery cable. Perform the applicable initialization checks, restore settings and check warning lights.',see:'RM0000017P3001X',section:'Steps 5 to 6 · reconnect and initialize', s: ['Battery', 'Combination meter']},
-      {t: 'Before starting, count tools and covers and check the intake and wiring. Run only with effective exhaust extraction or outdoors. Check for an even idle, warning lights and returning codes. Shut off for rough running or a flashing check-engine light.',see:'RM000000TL0006X',section:'Misfire description and confirmation pattern · monitor the idle', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
+      {t: 'Park in P with the parking brake set. Let the engine cool fully, because the cylinder heads are aluminum. Get eight iridium plugs of the same type and a torque wrench for low values.',see:'OM60B63U',section:'Pages 231, 310 to 311 and 341 · iridium, no gap adjustment, hot parts and plug selection', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Write down the trouble codes and the radio settings. Turn off the key and the lights. Disconnect the negative battery cable and keep it away from the battery.',see:'RM0000017P6001X',section:'Step 1 and caution · isolate and wait at least 90 seconds', s: ['Battery']},
+      {t: 'Remove the fasteners of the engine cover and lift the cover off.',see:'RM0000017FM001X',section:'Step 2(a) · cover fasteners', m: {'V-bank cover': [0, 0, 0.27]}, o: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Mark and disconnect the hoses at the intake duct. Loosen its clamps and remove its bolts. Lift the duct off and cover the openings, so that no dirt falls in.',see:'RM0000017FM001X',section:'Step 3(a) to (c) · hoses, bolts and clamps', m: {'Intake air connector': [0, 0, 0.3]}, o: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Free the engine wire where it lies over the coils. Label each coil and its plug with the number of the cylinder. Release the lock, then pull at the housing of the plug and not at the wires.',see:'RM0000017P6001X',section:'Step 4(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
+      {t: 'Unplug all eight coils. Remove the bolt of each coil. Lift each coil straight out and keep the coils in the order of the cylinders. Do not use a coil again that fell down.',see:'RM0000017P6001X',section:'Step 5(a) to (b) · dropped coil notice in RM0000017P7001X step 1(b)', m: {'Ignition coils': [0, 0.13, 0.16]}, o: ['Ignition coils'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Keep the intake covered. Look for oil and water in the plug wells. Remove all dirt before you loosen a plug. If a well is wet, find the cause.',see:'DENSO-plugs',section:'Spark plug installation · keeping debris out of the cylinder', s: ['Cylinder head cover', 'Spark plugs'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Use a 16 mm spark plug socket with an extension. Turn each plug out straight, so that the insulator does not crack. Stop if a plug is stuck. Keep dirt out of each open cylinder.',see:'RM0000017P7001X',section:'Step 1(b)(2) and tool in step 1(d)', m: {'Spark plugs': [0, 0.17, 0.2]}, o: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Compare the plugs by cylinder. Look for deposits, cracks and damage. If one plug looks different from the others, find the cause before you install new plugs.',see:'RM0000017P7001X',section:'Step 2(c) to (d) · damage and used plug limit', s: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Use only iridium plugs: DENSO SK20R11 or NGK IFR6A11, with a gap of 1.1 mm (0.043 in). Do not bend the electrodes and do not change the gap. Do not clean old plugs to use them again. Keep the threads clean and dry.',see:'RM0000017P7001X',section:'Step 2(c) to (d) · specified plugs and new gap', s: ['Spark plugs'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Start each plug straight by hand in the clean, cool head. If it does not turn easily, stop and look at the thread. Seat it with a 16 mm plug socket and tighten it to the torque in the 1999 repair manual.',see:'RM0000017P7001X',section:'Step 1(d) · 16 mm wrench and spark plug torque', s: ['Spark plugs'], r: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Look at the rubber boots and push each coil down fully. Tighten its bolt to the torque in the 1999 repair manual. Connect the plug and check that it locks.',see:'RM0000017P3001X',section:'Step 1(a) to (b) · bolt torque and connector', s: ['Ignition coils'], r: ['Ignition coils'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Check that all eight coils are connected. Put the engine wire back in its clamps, away from hot parts and moving parts.',see:'RM0000017P3001X',section:'Step 2(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
+      {t: 'Remove the covers from the openings. Put the intake duct back, tighten its clamps and its bolts to the torque in the 1999 repair manual, and connect all hoses.',see:'RM0000017FJ001X',section:'Step 3(a) to (b) · clamps, mounting bolts and hoses', s: ['Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Put the engine cover back and tighten its fasteners to the torque in the 1999 repair manual.',see:'RM0000017FJ001X',section:'Step 4(a) · cover nuts and bolts', s: ['V-bank cover'], r: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'With the key off, connect the negative battery cable. Set the clock and the radio again and look at the warning lights.',see:'RM0000017P3001X',section:'Steps 5 to 6 · reconnect and initialize', s: ['Battery', 'Combination meter']},
+      {t: 'Count your tools and check the intake and the wires. Work outdoors or with an exhaust fan. Start the engine. It must idle smoothly with no check engine light. If it runs rough or the light flashes, stop the engine.',see:'RM000000TL0006X',section:'Misfire description and confirmation pattern · monitor the idle', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
     'Test for a spark': () => [
-      {t: 'Review all codes and freeze frames first. Use the relevant diagnostic branch. For an active fuel leak, fuel vapor, a flooded cylinder or damaged high-voltage insulation, stop. Never perform this test near a fuel-system repair.',see:'RM0000017P7001X',section:'Step 1(a) and notice · read codes first', s: ['Diagnostic connector (DLC3)', 'Ignition coils']},
-      {t: 'Work with a trained helper at the key. Outdoors or under effective extraction, chock the wheels, apply the parking brake and select P. Let the engine cool. If you cannot ground the plug securely and stop cranking within two seconds, do not test.',see:'RM000000TL0006X',section:'Steps 7(c) to (d) and 9(b) · two-second maximum', s: ['Starter motor', 'Battery']},
-      {t: 'Save codes, freeze-frame data and settings. Switch the ignition and lights off. Disconnect and isolate the negative battery cable, then wait at least 90 seconds for the SRS reserve power to discharge.',see:'RM0000017P6001X',section:'Step 1 and caution · isolate and wait at least 90 seconds', s: ['Battery']},
-      {t: 'Remove the two nuts and two bolts. Lift off the V-bank cover.',see:'RM0000017FM001X',section:'Step 2(a) · cover fasteners', m: {'V-bank cover': [0, 0, 0.27]}, o: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Label and disconnect the three hoses at the intake connector. Remove both mounting bolts and loosen both clamps. Lift the assembly clear and protect the openings from debris.',see:'RM0000017FM001X',section:'Step 3(a) to (c) · hoses, bolts and clamps', m: {'Intake air connector': [0, 0, 0.3]}, o: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Release both engine wire clamps from the left cylinder head cover. Label each coil and connector by cylinder. Pull connectors by the housing after releasing the latch.',see:'RM0000017P6001X',section:'Step 4(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
-      {t: 'Disconnect all eight fuel injector connectors. Count four per bank and secure the harness clear. Leave the fuel lines sealed. Do not rely on the fuel pump relay to disable injection.',see:'RM0000017P7001X',section:'Step 1(b)(4) · all eight injector connectors', s: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Unlock and disconnect the suspect coil. Remove its bolt and lift out the coil. Clean the well and remove the plug with a 16 mm socket. Check the electrodes, boot, insulator and connector. Keep all other coils installed.',see:'RM0000017P7001X',section:'Steps 1(b)(1) to (2) and 2(c) to (d) · coil and plug', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Seat the plug in its coil and lock the coil connector. Use an insulated fixture to secure the threaded metal shell to a clean engine ground on the head cover, away from the open cylinder and vapors. Never hold either part while energized.',see:'RM000000TL0006X',section:'Steps 7(b) to (c) and 9(b)(1) to (3) · fixture and ground', s: ['Ignition coils', 'Spark plugs', 'Cylinder head cover'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Confirm all eight injectors remain unplugged, all grounds are sound and no loose object can enter the intake. Remove temporary intake covers and fit the intake connector and hoses before cranking. Keep everyone clear of the fan, belts and test leads.',see:'RM000000TL0006X',section:'Steps 7(a) to (c) and 9(b) caution · pre-crank checks', s: ['Fuel delivery pipe and injectors', 'Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'With the key off reconnect the negative cable. From a safe position watch the gap as the helper cranks. Turn the key fully OFF within two seconds. The cranking hold can continue after key release. Never touch the assembly while powered.',see:'RM000000TL0006X',section:'Steps 7(d) and 9(b) notice · two-second maximum', s: ['Ignition coils', 'Starter motor']},
-      {t: 'With the key off, disconnect the negative cable again and wait at least 90 seconds before moving parts. A spark in air confirms discharge only under these test conditions. With a misfire and spark present, proceed to compression and injector checks.',see:'RM000000TL0006X',section:'Steps 7 to 8 and 10 · spark present branch', s: ['Spark plugs', 'Battery']},
-      {t: 'For no spark, first confirm the fixture and connector. Repeat the same isolated setup with a known-good plug, then a known-good coil as directed. Keep all eight injectors unplugged for every spark test. Observe the two-second limit on each attempt.',see:'RM000000TL0006X',section:'Step 9 · known-good plug, then RM0000017P7001X step 1(c)(2)', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'If spark is still absent, follow P0351 to P0358 in Wiring. For the supply check disconnect all eight coil plugs with power isolated. With power restored and ignition ON, each harness terminal 1 to body ground should read 9 to 14 V. Switch off after testing.',see:'RM000000TCY005X',section:'Step 7(a) to (d) · coil power at I1 to I8 terminal 1', s: ['Ignition coils', 'Engine wire'], v: ['Ignition coils']},
-      {t: 'Isolate power as before when changing connections. Check terminal 4 grounds and follow Toyota’s connected and disconnected IGT and IGF tests. While a plug is out, keep the fixture grounded and all injectors unplugged. Limit each crank to two seconds. If all cylinders are affected, check ECM power and scan RPM.',see:'RM000000TCY005X',section:'Steps 2 to 6 · IGF and IGT tests · grounds in IS sheets 1 to 2', s: ['Engine ECU', 'Crankshaft position sensor', 'Camshaft position sensor']},
-      {t: 'Switch off, isolate the negative cable and wait at least 90 seconds. Remove the test fixture. For access, disconnect the intake connector as before and protect openings. Account for all test leads and tools.',see:'RM0000017FM001X',section:'Steps 1 and 3 · isolation and intake access', s: ['Intake air connector', 'Battery'], o: ['Intake air connector']},
-      {t: 'Start each plug straight by hand in the clean, cool head. Stop at any resistance and check the threads. Seat with a 16 mm plug socket and tighten to 17.5 N·m (13 ft·lbf).',see:'RM0000017P7001X',section:'Step 1(d) · 16 mm wrench and spark plug torque', s: ['Spark plugs', 'Cylinder head'], r: ['Spark plugs', 'Cylinder head'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Check the boots for damage and seat each coil fully. Tighten its bolt to 7.5 N·m (66 in·lbf) and lock the connector.',see:'RM0000017P3001X',section:'Step 1(a) to (b) · bolt torque and connector', s: ['Ignition coils'], r: ['Ignition coils'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Reconnect every injector and confirm that all eight injector latches and all eight coil latches hold. Ensure harnesses are in their clips.',see:'RM0000018R8000X',section:'Step 1(l) · reconnect all eight injector connectors', s: ['Fuel delivery pipe and injectors', 'Ignition coils'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Check all coil plugs are locked. Refit both wire clamps to the left head cover. Route the harness clear of hot or moving parts.',see:'RM0000017P3001X',section:'Step 2(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
-      {t: 'Remove the opening covers. Seat the intake connector, tighten both clamp bolts and both mounting bolts to 5.0 N·m (44 in·lbf), then reconnect all three hoses.',see:'RM0000017FJ001X',section:'Step 3(a) to (b) · clamps, mounting bolts and hoses', s: ['Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Refit the V-bank cover with its two bolts and two nuts at 7.5 N·m (66 in·lbf).',see:'RM0000017FJ001X',section:'Step 4(a) · cover nuts and bolts', s: ['V-bank cover'], r: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'With the ignition off, reconnect the negative battery cable. Perform the applicable initialization checks, restore settings and check warning lights.',see:'RM0000017P3001X',section:'Steps 5 to 6 · reconnect and initialize', s: ['Battery', 'Combination meter']},
-      {t: 'Record any test-induced codes and clear them only after restoring the circuits. Perform initialization and a controlled restart. Check for returning codes and misfire counts. Shut down for abnormal operation.',see:'RM000000PDK00EX',section:'Steps 1 and 2 · record, clear and recheck DTCs', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
+      {t: 'Read all trouble codes first. Do not do this test if you smell fuel, if fuel leaks, if a cylinder is full of fuel or if the insulation of a coil is damaged. Never do it near work on the fuel system.',see:'RM0000017P7001X',section:'Step 1(a) and notice · read codes first', s: ['Diagnostic connector (DLC3)', 'Ignition coils']},
+      {t: 'Work with a helper at the key, outdoors or with an exhaust fan. Chock the wheels, set the parking brake and select P. Let the engine cool. If you cannot clamp the plug to a good ground, do not do the test.',see:'RM000000TL0006X',section:'Steps 7(c) to (d) and 9(b) · two-second maximum', s: ['Starter motor', 'Battery']},
+      {t: 'Write down the trouble codes and the radio settings. Turn off the key and the lights. Disconnect the negative battery cable and keep it away from the battery.',see:'RM0000017P6001X',section:'Step 1 and caution · isolate and wait at least 90 seconds', s: ['Battery']},
+      {t: 'Remove the fasteners of the engine cover and lift the cover off.',see:'RM0000017FM001X',section:'Step 2(a) · cover fasteners', m: {'V-bank cover': [0, 0, 0.27]}, o: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Mark and disconnect the hoses at the intake duct. Loosen its clamps and remove its bolts. Lift the duct off and cover the openings, so that no dirt falls in.',see:'RM0000017FM001X',section:'Step 3(a) to (c) · hoses, bolts and clamps', m: {'Intake air connector': [0, 0, 0.3]}, o: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Free the engine wire where it lies over the coils. Label each coil and its plug with the number of the cylinder. Release the lock, then pull at the housing of the plug and not at the wires.',see:'RM0000017P6001X',section:'Step 4(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
+      {t: 'Unplug all eight fuel injectors, four on each bank, and tie the plugs up. Keep the fuel lines closed. Do not trust a fuse or a relay to stop the fuel: unplug the injectors.',see:'RM0000017P7001X',section:'Step 1(b)(4) · all eight injector connectors', s: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Unplug the coil that you want to test. Remove its bolt and lift the coil out. Clean the well and remove the plug with a 16 mm plug socket. Look at the electrodes, the boot, the insulator and the connector. Leave all other coils in place.',see:'RM0000017P7001X',section:'Steps 1(b)(1) to (2) and 2(c) to (d) · coil and plug', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Push the plug into its coil and connect the coil. Use an insulated clamp to hold the metal shell of the plug against a clean engine ground, away from the open cylinder and from fuel vapor. Never hold the plug or the coil in your hand.',see:'RM000000TL0006X',section:'Steps 7(b) to (c) and 9(b)(1) to (3) · fixture and ground', s: ['Ignition coils', 'Spark plugs', 'Cylinder head cover'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Check that all eight injectors are still unplugged and that the ground is good. Remove the covers from the intake and put the intake duct back, so that nothing can fall in. Keep everyone away from the fans, the belts and the test wires.',see:'RM000000TL0006X',section:'Steps 7(a) to (c) and 9(b) caution · pre-crank checks', s: ['Fuel delivery pipe and injectors', 'Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'With the key off, connect the negative battery cable. Watch the gap of the plug from a safe place while your helper turns the key to START for a moment. Then your helper releases the key and turns it off. Do not touch the plug or the coil.',see:'RM000000TL0006X',section:'Steps 7(d) and 9(b) notice · two-second maximum', s: ['Ignition coils', 'Starter motor']},
+      {t: 'Disconnect the negative battery cable again before you move a part. A spark in the open air shows only that the coil fires under these conditions. If there is a spark and the cylinder still misfires, test the compression and the injector.',see:'RM000000TL0006X',section:'Steps 7 to 8 and 10 · spark present branch', s: ['Spark plugs', 'Battery']},
+      {t: 'If there is no spark, check the ground and the connector first. Then repeat the test with a good plug, and after that with a good coil. Keep all eight injectors unplugged for each test, and keep each crank short.',see:'RM000000TL0006X',section:'Step 9 · known-good plug, then RM0000017P7001X step 1(c)(2)', s: ['Ignition coils', 'Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'If there is still no spark, look for the supply of the coil. Check the fuses IGN 10 A and AM2 30 A. Then test the supply and the ground at the coil connector with the diagram and the values in the 1999 wiring book.',see:'RM000000TCY005X',section:'Step 7(a) to (d) · coil power at I1 to I8 terminal 1', s: ['Ignition coils', 'Engine wire'], v: ['Ignition coils']},
+      {t: 'If no cylinder has a spark, look at the engine speed on a scan tool while the engine turns. If it shows zero, suspect the crankshaft sensor or its wires. If the speed is right, test the power and the grounds of the engine computer.',see:'RM000000TCY005X',section:'Steps 2 to 6 · IGF and IGT tests · grounds in IS sheets 1 to 2', s: ['Engine ECU', 'Crankshaft position sensor', 'Camshaft position sensor']},
+      {t: 'Turn the key off and disconnect the negative battery cable. Remove the test clamp. Take the intake duct off again and cover the openings. Count your test wires and tools.',see:'RM0000017FM001X',section:'Steps 1 and 3 · isolation and intake access', s: ['Intake air connector', 'Battery'], o: ['Intake air connector']},
+      {t: 'Start each plug straight by hand in the clean, cool head. If it does not turn easily, stop and look at the thread. Seat it with a 16 mm plug socket and tighten it to the torque in the 1999 repair manual.',see:'RM0000017P7001X',section:'Step 1(d) · 16 mm wrench and spark plug torque', s: ['Spark plugs'], r: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Look at the rubber boots and push each coil down fully. Tighten its bolt to the torque in the 1999 repair manual. Connect the plug and check that it locks.',see:'RM0000017P3001X',section:'Step 1(a) to (b) · bolt torque and connector', s: ['Ignition coils'], r: ['Ignition coils'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Connect all eight injectors. Check the locks of all eight injectors and all eight coils. Put the wires back in their clips.',see:'RM0000018R8000X',section:'Step 1(l) · reconnect all eight injector connectors', s: ['Fuel delivery pipe and injectors', 'Ignition coils'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Check that all eight coils are connected. Put the engine wire back in its clamps, away from hot parts and moving parts.',see:'RM0000017P3001X',section:'Step 2(a) · two LH wire clamps', s: ['Engine wire', 'Cylinder head cover L'], v: ['Cylinder head cover L']},
+      {t: 'Remove the covers from the openings. Put the intake duct back, tighten its clamps and its bolts to the torque in the 1999 repair manual, and connect all hoses.',see:'RM0000017FJ001X',section:'Step 3(a) to (b) · clamps, mounting bolts and hoses', s: ['Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Put the engine cover back and tighten its fasteners to the torque in the 1999 repair manual.',see:'RM0000017FJ001X',section:'Step 4(a) · cover nuts and bolts', s: ['V-bank cover'], r: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'With the key off, connect the negative battery cable. Set the clock and the radio again and look at the warning lights.',see:'RM0000017P3001X',section:'Steps 5 to 6 · reconnect and initialize', s: ['Battery', 'Combination meter']},
+      {t: 'The test can set trouble codes. Write them down and clear them. Start the engine and look for codes that come back. If the engine does not run normally, stop it.',see:'RM000000PDK00EX',section:'Steps 1 and 2 · record, clear and recheck DTCs', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
     'Find a misfire': () => [
-      {t: 'If the check-engine light flashes or the engine shakes severely, stop safely, shut down and arrange service. Continued running can overheat the catalysts. Avoid parking over dry grass or other combustible material.',see:'RM000000TL0006X',section:'Description and monitor strategy · flashing MIL', s: ['Combination meter', 'Exhaust catalytic converter']},
-      {t: 'Record codes, pending codes, freeze frames and misfire counters before clearing anything. Diagnose codes outside P0300 to P0308 first. P0300 can be the only code at high speed even for a single cylinder.',see:'RM000000TL0006X',section:'Inspection hints and step 1 · other codes first', s: ['Diagnostic connector (DLC3)', 'Engine ECU']},
-      {t: 'Record MISFIRE RPM, MISFIRE LOAD, temperature and run time. Below 75 °C (167 °F) or within 120 seconds of startup, the fault may be cold-only. Check the PCV hose for damage or disconnection.',see:'RM000000TL0006X',section:'Steps 2 to 3 and step 4 hints · freeze frame and ventilation hose', s: ['Diagnostic connector (DLC3)', 'Ventilation hose', 'Ventilation valve'], v: ['Ventilation hose', 'Ventilation valve']},
-      {t: 'From front to rear, the driver’s side is Bank 1 with cylinders 1, 3, 5, 7. The passenger side is Bank 2 with 2, 4, 6, 8. P0301 to P0308 indicate the cylinder, independently of the firing order.',see:'EW-2UZFEL-P2',section:'Sheet 1 · coil locations I1 to I8 from the front', s: ['Ignition coils', 'Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'With a Toyota-capable tester clear recorded codes as directed. With ventilation, wheels chocked, brakes applied and the vehicle in P, examine each cylinder count at idle. Stop for a flashing light or severe misfire. Skip driving if the fault is already present.',see:'RM000000TL0006X',section:'Step 4(c) to (f) · idle counts and confirmation pattern', s: ['Diagnostic connector (DLC3)', 'Combination meter']},
-      {t: 'For an intermittent fault use the cited professional confirmation procedure. A shift to D or a load test needs a controlled area, a driver at the controls and a second operator or unattended logging. Never watch a scanner while driving. MISFIRE MARGIN above 30% is generally normal.',see:'RM000000TL0006X',section:'Step 4(f) to (h) and hints · intermittent miss', s: ['Diagnostic connector (DLC3)', 'Combination meter']},
-      {t: 'Branch on the counts. For one or two affected cylinders, continue with the stationary test. With three or more, skip to the shared checks for intake leakage and timing. Without counts, reproduce the recorded operating conditions only if safe.',see:'RM000000TL0006X',section:'Step 4 result table · branches A and B', s: ['Ignition coils', 'Intake manifold'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Stationary test only. In P at idle, a trained operator can briefly command FUEL CUT for the high-count cylinder. Similar counts suggest a persistent misfire. A rise during cut suggests an intermittent miss. End the command immediately. For intermittent misses Toyota proceeds to injector inspection.',see:'RM000000TL0006X',section:'Step 5(a) to (e), table and notice · stationary fuel cut', s: ['Fuel delivery pipe and injectors', 'Diagnostic connector (DLC3)'], v: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Persistent miss. Switch off, isolate power, wait 90 seconds and let the heads cool. Use the plug removal procedure. Inspect for carbon, cracks and a used gap outside 1.0 to 1.3 mm. Replace a defective plug and retest. Do not regap.',see:'RM000000TL0006X',section:'Step 6(a) to (d) · used gap and deposits', s: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'Follow “Test for a spark”. If absent, evaluate a known-good plug, coil, feed and its control circuit. If present, use “Measure the compression” in Engine. Diagnose mechanical leakage before continuing if pressure is low.',see:'RM000000TL0006X',section:'Steps 7 to 9 · spark and compression branches', s: ['Ignition coils', 'Cylinder head'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'With normal compression, restore connectors before live checks. Use the cited terminal diagram and approved test leads. Key ON, engine stopped, expect 9 to 14 V on #10 through #80 relative to E01 (E5-7). A missing feed calls for wiring checks before replacing the injector.',see:'RM000000TL0006X',section:'Steps 10 to 11 · injector drive voltage and wiring', s: ['Fuel delivery pipe and injectors', 'Engine ECU'], v: ['Fuel delivery pipe and injectors']},
-      {t: 'Injector branch. Power off and connector removed, the winding is 13.4 to 14.2 Ω at 20 °C (68 °F). Resistance alone cannot confirm delivery. Have a fuel-injection shop assess volume, spray and leakage. See “Remove the injectors” for the published volume discrepancy.',see:'RM000001EXY000X',section:'Injector resistance table · misfire step 12 for delivery', s: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.74, 0.86]},
-      {t: 'If the injector passes, follow Toyota’s cold clearance procedure on that cylinder. Intake is 0.15 to 0.25 mm and exhaust 0.25 to 0.35 mm. Correct mechanical faults before repeating the test.',see:'RM000000SMC004X',section:'Step 13(a) to (c) · cold valve clearance', s: ['Cylinder head cover', 'Cylinder head'], 'eye': [-0.35, -0.74, 0.86]},
-      {t: 'Shared checks. Inspect the duct, vacuum hoses and manifold for unmetered air. Verify mechanical timing by the service article with the timing belt installed. Stop if the crank and cam marks disagree. Do not rotate either cam independently.',see:'RM000000TL0006X',section:'Steps 14 to 15 · vacuum leakage and timing marks', s: ['Intake air connector', 'Intake manifold', 'Timing belt'], 'eye': [-1, 0.07, 0.27]},
-      {t: 'Check fuel pressure in Fuel and vapor. At cold soak, coolant temperature should match ambient. Warmed up, the diagnostic range is 75 to 95 °C (167 to 203 °F). Check the circuit and actual temperature if implausible.',see:'RM000000TL0006X',section:'Steps 16 to 17 · fuel pressure and coolant temperature', s: ['Engine coolant temperature sensor', 'Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Only if operation is safe, chock the wheels, apply both brakes and keep a driver at the controls. With the selector in N, A/C off and coolant at least 75 °C, read MAF. Expect 4 to 8 g/s at idle and 10 to 20 g/s at 2,500 rpm. Return to idle, then P.',see:'RM000000TL0006X',section:'Step 18(d) to (e) · MAF conditions and readings', s: ['Air flow meter', 'Diagnostic connector (DLC3)'], v: ['Air flow meter']},
-      {t: 'After repair, recheck cylinder counts and pending codes using the cited confirmation pattern. Save results before key-off or leaving Check Mode, which can erase data. Shut down and wait at least five seconds. Escalate any returning fault before normal use.',see:'RM000000TL0006X',section:'Confirmation driving pattern · record results before key-off', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
-    'Replace the camshaft position sensor': () => [
-      {t: 'Record all current and pending codes and freeze frames. Ask whether the engine is hard to restart after a hot shutdown. This job is for the powered C31 cam sensor, with its own lead through the driver-side No.3 cover.',see:'EG052-06',section:'Page 3, steps 1 to 2 · DTCs and hot restart history', s: ['Camshaft position sensor', 'Timing belt cover No.3 L', 'Diagnostic connector (DLC3)'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Identify the signal before buying parts. P1340 and P1341 refer to C31. P0340 or P0341 concerns the LH VVT pickup C34. P0345 or P0346 concerns RH C35. Check the matching plug and latch before replacing a sensor.',see:'EW-2UZFEL-P1',section:'Sheet 1 · C31, C34 and C35 positions', s: ['Camshaft position sensor', 'VVT sensor L', 'VVT sensor R'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Toyota EG052-06 applies to 2005 to 06 Land Cruisers. With P0335 or P1340 and a reported hot restart problem, Toyota directs replacement of C31. P0335 alone does not establish a failed crank pickup.',see:'EG052-06',section:'Page 1 and page 3, steps 2 to 3 · C31 replacement branch', s: ['Camshaft position sensor', 'Crankshaft position sensor']},
-      {t: 'If a code repeats after clearing but the hot no-start cannot be reproduced, the bulletin calls for a scope check against the P1340 trace. In this branch replace C31 only if the signal differs. Refer unsafe or intermittent operation to a shop.',see:'EG052-06',section:'Page 3, step 2 hint · repeat code without a hot no-start', s: ['Camshaft position sensor', 'Engine ECU']},
-      {t: 'For normal P1340/P1341 diagnosis use Wiring. With the key OFF, unplug C31. Switch ON and check harness VC at terminal 3 to body ground, 4.5 to 5.0 V. Switch OFF to reconnect. A trained technician can compare G2 at ECM E7-19 to E7-29 at idle using protected scope leads. Never resistance-test this powered sensor.',see:'RM000000TMH005X',section:'Steps 1(a) to (d) and 2(a)(1) · supply and G2 trace', s: ['Camshaft position sensor', 'Engine ECU']},
-      {t: 'If the supply, waveform or installation is suspect, follow the cited circuit checks and inspect the LH timing pulley signal teeth as directed before choosing parts. Do not turn the engine with the starter for a visual inspection.',see:'RM000000TMH005X',section:'Steps 3 to 5 · wiring, installation and LH signal teeth', s: ['Camshaft position sensor', 'Camshaft timing pulley L']},
-      {t: 'For access below, unload the vehicle on firm level ground, chock the wheels and turn height control off if fitted. Use Toyota’s lifting and support procedure, including the parking brake and transmission instructions for your lifting method. Never rely on a jack or AHC for support.',see:'RM0000018UP000X',section:'Steps 1 to 3 · loading, lift, jack and support points', s: ['Frame side rail L', 'Frame side rail R']},
-      {t: 'Switch off the ignition and lights. Disconnect and isolate the negative battery cable. Wait at least 90 seconds for the SRS reserve power to discharge.',see:'RM0000017FQ001X',section:'Step 1 and caution · disconnect and wait at least 90 seconds', s: ['Battery']},
-      {t: 'Let the engine and radiator cool completely. With eye protection and a catch pan in place, remove the radiator cap only when cold and unpressurized. Loosen the radiator drain and both block plugs. Leave the larger block fittings installed. Contain all coolant away from people and animals.',see:'RM000001A4O000X',section:'Step 1(a) to (b) and caution · cold cap and three drains', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R', 'Radiator cap'], o: ['Radiator cap'], 'eye': [0, 0.15, -1]},
-      {t: 'Close the radiator drain by hand. Tighten each block drain plug to 12.7 N·m (9 ft·lbf). Clean up spills and keep coolant off both belts.',see:'RM000001A4O000X',section:'Step 2(a) to (b) · radiator and block plugs', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R'], 'eye': [0, 0.15, -1]},
-      {t: 'Remove two nuts and two bolts. Lift the V-bank cover off.',see:'RM0000017FM001X',section:'Step 2(a) · V-bank cover', m: {'V-bank cover': [0, 0, 0.29]}, o: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Mark and disconnect all three hoses at the intake air connector. Remove the two bolts and loosen both clamp bolts. Lift the duct clear and cover both openings against dirt.',see:'RM0000017FM001X',section:'Step 3(a) to (c) · hoses, bolts and clamps', m: {'Intake air connector': [0, 0, 0.24]}, o: ['Intake air connector'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Mark the spring clamp position. Disconnect the upper No.1 radiator hose for access. Catch residual coolant and keep the hose clear of the timing cover.',see:'RM000000V2L003X',section:'Step 4(a) · No.1 radiator hose', s: ['Radiator hose, upper'], o: ['Radiator hose, upper'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Inspect the oil cooler pipe at the LH cover. If it retains or obstructs the cover, follow timing removal step 18. Remove its cap nut and bolt, then free the pipe and its three bypass hose connections as shown. Mark each hose first. Do not strain the pipe or pull against a fastener.',see:'RM000000SLE004X',section:'Step 18(a) to (c) · pipe attachment and three hoses', s: ['Oil cooler pipe', 'Oil cooler hose, upper', 'Oil cooler hose, lower', 'Oil cooler hose, block side', 'Timing belt cover No.3 L'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Release both engine harness clips on the LH cover. Unlock C31 and pull the housings apart. Release the sensor lead from its own clip and work its grommet out of the cover without damaging the wire.',see:'RM000000SLE004X',section:'Step 19(a) to (d) · two wire clamps, C31, lead and grommet', s: ['Engine wire', 'Camshaft position sensor', 'Timing belt cover No.3 L'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Remove the four LH cover bolts. Release the cover from the timing plate and cam bearing cap. Undo the sensor-wire clip and connector holder and feed the plug through the opening. Remove the cover and account for the gasket. Leave the belt and pulley installed.',see:'RM000000SLE004X',section:'Step 19(e) to (i) · four bolts, clamp, holder and cover', m: {'Timing belt cover No.3 L': [-0.21, 0, 0.045]}, o: ['Timing belt cover No.3 L'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Remove the mounting bolt and the separate hex-base stud bolt. Carefully withdraw C31 together with the lead and grommet. Protect the belt and keep foreign material out of the drive.',see:'RM0000017FQ001X',section:'Step 7(a) · sensor bolt and stud bolt', m: {'Camshaft position sensor': [-0.07, -0.07, -0.045]}, o: ['Camshaft position sensor'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Compare the replacement lead and connector. Seat the sensor squarely at the LH cam pulley. Tighten its mounting bolt and stud bolt to 7.5 N·m (66 in·lbf) each. Keep the lead away from the rotating parts.',see:'RM0000017FN001X',section:'Step 1(a) · both mounting torques', s: ['Camshaft position sensor'], r: ['Camshaft position sensor'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Fit the gasket to the LH cover. Feed the C31 lead through its hole without twisting it. Engage the cover on the plate and bearing cap. Make sure the lead is clear, then tighten the four bolts to 7.5 N·m each.',see:'RM000000SLB004X',section:'Step 9(a) to (c) · gasket, lead and four cover bolts', s: ['Timing belt cover No.3 L'], r: ['Timing belt cover No.3 L'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Seat the grommet fully, fit the plug in its holder and reconnect C31. Clip its lead to the cover. Return the engine harness to both clamps. Check the lower branch to C3 for clearance from every belt and pulley.',see:'RM000000SLB004X',section:'Step 9(d) to (h) · grommet, holder, plug and clamps', s: ['Engine wire', 'Camshaft position sensor', 'Timing belt cover No.3 L', 'Crankshaft position sensor'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'If the oil cooler pipe was freed, match all three bypass hose connections to timing installation step 10 and restore their clamps. Secure the pipe with its cap nut and bolt at 7.5 N·m each.',see:'RM000000SLB004X',section:'Step 10(a) to (b) · three hoses, cap nut and bolt', s: ['Oil cooler pipe', 'Oil cooler hose, upper', 'Oil cooler hose, lower', 'Oil cooler hose, block side'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Reconnect the upper radiator hose fully and return the spring clamp to its original seat behind the pipe bead. Inspect both ends.',see:'RM000000V2H003X',section:'Step 7(a) · No.1 radiator hose', s: ['Radiator hose, upper'], r: ['Radiator hose, upper'], 'eye': [-0.86, 0.86, 0.33]},
-      {t: 'Remove the temporary intake covers. Seat the intake connector. Tighten the two mounting bolts and both clamp bolts to 5.0 N·m (44 in·lbf) and reconnect the three hoses.',see:'RM0000017FJ001X',section:'Step 3(a) to (b) · intake connector', s: ['Intake air connector'], r: ['Intake air connector'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Install the V-bank cover with its two nuts and two bolts at 7.5 N·m (66 in·lbf). Recheck hose and wire routing, guards and tools.',see:'RM0000017FJ001X',section:'Step 4(a) · V-bank cover', s: ['V-bank cover'], r: ['V-bank cover'], 'eye': [-0.35, 0.05, 1]},
-      {t: 'Clear the underside and lower the truck safely if raised. Keep the engine off. With the ignition off, reconnect the negative cable and complete the applicable Toyota initialization checks. Restore settings and check the warning lamps. Restore normal height control at ground level as applicable. Do not start until filled.',see:'RM0000017FN001X',section:'Steps 6 to 7 · reconnect and initialize', s: ['Battery', 'Combination meter']},
-      {t: 'Use “Change the coolant” in Cooling to complete the fill and bleed. Start by filling the cold radiator with Toyota Super Long Life Coolant or equivalent and bring the reservoir to FULL. Recheck hose fill while cold. Install the pressure cap before the warm-up.',see:'RM000001A4O000X',section:'Step 2(c) to (f) · cold fill and pressure cap', s: ['Radiator', 'Radiator reserve tank', 'Radiator cap'], r: ['Radiator cap']},
-      {t: 'Complete the MAX HOT bleed and ambient-temperature recheck in Cooling. Use exhaust extraction or work outdoors. Stay clear of the fan and belts. Stop for steam, leaks or high temperature. Never open a hot cap. Follow “Find a leak with pressure” to verify the repair.',see:'RM000001A4O000X',section:'Steps 2(g) to (i) and 3 · bleed, cool, recheck and inspect for leaks', s: ['Radiator reserve tank', 'Radiator cap', 'Fan']},
-      {t: 'After safe operation and leak checks, clear recorded fault codes. For EG052-06, road-test for at least 10 minutes if safe, then scan for pending codes. Recheck hot starting and the cold coolant level. Investigate any recurrence before normal use.',see:'EG052-06',section:'Page 3, steps 4 to 5 · ten-minute drive and pending DTCs', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
+      {t: 'If the check engine light flashes or the engine shakes hard, stop in a safe place and stop the engine. Fuel that does not burn can overheat the converters. Do not park on dry grass or near other things that can burn.',see:'RM000000TL0006X',section:'Description and monitor strategy · flashing MIL', s: ['Combination meter', 'Exhaust catalytic converter']},
+      {t: 'Write down all codes, the pending codes and the freeze frame (the data that the computer kept at the moment of the fault) before you clear a code. If there are other codes than P0300 to P0308, find their cause first.',see:'RM000000TL0006X',section:'Inspection hints and step 1 · other codes first', s: ['Diagnostic connector (DLC3)', 'Engine ECU']},
+      {t: 'Look at the engine speed, the load and the temperature in the freeze frame. They show when the fault occurs, for example only with a cold engine. Look for a loose or cracked ventilation hose.',see:'RM000000TL0006X',section:'Steps 2 to 3 and step 4 hints · freeze frame and ventilation hose', s: ['Diagnostic connector (DLC3)', 'Ventilation hose', 'Ventilation valve'], v: ['Ventilation hose', 'Ventilation valve']},
+      {t: 'The driver\'s side is Bank 1. From the front it has the cylinders 1, 3, 5 and 7. The passenger\'s side is Bank 2, with 2, 4, 6 and 8. P0301 to P0308 give the number of the cylinder. P0300 means that the computer cannot name one cylinder.',see:'EW-2UZFEL-P2',section:'Sheet 1 · coil locations I1 to I8 from the front', s: ['Ignition coils', 'Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'If your scan tool shows a misfire count for each cylinder, clear the codes and read the counts at idle. Keep the truck in P with the wheels chocked and the brakes set. Stop if the light flashes or the engine shakes hard.',see:'RM000000TL0006X',section:'Step 4(c) to (f) · idle counts and confirmation pattern', s: ['Diagnostic connector (DLC3)', 'Combination meter']},
+      {t: 'If the fault comes only on the road, let the scan tool record while you drive, or take a second person who reads it. Never look at a scan tool while you drive.',see:'RM000000TL0006X',section:'Step 4(f) to (h) and hints · intermittent miss', s: ['Diagnostic connector (DLC3)', 'Combination meter']},
+      {t: 'Decide with the codes and the counts. If one or two cylinders misfire, go on with the next step. If three or more misfire, go to the step about air leaks and timing.',see:'RM000000TL0006X',section:'Step 4 result table · branches A and B', s: ['Ignition coils', 'Intake manifold'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'To confirm the cylinder, unplug its injector with the engine off, then start the engine for a moment. If the idle does not change, this cylinder does not work. Stop the engine and connect the injector again. This test can set a code for the injector.',see:'RM000000TL0006X',section:'Step 5(a) to (e), table and notice · stationary fuel cut', s: ['Fuel delivery pipe and injectors', 'Diagnostic connector (DLC3)'], v: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'Let the engine cool. Remove the plug of the cylinder with the steps of "Replace the spark plugs". Look for carbon, oil and cracks. The gap of a new plug is 1.1 mm (0.043 in). Replace a damaged or worn plug. Do not change the gap.',see:'RM000000TL0006X',section:'Step 6(a) to (d) · used gap and deposits', s: ['Spark plugs'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'Do the repair "Test for a spark". If there is no spark, try a good plug and then a good coil. If there is a spark, do the repair "Measure the compression" in the engine view. If the pressure is low, find the leak in the engine first.',see:'RM000000TL0006X',section:'Steps 7 to 9 · spark and compression branches', s: ['Ignition coils', 'Cylinder head'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'If the compression is good, connect all parts again and test the supply of the injector. Use the diagram, the terminals and the values of the 1999 wiring book and the 1999 repair manual. If there is no supply, look at the fuses EFI 20 A and AM2 30 A and at the wires.',see:'RM000000TL0006X',section:'Steps 10 to 11 · injector drive voltage and wiring', s: ['Fuel delivery pipe and injectors', 'Engine ECU'], v: ['Fuel delivery pipe and injectors']},
+      {t: 'With the key off and the injector unplugged, measure its resistance. Compare it with the value in the 1999 repair manual, and with the other injectors. A good resistance does not prove that the injector sprays well. A fuel injection shop can test the amount, the spray and leaks.',see:'RM000001EXY000X',section:'Injector resistance table · misfire step 12 for delivery', s: ['Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.74, 0.86]},
+      {t: 'If the injector is good, check the valve clearance of that cylinder with a cold engine. It must be 0.15 to 0.25 mm (0.006 to 0.010 in) at the intake valves and 0.25 to 0.35 mm (0.010 to 0.014 in) at the exhaust valves.',see:'RM000000SMC004X',section:'Step 13(a) to (c) · cold valve clearance', s: ['Cylinder head cover', 'Cylinder head'], 'eye': [-0.35, -0.74, 0.86]},
+      {t: 'If many cylinders misfire, look for air leaks at the intake duct, the vacuum hoses and the intake manifold. Have the timing marks checked with the figures in the 1999 repair manual. If the marks do not meet, do not turn the engine.',see:'RM000000TL0006X',section:'Steps 14 to 15 · vacuum leakage and timing marks', s: ['Intake air connector', 'Intake manifold', 'Timing belt'], 'eye': [-1, 0.07, 0.27]},
+      {t: 'Test the fuel pressure in the fuel view. Then compare the coolant temperature on the scan tool with the air temperature after the truck stood for a night. The two must be almost the same. If not, suspect the coolant sensor or its wires.',see:'RM000000TL0006X',section:'Steps 16 to 17 · fuel pressure and coolant temperature', s: ['Engine coolant temperature sensor', 'Fuel delivery pipe and injectors'], 'eye': [-0.35, 0.05, 1]},
+      {t: 'Read the air flow on the scan tool with a warm engine in P, at idle and at a higher steady speed. It must rise smoothly with the engine speed. Compare it with the values in the 1999 repair manual.',see:'RM000000TL0006X',section:'Step 18(d) to (e) · MAF conditions and readings', s: ['Air flow meter', 'Diagnostic connector (DLC3)'], v: ['Air flow meter']},
+      {t: 'After the repair, clear the codes and warm the engine up. Read the codes and the pending codes again. If the fault comes back, do not use the truck until you know the cause.',see:'RM000000TL0006X',section:'Confirmation driving pattern · record results before key-off', s: ['Diagnostic connector (DLC3)', 'Combination meter']}],
     'Replace the crankshaft position sensor': () => [
-      {t: 'Save codes and freeze frames, including engine speed. P0335 or P0339 can involve the C3 pickup, wiring or NE plate. Zero or unusually low scan RPM while the engine turns is a clue. Check for the EG052-06 hot restart case with P0335 or P1340 first.',see:'RM000000TCW00GX',section:'Inspection procedure hints · ENGINE SPD and freeze frame', s: ['Diagnostic connector (DLC3)', 'Crankshaft position sensor', 'Camshaft position sensor']},
-      {t: 'For access below, unload the vehicle on firm level ground, chock the wheels and turn height control off if fitted. Use Toyota’s lifting and support procedure, including the parking brake and transmission instructions for your lifting method. Never rely on a jack or AHC for support.',see:'RM0000018UP000X',section:'Steps 1 to 3 · loading, lift, jack and support points', s: ['Frame side rail L', 'Frame side rail R']},
-      {t: 'Switch off the ignition and lights. Disconnect and isolate the negative battery cable. Wait at least 90 seconds for the SRS reserve power to discharge.',see:'RM0000017FU001X',section:'Step 1 and caution · disconnect and wait at least 90 seconds', s: ['Battery']},
-      {t: 'Let the exhaust and engine cool. The front jacking point is on this cover. Confirm the truck rests on stands or a lift at Toyota’s specified points and the jack is clear before loosening the cover. Support the No.1 cover while removing its five bolts. Lower it with the small service covers attached. Confirm any nonstandard armor separately.',see:'RM0000018UP000X',section:'Step 3(g) · front jack point, then RM000000SLE004X step 3(a)', m: {'Engine under cover': [0, 0, -0.29], 'Engine under cover No.3': [0, 0, -0.29], 'Oil filter service cover': [0, 0, -0.29]}, o: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], 'eye': [0, 0.15, -1]},
-      {t: 'Find the pickup on the oil pump next to the crank pulley. Trace its harness up the LH front of the engine. Check clips, chafing and connector damage. Release the C3 lock and unplug by the housing.',see:'RM0000017FU001X',section:'Step 3(a) · unplug C3, shown on 2UZFEL-P1 sheet 1', s: ['Crankshaft position sensor', 'Crankshaft pulley', 'Engine wire'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'With C3 disconnected, measure across the two sensor terminals. The cold winding at approximately −10 to 50 °C should read 1,630 to 2,740 Ω. The hot range at approximately 50 to 100 °C is 2,065 to 3,225 Ω. Replace an out-of-range pickup.',see:'RM0000017FS001X',section:'Step 1(a) and notice · cold and hot resistance', s: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'If it passes, follow P0335/P0339 through the harness and installation checks. The signal pair is C3-1 to E7-21 and C3-2 to E7-20. Preserve polarity and shielding. Check for damage to the 34-tooth plate as directed. Opening the timing drive is a separate procedure.',see:'RM000000TCW00GX',section:'Wiring diagram and steps 2 to 4 · NE pair, mounting and signal plate', s: ['Crankshaft position sensor', 'Crankshaft position sensor rotor', 'Engine ECU'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'If replacement is indicated, clean away debris. Remove the single retaining bolt and withdraw the sensor without levering against the pulley or dropping dirt into the opening.',see:'RM0000017FU001X',section:'Step 3(b) · bolt and sensor', m: {'Crankshaft position sensor': [0, 0.12, -0.09]}, o: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'Check that the bore, mounting face and seal are clean and intact. Seat the pickup fully without forcing it. Tighten its one bolt to 6.5 N·m (57 in·lbf).',see:'RM0000017FR001X',section:'Step 1(a) · retaining bolt torque', s: ['Crankshaft position sensor'], r: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'Lock the C3 plug. Return the branch to its retainers and verify clearance from the crank pulley, drive belt, adjacent pipes and sharp edges.',see:'RM0000017FR001X',section:'Step 1(b) · reconnect C3', s: ['Crankshaft position sensor', 'Engine wire', 'Drive belt'], 'eye': [-0.72, 0.69, -0.88]},
-      {t: 'Support the No.1 main guard while starting its five original bolts by hand. Tighten all five to 29 N·m (21 ft·lbf) per the crank sensor and oil pump drawings. This value excludes the small access doors.',see:'RM0000018KE000X',section:'Component drawing · five No.1 under-cover bolts', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], 'eye': [0, 0.15, -1]},
-      {t: 'Remove tools and clear everyone from underneath. Lower the truck safely. With the ignition off, reconnect the negative cable and complete the applicable Toyota initialization checks. Restore settings and check the warning lamps. Restore height control at ground level as applicable.',see:'RM0000017FR001X',section:'Steps 2 to 4 · guard, battery and initialization', s: ['Battery', 'Combination meter']},
-      {t: 'Secure the truck in P with the parking brake applied. Start outdoors or with exhaust extraction. Check for normal scan RPM, warning lights and leaks. After recording results, clear codes as directed, confirm the repair and check pending codes. Follow the diagnostic tree for any recurrence.',see:'RM000000PDK00EX',section:'Steps 1 and 2 · record, clear and recheck codes', s: ['Diagnostic connector (DLC3)', 'Combination meter']}]
+      {t: 'Write down the codes and the freeze frame. P0335 and P0339 can come from the sensor, its wires or the toothed plate behind the crankshaft pulley. A sign of this fault: the scan tool shows an engine speed of zero while the starter turns the engine.',see:'RM000000TCW00GX',section:'Inspection procedure hints · ENGINE SPD and freeze frame', s: ['Diagnostic connector (DLC3)', 'Crankshaft position sensor', 'Camshaft position sensor']},
+      {t: 'Unload the truck and park it on firm, level ground. Chock the wheels. Raise the truck and put it on stands at the support points that Toyota gives. Never go under a truck that only a jack holds.',see:'RM0000018UP000X',section:'Steps 1 to 3 · loading, lift, jack and support points', s: ['Frame side rail L', 'Frame side rail R']},
+      {t: 'Turn off the key and the lights. Disconnect the negative battery cable and keep it away from the battery.',see:'RM0000017FU001X',section:'Step 1 and caution · disconnect and wait at least 90 seconds', s: ['Battery']},
+      {t: 'Let the engine and the exhaust cool. Make sure that the jack does not touch the under cover. Support the No. 1 under cover, remove its bolts and lower it with the two small covers on it. An aftermarket skid plate comes off in another way.',see:'RM0000018UP000X',section:'Step 3(g) · front jack point, then RM000000SLE004X step 3(a)', m: {'Engine under cover': [0, 0, -0.29], 'Engine under cover No.3': [0, 0, -0.29], 'Oil filter service cover': [0, 0, -0.29]}, o: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], 'eye': [0, 0.15, -1]},
+      {t: 'Find the sensor next to the crankshaft pulley. Follow its wire up the front of the engine. Look for damage and for places where the wire rubs. Release the lock and unplug the sensor.',see:'RM0000017FU001X',section:'Step 3(a) · unplug C3, shown on 2UZFEL-P1 sheet 1', s: ['Crankshaft position sensor', 'Crankshaft pulley', 'Engine wire'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'Measure the resistance between the terminals of the unplugged sensor. Compare it with the values for a cold and a hot sensor in the 1999 repair manual. Replace the sensor if the reading is outside the range.',see:'RM0000017FS001X',section:'Step 1(a) and notice · cold and hot resistance', s: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'If the sensor is good, test its wires to the engine computer with the 1999 wiring book. Look at the teeth of the plate behind the pulley. To replace the plate you must open the timing belt covers, and this manual has no steps for that.',see:'RM000000TCW00GX',section:'Wiring diagram and steps 2 to 4 · NE pair, mounting and signal plate', s: ['Crankshaft position sensor', 'Crankshaft position sensor rotor', 'Engine ECU'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'To replace the sensor, clean the area around it first. Remove its bolt and pull the sensor straight out. Do not use the pulley as a support for a lever, and keep dirt out of the hole.',see:'RM0000017FU001X',section:'Step 3(b) · bolt and sensor', m: {'Crankshaft position sensor': [0, 0.12, -0.09]}, o: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'Check that the hole, the contact face and the seal are clean and not damaged. Push the new sensor in fully without force. Tighten its bolt to the torque in the 1999 repair manual.',see:'RM0000017FR001X',section:'Step 1(a) · retaining bolt torque', s: ['Crankshaft position sensor'], r: ['Crankshaft position sensor'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'Connect the sensor and check the lock. Put the wire back in its clips, away from the pulley, the drive belt, the pipes and sharp edges.',see:'RM0000017FR001X',section:'Step 1(b) · reconnect C3', s: ['Crankshaft position sensor', 'Engine wire', 'Drive belt'], 'eye': [-0.72, 0.69, -0.88]},
+      {t: 'Support the No. 1 under cover and start all its bolts by hand. Tighten them to the torque in the 1999 repair manual.',see:'RM0000018KE000X',section:'Component drawing · five No.1 under-cover bolts', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], 'eye': [0, 0.15, -1]},
+      {t: 'Take all tools out, get everyone out from under the truck and lower it. With the key off, connect the negative battery cable. Set the clock and the radio again and look at the warning lights.',see:'RM0000017FR001X',section:'Steps 2 to 4 · guard, battery and initialization', s: ['Battery', 'Combination meter']},
+      {t: 'Keep the truck in P with the parking brake set. Work outdoors or with an exhaust fan. Start the engine. Check the engine speed on the scan tool, the warning lights and leaks. Clear the codes and look for codes that come back.',see:'RM000000PDK00EX',section:'Steps 1 and 2 · record, clear and recheck codes', s: ['Diagnostic connector (DLC3)', 'Combination meter']}]
   },
   SYM: {
-    'The engine turns but does not start': ['First check for leaks and the immobilizer indicator. Do not keep cranking. Record all codes and freeze frames.', 'Check for an ignition-on lamp test and ECM communication. If either is missing, follow ECM and MIL power checks.', 'For P0335 or P1340 with hot restart difficulty, check Toyota EG052-06 and the C31 procedure. Look for cranking RPM and inspect NE, G2 and VVT signals where indicated. Verify spark only with the safety setup in “Test for a spark”.', 'Check pump command and injector feed. A silent pump with the key ON alone does not diagnose failure. Do not open a pressurized line on an engine that cannot run to a stall.'],
-    'The idle is rough': ['A flashing check-engine light or severe shaking calls for immediate shutdown once safe. Check misfire counts and other codes first.', 'Follow “Find a misfire”. Inspect the PCV hose and duct, then take the branch for the counted cylinders.'],
-    'The idle goes up and down': ['Read P0505, mixture, throttle, temperature and airflow codes. Look for air leaks, contamination and poor electrical connections.', 'The electronic throttle controls idle. Keep hands clear and follow Toyota’s throttle procedure without forcing the plate.'],
-    'The engine has little power and the check light is on': ['Stop safely and read codes. Check electronic throttle, pedal, air injection and ignition fail-safe conditions. The vehicle can lose throttle response.', 'Check both signal channels and their supplies. Never force a powered throttle or substitute a motor supply.'],
-    'It uses too much fuel': ['Stop immediately for fuel odor or leakage. Otherwise compare both banks’ fuel trims and check coolant temperature before and after warm-up.', 'Inspect airflow, upstream A/F and downstream oxygen data. Check for intake or exhaust leaks before replacing a sensor.'],
-    'The engine knocks when you accelerate': ['Back off the accelerator and stop safely if knocking persists or temperature rises. Check oil level, coolant condition and the owner’s fuel recommendation.', 'P0327, P0328, P0332 and P0333 identify knock sensor circuit faults. Inspect wiring and the valley sub-harness. A knock code alone cannot diagnose combustion knock.']
+    'The engine turns but does not start': ['Try another key: the truck has an immobilizer, and a broken key does not start the engine. Look at the fuel gauge.', 'If you turned the engine many times, it can be flooded. Hold the pedal down and keep the key at START for 15 seconds. Release both, then start with your foot off the pedal. If it does not start, wait a few minutes before you try again.', 'Check that the plugs of the coils and the sensors are tight. Read all codes. Look at the engine speed on a scan tool while the starter turns the engine. If it stays at zero, suspect the crankshaft sensor.', 'Use the safe setup in "Test for a spark". If there is a spark, test the fuel pressure in the fuel view.'],
+    'The idle is rough': ['If the check engine light flashes or the engine shakes hard, stop the engine as soon as it is safe. Read the codes first.', 'Do the repair "Find a misfire". Look at the ventilation hose and the intake duct.'],
+    'The idle goes up and down': ['Read the codes. Look for air leaks at the intake duct and the vacuum hoses, for dirt in the throttle body and for loose plugs.', 'The engine computer sets the idle with the electronic throttle. Keep your fingers out of the throttle body, and never push the plate with force.'],
+    'The engine has little power and the check light is on': ['Stop in a safe place and read the codes. A fault of the electronic throttle can limit the engine.', 'Look at the fuse THROTTLE 15 A. Look at the pedal cable and at the plugs of the throttle body. Never give power to the throttle motor from the battery.'],
+    'It uses too much fuel': ['If you smell fuel or see a leak, stop the engine at once.', 'Check the tire pressure and the engine air filter. Compare the coolant temperature on a scan tool before and after the engine warms up.', 'Compare the fuel trims of both banks (the fuel that the computer adds or takes away). Look for leaks at the intake and the exhaust before you replace an oxygen sensor.'],
+    'The engine knocks when you accelerate': ['A light knock for a short time when you accelerate or drive up a hill is normal. Toyota asks for 91 octane. A lower octane can make the engine knock.', 'If it knocks hard, or if it knocks at a steady speed on a level road, stop and have the engine checked. Look at the oil level and the temperature gauge.', 'P0327, P0328, P0332 and P0333 name a fault in the circuit of a knock sensor. They do not prove that the engine knocks.']
   },
   CODE: {
-    P0031: 'Bank 1 (left) upstream A/F heater circuit low. Check the relay, feed, heater and control.',
-    P0032: 'Bank 1 (left) upstream A/F heater circuit high. Check for excess current or a short.',
-    P0037: 'Bank 1 (left) downstream oxygen heater circuit low. Check power, heater and control wiring.',
-    P0038: 'Bank 1 (left) downstream oxygen heater circuit high. Check for excess current or a short.',
-    P0051: 'Bank 2 (right) upstream A/F heater circuit low. Check the relay, feed, heater and control.',
-    P0052: 'Bank 2 (right) upstream A/F heater circuit high. Check for excess current or a short.',
-    P0057: 'Bank 2 (right) downstream oxygen heater circuit low. Check power, heater and control wiring.',
-    P0058: 'Bank 2 (right) downstream oxygen heater circuit high. Check for excess current or a short.',
-    P0100: 'Airflow meter circuit. Test its +B supply, E2G ground and VG signal.',
-    P0101: 'Airflow performance disagrees with engine conditions. Check ducting, restrictions and live data.',
-    P0102: 'Low VG signal. Check meter power, ground, signal continuity and the connector.',
-    P0103: 'High VG signal. Check E2G continuity and the signal circuit for a short to power.',
-    P0110: 'Intake air temperature circuit in the airflow meter. Check THA and E2.',
-    P0112: 'Intake air temperature circuit low. Inspect for a short and compare cold readings.',
-    P0113: 'Intake air temperature circuit high. Check for an open or loose connector.',
-    P0120: 'Throttle sensor A circuit. Compare both throttle signals and the reference supply.',
-    P0121: 'Throttle sensor range or performance. Compare VTA1 and VTA2.',
-    P0122: 'Throttle sensor A low. Check VTA1, VC and E2.',
-    P0123: 'Throttle sensor A high. Check VTA1 and the return circuit.',
-    P0136: 'Bank 1 (left) downstream oxygen sensor circuit. Check response, leaks and associated codes.',
-    P0137: 'Bank 1 (left) downstream oxygen sensor voltage low. Confirm mixture and check signal and return.',
-    P0138: 'Bank 1 (left) downstream oxygen sensor voltage high. Confirm mixture and check signal and return.',
-    P0156: 'Bank 2 (right) downstream oxygen sensor circuit. Check response, leaks and associated codes.',
-    P0157: 'Bank 2 (right) downstream oxygen sensor voltage low. Confirm mixture and check signal and return.',
-    P0158: 'Bank 2 (right) downstream oxygen sensor voltage high. Confirm mixture and check signal and return.',
-    P0220: 'Throttle sensor B circuit. Compare VTA2 to VTA1.',
-    P0222: 'Throttle sensor B low. Check VTA2, VC and E2.',
-    P0223: 'Throttle sensor B high. Check VTA2 and the return circuit.',
-    P0300: 'Random or multiple misfire. Check counts, fuel and intake. High-speed misses may set only P0300.',
-    P0301: 'Cylinder 1 (left, position 1 from front) misfire. Follow the spark, compression and injector branch.',
-    P0302: 'Cylinder 2 (right, position 1 from front) misfire. Follow the spark, compression and injector branch.',
-    P0303: 'Cylinder 3 (left, position 2 from front) misfire. Follow the spark, compression and injector branch.',
-    P0304: 'Cylinder 4 (right, position 2 from front) misfire. Follow the spark, compression and injector branch.',
-    P0305: 'Cylinder 5 (left, position 3 from front) misfire. Follow the spark, compression and injector branch.',
-    P0306: 'Cylinder 6 (right, position 3 from front) misfire. Follow the spark, compression and injector branch.',
-    P0307: 'Cylinder 7 (left, position 4 from front) misfire. Follow the spark, compression and injector branch.',
-    P0308: 'Cylinder 8 (right, position 4 from front) misfire. Follow the spark, compression and injector branch.',
-    P0327: 'Bank 1 (left) knock sensor low input. Check connector, sub-harness and sensor.',
-    P0328: 'Bank 1 (left) knock sensor high input. Check connector, sub-harness and sensor.',
-    P0332: 'Bank 2 (right) knock sensor low input. Check connector, sub-harness and sensor.',
-    P0333: 'Bank 2 (right) knock sensor high input. Check connector, sub-harness and sensor.',
-    P0335: 'Crank signal NE missing or abnormal. With hot restart difficulty see EG052-06 and C31. Otherwise check scan RPM, pickup, rotor and wiring.',
-    P0339: 'Intermittent NE signal. Inspect the harness and confirm the waveform.',
-    P0340: 'Bank 1 (left) VVT pickup C34. Check the plug latch, signal, wiring and belt timing.',
-    P0341: 'Bank 1 (left) VVT pickup range or pulse-count fault. Inspect the circuit, rotor and timing.',
-    P0345: 'Bank 2 (right) VVT pickup C35. Check the plug latch, signal, wiring and belt timing.',
-    P0346: 'Bank 2 (right) VVT pickup range or pulse-count fault. Inspect the circuit, rotor and timing.',
-    P0351: 'Cylinder 1 (left, position 1 from front) ignition circuit. Check coil feed and ground, IGT1 and shared IGF1 feedback.',
-    P0352: 'Cylinder 2 (right, position 1 from front) ignition circuit. Check coil feed and ground, IGT2 and shared IGF2 feedback.',
-    P0353: 'Cylinder 3 (left, position 2 from front) ignition circuit. Check coil feed and ground, IGT3 and shared IGF2 feedback.',
-    P0354: 'Cylinder 4 (right, position 2 from front) ignition circuit. Check coil feed and ground, IGT4 and shared IGF1 feedback.',
-    P0355: 'Cylinder 5 (left, position 3 from front) ignition circuit. Check coil feed and ground, IGT5 and shared IGF2 feedback.',
-    P0356: 'Cylinder 6 (right, position 3 from front) ignition circuit. Check coil feed and ground, IGT6 and shared IGF1 feedback.',
-    P0357: 'Cylinder 7 (left, position 4 from front) ignition circuit. Check coil feed and ground, IGT7 and shared IGF1 feedback.',
-    P0358: 'Cylinder 8 (right, position 4 from front) ignition circuit. Check coil feed and ground, IGT8 and shared IGF2 feedback.',
-    P0420: 'Bank 1 (left) catalyst efficiency below threshold. Check misfire, exhaust leakage and both sensors using the Exhaust procedure.',
-    P0430: 'Bank 2 (right) catalyst efficiency below threshold. Check misfire, exhaust leakage and both sensors using the Exhaust procedure.',
-    P0500: 'Missing vehicle speed input. Compare meter and scan data. See Transmission wiring, V2 → C15-15 → C15-16 → ECM E8-8. The SFI description instead mentions wheel speed. Confirm the installed circuit before testing.',
-    P0504: 'Brake-switch signal disagreement. Check stop lamps, STOP fuse, switch adjustment and complementary STP and ST1− signals.',
-    P0505: 'Idle control malfunction. Inspect intake leaks, electronic throttle and PCV system.',
-    P0560: 'ECM backup power loss. Check battery, EFI OR ECD No. 1 fuse and unswitched BATT at E9-3.',
-    P0604: 'ECM RAM self-test fault. Save data, confirm power and follow the repeat-code test.',
-    P0606: 'ECM processor monitor. Resolve accompanying P0136 to P0138 or P0156 to P0158 by the oxygen-sensor branch before condemning the ECM.',
-    P0607: 'ECM performance self-test. The cruise cancel monitor can set this code without a warning lamp. Follow the repeat-code procedure.',
-    P0617: 'Starter relay circuit high. With normal cranking, compare STA and STSW. For no crank, use the starting circuit first.',
-    P0630: 'ECM VIN missing or incorrect. Verify vehicle identity and follow Toyota registration procedures.',
-    P0657: 'Actuator supply self-test. Verify the throttle actuator supply and repeat-code procedure.',
-    P1340: 'LH powered cam sensor C31. Check EG052-06 for hot restart trouble. Verify the supply and compare G2 to the P1340 trace.',
-    P1341: 'Left powered cam sensor G2 malfunction. Check C31 and the LH drive gear.',
-    P2102: 'Throttle actuator motor circuit low. Check for an open M+ or M− path.',
-    P2103: 'Throttle actuator motor circuit high. Inspect for a short or excessive current.',
-    P2111: 'Throttle appears stuck open. Test actuator, sensor data and obstruction with power isolated.',
-    P2112: 'Throttle appears stuck closed. Check movement by the service procedure and inspect the motor circuit.',
-    P2118: 'Throttle actuator supply or range fault. Check ETCS fuse and +BM voltage at the ECM.',
-    P2119: 'Actual throttle operation differs from the command. Check for sticking and signal faults.',
-    P2120: 'Pedal sensor D circuit. Check the VPA channel and supply.',
-    P2121: 'Pedal sensor D range or performance. Compare both pedal signals.',
-    P2122: 'Pedal sensor D input low. Check VPA and its reference feed.',
-    P2123: 'Pedal sensor D input high. Check VPA and its return path.',
-    P2125: 'Pedal sensor E circuit. Check the VPA2 channel and supply.',
-    P2127: 'Pedal sensor E input low. Check VPA2 and its reference feed.',
-    P2128: 'Pedal sensor E input high. Check VPA2 and its return path.',
-    P2135: 'Throttle readings A and B disagree. Check for coupled signals and reference faults.',
-    P2138: 'Pedal sensor channels D and E disagree. Check both circuits and their supplies.',
-    P2195: 'Bank 1 (left) upstream A/F indication stuck lean. Compare trims and downstream response before condemning the sensor.',
-    P2196: 'Bank 1 (left) upstream A/F indication stuck rich. Check actual mixture, injection and sensor response.',
-    P2197: 'Bank 2 (right) upstream A/F indication stuck lean. Compare trims and downstream response before condemning the sensor.',
-    P2198: 'Bank 2 (right) upstream A/F indication stuck rich. Check actual mixture, injection and sensor response.',
-    P2238: 'Bank 1 (left) upstream A/F pump-current circuit low. Check both signal wires.',
-    P2239: 'Bank 1 (left) upstream A/F pump-current circuit high. Check both signal wires.',
-    P2241: 'Bank 2 (right) upstream A/F pump-current circuit low. Check both signal wires.',
-    P2242: 'Bank 2 (right) upstream A/F pump-current circuit high. Check both signal wires.',
-    P2252: 'Bank 1 (left) upstream A/F reference ground circuit low. Check the paired wiring and connector.',
-    P2253: 'Bank 1 (left) upstream A/F reference ground circuit high. Check the paired wiring and connector.',
-    P2255: 'Bank 2 (right) upstream A/F reference ground circuit low. Check the paired wiring and connector.',
-    P2256: 'Bank 2 (right) upstream A/F reference ground circuit high. Check the paired wiring and connector.',
-    P2A00: 'Bank 1 (left) upstream A/F sensor responds slowly. Check mixture, leaks and response before replacement.',
-    P2A03: 'Bank 2 (right) upstream A/F sensor responds slowly. Check mixture, leaks and response before replacement.'
+    P0100: 'The circuit of the air flow meter has a fault.',
+    P0101: 'The air flow does not fit the engine speed and the load. Look at the intake duct and the air filter.',
+    P0102: 'The signal of the air flow meter is low. Look at its plug and its power.',
+    P0103: 'The signal of the air flow meter is high. Look at its ground and its wires.',
+    P0110: 'The circuit of the intake air temperature sensor has a fault.',
+    P0112: 'The signal of the intake air temperature sensor is low. Look for a short circuit.',
+    P0113: 'The signal of the intake air temperature sensor is high. Look for a loose plug or an open wire.',
+    P0120: 'The circuit of throttle sensor A has a fault.',
+    P0121: 'The signal of throttle sensor A is out of range or not plausible.',
+    P0122: 'The signal of throttle sensor A is low.',
+    P0123: 'The signal of throttle sensor A is high.',
+    P0136: 'The circuit of the oxygen sensor behind the converter has a fault, Bank 1 (left).',
+    P0137: 'The voltage of the oxygen sensor behind the converter is low, Bank 1 (left). Look for an exhaust leak first.',
+    P0138: 'The voltage of the oxygen sensor behind the converter is high, Bank 1 (left).',
+    P0156: 'The circuit of the oxygen sensor behind the converter has a fault, Bank 2 (right).',
+    P0157: 'The voltage of the oxygen sensor behind the converter is low, Bank 2 (right). Look for an exhaust leak first.',
+    P0158: 'The voltage of the oxygen sensor behind the converter is high, Bank 2 (right).',
+    P0220: 'The circuit of throttle sensor B has a fault.',
+    P0222: 'The signal of throttle sensor B is low.',
+    P0223: 'The signal of throttle sensor B is high.',
+    P0300: 'More than one cylinder misfires, or the computer cannot name one. Do the repair "Find a misfire".',
+    P0301: 'Cylinder 1 misfires (left bank, number 1 from the front). Do the repair "Find a misfire".',
+    P0302: 'Cylinder 2 misfires (right bank, number 1 from the front). Do the repair "Find a misfire".',
+    P0303: 'Cylinder 3 misfires (left bank, number 2 from the front). Do the repair "Find a misfire".',
+    P0304: 'Cylinder 4 misfires (right bank, number 2 from the front). Do the repair "Find a misfire".',
+    P0305: 'Cylinder 5 misfires (left bank, number 3 from the front). Do the repair "Find a misfire".',
+    P0306: 'Cylinder 6 misfires (right bank, number 3 from the front). Do the repair "Find a misfire".',
+    P0307: 'Cylinder 7 misfires (left bank, number 4 from the front). Do the repair "Find a misfire".',
+    P0308: 'Cylinder 8 misfires (right bank, number 4 from the front). Do the repair "Find a misfire".',
+    P0327: 'The signal of the knock sensor is low, Bank 1 (left). Look at the plug and the wire between the heads.',
+    P0328: 'The signal of the knock sensor is high, Bank 1 (left). Look at the plug and the wire between the heads.',
+    P0332: 'The signal of the knock sensor is low, Bank 2 (right). Look at the plug and the wire between the heads.',
+    P0333: 'The signal of the knock sensor is high, Bank 2 (right). Look at the plug and the wire between the heads.',
+    P0335: 'The circuit of the crankshaft sensor has a fault. See "Replace the crankshaft position sensor".',
+    P0339: 'The signal of the crankshaft sensor comes and goes. Look at the plug and the wire first.',
+    P0340: 'The circuit of the camshaft sensor has a fault. Look at its plug and its wire.',
+    P0341: 'The signal of the camshaft sensor does not fit the signal of the crankshaft sensor. Have the timing marks checked.',
+    P0420: 'The converter of Bank 1 (left) works too weakly. Find misfires and exhaust leaks first.',
+    P0430: 'The converter of Bank 2 (right) works too weakly. Find misfires and exhaust leaks first.',
+    P0500: 'The engine computer gets no signal of the road speed. Look whether the speedometer works.',
+    P0505: 'The computer cannot hold the idle speed. Look for air leaks and for dirt in the throttle body.',
+    P0560: 'The supply voltage of the computer has a fault. Look at the battery and its cables, then at the fuse EFI 20 A.',
+    P0604: 'The memory of the engine computer failed its own test. Check its power and its grounds first.',
+    P0606: 'The processor of the engine computer failed its own test. Check its power and its grounds first.'
   },
   CP: {
-    P0031: 'Air-fuel ratio sensor L',
-    P0032: 'Air-fuel ratio sensor L',
-    P0037: 'Oxygen sensor, between catalyst bricks L',
-    P0038: 'Oxygen sensor, between catalyst bricks L',
-    P0051: 'Air-fuel ratio sensor R',
-    P0052: 'Air-fuel ratio sensor R',
-    P0057: 'Oxygen sensor, between catalyst bricks R',
-    P0058: 'Oxygen sensor, between catalyst bricks R',
     P0100: 'Air flow meter',
     P0101: 'Air flow meter',
     P0102: 'Air flow meter',
     P0103: 'Air flow meter',
-    P0110: 'Air flow meter',
-    P0112: 'Air flow meter',
-    P0113: 'Air flow meter',
     P0120: 'Throttle body',
     P0121: 'Throttle body',
     P0122: 'Throttle body',
@@ -28009,67 +27681,20 @@ VW.ign = plain({
     P0333: 'Knock sensor R',
     P0335: 'Crankshaft position sensor',
     P0339: 'Crankshaft position sensor',
-    P0340: 'VVT sensor L',
-    P0341: 'VVT sensor L',
-    P0345: 'VVT sensor R',
-    P0346: 'VVT sensor R',
-    P0351: 'Ignition coils L',
-    P0352: 'Ignition coils R',
-    P0353: 'Ignition coils L',
-    P0354: 'Ignition coils R',
-    P0355: 'Ignition coils L',
-    P0356: 'Ignition coils R',
-    P0357: 'Ignition coils L',
-    P0358: 'Ignition coils R',
+    P0340: 'Camshaft position sensor',
+    P0341: 'Camshaft position sensor',
     P0420: 'Exhaust catalytic converter L',
     P0430: 'Exhaust catalytic converter R',
     P0500: 'Combination meter',
-    P0504: 'Stop light switch',
     P0505: 'Throttle body',
     P0560: 'Engine ECU',
     P0604: 'Engine ECU',
-    P0606: 'Engine ECU',
-    P0607: 'Engine ECU',
-    P0617: 'Starter relay',
-    P0630: 'Engine ECU',
-    P0657: 'Engine ECU',
-    P1340: 'Camshaft position sensor',
-    P1341: 'Camshaft position sensor',
-    P2102: 'Throttle body',
-    P2103: 'Throttle body',
-    P2111: 'Throttle body',
-    P2112: 'Throttle body',
-    P2118: 'Throttle body',
-    P2119: 'Throttle body',
-    P2120: 'Accelerator pedal with position sensor',
-    P2121: 'Accelerator pedal with position sensor',
-    P2122: 'Accelerator pedal with position sensor',
-    P2123: 'Accelerator pedal with position sensor',
-    P2125: 'Accelerator pedal with position sensor',
-    P2127: 'Accelerator pedal with position sensor',
-    P2128: 'Accelerator pedal with position sensor',
-    P2135: 'Throttle body',
-    P2138: 'Accelerator pedal with position sensor',
-    P2195: 'Air-fuel ratio sensor L',
-    P2196: 'Air-fuel ratio sensor L',
-    P2197: 'Air-fuel ratio sensor R',
-    P2198: 'Air-fuel ratio sensor R',
-    P2238: 'Air-fuel ratio sensor L',
-    P2239: 'Air-fuel ratio sensor L',
-    P2241: 'Air-fuel ratio sensor R',
-    P2242: 'Air-fuel ratio sensor R',
-    P2252: 'Air-fuel ratio sensor L',
-    P2253: 'Air-fuel ratio sensor L',
-    P2255: 'Air-fuel ratio sensor R',
-    P2256: 'Air-fuel ratio sensor R',
-    P2A00: 'Air-fuel ratio sensor L',
-    P2A03: 'Air-fuel ratio sensor R'
+    P0606: 'Engine ECU'
   },
-  src: `<section><details><summary>Sources and limits</summary><p>U.S. 2006 VVT-i engine. Toyota NCF275U p. 42 gives the firing order. Wiring manual EM0011U, Ignition sheets 1 to 2 and Engine Control sheets 6 to 9, identifies the two shared IGF groups and the IG2 feeds. The moving dots show firing sequence only. One side of the 3D model selects four coils as a group.</p>
-<p>The 2006 Land Cruiser Scheduled Maintenance Guide lists plug replacement at 120,000 miles or 144 months. The 2006 owner’s manual pp. 231 and 341 calls for iridium and no gap adjustment. Use the explicit new and used limits in the ignition inspection. For coil bolts use inch-pounds as printed in the installation procedure.</p>
-<p>The ignition overview gives incompatible spark-test duration and pickup readings. The P0300 procedure independently confirms a two-second maximum. Use the specific NE, VVT and powered G2 tests and the cranking-hold warning on p. 252 of the owner’s manual. Check the VVT-i, cooling, air injection, exhaust, fuel and starting views for related codes.</p>
-<p>Toyota EG052-06 calls P1340 Bank 1 Sensor 1. The 2006 diagnostic title calls it Sensor 2. Identify the powered C31 by the G2 circuit and LH pulley location. Use EM0011U Engine Control sheets 7, 9 and 10 to distinguish C3, C31, C34 and C35. A <a href="https://forum.ih8mud.com/threads/p0345-camshaft-position-sensor-a-circuit-bank-2.1344099/" target="_blank" rel="noopener noreferrer">2006 LX470 owner on IH8MUD</a> traced P0345 to a loose RH VVT pickup plug after replacing the front sensor. That example illustrates why connector identification matters.</p><p>P0500 has a source conflict. Toyota EM0011U, ECT sheets 5 to 6, shows the speedometer sender V2 and combination meter on this U.S. truck. The diagnostic introduction describes a skid ECU source. Both agree on the meter-to-ECM SPD line.</p>
-<p>Verify replacement fitment by VIN. Catalog cross-checks include the <a href="https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-crankshaft_position_sensor.html" target="_blank" rel="noopener noreferrer">crank pickup</a>, <a href="https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-camshaft_position_sensor.html" target="_blank" rel="noopener noreferrer">cam and VVT sensors</a>, <a href="https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-knock_sensor.html" target="_blank" rel="noopener noreferrer">knock sensor</a>, <a href="https://www.toyotapartsdeal.com/parts-list/2006-toyota-land_cruiser/engine_fuel_tool/air_cleaner.html" target="_blank" rel="noopener noreferrer">airflow meter</a> and <a href="https://www.toyotapartsdeal.com/parts-list/2006-toyota-land_cruiser/engine_fuel_tool/ignition_coil_spark_plug_glow_plug.html" target="_blank" rel="noopener noreferrer">coils and plugs</a>.</p><ul><li>Early production DTC index and fail-safe chart · RM000000SXM005X, RM000000SXT007X</li><li>Spark plugs, coils, spark limits and service data · RM0000017P7001X, RM0000017P6001X, RM0000017P3001X, RM0000019ZO000X, RM0000019ZP000X, RM000001EXY000X, RM0000019V3000X</li><li>Power, ECM terminals, MIL and starter hold · RM000000SXP005X, RM000000TMR007X, RM000001D6V000X, RM000000TMT008X, RM000000WRO004X</li><li>Cylinder misfire and ignition feedback · RM000000TL0006X, RM000000TCY005X</li><li>Crank, VVT, cam and knock tests · RM0000019J3000X, RM0000017FS001X, RM000000TCW00GX, RM000000YE1005X, RM000000TMH005X, RM000000SVT007X, RM0000017G5001X, RM0000017G4001X</li><li>Airflow and intake temperature · RM000000YDP008X, RM000000UBW004X, RM000000UBX008X, RM0000017FG001X</li><li>Throttle, pedal and idle control · RM000000UII008X, RM000000UIH006X, RM000000T8M00HX, RM000000PFU00GX, RM000000PFV00HX, RM000000PFW00HX, RM000000PFX00HX, RM000000PFY00DX, RM000000PFZ00DX, RM0000017G0001X</li><li>Sensor heaters, air-fuel sensors and catalysts · RM000000WC100EX, RM000000PFA00EX, RM000000WBY00BX, RM000000WC400FX, RM000000XOK00FX, RM000000WC200EX, RM000000WC000CX</li><li>Speed, stop switch, memory and actuator supply · RM000000O66004X, RM000001ACC000X, RM000000T8O008X, RM000000T8P00HX, RM000002KQO02DX, RM000002I3S036X, RM000002I3T019X, RM000000TA000DX, RM000000TA1007X, RM000002I3U02UX</li></ul></details></section>`
+  src: `<section><details><summary>Sources and limits</summary><p>The spark plugs, the gap, the fuses, the fuel, the start with the key and the start of a flooded engine come from Toyota's 1999 owner's manual, OM60850U, pages 96, 168, 181, 182, 217 and 242 to 246. The 90,000 miles for the plugs come from Toyota's 1999 scheduled maintenance guide. The heated oxygen sensors, two on each bank, are in the <a href="https://ww2.arb.ca.gov/sites/default/files/classic/msprog/onroad/cert/pcldtmdv/1999/toyota_mdv_a0140356_4d7_l1.pdf" target="_blank" rel="noopener noreferrer">California certificate for the 1999 engine</a>, A-14-356. The firing order and the numbers of the cylinders come from a <a href="https://rerev.com/firing-orders/toyota/4-7l/" target="_blank" rel="noopener noreferrer">guide to Toyota's 4.7 L V8</a>.</p>
+<p>The owner's manual names the electronic throttle. That a cable runs from the pedal to a sensor at the throttle body comes from <a href="https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/" target="_blank" rel="noopener noreferrer">owners on IH8MUD</a>. No Toyota book confirmed it here.</p>
+<p>The texts of the trouble codes give the general meaning of each OBD-II number. A 1999 engine computer does not have to set each of them. The 1999 repair manual (RM661U) has the list for this engine.</p>
+<p>Nobody compared the repair steps with the 1999 repair manual yet. Where a step needs a torque, a resistance or a voltage that no 1999 source here gives, it sends you to that book. The moving dots show the firing order only. One side of the 3D model selects four coils as a group.</p></details></section>`
 });
 // ---- starting and charging: battery, starter, relay, alternator. The wire paths come from the wiring data
 const wpath = (...q) => {
@@ -28427,10 +28052,7 @@ function liftAt(n, ex, angle, advance=EC.va) {
   const x=Math.cos((u-p.span/2)*Math.PI/360)-p.off;
   return Math.max(0,p.gain*(x>p.ramp ? x-.5*p.ramp : .5*x*x/p.ramp)-p.lash);
 }
-function setAdvance(a) {
-  EC.va=a;
-  if ($('eva')) { $('eva').value=a; $('evv').textContent=a+'°'; }
-}
+function setAdvance(a) { EC.va=a; }   // only the VVT-i view moves the intake camshafts. Here the value stays 0
 function throttlePose(open) {
   for (const p of find('Throttle valve')) {
     if (!p.q0 && !open) continue;
@@ -28503,7 +28125,7 @@ function crankTo(th, camAngle=th, rolling=false) {
   place(); crankText();
 }
 function crankText() {
-  if (!$('ek')) return; const th = EC.th; $('ek').value = Math.round(th); $('ekv').textContent = Math.round(th)+'°'+(th===675?' · 45° BTDC'+(EC.camAngle===0?' · cam marks aligned':''):th===0?' · No. 1 TDC':''); const f = Object.entries(EC.fire).sort((a, b) => a[1]-b[1]), ph = f.map(([n]) => phaseAt(+n, th)), key = ph.join(''); if (key === EC.last) return; EC.last = key;
+  if (!$('ek')) return; const th = EC.th; $('ek').value = Math.round(th); $('ekv').textContent = Math.round(th)+'°'+(th===0?' · No. 1 TDC':''); const f = Object.entries(EC.fire).sort((a, b) => a[1]-b[1]), ph = f.map(([n]) => phaseAt(+n, th)), key = ph.join(''); if (key === EC.last) return; EC.last = key;
   $('ekt').innerHTML = f.map(([n], i) => `<tr><td>${n}</td><td><span class="ph p${ph[i]}">${PHASE[ph[i]]}</span></td><td>${['The burning gas pushes the piston down.', 'The exhaust valves are open.', 'The intake valves are open.', 'All 4 valves close, and the piston goes up.'][ph[i]]}</td></tr>`).join(''); VW.eng.tints();
 }
 const crankPlay = on => {
@@ -28518,18 +28140,18 @@ const crankPlay = on => {
   }
 };
 VW.eng = plain({
-  n: 'Engine, oil and timing belt', h: 'How the engine works inside', i: 'The 2UZ-FE is a 4.7 liter V8. Each cylinder has 4 strokes: intake, compression, power and exhaust. These take 2 turns of the crankshaft. A toothed belt turns the intake camshafts at half the speed of the crankshaft, and a gear on each one turns the exhaust camshaft. The valves then open at the correct time. A pump sends oil to all moving parts.',
+  n: 'Engine, oil and timing belt', h: 'How the engine works inside', i: 'The 2UZ-FE is a 4.7 liter V8. Each cylinder has 4 strokes: intake, compression, power and exhaust. These take 2 turns of the crankshaft. A toothed belt turns the intake camshafts at half the speed of the crankshaft, and a gear on each one turns the exhaust camshaft. The camshafts keep one fixed position to the crankshaft at all engine speeds. A pump sends oil to all moving parts.',
   key: [['--hi', 'Power stroke'], ['#8a969c', 'Exhaust stroke'], ['--lo', 'Intake stroke'], ['--md', 'Compression stroke, and oil under pressure']], fc: 'Oil circuit, not to scale. In a valve, a bar along the pipe means open, and a bar across the pipe means closed. Click a unit to find it on the truck.',
-  own: p => /^(Crankshaft|Drive plate|Rear (crankshaft oil seal|oil seal retainer)|Flywheel housing under cover|VVT-i|Piston (\d|oil jet)|Connecting rod|Camshaft|Intake valves|Exhaust valves|Valve springs|Spark plug|Oil (pump|strainer|pan|filter|pressure|level)|No\.[12] oil pan|Engine oil|Timing belt( idler No\.[12]| tensioner)?$|Rear (No\.2 )?timing belt plate|Drive belt|Fan bracket)/.test(p.d.part), keep: /^Cylinder (block|head [LR]$|head$)|^Water pump( rotor)?$/, veil: p => !/^(Engine mount|Starter motor)/.test(p.d.part),
+  own: p => /^(Crankshaft|Drive plate|Rear (crankshaft oil seal|oil seal retainer)|Flywheel housing under cover|Piston (\d|oil jet)|Connecting rod|Camshaft|Intake valves|Exhaust valves|Valve springs|Spark plug|Oil (pump|strainer|pan|filter|pressure|level)|No\.[12] oil pan|Engine oil|Timing belt( idler No\.[12]| tensioner)?$|Rear (No\.2 )?timing belt plate|Drive belt|Fan bracket)/.test(p.d.part), keep: /^Cylinder (block|head [LR]$|head$)|^Water pump( rotor)?$/, veil: p => !/^(Engine mount|Starter motor)/.test(p.d.part),
   tg: [0, .74, -.02], cm: [1.02, .5, .55], mat: {hi: 0xc22b47, lo: 0x2f86c9, md: 0xe08a2c, gr: 0x8a969c, st: 0xb9b6ae, oi: 0xc2913a, co: 0x5b83b0}, H: 334, al: 'Oil circuit of the engine',
   lines: {suck: [[46,0,470],[44,0,536],[10,16,548],[-120,40,552],[-240,50,556],[-262,52,596],[-258,40,640]], out: [[-258,60,690],[-262,104,650],[-270,140,620]], fil: [[-270,140,620],[-276,190,614],[-290,240,604],[-276,168,620],[-240,96,650]], main: [[-240,96,650],[-228,40,742],[-200,0,752],[200,0,752]], camL: [[-206,0,752],[-216,140,850],[-206,225,929],[190,225,929]], camR: [[-206,0,752],[-216,-140,850],[-206,-225,929],[190,-225,929]], ...Object.fromEntries([-187, -82, 24, 130, 200].map((x, i) => ['bearing'+i, [[x,0,752],[x,0,664],[x+18,20,664]]]))},
   map: {suck: 's', out: 'o', fil: 'f', main: 'g', camL: 'a', camR: 'b', bearing0: 'c', bearing1: 'c', bearing2: 'c', bearing3: 'c', bearing4: 'c'},
   P: {s: 'M60 276V226', o: 'M80 206H150', r: 'M112 206V288', f: 'M206 206H246', g: 'M302 206H330V152', m: 'M330 152H112', a: 'M112 152V88', c: 'M222 152V88', b: 'M330 152V88', d: 'M412 66V288'}, am: {r: .2, m: .25, g: .3}, c0: {s: 'lo', o: 'md', r: 'lo', f: 'md', g: 'md', m: 'md', a: 'md', b: 'md', c: 'md', d: 'lo'}, V: {rv: [112, 254, false, false]},
   S: {
-    idle: {n: 'Idle, warm', on: [], kp: '29 kPa (4.3 psi) or more', f: {s: 1, o: 1, f: 1, g: 1, m: 1, a: 1, b: 1, c: 1, d: 1}, t: 'The crankshaft turns the pump directly. The pump pulls oil through the strainer. The oil goes through the cooler and the filter, and then to the main oil hole of the block. Warm oil at idle has a low pressure. Toyota asks for 29 kPa (4.3 psi) or more.'},
-    fast: {n: '3,000 rpm', on: [], kp: '294 to 588 kPa (43 to 85 psi)', f: {s: 1, o: 1, f: 1, g: 1, m: 1, a: 1, b: 1, c: 1, d: 1}, t: 'The pump turns faster and moves more oil than the bearings let through, so the pressure rises. Toyota lists 294 to 588 kPa (43 to 85 psi) at 3,000 rpm. Check the note in Measure the oil pressure for ambiguous wording.'},
+    idle: {n: 'Idle, warm', on: [], kp: 'Low, and never zero', f: {s: 1, o: 1, f: 1, g: 1, m: 1, a: 1, b: 1, c: 1, d: 1}, t: 'The crankshaft turns the pump directly. The pump pulls oil through the strainer. The oil goes through the cooler and the filter, and then to the main oil hole of the block. Warm oil at idle has a low pressure. The gauge in the dash must stay in its normal range.'},
+    fast: {n: '3,000 rpm', on: [], kp: 'Higher than at idle', f: {s: 1, o: 1, f: 1, g: 1, m: 1, a: 1, b: 1, c: 1, d: 1}, t: 'The pump turns faster and moves more oil than the bearings let through, so the pressure rises. If the gauge falls below its normal range while you drive, stop in a safe place and stop the engine at once.'},
     cold: {n: 'Cold start', on: ['rel'], kp: 'High, and the relief valve limits it', v: {rv: true}, f: {s: 1, o: 1, r: 1, f: 1, g: 1, m: 1, a: 1, b: 1, c: 1, d: 1}, t: 'Cold oil is thick, so the pressure becomes high. The relief valve in the pump opens and lets part of the oil go back. A second relief valve sits in the filter. If the filter is blocked, that valve lets oil go past it.'},
-    off: {n: 'Engine off', on: [], kp: 'No pressure', c: Object.fromEntries('sorfgmabcd'.split('').map(k => [k, 'no'])), t: 'The pump stands still and the pressure is zero. Oil returns to the pan. Wait 5 minutes after warm shutdown before you read the dipstick.'}
+    off: {n: 'Engine off', on: [], kp: 'No pressure', c: Object.fromEntries('sorfgmabcd'.split('').map(k => [k, 'no'])), t: 'The pump stands still and the pressure is zero. Oil returns to the pan. Wait a few minutes after you stop a warm engine before you read the dipstick.'}
   },
   E: () => el('No.2 oil pan', 'Oil pan', `<path class="bx" d="M20 288H424V322H20Z"/><rect class="flo" x="24" y="300" width="396" height="18" opacity=".55"/>`)+tx(250, 314, 'Refill with filter · 6.8 L', 'b')+el('Oil strainer', 'Oil strainer', `<path class="bx" d="M44 298H76L68 276H52Z"/>`)+tx(50, 262, 'Strainer', 'b', 'end')+
     el('Oil pump', 'Oil pump', `<circle class="bx" cx="60" cy="206" r="20"/><path d="M60 192a14 14 0 1 0 14 14" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`)+tx(60, 178, 'Pump', 'b')+el('Oil pump relief valve', 'Relief valve', `<g data-on="rel">${vlv('rv', 112, 254)}</g>`)+tx(130, 258, 'Relief valve', 'b', 'start')+
@@ -28539,155 +28161,74 @@ VW.eng = plain({
   tick: dt => { if (EC.on && !job) advanceEngine(dt*.045); },
   tint: (n, s, side) => { const c = n.match(/^(?:Piston|Connecting rod|Intake valves, cylinder|Exhaust valves, cylinder) (\d)/); if (c) return ['hi', 'gr', 'lo', 'md'][phaseAt(+c[1], EC.th)]; return /^Oil|oil pan|^Engine oil/.test(n) ? (/sensor|sender/.test(n) ? 'co' : 'oi') : 'st'; },
   x: `<section><h2>Turn the crankshaft</h2><label for="ek">Crank angle: <output id="ekv">0\u00b0</output></label><input id="ek" type="range" min="0" max="719" step="1" value="0">
-     <label for="eva">VVT-i advance: <output id="evv">0\u00b0</output></label><input id="eva" type="range" min="0" max="45" step="1" value="0">
-    <div class="row"><button id="ekp" type="button" aria-pressed="false">Turn slowly</button><button id="ekz" type="button">No. 1 TDC</button><button id="ekb" type="button">45° BTDC</button></div>
+    <div class="row"><button id="ekp" type="button" aria-pressed="false">Turn slowly</button><button id="ekz" type="button">No. 1 TDC</button></div>
     <div class="scr"><table><thead><tr><th>Cylinder</th><th>Stroke</th><th>What happens</th></tr></thead><tbody id="ekt"></tbody></table></div>
     <p>The table shows the cylinders in firing order: 1, 8, 4, 3, 6, 5, 7, 2. One cylinder fires each 90 degrees. At 0 degrees, cylinder 1 is at the top and starts its power stroke. Cylinders 1, 3, 5 and 7 are on the left side, and cylinder 1 is at the front.</p>
-    <p>The strokes, the bore and the firing order are Toyota's. Valve events use the 2006 New Car Features table. Rod length and the lift curve are estimates. The marks buttons reset advance to zero. The slider shows how VVT-i opens the intake valves earlier. The timing belt advances one tooth per 15° of crank rotation. The accessory drive belt stays still. Use Toyota’s figures to set the timing.</p></section>
-  <section><h2>Checks and limits</h2><div class="scr"><table><thead><tr><th>Check</th><th>Toyota value</th></tr></thead><tbody>${[['Bore and stroke', '94.0 and 84.0 mm (3.70 and 3.31 in)'], ['Oil with a new filter', '6.8 liters (7.2 US qt)'], ['Oil without a new filter', '6.4 liters (6.8 US qt)'], ['Oil pressure at idle', '29 kPa (4.3 psi) or more'], ['Oil pressure at 3,000 rpm', '294 to 588 kPa (43 to 85 psi)'], ['Compression', '1,373 kPa (199 psi) or more'], ['Compression, lowest limit', '1,030 kPa (149 psi)'], ['Difference between cylinders', '98 kPa (14 psi) or less'], ['Oil drain plug', '39 N\u00b7m (29 ft\u00b7lbf), new gasket'], ['Compression ratio', '10.0 to 1'], ['Intake valves open', '15° ATDC to 30° BTDC'], ['Intake valves close', '14° to 59° ABDC'], ['Exhaust valves open', '46° BBDC'], ['Exhaust valves close', '3° ATDC'], ['Crankshaft pulley bolt', '245 N\u00b7m (181 ft\u00b7lbf)']].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div></section>`,
+    <p>The bore and the stroke are those of the 1999 owner's manual. The valve movement is an illustration: its angles and its lift are estimates. Do not use this view to set the timing. Use the figures in the 1999 repair manual.</p></section>
+  <section><h2>Checks and limits</h2><div class="scr"><table><thead><tr><th>Check</th><th>1999 value</th></tr></thead><tbody>${[['Engine', '2UZ-FE, V8, 4,664 cm³ (284.5 cu in), 4 valves for each cylinder'], ['Power', '230 hp at 4,800 rpm'], ['Bore and stroke', '94.0 and 84.0 mm (3.70 and 3.30 in)'], ['Firing order', '1, 8, 4, 3, 6, 5, 7, 2'], ['Oil with a new filter', '6.8 L (7.2 US qt)'], ['Oil without a new filter', '6.4 L (6.8 US qt)'], ['Oil from the low mark to the full mark', 'About 1.5 L (1.6 US qt)'], ['Oil grade', 'API SJ "Energy-Conserving" or ILSAC multigrade, SAE 5W-30 preferred'], ['Valve clearance, intake, engine cold', '0.15 to 0.25 mm (0.006 to 0.010 in)'], ['Valve clearance, exhaust, engine cold', '0.25 to 0.35 mm (0.010 to 0.014 in)'], ['Timing belt', 'Replace every 90,000 miles'], ['Oil pressure, compression and torques', 'Look up in the 1999 repair manual']].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div></section>`,
   init: () => {
     EC.last = '';
-    $('eva').oninput = e => { stopJob(); setAdvance(+e.target.value); crankTo(EC.th); draw(); };
     $('ek').oninput = e => { stopJob(); crankPlay(false); crankTo(+e.target.value); draw(); };
     $('ekp').onclick = () => { if (!EC.on) stopJob(); crankPlay(!EC.on); };
     $('ekz').onclick = () => timingMark(0);
-    $('ekb').onclick = () => timingMark(675);
     setAdvance(EC.va); crankTo(EC.th);
   },
   leave: () => { EC.on = false; EC.va = 0; turnBelt(0); unspin(); },
-  warn: 'Keep clear of the fan and belts. If timing is uncertain, do not crank. Read the removal and installation figures before moving either shaft with the belt off.',
+  warn: 'Keep clear of both cooling fans and of the belts. If you are not sure of the timing, do not turn the engine. This manual has no steps for the timing belt. Use the 1999 repair manual for it.',
   J: {
     'Change the oil and the filter': () => [
-      {t: 'Park level, set the brake and stop the engine. Avoid hot oil and exhaust parts. Wear gloves and eye protection. Have a drain pan large enough for the oil and filter.',see:'RM000000PXT002X',section:'Oil handling and disposal precautions', s: ['No.2 oil pan', 'Oil filter']},
-      {t: 'Remove the oil filler cap. Leave the large shields in place for this job.',see:'RM000000PXT002X',section:'Step 1(a)', m: {'Oil filler cap': [0, 0.05, 0.1]}, o: ['Oil filler cap']},
-      {t: 'Remove the two bolts and the No. 3 under cover. This is the small door below the drain plug.',see:'RM000000PXT002X',section:'Step 1(b) · No. 3', m: {'Engine under cover No.3': [0, 0, -0.16]}, o: ['Engine under cover No.3']},
-      {t: 'Position the drain pan. Remove the plug, drain the oil and discard the old gasket. Check the sealing face.',see:'RM000000PXT002X',section:'Steps 1(c), 4(a)', m: {'Oil pan drain plug': [0.02, 0, -0.12], 'Engine oil drain plug gasket': [0.02, 0, -0.12]}, o: ['Oil pan drain plug', 'Engine oil drain plug gasket']},
-      {t: 'Remove the two bolts and the separate filter service cover.',see:'RM000000PXT002X',section:'Step 2(a) · filter access', m: {'Oil filter service cover': [0, 0, -0.16]}, o: ['Oil filter service cover']},
-      {t: 'Move the pan under the filter and use filter tool 09228-07501. Expect more oil as you unthread it. Check that the old gasket came off.',see:'RM000000PXT002X',section:'Step 2(b) · SST', m: {'Oil filter': [-0.03, 0.16, -0.08]}, o: ['Oil filter']},
-      {t: 'Clean and inspect the filter seat. Apply clean engine oil to the new gasket.',see:'RM000000PXT002X',section:'Steps 3(a) to (b)', s: ['Oil filter bracket']},
-      {t: 'Spin the new filter on by hand to gasket contact. Use the tool and torque wrench to 17.2 N·m (13 ft·lbf). If there is no room for a torque wrench, use ¾ turn after contact. Use only one method.',see:'RM000000PXT002X',section:'Steps 3(c) to (d) · choose one method', s: ['Oil filter'], r: ['Oil filter']},
-      {t: 'Install the drain plug with a new gasket. Tighten to 39 N·m (29 ft·lbf).',see:'RM000000PXT002X',section:'Step 4(a)', s: ['Oil pan drain plug', 'Engine oil drain plug gasket'], r: ['Oil pan drain plug', 'Engine oil drain plug gasket']},
-      {t: 'Refill with ILSAC multigrade oil. Toyota recommends SAE 5W-30. Allow 6.8 L (7.2 US qt) with a new filter or 6.4 L (6.8 US qt) without. Approach the final level gradually and replace the cap.',see:'RM000000PXT002X',section:'Steps 4(b) to (c) · refill table', s: ['Oil filler cap'], r: ['Oil filler cap']},
-      {t: 'Once clear, run the engine and check for leaks. Shut down immediately for loss of pressure. After warm-up, stop on level ground and wait 5 minutes. Wipe the dipstick, fully reinsert and read it. Top up as needed between L and F. Do not overfill.',see:'RM000000PX6002X',section:'Step 1(a) · after the leak check', s: ['Engine oil dipstick', 'Oil filter', 'Oil pan drain plug']},
-      {t: 'Refit both small covers with two bolts each. Recycle the used oil and filter at a designated collection point.',see:'RM000000PXT002X',section:'Steps 7 to 8 · disposal precaution', s: ['Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover No.3', 'Oil filter service cover']}],
+      {t: 'Park level, set the brake and stop the engine. Keep away from hot oil and hot exhaust parts. Wear gloves and eye protection. Use a drain pan that holds more than 6.8 L (7.2 US qt).',see:'RM000000PXT002X',section:'Oil handling and disposal precautions', s: ['No.2 oil pan', 'Oil filter']},
+      {t: 'Remove the oil filler cap. Leave the large under covers in place for this job.',see:'RM000000PXT002X',section:'Step 1(a)', m: {'Oil filler cap': [0, 0.05, 0.1]}, o: ['Oil filler cap']},
+      {t: 'Remove the bolts and the No. 3 under cover. This is the small door below the drain plug.',see:'RM000000PXT002X',section:'Step 1(b) · No. 3', m: {'Engine under cover No.3': [0, 0, -0.16]}, o: ['Engine under cover No.3']},
+      {t: 'Put the drain pan in position. Remove the plug, drain the oil and throw away the old gasket. Check the sealing face.',see:'RM000000PXT002X',section:'Steps 1(c), 4(a)', m: {'Oil pan drain plug': [0.02, 0, -0.12], 'Engine oil drain plug gasket': [0.02, 0, -0.12]}, o: ['Oil pan drain plug', 'Engine oil drain plug gasket']},
+      {t: 'Remove the bolts and the separate cover below the oil filter.',see:'RM000000PXT002X',section:'Step 2(a) · filter access', m: {'Oil filter service cover': [0, 0, -0.16]}, o: ['Oil filter service cover']},
+      {t: 'Move the pan under the filter. Turn the filter off with a filter tool that fits it. More oil runs out. Make sure that the old gasket came off with the filter.',see:'RM000000PXT002X',section:'Step 2(b) · SST', m: {'Oil filter': [-0.03, 0.16, -0.08]}, o: ['Oil filter']},
+      {t: 'Clean the filter seat and look at it. Put clean engine oil on the new gasket.',see:'RM000000PXT002X',section:'Steps 3(a) to (b)', s: ['Oil filter bracket']},
+      {t: 'Turn the new filter on by hand until its gasket touches the seat. Then tighten it as the text on the filter says, or to the torque in the 1999 repair manual.',see:'RM000000PXT002X',section:'Steps 3(c) to (d) · choose one method', s: ['Oil filter'], r: ['Oil filter']},
+      {t: 'Install the drain plug with a new gasket. Tighten it to the torque in the 1999 repair manual.',see:'RM000000PXT002X',section:'Step 4(a)', s: ['Oil pan drain plug', 'Engine oil drain plug gasket'], r: ['Oil pan drain plug', 'Engine oil drain plug gasket']},
+      {t: 'Fill with API SJ "Energy-Conserving" or ILSAC multigrade oil. SAE 5W-30 is the best choice. The engine takes 6.8 L (7.2 US qt) with a new filter, or 6.4 L (6.8 US qt) without. Add the last part slowly and put the cap back.',see:'RM000000PXT002X',section:'Steps 4(b) to (c) · refill table', s: ['Oil filler cap'], r: ['Oil filler cap']},
+      {t: 'Keep clear, start the engine and look for leaks. If the oil pressure gauge does not rise, stop the engine at once. Warm the engine up, stop it on level ground and wait a few minutes. Wipe the dipstick, push it in fully and read it. About 1.5 L (1.6 US qt) lies between the low mark and the full mark. Do not overfill.',see:'RM000000PX6002X',section:'Step 1(a) · after the leak check', s: ['Engine oil dipstick', 'Oil filter', 'Oil pan drain plug']},
+      {t: 'Install both small covers. Take the used oil and the filter to a collection point.',see:'RM000000PXT002X',section:'Steps 7 to 8 · disposal precaution', s: ['Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover No.3', 'Oil filter service cover']}],
     'Measure the oil pressure': () => [
-      {t: 'Stop for low indicated pressure, knocking or a leak. Check the dipstick before running. Look for thin, degraded or contaminated oil. For a normal warm check, stop on level ground and wait 5 minutes before reading.',see:'RM000000PX6002X',section:'Steps 1 to 2', s: ['Engine oil dipstick']},
-      {t: 'Stop the engine and let it cool. If raised, confirm the load is on the stands or lift and the jack is clear. Support and remove the main engine under cover. Locate the single-terminal sender on the filter bracket.',see:'RM000000PX6002X',section:'Step 3(a) · support diagram in RM0000018UP000X', m: {'Engine under cover': [0, 0, -0.24]}, o: ['Engine under cover']},
-      {t: 'Unplug the oil pressure sender at connector O2. The manual shows a switch and a 24 mm deep socket. Check the fitted sender, flats and tool clearance before removal. Stop if they differ from the service figure. Never twist the can.',see:'RM000000PX6002X',section:'Steps 3(b) to (c) · also see EM0011U CM sheet 3', m: {'Oil pressure sender': [0, 0.12, -0.05]}, o: ['Oil pressure sender']},
-      {t: 'Install a suitable calibrated pressure gauge and matching adapter. Secure the line clear of the exhaust, fan and belts. Check for leaks and pressure immediately at startup. If pressure is absent, stop.',see:'RM000000PX6002X',section:'Step 4(a)', s: ['Oil filter bracket', 'Engine oil cooler']},
-      {t: 'With normal pressure established, warm the engine. At idle the minimum is 29 kPa (4.3 psi). Stop and diagnose if it is below this.',see:'RM000000PX6002X',section:'Steps 5 to 6 · idle row', s: ['Oil pump', 'Oil filter']},
-      {t: 'With the truck secured in P, compare the reading at 3,000 rpm with Toyota’s listed range of 294 to 588 kPa (43 to 85 psi). Return to idle and stop. The row also says “or more”. Verify any out-of-range result and inspect the oil circuit before further use.',see:'RM000000PX6002X',section:'Step 6(a) · 3,000 rpm row', s: ['Oil strainer', 'Oil pump', 'Oil pump relief valve']},
-      {t: 'When safe, remove the gauge. Verify the sender matches the service specification. Apply Toyota or ThreeBond 1344 or equivalent to 2 to 3 threads only. Keep adhesive out of the passage. The specified switch tightens to 15 N·m (11 ft·lbf). Reconnect O2.',see:'RM000000PX6002X',section:'Steps 7 to 8(a) · match the fitted sender', s: ['Oil pressure sender'], r: ['Oil pressure sender']},
-      {t: 'Refit the under cover. Allow at least one hour after installing the switch before starting. Then verify pressure and check for leaks.',see:'RM000000PX6002X',section:'Step 8(a) notice, 8(b) and 9', s: ['Engine under cover', 'Oil pressure sender'], r: ['Engine under cover', 'Oil pressure sender']}],
+      {t: 'Stop the engine if the gauge is low, if the engine knocks or if it leaks oil. Look at the dipstick before you run it again: stop the warm engine on level ground and wait a few minutes. Look for thin, old or dirty oil.',see:'RM000000PX6002X',section:'Steps 1 to 2', s: ['Engine oil dipstick']},
+      {t: 'Stop the engine and let it cool. If the truck is raised, make sure that it rests on stands or on a lift. Support and remove the main engine under cover. Find the oil pressure sender on the filter bracket.',see:'RM000000PX6002X',section:'Step 3(a) · support diagram in RM0000018UP000X', m: {'Engine under cover': [0, 0, -0.24]}, o: ['Engine under cover']},
+      {t: 'Unplug the oil pressure sender. Use a tool that fits the flats at its base. Never turn it by the can. Remove the sender.',see:'RM000000PX6002X',section:'Steps 3(b) to (c) · also see EM0011U CM sheet 3', m: {'Oil pressure sender': [0, 0.12, -0.05]}, o: ['Oil pressure sender']},
+      {t: 'Install a pressure gauge with an adapter that has the same thread. Keep its hose clear of the exhaust, the fans and the belts. Start the engine and look for leaks and for pressure at once. If there is no pressure, stop the engine.',see:'RM000000PX6002X',section:'Step 4(a)', s: ['Oil filter bracket', 'Engine oil cooler']},
+      {t: 'If the pressure is normal, warm the engine up. Read the pressure at idle and compare it with the limit in the 1999 repair manual. If it is lower, stop the engine and find the cause.',see:'RM000000PX6002X',section:'Steps 5 to 6 · idle row', s: ['Oil pump', 'Oil filter']},
+      {t: 'Keep the truck in P with the parking brake set. Read the pressure at the higher engine speed that the 1999 repair manual gives, and compare it with the range there. Return to idle and stop the engine. If the reading is outside the range, do not drive until you know the cause.',see:'RM000000PX6002X',section:'Step 6(a) · 3,000 rpm row', s: ['Oil strainer', 'Oil pump', 'Oil pump relief valve']},
+      {t: 'When the engine is cool enough to touch, remove the gauge. Seal the thread of the sender as the 1999 repair manual says, and keep the sealer out of the oil hole. Tighten the sender to the torque in the 1999 repair manual. Connect its plug.',see:'RM000000PX6002X',section:'Steps 7 to 8(a) · match the fitted sender', s: ['Oil pressure sender'], r: ['Oil pressure sender']},
+      {t: 'Install the under cover. Give the thread sealer the time to dry that its label asks for. Then start the engine, look at the gauge and look for leaks.',see:'RM000000PX6002X',section:'Step 8(a) notice, 8(b) and 9', s: ['Engine under cover', 'Oil pressure sender'], r: ['Engine under cover', 'Oil pressure sender']}],
     'Measure the compression': () => [
-      {t: 'Record codes and freeze-frame data first. Use a fully charged battery. Secure the truck in P with the parking brake on. Allow safe handling of the plugs. Keep the key off while making connections.',see:'RM0000013K8001X',section:'Step 3(h)(3) notice · battery', s: ['Battery', 'Diagnostic connector (DLC3)']},
-      {t: 'With the ignition off, remove the two nuts and two bolts and lift off the V-bank cover.',see:'RM0000017FM001X',section:'Step 2(a)', m: {'V-bank cover': [0, 0, 0.3]}, o: ['V-bank cover']},
-      {t: 'Mark and disconnect the three hoses at the intake connector. Remove its two bolts, loosen both clamp bolts and remove the air cleaner hose assembly. Keep dirt out.',see:'RM0000017FM001X',section:'Steps 3(a) to (c)', m: {'Intake air connector': [0, 0, 0.26]}, o: ['Intake air connector']},
-      {t: 'Disconnect T16, the six-pin throttle position sensor and control motor plug. The butterfly is integral to the throttle body.',see:'RM0000013K8001X',section:'Step 3(c)', s: ['Throttle body']},
-      {t: 'Remove the guide retaining bolt. Withdraw the guide with the dipstick, then remove the old O-ring. Keep the opening clean.',see:'RM000000SJZ002X',section:'Steps 4(a) to (c) only', m: {'Engine oil dipstick': [0, 0.12, 0.2], 'Oil dipstick guide': [0, 0.12, 0.2], 'Dipstick guide O-ring': [0, 0.12, 0.2]}, o: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring']},
-      {t: 'Release the two left-bank wire clamps for access. Label and unplug all eight coils. Remove one bolt per coil and lift the coils straight out.',see:'RM0000017P6001X',section:'Steps 4 to 5 · clamps and coils', m: {'Ignition coils': [0, 0.18, 0.18]}, o: ['Ignition coils']},
-      {t: 'Clear debris from the wells. Use a 16 mm plug socket to remove all eight spark plugs. Keep track of cylinder positions.',see:'RM0000013K8001X',section:'Step 3(f) · tool in ignition inspection 1(d)', m: {'Spark plugs': [0, 0.22, 0.22]}, o: ['Spark plugs']},
-      {t: 'Unplug all eight injectors. Confirm ignition and injection are disabled and loose leads are secured. Leave the fuel lines closed.',see:'RM0000013K8001X',section:'Step 3(g)', s: ['Fuel delivery pipe and injectors']},
-      {throttle: true, t: 'Seat a compression gauge in the first plug hole. Toyota requires a fully open throttle with its motor disconnected. The pedal alone cannot do this. Use a safe service setup, keep fingers and foreign objects out of the bore and stop if you cannot hold it open safely.',see:'RM0000013K8001X',section:'Steps 3(h)(1) to (2)', s: ['Throttle body', 'Throttle valve'], eye: [-1, .09, .07]},
-      {throttle: true, t: 'Clear the engine bay. Crank briefly with the starter at 250 rpm or more. Record pressure, switch off and release gauge pressure before moving to the next cylinder. Use the same conditions for all eight and minimize cranking time.',see:'RM0000013K8001X',section:'Step 3(h)(3) · cranking speed and duration', s: ['Starter motor', 'Piston 1']},
-      {throttle: true, t: 'Compare all eight readings. Standard is at least 1,373 kPa (199 psi). Minimum is 1,030 kPa (149 psi). The highest and lowest must be within 98 kPa (14 psi) of each other.',see:'RM0000013K8001X',section:'Step 3(h)(3) · pressure limits', s: ['Piston 1', 'Piston 2', 'Piston 3', 'Piston 4', 'Piston 5', 'Piston 6', 'Piston 7', 'Piston 8']},
-      {throttle: true, t: 'For a low reading, repeat with only a small amount of engine oil in that cylinder. A rise suggests ring or bore leakage. Little change points to a valve or head gasket. Confirm the cause before disassembly.',see:'RM0000013K8001X',section:'Step 3(h) · low reading and oil retest', s: ['Piston 1', 'Intake valves, cylinder 1', 'Exhaust valves, cylinder 1']},
-      {t: 'Switch off. Remove test equipment, release the throttle and reconnect all eight injector plugs.',see:'RM0000013K8001X',section:'Step 3(i)', s: ['Fuel delivery pipe and injectors']},
-      {t: 'Start each plug by hand and tighten to 17.5 N·m (13 ft·lbf).',see:'RM0000017P7001X',section:'Step 1(d) · plug installation', s: ['Spark plugs'], r: ['Spark plugs']},
-      {t: 'Seat the coils and tighten each bolt to 7.5 N·m (66 in·lbf). Reconnect each coil and restore wire clamps.',see:'RM0000017P3001X',section:'Steps 1 to 2', s: ['Ignition coils'], r: ['Ignition coils']},
-      {t: 'Fit a new O-ring on the guide. Wet the ring with soapy water, seat the guide in the No. 1 pan and tighten the bolt to 15 N·m (11 ft·lbf). Reinsert the dipstick.',see:'RM000000SJW002X',section:'Steps 8(a) to (e) only', s: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring'], r: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring']},
-      {t: 'Reconnect the throttle connector and check the lock.',see:'RM0000013K8001X',section:'Step 3(m)', s: ['Throttle body']},
-      {t: 'Seat the intake connector. Tighten both mounting bolts and both clamp bolts to 5.0 N·m (44 in·lbf). Reconnect all three hoses.',see:'RM0000017FJ001X',section:'Steps 3(a) to (b)', s: ['Intake air connector'], r: ['Intake air connector']},
-      {t: 'Refit the cover with two bolts and two nuts at 7.5 N·m (66 in·lbf).',see:'RM0000017FJ001X',section:'Step 4(a)', s: ['V-bank cover'], r: ['V-bank cover']},
-      {t: 'Check for normal operation. Compare codes with the pre-test record. Resolve returning faults before driving.',see:'RM000000PDK00EX',section:'Step 1 · review DTCs', s: ['Diagnostic connector (DLC3)']}],
-    'Replace the timing belt': () => [
-      {work:'check', t: 'Read the 2006 timing removal, inspection and installation figures first. Confirm the tools for holding and pulling the damper, controlling the RH cam and setting the tensioner. LH and RH are vehicle sides. Turn directions are as seen from the front.',see:'RM000000SLE004X',section:'Step 24 and 27 · tools and contact risk', s: ['Timing belt', 'Camshaft timing pulley L', 'Camshaft timing pulley R'], a: 0},
-      {work:'isolate', t: 'Save diagnostic data and settings. With the ignition off, disconnect and isolate the negative battery cable. Wait at least 90 seconds before continuing.',see:'RM000000SLE004X',section:'Step 1 · isolation', s: ['Battery']},
-      {work:'guards', t: 'Verify independent support on stands or a lift with the jack clear. Support and remove the rear and No. 1 engine guards. The timing article shows eight rear and five main bolts. Verify the fitted pattern and keep the small service doors attached.',see:'RM000000SLE004X',section:'Steps 2 to 3 · support diagram in RM0000018UP000X', m: {'Engine under cover No.2': [0, 0, -0.3], 'Engine under cover': [0, 0, -0.3], 'Engine under cover No.3': [0, 0, -0.3], 'Oil filter service cover': [0, 0, -0.3]}, o: ['Engine under cover No.2', 'Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
-      {work:'drain', t: 'Only when the engine and radiator are cold, remove the cap. Drain into a suitable container at the radiator and both cylinder block plugs. Leave the larger fittings in the block.',see:'RM000001A4O000X',section:'Step 1 · cold drain', s: ['Radiator cap', 'Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R']},
-      {work:'intake', t: 'With the ignition off, remove the two nuts and two bolts and lift off the V-bank cover.',see:'RM0000017FM001X',section:'Step 2(a)', m: {'V-bank cover': [0, 0, 0.3]}, o: ['V-bank cover']},
-      {t: 'Mark and disconnect the three hoses at the intake connector. Remove its two bolts, loosen both clamp bolts and remove the air cleaner hose assembly. Keep dirt out.',see:'RM0000017FM001X',section:'Steps 3(a) to (c)', m: {'Intake air connector': [0, 0, 0.26]}, o: ['Intake air connector']},
-      {work:'case', t: 'Disconnect the MAF plug and release its clamp. Remove cap and element, then three case bolts and the air cleaner case.',see:'RM000000SLE004X',section:'Steps 7(a) to (c)', m: {'Air cleaner case': [0, 0, 0.3], 'Air cleaner element': [0, 0, 0.3], 'Air cleaner cap': [0, 0, 0.3]}, o: ['Air cleaner case', 'Air cleaner element', 'Air cleaner cap']},
-      {work:'radiator', t: 'Label and disconnect upper and lower radiator hoses. Catch any remaining coolant.',see:'RM000000V2L003X',section:'Steps 4 to 5', s: ['Radiator hose, upper', 'Radiator hose, lower'], o: ['Radiator hose, upper', 'Radiator hose, lower']},
-      {t: 'Mark both automatic transmission cooler tubes. Catch ATF separately, disconnect inlet then outlet from the radiator and protect the open fittings from dirt. Plan a WS level check.',see:'RM000000V2L003X',section:'Steps 6 to 7', s: ['Transmission oil cooler hose, to radiator', 'Transmission oil cooler hose, from radiator']},
-      {t: 'Release the radiator wire clamp, separate the reservoir hose and remove the two reservoir bolts, tank and grommet.',see:'RM000000V2L003X',section:'Steps 8(a) to (c)', m: {'Radiator reserve tank': [0, 0, 0.26], 'Radiator reservoir hose': [0, 0, 0.26]}, o: ['Radiator reserve tank', 'Radiator reservoir hose']},
-      {work:'shroud', t: 'At the shroud, free the two clamps on the tubular section of the A/C discharge hose (two nuts) and two wire brackets (two bolts). Unclip both ATF cooler tubes. Keep the refrigerant lines sealed and supported. Loosen the four fan pulley nuts.',see:'RM000000V2L003X',section:'Steps 9(a) to (d)', s: ['A/C discharge pipe clamps', 'Radiator wire brackets', 'A/C discharge hose', 'Fan pulley', 'Fluid coupling'], o: ['Radiator wire brackets']},
-      {work:'belt', t: 'Rotate the accessory belt tensioner counterclockwise to unload the belt. Slip it off and carefully release tension. The tensioner pulley bolt has a left-hand thread. Leave that bolt in place.',see:'RM000000W6S003X',section:'Step 1 · spring tension', m: {'Drive belt': [-0.14, 0, 0.1]}, o: ['Drive belt']},
-      {work:'fan', t: 'Remove three fan shroud bolts and the four loosened pulley nuts. Lift out fan, coupling, fan pulley and shroud together. Protect the fins.',see:'RM000000V2L003X',section:'Steps 9(f) to (h)', m: {'Fan': [0, 0, 0.45], 'Fluid coupling': [0, 0, 0.45], 'Fan pulley': [0, 0, 0.45], 'Fan shroud': [0, 0, 0.45]}, o: ['Fan', 'Fluid coupling', 'Fan pulley', 'Fan shroud']},
-      {t: 'Support the radiator. Remove two body nuts and two bolts. Lift the radiator out without striking the condenser.',see:'RM000000V2L003X',section:'Steps 10(a) to (c)', m: {'Radiator': [0, 0, 0.52], 'Radiator cap': [0, 0, 0.52]}, o: ['Radiator', 'Radiator cap']},
-      {work:'accessories', t: 'Remove the three power steering pump bolts. Support the pump to the side without opening, stretching or kinking the lines.',see:'RM0000018NZ000X',section:'Step 8 · mounting only, leave hoses connected', m: {'Power steering pump': [0, -0.17, 0.06]}, o: ['Power steering pump']},
-      {t: 'Disconnect the alternator plug. Lift the terminal cap, remove the B+ nut and isolate the cable. Release the wire clamp. Remove one bolt, two nuts and the alternator.',see:'RM00000188Z000X',section:'Step 5', m: {'Alternator': [-0.24, 0, 0]}, o: ['Alternator']},
-      {t: 'Unplug the compressor connector. Remove the three mounting bolts and support the compressor clear. Keep the hoses connected. Stop if there is insufficient slack.',see:'RM0000018QI000X',section:'Step 7 · mounting only, leave refrigerant circuit closed', m: {'A/C compressor': [0, 0.17, 0]}, o: ['A/C compressor']},
-      {work:'covers', t: 'Remove the RH No. 3 timing cover with its gasket, one cap nut and three bolts.',see:'RM000000SLE004X',section:'Step 17', m: {'Timing belt cover No.3 R': [-0.18, 0, 0.06]}, o: ['Timing belt cover No.3 R']},
-      {work:'cooler pipe', t: 'Remove the cap nut and bolt at the LH cover. Free the engine oil cooler pipe and mark and separate its three water bypass hoses. This pipe carries coolant.',see:'RM000000SLE004X',section:'Step 18', s: ['Oil cooler pipe','Oil cooler hose, upper','Oil cooler hose, lower','Throttle body water hose, pipe'], m: {'Oil cooler pipe': [-0.19, 0, 0.07]}, o: ['Oil cooler pipe']},
-      {t: 'Free the engine loom from two clips. Disconnect C31 and free the sensor lead, clamp and grommet from the LH No. 3 cover.',see:'RM000000SLE004X',section:'Steps 19(a) to (d)', s: ['Camshaft position sensor', 'Timing belt cover No.3 L']},
-      {t: 'Remove the four bolts. Work the LH cover free of the plate and bearing cap. Release the wire clamp and connector holder without pulling on the sensor lead.',see:'RM000000SLE004X',section:'Steps 19(e) to (i)', m: {'Timing belt cover No.3 L': [-0.24, 0, 0.08]}, o: ['Timing belt cover No.3 L']},
-      {t: 'Remove the external No. 2 idler bolt, cover plate and pulley. The two timing belt idlers stay in place for now.',see:'RM000000SLE004X',section:'Step 20 · external idler', m: {'Drive belt idler pulley': [-0.21, 0, 0]}, o: ['Drive belt idler pulley']},
-      {t: 'Remove the two bolts and No. 2 timing cover.',see:'RM000000SLE004X',section:'Step 21', m: {'Timing belt cover No.2': [-0.21, 0, 0]}, o: ['Timing belt cover No.2']},
-      {t: 'Remove one bolt and two nuts, then take off the accessory belt tensioner.',see:'RM000000SLE004X',section:'Step 22', m: {'Drive belt tensioner': [-0.2, 0, 0]}, o: ['Drive belt tensioner']},
-      {t: 'Remove the fan bracket assembly with two bolts and two nuts. Record head sizes and locations.',see:'RM000000SLE004X',section:'Step 23 · see installation step 5 for the bracket name', m: {'Fan bracket': [-0.26, 0, 0]}, o: ['Fan bracket']},
-      {t: 'Use Toyota holder 09213-70011 (09213-70020) and 09330-00021 to undo the crankshaft damper bolt. Extract the damper with the 09950-50013 puller set. Do not use the starter or pull against the outer ring.',see:'RM000000SLE004X',section:'Steps 24(a) to (b) · SSTs', m: {'Crankshaft pulley': [-0.26, 0, 0]}, o: ['Crankshaft pulley']},
-      {t: 'Remove the four bolts and No. 1 cover. Record the orientation of the crankshaft position sensor plate before lifting it off.',see:'RM000000SLE004X',section:'Steps 25 to 26 · plate orientation', m: {'Timing belt cover No.1': [-0.23, 0, 0], 'Crankshaft position sensor rotor': [-0.23, 0, 0]}, o: ['Timing belt cover No.1', 'Crankshaft position sensor rotor']},
-      {work:'marks', t: 'Find No. 1 compression TDC with the belt engaged. Refit the damper bolt and turn clockwise by hand. Align the crank timing pulley with the oil pump mark. Check both cam marks against their plates. If needed, turn a further 360° and check again. Stop for resistance or inconsistent marks.',see:'RM000000SLE004X',section:'Steps 27(a)(1) to (2)', s: ['Crankshaft timing pulley', 'Oil pump', 'Camshaft timing pulley L', 'Camshaft timing pulley R'], a: 0},
-      {t: 'From verified No. 1 compression TDC, turn the crankshaft about 45° counterclockwise to 45° BTDC using the damper bolt. Check the illustration in removal step 27(a). An incorrect position can cause valve and piston contact.',see:'RM000000SLE004X',section:'Step 27(a)(3) · interference warning', s: ['Crankshaft timing pulley', 'Crankshaft', 'Piston 1', 'Piston 2'], a: 675},
-      {t: 'For a belt that will be reused, first follow step 27(b) to confirm or restore its three installation marks. Before releasing tension verify the crank is still at the specified removal angle.',see:'RM000000SLE004X',section:'Step 27(b)(1)', s: ['Timing belt', 'Crankshaft timing pulley', 'Oil pump', 'Camshaft timing pulley L', 'Camshaft timing pulley R']},
-      {work:'release', t: 'Alternately back off the two hydraulic timing tensioner bolts. Remove the tensioner and its dust boot. Never point its pushrod down.',see:'RM000000SLE004X',section:'Step 27(c)', m: {'Timing belt tensioner': [-0.05, 0, -0.18]}, o: ['Timing belt tensioner']},
-      {t: 'Use holder 09960-10010 with 09962-01000 and 09963-00350 to turn only the RH cam pulley slightly counterclockwise, just enough to relax that span. Control spring load.',see:'RM000000SLE004X',section:'Step 27(d) · RH pulley and SST', s: ['Camshaft timing pulley R', 'Timing belt idler No.1']},
-      {t: 'Disengage the belt from timing idler No. 1, then remove it. Do not rotate shafts freely, twist or fold the belt or let oil, water or steam reach it.',see:'RM000000SLE004X',section:'Step 27(e)', m: {'Timing belt': [-0.26, 0, 0]}, o: ['Timing belt']},
-      {work:'inspect', t: 'Inspect the old belt for damaged teeth and side or face wear. Correct the source, including pulley alignment, contamination or damaged cover seals. Check both idlers for leakage and smooth rotation. For idler replacement follow engine unit reassembly steps 23 to 24. Tighten No. 2 to 34.5 N·m and check free rotation. For No. 1 apply Toyota or Three Bond 1344 or equivalent to 2 to 3 threads of the pivot bolt. Install the plate washer and idler with a 10 mm hex tool. Torque to 34.5 N·m and check smooth bracket travel.',see:'RM000000SMJ003X',section:'Steps 23 to 24 · also see belt inspection steps 1 and 3', s: ['Timing belt idler No.1', 'Timing belt idler No.2']},
-      {work:'pump inspection', t: 'Inspect the water pump holes for leakage and the bearing for smooth, quiet rotation. Leakage requires a new pump and belt. Wipe pulleys dry. Keep cleaning agents off them.',see:'RM000000SLB004X',section:'Steps 1(b) to (c) · pump and pulley checks', s: ['Water pump', 'Water pump rotor']},
-      {work:'tensioner', t: 'Inspect an extended tensioner rod up. A faint oil trace is acceptable. Replace for leakage, movement under the two-hand check or extension outside 9.5 to 10.5 mm. See inspection step 2.',see:'RM000000SLC004X',section:'Step 2 · tensioner', s: ['Timing belt tensioner']},
-      {work:'align', t: 'Keep the crank at the removal position while setting the cams. Toyota specifies the hex section of the camshaft. The hex at the front of the VVT assembly is a screw plug. Never use it to turn a cam. If the correct flats are inaccessible, stop and confirm the access and holding procedure. Control spring load. Align the cam pulley marks to the plates per installation step 1(d). Toyota allows a small clockwise offset for fitting, LH ½ tooth and RH one tooth.',see:'RM000000SLB004X',section:'Step 1(d)(1) · see also cylinder head disassembly, step 5', s: ['Camshaft timing pulley L', 'Camshaft timing pulley R'], 'cam': 0},
-      {t: 'Use the damper bolt to bring the crank timing pulley mark to the oil pump mark for No. 1 compression TDC. Recheck that the pulleys are clean and dry. The viewer shows the final synchronized position.',see:'RM000000SLB004X',section:'Steps 1(d)(2) to (3)', s: ['Crankshaft timing pulley', 'Oil pump'], a: 0},
-      {t: 'Face the belt arrow forward. Align the belt marks as you engage the crank timing pulley, No. 2 timing idler, LH cam, water pump, RH cam and No. 1 timing idler in that order. Verify all three installation marks.',see:'RM000000SLB004X',section:'Steps 1(d)(4) to (10) · sequence', s: ['Timing belt'], r: ['Timing belt']},
-      {t: 'For an extended serviceable tensioner, use a suitable press. Compress the rod slowly with 981 to 9,807 N. Align the holes, insert a 1.27 mm hex key, release the press and fit the boot. Keep a supplied retaining pin installed until the tensioner is secure.',see:'RM000000SLB004X',section:'Steps 1(e)(1) to (4)', s: ['Timing belt tensioner']},
-      {t: 'Start both bolts then tighten alternately to 26 N·m (19 ft·lbf). Use pliers to withdraw the retaining key.',see:'RM000000SLB004X',section:'Steps 1(f)(1) to (3)', s: ['Timing belt tensioner'], r: ['Timing belt tensioner']},
-      {work:'turn', t: 'Turn the crankshaft slowly by hand through two full clockwise revolutions, TDC to TDC. Stop for any hard resistance. Check the crank and both cam pulleys against the fixed marks. Ignore where the printing on the belt comes to rest. If any pulley is off, refit per Toyota before running.',see:'RM000000SLB004X',section:'Steps 1(g)(1) to (2)', s: ['Crankshaft timing pulley', 'Oil pump', 'Camshaft timing pulley L', 'Camshaft timing pulley R', 'Timing belt'], a: 0},
-      {work:'seal up', t: 'Remove the temporary damper bolt. Orient the sensor plate exactly as shown in installation step 2 and fit it. Install the No. 1 cover with four bolts at 7.5 N·m.',see:'RM000000SLB004X',section:'Step 1(g)(3), 2 to 3', s: ['Crankshaft position sensor rotor', 'Timing belt cover No.1'], r: ['Crankshaft position sensor rotor', 'Timing belt cover No.1']},
-      {t: 'Match the key and groove. Use installer 09223-46011 as illustrated to seat the damper. With the specified holder, tighten the damper bolt to 245 N·m (181 ft·lbf).',see:'RM000000SLB004X',section:'Step 4 · holding and seating tools', s: ['Crankshaft pulley'], r: ['Crankshaft pulley']},
-      {t: 'Refit the fan bracket, two bolts and two nuts. Tighten 12 mm heads to 16 N·m and 14 mm heads to 32 N·m. Bolt A is 106 mm long, B is 114 mm.',see:'RM000000SLB004X',section:'Step 5(a) · head sizes and lengths', s: ['Fan bracket'], r: ['Fan bracket']},
-      {t: 'Install the drive belt tensioner with a 106 mm bolt and two nuts at 16 N·m. Engage the claws and pin on No. 2 cover and secure both 106 mm bolts at 16 N·m.',see:'RM000000SLB004X',section:'Steps 6 to 7 · 106 mm', s: ['Drive belt tensioner', 'Timing belt cover No.2'], r: ['Drive belt tensioner', 'Timing belt cover No.2']},
-      {t: 'Install the external idler and its cover plate. Torque the bolt to 39 N·m (29 ft·lbf).',see:'RM000000SLB004X',section:'Step 8 · external idler', s: ['Drive belt idler pulley'], r: ['Drive belt idler pulley']},
-      {t: 'Seat the LH gasket, feed the sensor lead through and fit four bolts at 7.5 N·m. Refit the grommet and connector holder, connect C31 and restore all wire clamps.',see:'RM000000SLB004X',section:'Step 9 · LH cover', s: ['Timing belt cover No.3 L', 'Camshaft position sensor'], r: ['Timing belt cover No.3 L', 'Camshaft position sensor']},
-      {work:'pipe on', t: 'Match all three water bypass hoses to the figure in step 10. Attach the pipe to the LH cover with cap nut and bolt at 7.5 N·m.',see:'RM000000SLB004X',section:'Step 10 · bypass hoses', s: ['Oil cooler pipe','Oil cooler hose, upper','Oil cooler hose, lower','Throttle body water hose, pipe'], r: ['Oil cooler pipe']},
-      {t: 'Refit the RH gasket and cover with cap nut and three bolts at 7.5 N·m.',see:'RM000000SLB004X',section:'Step 11 · RH cover', s: ['Timing belt cover No.3 R'], r: ['Timing belt cover No.3 R']},
-      {t: 'Fit the compressor with three bolts at 49 N·m. Connect its plug and check hose clearance.',see:'RM0000018QG000X',section:'Step 1 · mounting and connector only', s: ['A/C compressor'], r: ['A/C compressor']},
-      {t: 'Fit the alternator. Tighten the bolt and nut A to 39 N·m and nut B to 16 N·m using the installation figure. Connect the plug, tighten the cable nut to 9.8 N·m, refit the cap and secure the wire clamp.',see:'RM00000188W000X',section:'Steps 1(a) to (d) · A and B', s: ['Alternator'], r: ['Alternator']},
-      {t: 'Install the power steering pump with three bolts at 17 N·m. Check hose routing and remove the support.',see:'RM0000018NW000X',section:'Step 1 · pump mounting only', s: ['Power steering pump'], r: ['Power steering pump']},
-      {work:'radiator on', t: 'Set the radiator in place without damaging the fins. Tighten the two body nuts to 20 N·m and two bolts to 12 N·m.',see:'RM000000V2H003X',section:'Steps 1(c) to (e)', s: ['Radiator', 'Radiator cap'], r: ['Radiator', 'Radiator cap']},
-      {work:'shroud on', t: 'Lower the fan, coupling, pulley and shroud together. Start the four fan pulley nuts. Tighten the three shroud bolts to 5.0 N·m. Clip the two ATF tubes into the shroud.',see:'RM000000V2H003X',section:'Steps 2(a) to (d)', s: ['Fan', 'Fluid coupling', 'Fan pulley', 'Fan shroud'], r: ['Fan', 'Fluid coupling', 'Fan pulley', 'Fan shroud']},
-      {work:'belt on', t: 'Use the Toyota drive belt routing figure. Leave the No. 2 idler for last. Turn the tensioner counterclockwise, slip on the belt and release slowly. Check all ribs. For a new belt, the indicator must fall within range A.',see:'RM000000W6P003X',section:'Steps 1(a) to (d) · routing', s: ['Drive belt'], r: ['Drive belt']},
-      {t: 'Tighten the four fan pulley nuts to 29 N·m (21 ft·lbf). Tighten both wire bracket bolts, then both discharge line clamp nuts, to 5.0 N·m each. Check fan clearance by hand with the battery still disconnected.',see:'RM000001BKZ000X',section:'Steps 2(f) to (h) · pulley nuts, brackets and clamps', s: ['Radiator wire brackets', 'A/C discharge pipe clamps', 'A/C discharge hose', 'Fluid coupling', 'Fan pulley', 'Fan shroud'], r: ['Radiator wire brackets']},
-      {work:'tank on', t: 'Fit the reservoir grommet and seat the bottom on the shroud. Tighten the two bolts to 8.0 N·m. Connect the reservoir hose and reclip the wire.',see:'RM000000V2H003X',section:'Steps 3(a) to (e)', s: ['Radiator reserve tank', 'Radiator reservoir hose'], r: ['Radiator reserve tank', 'Radiator reservoir hose']},
-      {t: 'Reconnect ATF outlet then inlet to their original radiator fittings. Restore clamps and check that the tubes clear the fan. Account for lost WS before running. Read the ATF level procedure now, including the refill plug caveat.',see:'RM000000V2H003X',section:'Steps 4 to 5', s: ['Transmission oil cooler hose, to radiator', 'Transmission oil cooler hose, from radiator']},
-      {t: 'Reconnect the lower and upper hoses. Return the clamps to their original positions.',see:'RM000000V2H003X',section:'Steps 6 to 7', s: ['Radiator hose, upper', 'Radiator hose, lower'], r: ['Radiator hose, upper', 'Radiator hose, lower']},
-      {work:'case on', t: 'Seat the air cleaner case and install three bolts at 5.0 N·m. Refit the element and cap, clamp the harness and reconnect the MAF.',see:'RM000000SLB004X',section:'Steps 21(a) to (b)', s: ['Air cleaner case', 'Air cleaner element', 'Air cleaner cap'], r: ['Air cleaner case', 'Air cleaner element', 'Air cleaner cap']},
-      {work:'intake on', t: 'Seat the intake connector. Tighten both mounting bolts and both clamp bolts to 5.0 N·m (44 in·lbf). Reconnect all three hoses.',see:'RM0000017FJ001X',section:'Steps 3(a) to (b)', s: ['Intake air connector'], r: ['Intake air connector']},
-      {t: 'Refit the cover with two bolts and two nuts at 7.5 N·m (66 in·lbf).',see:'RM0000017FJ001X',section:'Step 4(a)', s: ['V-bank cover'], r: ['V-bank cover']},
-      {work:'reconnect', t: 'Remove tools, check connections and clear the engine bay. Reconnect the negative battery cable. Follow Toyota’s initialization instructions. Keep the engine off until fluids are replenished. Defer moving checks until reassembly, leak checks and final fluid levels are complete.',see:'RM000000SLB004X',section:'Steps 24 to 25 · initialization', s: ['Battery']},
-      {work:'fill', t: 'Close the radiator drain by hand and both block drain plugs at 12.7 N·m. Follow Change the coolant for the full fill, air purge and cold recheck. Check the cooling system for leaks as in RM000000V1Q009X.',see:'RM000001A4O000X',section:'Steps 2 to 3 · fill, bleed and leak check', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R']},
-      {work:'ATF', t: 'Check for ATF leaks and verify the WS level using the A750F temperature-controlled procedure. Check for abnormal noises or leaks and stop immediately if present.',see:'RM0000013BU004X',section:'Step 1 and 4 to 6 · follow the ATF level job', s: ['Transmission oil cooler pipe, to the cooler', 'Transmission oil cooler pipe, from the cooler', 'Transmission oil pan']},
-      {work:'guards on', t: 'Once safe to work underneath, refit No. 1 then the rear main guard with the original hardware. Confirm secure guards, final cold fluid levels and no leakage before driving.',see:'RM000000SLB004X',section:'Steps 28 to 29', s: ['Engine under cover No.2', 'Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover No.2', 'Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']}]
+      {t: 'Write down the trouble codes first. Use a fully charged battery. Keep the truck in P with the parking brake set. Let the engine cool until you can touch the plugs. Keep the key off while you connect or disconnect parts.',see:'RM0000013K8001X',section:'Step 3(h)(3) notice · battery', s: ['Battery', 'Diagnostic connector (DLC3)']},
+      {t: 'With the key off, remove the fasteners of the engine cover and lift the cover off.',see:'RM0000017FM001X',section:'Step 2(a)', m: {'V-bank cover': [0, 0, 0.3]}, o: ['V-bank cover']},
+      {t: 'Mark and disconnect the hoses at the intake duct. Loosen its clamps, remove its bolts and lift the duct off. Keep dirt out of the intake.',see:'RM0000017FM001X',section:'Steps 3(a) to (c)', m: {'Intake air connector': [0, 0, 0.26]}, o: ['Intake air connector']},
+      {t: 'Unplug the throttle body, so that its motor cannot move the plate.',see:'RM0000013K8001X',section:'Step 3(c)', s: ['Throttle body']},
+      {t: 'Remove the bolt of the dipstick guide. Pull out the guide with the dipstick, then remove the old O-ring. Keep the hole clean.',see:'RM000000SJZ002X',section:'Steps 4(a) to (c) only', m: {'Engine oil dipstick': [0, 0.12, 0.2], 'Oil dipstick guide': [0, 0.12, 0.2], 'Dipstick guide O-ring': [0, 0.12, 0.2]}, o: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring']},
+      {t: 'Free the wires where they are in the way. Label and unplug all eight coils. Remove the bolt of each coil and lift the coils straight out.',see:'RM0000017P6001X',section:'Steps 4 to 5 · clamps and coils', m: {'Ignition coils': [0, 0.18, 0.18]}, o: ['Ignition coils']},
+      {t: 'Clean the plug wells. Remove all eight spark plugs with a 16 mm plug socket. Keep them in the order of the cylinders.',see:'RM0000013K8001X',section:'Step 3(f) · tool in ignition inspection 1(d)', m: {'Spark plugs': [0, 0.22, 0.22]}, o: ['Spark plugs']},
+      {t: 'Unplug all eight injectors. Make sure that no coil and no injector is connected, and tie up the loose plugs. Keep the fuel lines closed.',see:'RM0000013K8001X',section:'Step 3(g)', s: ['Fuel delivery pipe and injectors']},
+      {throttle: true, t: 'Install a compression gauge in the first plug hole. The throttle must be fully open for this test. Use the way to hold it open that the 1999 repair manual gives. Keep your fingers and all loose objects out of the bore. Stop if you cannot hold the plate open safely.',see:'RM0000013K8001X',section:'Steps 3(h)(1) to (2)', s: ['Throttle body', 'Throttle valve'], eye: [-1, .09, .07]},
+      {throttle: true, t: 'Clear the engine bay. Turn the engine with the starter for a short time and read the pressure. Turn the key off and release the gauge before you go to the next cylinder. Test all eight cylinders in the same way.',see:'RM0000013K8001X',section:'Step 3(h)(3) · cranking speed and duration', s: ['Starter motor', 'Piston 1']},
+      {throttle: true, t: 'Compare all eight readings with each other, and with the standard, the lowest limit and the largest difference in the 1999 repair manual.',see:'RM0000013K8001X',section:'Step 3(h)(3) · pressure limits', s: ['Piston 1', 'Piston 2', 'Piston 3', 'Piston 4', 'Piston 5', 'Piston 6', 'Piston 7', 'Piston 8']},
+      {throttle: true, t: 'If one reading is low, put a small amount of engine oil in that cylinder and test it again. If the pressure rises, suspect the rings or the bore. If it changes little, suspect a valve or the head gasket. Confirm the cause before you take the engine apart.',see:'RM0000013K8001X',section:'Step 3(h) · low reading and oil retest', s: ['Piston 1', 'Intake valves, cylinder 1', 'Exhaust valves, cylinder 1']},
+      {t: 'Turn the key off. Remove the gauge, release the throttle and connect all eight injectors.',see:'RM0000013K8001X',section:'Step 3(i)', s: ['Fuel delivery pipe and injectors']},
+      {t: 'Start each plug by hand. Tighten each one to the torque in the 1999 repair manual.',see:'RM0000017P7001X',section:'Step 1(d) · plug installation', s: ['Spark plugs'], r: ['Spark plugs']},
+      {t: 'Push the coils down fully. Tighten each bolt to the torque in the 1999 repair manual. Connect each coil and put the wires back in their clamps.',see:'RM0000017P3001X',section:'Steps 1 to 2', s: ['Ignition coils'], r: ['Ignition coils']},
+      {t: 'Put a new O-ring on the guide and wet it with soapy water. Push the guide into the oil pan and tighten its bolt to the torque in the 1999 repair manual. Put the dipstick back.',see:'RM000000SJW002X',section:'Steps 8(a) to (e) only', s: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring'], r: ['Engine oil dipstick', 'Oil dipstick guide', 'Dipstick guide O-ring']},
+      {t: 'Connect the throttle body and check that the plug locks.',see:'RM0000013K8001X',section:'Step 3(m)', s: ['Throttle body']},
+      {t: 'Put the intake duct back. Tighten its bolts and its clamps to the torque in the 1999 repair manual. Connect all hoses.',see:'RM0000017FJ001X',section:'Steps 3(a) to (b)', s: ['Intake air connector'], r: ['Intake air connector']},
+      {t: 'Put the engine cover back and tighten its fasteners to the torque in the 1999 repair manual.',see:'RM0000017FJ001X',section:'Step 4(a)', s: ['V-bank cover'], r: ['V-bank cover']},
+      {t: 'Start the engine and check that it runs normally. Compare the trouble codes with your list. Find the cause of each code that comes back before you drive.',see:'RM000000PDK00EX',section:'Step 1 · review DTCs', s: ['Diagnostic connector (DLC3)']}]
   },
   SYM: {
-    'The oil pressure is low': ['Stop the engine. Look at the oil level.', 'Look at the oil quality. Fuel or water in the oil makes it thin.', 'Do the repair Measure the oil pressure, because the gauge in the dash can be wrong.', 'If the real pressure is low, suspect the filter, the strainer, the relief valve, the pump and then the bearings.'],
-    'The engine uses oil': ['Look for leaks at the head covers, the oil pan, the filter and the front and rear of the crankshaft.', 'Measure the compression.', 'Blue smoke can suggest oil entering through the valve guides, rings or crankcase ventilation. Confirm the path with further testing.'],
-    'The engine has little power': ['Read the trouble codes.', 'Measure the compression.', 'Make sure that the timing belt marks meet.', 'Look at the fuel pressure in the fuel view.'],
-    'There is a ticking noise': ['Look at the oil level.', 'A tick on a cold engine that goes away when it is warm can come from an exhaust manifold crack or its gasket.', 'A tick that stays can come from the valves. Toyota sets the gap with shims, and there is no automatic adjustment.', 'A deep knock under load can come from a rod bearing. Stop the engine and find the cause before you drive.'],
-    'The engine turns but does not start after belt work': ['Stop. Do not turn the engine with the starter again.', 'Check for mechanical interference and inspect the timing marks per the timing belt repair. Never force a shaft or crank with uncertain timing.', 'Look at the plugs of the crankshaft and camshaft position sensors.', 'Only after confirming mechanical timing and free rotation, use compression and leak-down tests to investigate possible valve damage.']
+    'The oil pressure is low': ['Stop in a safe place and stop the engine at once. Look at the oil level with the dipstick: the gauge does not show the level.', 'Look at the oil. Fuel or water in the oil makes it thin.', 'Do the repair Measure the oil pressure, because the gauge in the dash can be wrong.', 'If the real pressure is low, suspect the filter, the strainer, the relief valve, the pump and then the bearings.'],
+    'The engine uses oil': ['Look for leaks at the head covers, the oil pan, the filter and the front and rear of the crankshaft.', 'Toyota asks you to check the oil level each time you fill the tank. Short trips can hide a loss, because fuel and water thin the oil.', 'Measure the compression.', 'Blue smoke can come from oil that passes the valve guides, the rings or the crankcase ventilation. Confirm the path with more tests.'],
+    'The engine has little power': ['Read the trouble codes.', 'Measure the compression.', 'If the timing belt is old or was replaced a short time ago, have the timing marks checked with the figures in the 1999 repair manual.', 'Look at the fuel pressure in the fuel view.'],
+    'There is a ticking noise': ['Look at the oil level.', 'A tick on a cold engine that goes away when it is warm can come from a crack in an exhaust manifold or from its gasket.', 'A tick that stays can come from the valves. With a cold engine, the clearance is 0.15 to 0.25 mm at an intake valve and 0.25 to 0.35 mm at an exhaust valve. Toyota asks for a check every 60,000 miles.', 'A deep knock under load can come from a rod bearing. Stop the engine and find the cause before you drive.'],
+    'The engine turns but does not start after belt work': ['Stop. Do not turn the engine with the starter again.', 'Check the timing marks with the figures in the 1999 repair manual. Never force a shaft, and never turn the engine when you are not sure of the timing.', 'Look at the plugs of the crankshaft and camshaft position sensors.', 'Measure the compression only after the timing is correct and the engine turns freely by hand. A low reading can mean a bent valve.']
   },
-  src: `<section><details><summary>Sources and limits</summary><p>2006 U.S. Land Cruiser, RM0010U. Open the procedure sources for the article numbers and setup diagrams. NCF275U p. 42 supplies dimensions, firing order and valve events. Oil grades and refill capacities also appear in OM60B63U.</p><p>The oil paths, valve lift and stroke table illustrate operation. The model omits working clearances, hydraulic transients and spring loading. Use the Toyota timing diagrams for alignment. Symptom checks suggest tests, not a confirmed cause.</p></details></section>`
+  src: `<section><details><summary>Sources and limits</summary><p>The engine size, the bore, the stroke, the oil amounts, the oil grade and the valve clearances come from Toyota's 1999 owner's manual, OM60850U, pages 219 to 221 and 241 to 243. The 90,000 miles for the timing belt and the 60,000 miles for the valve clearance come from Toyota's 1999 scheduled maintenance guide. The power and the 4 valves for each cylinder are in the <a href="https://ww2.arb.ca.gov/sites/default/files/classic/msprog/onroad/cert/pcldtmdv/1999/toyota_mdv_a0140356_4d7_l1.pdf" target="_blank" rel="noopener noreferrer">California certificate for the 1999 engine</a>, A-14-356. The firing order comes from a <a href="https://rerev.com/firing-orders/toyota/4-7l/" target="_blank" rel="noopener noreferrer">guide to Toyota's 4.7 L V8</a>.</p><p>Nobody compared the repair steps with the 1999 repair manual (RM661U) yet. Where a step needs a torque, a pressure or a limit that no 1999 source here gives, it sends you to that book.</p><p>The oil paths, the valve movement and the stroke table show how the engine works. They leave out the working clearances and the load of the springs. The symptom lists suggest tests. They do not confirm a cause.</p></details></section>`
 });
-
-// Share access and reassembly instructions across the pump and
-// timing belt walkthroughs. The stopping point is exclusive.
-function timingWork(start,stop){
-  const all=VW.eng.J['Replace the timing belt']();
-  const first=all.findIndex(s=>s.work===start);
-  const last=stop?all.findIndex(s=>s.work===stop):all.length;
-  if(first<0||last<=first)throw Error('Timing section '+start+' to '+stop);
-  return all.slice(first,last);
-}
 // ---- turning parts about any line. a: degrees clockwise seen from the front, o: a point of the line in vehicle mm, d: direction of the line toward the front in the scene
 const VT = (x, y, z) => V(x, y, z).multiplyScalar(.001), DIRX = new THREE.Vector3(0, 0, 1), DIRT = new THREE.Vector3(0, .03498, .99939), QA = (d, a) => new THREE.Quaternion().setFromAxisAngle(d, -a*Math.PI/180);
 function turnAx(name, a, o, d, orb, own) { for (const p of find(name)) { p.q0 ||= p.o.quaternion.clone(); const q = own ? QA(d, a).multiply(QA(own.d, own.a)) : QA(d, a), c = VT(...o); p.sp = p.home.clone().sub(c).applyQuaternion(q).add(c).sub(p.home); if (orb) { const r = c.clone().sub(VT(...orb.o)); p.sp.add(r.clone().applyQuaternion(QA(orb.d, orb.a)).sub(r)); } p.o.quaternion.copy(q).multiply(p.q0); } }
