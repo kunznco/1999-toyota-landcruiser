@@ -79,23 +79,34 @@ Coordinates are in millimeters from the front axle. x goes to the rear, y to the
 
 `src/page/service.json` holds the plan, from Toyota's 1999 scheduled maintenance guide. `src/page/service.txt` shows it. An item is due at a stop when the stop is a multiple of its miles: `n` for normal use and `h` for hard use. If an item names a repair, the name must be a repair of that system in the page.
 
-After a change, run `python3 -X utf8 src/knowledge/service_md.py` to make `knowledge/1999-SERVICE.md` again, and run `src/tests/service_test.js` as the next section says.
+After a change, run `python3 -X utf8 src/knowledge/service_md.py` to make `knowledge/1999-SERVICE.md` again, and run `python3 src/tools/run_tests.py service`.
 
 The plan keeps the reader's miles, use and done marks in one `localStorage` entry, `lc100.service`, in the reader's browser only. The button "Forget my truck" removes it. Keep nothing else about the reader, and send nothing. Do not add more browser storage without the owner's decision.
 
 ## The copy on the device
 
-`src/page/sw.js` is the service worker. `assemble.py` writes it to `viewer/sw.js` with the list of files, each with a short hash, so build the page after each change of a file in `viewer`. The worker keeps the page, the model, three.js and the icons in the cache `lc100-copy`. A newer build takes its changed files first and then waits. It takes over when the reader presses "Load it", or when no page of the manual is open. So the page and the model in the copy always come from one build. It answers only for these files, and it holds nothing about the reader. `src/page/offline.txt` starts it on https only. For a test on this computer, add `?offline` to the address and run `src/tests/offline_test.js` on `/_t.html?offline`. The test removes the copy at its end.
+`src/page/sw.js` is the service worker. `assemble.py` writes it to `viewer/sw.js` with the list of files, each with a short hash, so build the page after each change of a file in `viewer`. The worker keeps the page, the model, three.js and the icons in the cache `lc100-copy`. A newer build takes its changed files first and then waits. It takes over when the reader presses "Load it", or when no page of the manual is open. So the page and the model in the copy always come from one build. It answers only for these files, and it holds nothing about the reader. `src/page/offline.txt` starts it on https only. For a test on this computer, run `python3 src/tools/run_tests.py offline`. It opens the page with `?offline` in the address, and the test removes the copy at its end.
 
 `viewer/manifest.webmanifest` and the icons from `src/tools/make_icons.py` let a phone add the manual to its home screen.
 
 ## The job sheet
 
-`src/page/sheet.txt` makes the job sheet of the open repair. It reads each step from the step panel, so the sheet and the screen cannot differ. Do not write the steps or the values a second time for the sheet. `src/tests/sheet_test.js` checks it.
+`src/page/sheet.txt` makes the job sheet of the open repair. It reads each step from the step panel, so the sheet and the screen cannot differ. Do not write the steps or the values a second time for the sheet. `python3 src/tools/run_tests.py sheet` checks it.
 
-## Test the 1999 marks
+## Test the page
 
-Build the page with `test`, start `python3 src/tools/open_manual.py --test --no-open --port 4199`, copy `src/tests/y1999_test.js` to `viewer/_test.js`, open `http://127.0.0.1:4199/_t.html` and load `/_test.js` in the page. `window.RES` holds the result. The other files in `src/tests` run the same way.
+```
+python3 -X utf8 src/page/assemble.py test
+python3 src/tools/run_tests.py
+```
+
+The second command runs `fuse_test.js`, `y1999_test.js` and `page_test.js` in a Chrome with no window, and takes less than one minute. It prints one line for each test, with pass or fail and the counts. The exit code is 0 only when each test passed. It needs Google Chrome and Python, and nothing to install.
+
+- To run other tests, give their names: `python3 src/tools/run_tests.py service sheet`. A name is a file `src/tests/<name>_test.js`.
+- The command finds a free port. Use `--port` to set the port of your lane.
+- The command does not build the page. It stops when `viewer/_t.html` is older than the page or its sources.
+- Compare the counts with the last run. A count that goes down means that something is gone from the page.
+- To look at a failure by hand, start `python3 src/tools/open_manual.py --test --no-open --port <port>` with the port of your lane, open `/_t.html` and load the test there. Keep the tab in front: a tab in the background does not draw, so the height check fails.
 
 ## Put the page on the web
 
@@ -126,5 +137,5 @@ Rules for all lanes:
 - Only a model lane runs `src/tools/realtime.sh` and commits `viewer/*.glb.gz`. A build makes all three files new each time, so two model branches always conflict there. The model lane that merges second merges `main`, takes the three files from `main`, runs the full build again and runs the tests again.
 - A full build uses the whole processor. Look with `pgrep -il blender` first, and wait if another full build runs. The quick builds of `src/tools/body_only.py` and `src/tools/cabin_only.py` can run at any time.
 - Only the lane of the part numbers opens Toyota's parts site. Two sessions on the site at the same time are not "by hand, a few at a time".
-- Before you ask for the owner's OK: merge `main`, build the page, and run `y1999_test.js`, `fuse_test.js` and `page_test.js` again.
+- Before you ask for the owner's OK: merge `main`, build the page with `test`, and run `python3 src/tools/run_tests.py` again.
 - Use the test port of your lane. Port 4199 is the owner's own copy of the manual.

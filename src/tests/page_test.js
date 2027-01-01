@@ -1,6 +1,12 @@
 // runs every repair step, walkthrough sample, circuit, code, symptom and search entry in viewer/_t.html. Result in window.RES
 window.RES = {done: false, err: [], n: {}}; (async () => {
-  const $ = i => document.getElementById(i), R = RES, bad = m => { if (R.err.length < 60) R.err.push(m); }, c = k => { R.n[k] = (R.n[k] || 0)+1; }, tick = () => new Promise(r => setTimeout(r)), cls = document.body.classList;
+  const $ = i => document.getElementById(i), R = RES, bad = m => { if (R.err.length < 60) R.err.push(m); }, c = k => { R.n[k] = (R.n[k] || 0)+1; }, cls = document.body.classList;
+  // a tab in the background runs a timer once a second or less, and this test waits about 1000 times. A message has no such limit
+  const port = new MessageChannel(), turns = []; port.port1.onmessage = () => turns.shift()(); const tick = () => new Promise(r => { turns.push(r); port.port2.postMessage(0); });
+  // The height moves only when the page draws, by 0.25 s of motion at most for each frame. So this counts the motion and not the clock:
+  // the truck must be up within 7 s of motion and stay there for 20 frames. It stops when the tab draws nothing for 10 s
+  const frame = () => new Promise(r => { const t = setTimeout(r, 10000, false); requestAnimationFrame(() => { clearTimeout(t); r(true); }); });
+  const lift = async () => { let ms = 0, n = 0, up = 0, last = performance.now(); while (ms < 7000 && up < 20) { if (!await frame()) return `${T.H}. The tab stopped drawing after ${n} frames, page ${document.visibilityState}`; const now = performance.now(); ms += Math.min(250, now-last); last = now; n++; up = T.H === 1 ? up+1 : 0; } return up < 20 ? `${T.H} after ${n} frames` : ''; };
   addEventListener('error', e => bad('error '+e.message)); addEventListener('unhandledrejection', e => bad('reject '+e.reason)); const wide = w => { if (document.documentElement.scrollWidth > innerWidth+1) bad('too wide: '+w+' '+document.documentElement.scrollWidth); };
   const vis = p => p.o.visible;
   try {
@@ -24,7 +30,7 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
       if (T.WIR[k]) { $('t-wire').click(); for (const w in T.WIR[k]) { $('wsel').value = w; $('wsel').onchange({target: $('wsel')}); c('circuits'); if (!T.WG || !T.WG.children.length) bad(`${k} ${w} no wires`); wide(k+' '+w); await tick(); } $('t-learn').click(); if (T.WG) bad(k+' wires left'); $('t-wire').click(); if (!T.WG) bad(k+' wires not back'); }
       $('t-find').click(); for (const o of [...$('co').options].slice(1)) { $('co').value = o.value; $('co').onchange({target: $('co')}); c('codes'); if (!$('coo').textContent) bad(k+' code '+o.value); } if (!$('cow').hidden) { $('cow').click(); if ($('p-wire').hidden) bad(k+' code to wires'); }
     }
-    T.nav('sus'); await tick(); if (!cls.contains('sus') || $('hgt').hidden || T.here().v !== 'sus') bad('sus'); [...$('hb').querySelectorAll('button')].at(-1).click(); await new Promise(r => setTimeout(r, 7000)); if (T.H !== 1) bad('height '+T.H); T.nav('brk'); if (T.H !== 0) bad('height stays '+T.H); T.nav('sus'); $('home').click(); if (!T.SU) bad('home leaves sus'); T.nav(''); if (T.SU || cls.contains('sus')) bad('sus stays');
+    T.nav('sus'); await tick(); if (!cls.contains('sus') || $('hgt').hidden || T.here().v !== 'sus') bad('sus'); [...$('hb').querySelectorAll('button')].at(-1).click(); const low = await lift(); if (low) bad('height '+low); T.nav('brk'); if (T.H !== 0) bad('height stays '+T.H); T.nav('sus'); $('home').click(); if (!T.SU) bad('home leaves sus'); T.nav(''); if (T.SU || cls.contains('sus')) bad('sus stays');
     const PS = T.parts.filter((p, i) => i % 40 === 0 ||
       (p.d.side!=='right' && ['Curtain shield airbag (if equipped)','Torque converter','Radio receiver'].includes(p.d.part)));
     for(const p of PS){
