@@ -1835,6 +1835,9 @@
    "A/C condenser": {
     "n": "88460-60903"
    },
+   "A/C condenser dryer": {
+    "n": "88474-47010"
+   },
    "A/C discharge hose": {
     "n": "88711-60470"
    },
@@ -1987,6 +1990,14 @@
    },
    "Brake booster accumulator": {
     "n": "47950-60010"
+   },
+   "Brake booster pump brackets": {
+    "n": "47967-60010",
+    "x": "Toyota lists one bracket by this name. The model shows more than one."
+   },
+   "Brake booster pump hose and tube": {
+    "n": "44571-60010",
+    "x": "This is the number of the hose."
    },
    "Brake booster pump motor": {
     "n": "47960-60010",
@@ -2192,6 +2203,16 @@
     "n": "85915-30050",
     "x": "Toyota names it the main relay."
    },
+   "EVAP hose, purge valve to manifold": {
+    "n": "23829-50070"
+   },
+   "EVAP line, canister to purge valve": {
+    "n": "77747-60031",
+    "x": "This is the No.1 canister tube. The line has more than one section."
+   },
+   "EVAP line, tank to canister": {
+    "n": "77261-60310"
+   },
    "Engine coolant temperature sensor": {
     "n": "89422-20010"
    },
@@ -2231,6 +2252,9 @@
    },
    "Evaporator drain hose": {
     "n": "88539-60080"
+   },
+   "Evaporator drain hose grommet": {
+    "n": "87128-08030"
    },
    "Evaporator tubes": {
     "n": "88710-6A210"
@@ -2321,6 +2345,10 @@
    },
    "Fender to hood bumper": {
     "n": "53384-35010"
+   },
+   "First-aid compartment cover": {
+    "n": "64716-60040-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Fluid coupling": {
     "n": "16210-50051"
@@ -2506,6 +2534,14 @@
    "Front drive shaft": {
     "n": "43430-60040"
    },
+   "Front drive shaft balls": {
+    "n": "43403-60010",
+    "x": "This is the number of the inboard joint set."
+   },
+   "Front drive shaft cage": {
+    "n": "43403-60010",
+    "x": "This is the number of the inboard joint set."
+   },
    "Front drive shaft dust cover": {
     "n": "41336-35020"
    },
@@ -2514,6 +2550,10 @@
    },
    "Front drive shaft inboard joint": {
     "n": "43403-60010"
+   },
+   "Front drive shaft inner race": {
+    "n": "43403-60010",
+    "x": "This is the number of the inboard joint set."
    },
    "Front drive shaft inner race snap ring": {
     "n": "43425-60010"
@@ -2627,6 +2667,11 @@
     "R": "73210-60451-B0",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Front seat track covers": {
+    "L": "72124-60050-B1",
+    "R": "72123-60060-B1",
+    "x": "This is the outer cover at the front. Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Front shock absorber": {
     "n": "48511-69585",
     "x": "Toyota lists the front shock absorbers as a set under this number."
@@ -2650,6 +2695,9 @@
    },
    "Front stabilizer link": {
     "n": "48820-60032"
+   },
+   "Front turn signal socket": {
+    "n": "90075-99106"
    },
    "Front upper ball joint dust cover": {
     "n": "43324-69085"
@@ -2718,6 +2766,9 @@
    "Fuel pump": {
     "n": "23221-66040"
    },
+   "Fuel pump filter": {
+    "n": "23217-74021"
+   },
    "Fuel pump gasket": {
     "n": "77169-33020",
     "x": "Toyota names it the gasket of the fuel suction tube."
@@ -2740,8 +2791,17 @@
    "Fuel tank": {
     "n": "77001-60880"
    },
+   "Fuel tank protector": {
+    "n": "77606-60120"
+   },
+   "Fuel tank vent assembly": {
+    "n": "77018-60060"
+   },
    "Fuel tank vent tube set plate": {
     "n": "77168-33050"
+   },
+   "Fuse ABS No.2 40 A": {
+    "n": "90982-08284"
    },
    "Fuse ALT-S 7.5 A": {
     "n": "90080-82020",
@@ -2791,6 +2851,10 @@
     "n": "90080-82022",
     "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
    },
+   "Fuse RR A/C 30 A": {
+    "n": "90080-82024",
+    "x": "This is the 30 A mini fuse. It replaces the number 90982-09013. Read the rating on the fuse before you fit it."
+   },
    "Fuse RR HTR 10 A": {
     "n": "90080-82021",
     "x": "This is the 10 A mini fuse. It replaces the number 90982-09009. Read the rating on the fuse before you fit it."
@@ -2798,6 +2862,9 @@
    "Fuse SEAT HTR 15 A": {
     "n": "90080-82022",
     "x": "This is the 15 A mini fuse. It replaces the number 90982-09010. Read the rating on the fuse before you fit it."
+   },
+   "Fuse STARTER 30 A": {
+    "n": "90982-08283"
    },
    "Fuse STOP 15 A": {
     "n": "90080-82022",
@@ -2927,6 +2994,10 @@
     "n": "87810-60140-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Input shaft and clutch drum": {
+    "n": "35701-22050",
+    "x": "Toyota names it the input shaft sub-assembly."
+   },
    "Instrument panel under cover No.1": {
     "n": "55606-60010"
    },
@@ -2983,6 +3054,14 @@
    },
    "Meter lens": {
     "n": "83852-6A840"
+   },
+   "Moon roof switch": {
+    "n": "84862-60021-B0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Muffler control valve": {
+    "n": "17403-50151",
+    "x": "This is the number of the whole center exhaust pipe."
    },
    "Muffler inner pipes and walls": {
     "n": "17403-50151",
@@ -3112,12 +3191,31 @@
     "R": "46540-60050",
     "x": "This is the No.1 shoe. The No.2 shoe is 46550-60060."
    },
+   "Parking lock pawl": {
+    "n": "35557-60020"
+   },
    "Pattern select switch (PWR, 2nd)": {
     "n": "84720-60120"
    },
    "Pillar assist grip": {
     "n": "74610-60070-A1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Piston 1": {
+    "n": "13301-50040-03",
+    "x": "Toyota lists this left bank piston with its pin. The last two characters are the size mark. Measure the bore and read the mark before you order."
+   },
+   "Piston 3": {
+    "n": "13301-50040-03",
+    "x": "Toyota lists this left bank piston with its pin. The last two characters are the size mark. Measure the bore and read the mark before you order."
+   },
+   "Piston 5": {
+    "n": "13301-50040-03",
+    "x": "Toyota lists this left bank piston with its pin. The last two characters are the size mark. Measure the bore and read the mark before you order."
+   },
+   "Piston 7": {
+    "n": "13301-50040-03",
+    "x": "Toyota lists this left bank piston with its pin. The last two characters are the size mark. Measure the bore and read the mark before you order."
    },
    "Positive terminal cover": {
     "n": "82620-60010",
@@ -3134,8 +3232,20 @@
    "Power steering air control valve": {
     "n": "17630-16040"
    },
+   "Power steering flow control valve": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
+   },
+   "Power steering port O-ring": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley. Toyota also lists a gasket kit for the pump, 04446-06040."
+   },
    "Power steering pressure hose": {
     "n": "44410-60510"
+   },
+   "Power steering pressure port union": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
    },
    "Power steering pump": {
     "n": "44320-60310",
@@ -3152,6 +3262,10 @@
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley."
    },
+   "Power steering pump shaft seal": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley. Toyota also lists a gasket kit for the pump, 04446-06040."
+   },
    "Power steering pump side plate": {
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley."
@@ -3164,6 +3278,10 @@
    },
    "Power steering suction hose": {
     "n": "44348-60240"
+   },
+   "Power steering valve spring": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
    },
    "Quarter outside moulding": {
     "L": "75652-60170-E1",
@@ -3231,6 +3349,10 @@
    },
    "Radiator upper insulator": {
     "n": "16584-66010"
+   },
+   "Rear A/C duct and registers": {
+    "n": "88570-60090-B0",
+    "x": "This is the number of one grille. Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Rear A/C pipe protector": {
     "n": "88688-6A130",
@@ -3327,6 +3449,9 @@
    },
    "Rear bumper cover": {
     "n": "52159-6A914"
+   },
+   "Rear bumper reinforcement": {
+    "n": "52171-60010"
    },
    "Rear caliper hose": {
     "L": "90947-02F26",
@@ -3518,6 +3643,11 @@
    "Rear room lamp bulb": {
     "n": "90981-14004"
    },
+   "Rear seat lock striker": {
+    "L": "78904-60090",
+    "R": "78903-60090",
+    "x": "Toyota lists more than one striker here. This is the number of the fold seat lock striker."
+   },
    "Rear shock absorber": {
     "n": "48531-69835",
     "x": "Toyota lists the rear shock absorbers as a set under this number."
@@ -3594,11 +3724,26 @@
    "Shift lock control ECU": {
     "n": "85933-60070"
    },
+   "Side step": {
+    "L": "51782-60141",
+    "R": "51781-60171"
+   },
+   "Sliding roof cable guide casing": {
+    "n": "63221-60030"
+   },
    "Sliding roof drain hose, front": {
     "R": "63249-60122"
    },
+   "Sliding roof drive cable": {
+    "L": "63224-60030",
+    "R": "63223-60030"
+   },
    "Sliding roof glass": {
     "n": "63201-60063"
+   },
+   "Sliding roof guide rail stopper": {
+    "n": "63239-60010",
+    "x": "Toyota names it the sliding roof panel stopper."
    },
    "Sliding roof panel stopper": {
     "n": "63239-60010"
@@ -3606,6 +3751,9 @@
    "Sliding roof side garnish": {
     "L": "63218-60040",
     "R": "63217-60040"
+   },
+   "Sliding roof wind deflector": {
+    "n": "63209-60031"
    },
    "Solar sensor": {
     "n": "88625-47031",
@@ -3640,6 +3788,9 @@
    },
    "Starter pinion": {
     "n": "28011-50060"
+   },
+   "Steering column": {
+    "n": "45250-6A691"
    },
    "Steering control valve": {
     "n": "44250-60050",
@@ -3821,6 +3972,10 @@
    "Torque converter": {
     "n": "32000-60120"
    },
+   "Torque converter setting bolts": {
+    "n": "90080-11739",
+    "x": "Toyota lists two bolts here. The other one is 90119-09026."
+   },
    "Torque converter stator": {
     "n": "32000-60120",
     "x": "This is the number of the whole torque converter."
@@ -3940,6 +4095,9 @@
    "Transmission crossmember": {
     "n": "51204-60150"
    },
+   "Transmission input shaft": {
+    "n": "35701-22050"
+   },
    "Transmission oil cooler": {
     "n": "32910-60130"
    },
@@ -3965,6 +4123,12 @@
    },
    "Transmission oil strainer": {
     "n": "35330-60030"
+   },
+   "Transmission pump seal rings": {
+    "n": "35617-30020"
+   },
+   "Transmission pump stator shaft": {
+    "n": "35370-50010"
    },
    "Unlock warning switch": {
     "n": "84052-33040"
@@ -4094,6 +4258,10 @@
     "n": "56111-60292-8N"
    },
    "Windshield washer hose, hood": {
+    "n": "90099-33080",
+    "x": "Toyota sells it as a rubber tube. Cut it to length."
+   },
+   "Windshield washer hose, supply": {
     "n": "90099-33080",
     "x": "Toyota sells it as a rubber tube. Cut it to length."
    },
