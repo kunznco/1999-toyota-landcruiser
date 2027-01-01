@@ -1,5 +1,5 @@
-// Run after both meshes load in viewer/_t.html. Exercise the installed form
-// handlers, diagram paths and steering linkage. Use the metric limits from RM0010U.
+// Run after both meshes load in viewer/_t.html. Exercise the steering slider, the
+// linkage and the order of the steps around the steering wheel airbag.
 (() => {
   const T=window.T, $=id=>document.getElementById(id);
   function check(value,why){if(!value) throw Error('Chassis test failed · '+why);}
@@ -16,121 +16,6 @@
   };
   const has=(id,s)=>check($(id).innerHTML.includes(s),id+' missing '+s);
   const near=(id,v)=>check(Math.abs(+$(id).value-v)<1e-7,id+' conversion '+$(id).value+' vs '+v);
-
-  // The CAN line tree disconnects T29. Keep its boundary warning separate
-  // from RM000000PDJ00EX §5 and RM000001A5N000X §2.
-  const dlc=T.WIR.ahc.dlc;
-  check(dlc===T.WIR.brk.dlc,'D7 test panel in AHC and Brakes');
-  for(const [name,limit] of [['SFI','54 to 69 Ω'],['VSC','54 to 67 Ω'],['CAN Bus Line','54 to 67 Ω']]){
-    const row=dlc.c.find(([pins,how])=>pins==='D7-6 to D7-14' && how.startsWith(name));
-    check(row && /ignition OFF/i.test(row[1]) && row[2].startsWith(limit),name+' CAN range');
-    if(name==='CAN Bus Line'){
-      check(/T29 disconnected/.test(row[1]) && /≤54.*≥67.*recheck/.test(row[2]),'T29 boundary warning');
-    }
-  }
-
-  // RM000001ADW000X and RM000001AEI000X §4. The eye bush press is
-  // conditional per RM000001DT1000X and RM000001AEF000X on both sides.
-  const ahc=T.VW.ahc;
-  for(const side of ['L','R'])for(const axle of ['Front','Rear']){
-    const label='Replace a '+axle.toLowerCase()+' shock absorber', corner=ahc.side[label]+' '+side;
-    const steps=ahc.J[label](corner), bush=axle+' shock lower bush '+side, bolt=axle+' shock lower bolt '+side;
-    const at=f=>steps.findIndex(f), text=re=>at(q=>re.test(q.t));
-    const support=text(/(?:support|secure) the frame on stands/i), drain=at(q=>q.s?.includes('AHC bleeder plug, '+corner) && /8\.3 N·m/.test(q.t));
-    const hose=at(q=>q.m?.['AHC pressure hose, '+corner]), out=at(q=>q.o?.includes(bolt));
-    const press=text(/skip both press operations/i), fit=text(/seat a new bush/i), seat=at(q=>q.r?.includes(bush));
-    check(support>=0 && support<drain && drain<out && out<hose,corner+' pressure release');
-    const cap='AHC bleeder cap, '+corner, screw='AHC bleeder plug, '+corner;
-    check(steps[drain-1].m?.[cap]?.[2]<0 && !steps[drain-1].m[screw],corner+' open cap only');
-    check(steps[drain].s.includes(cap) && !steps[drain].m?.[cap],corner+' cap back on');
-    check(hose<press && press<fit && fit<seat && steps[press].s?.includes(bush) && steps[fit].s?.includes(bush),corner+' optional bush service');
-    const refit=at(q=>q.r?.includes(bolt)), bleed=text(/complete Bleed the system/i);
-    check(seat<refit && refit<bleed,corner+' lower mount');
-    if(axle==='Front'){
-      const nut='Front shock lower nut '+side;
-      const remove=at(q=>q.o?.includes(nut)), install=at(q=>q.r?.includes(nut) && /135 N·m/.test(q.t));
-      check(drain<remove && remove<out,corner+' nut off first');
-      check(refit<install && install<bleed,corner+' nut torque');
-    }else{
-      check(/new bolt/i.test(steps[refit].t) && text(/stabilized.*98 N·m/i)>bleed,corner+' loaded rear bolt');
-    }
-  }
-
-  // The central accumulator has its own drain and torque. The bleed
-  // operation goes to the rear actuator on the selected side next.
-  check(ahc.side['Bleed the system']==='front','AHC starting side selector');
-  for(const side of ['L','R']){
-    const corner='front '+side, central='AHC bleeder cap, accumulator';
-    const cap='AHC bleeder cap, '+corner, rear='AHC bleeder cap, rear '+side;
-    const sequence=ahc.J['Bleed the system'](corner), moves=sequence.flatMap(q=>Object.keys(q.m||{}));
-    check(moves.length===2 && moves[0]===cap && moves[1]===rear,side+' actuator order');
-    const release=ahc.J['Release the pressure'](corner);
-    check(release.some(q=>q.m?.[cap] && !q.m[central]),side+' independent corner drain');
-    check(release.some(q=>q.m?.[central] && !q.m[cap] && /6\.9 N·m/.test(q.t)),side+' central drain');
-    check(release.some(q=>q.s?.includes(cap) && /8\.3 N·m/.test(q.t)),side+' corner bleed torque');
-  }
-
-  // RM000001DW8002X §§7 to 10, RM000001DWA000X §3, RM000001DUI000X §1.
-  T.nav('ahc');
-  unit('cu',1);
-  for(const id of ['cf','cr','ca','cb'])input(id,'');
-  input('ca',12);
-  input('cb',5);
-  has('cres','Globe result pending');
-  for(const [front,rear] of [[6.4,5.6],[6.6,6.1],[7.2,6.1],[7.4,6.7]]){
-    input('cf',front);
-    input('cr',rear);
-    for(const u of [145.038,1]){
-      unit('cu',u);
-      near('cf',front*u);near('cr',rear*u);near('ca',12);near('cb',5);
-      has('cres','Front meets inspection');
-      has('cres','Rear meets inspection');
-      has('cres','class="ok">Lo minus Hi = 7 marks');
-      check($('cres').innerHTML.includes('Also within')===(front>=6.6 && front<=7.2),'adjustment target');
-    }
-  }
-  input('cb',5.01);has('cres','class="bad">Lo minus Hi');
-  input('cf',7.401);has('cres','Globe result pending');
-  input('cf',6.9);input('cr',5.599);has('cres','Globe result pending');
-  input('cr','');unit('cu',145.038);check(!$('cr').value,'blank pressure converted');
-  unit('cu',1);
-  for(const id of ['cf','cr','ca','cb'])input(id,'');
-  check(!$('cres').innerHTML,'pressure reset');
-
-  // RM000001A5F000X A41-2 SA1 is front right. A41-3 SA2 is front left.
-  T.nav('brk');
-  T.VW.brk.go('vsc');
-  const d=id=>$(id).getAttribute('d');
-  check(d('v_sa1').includes('H380V') && d('v_sa2').startsWith('M290 '),'front switching valves');
-  check(+$('f_w3').dataset.v===1 && +$('f_w2').dataset.v===0,'right front intervention');
-  T.VW.brk.go('rest');
-  // RM0000019ZG000X §1. The six readings are discrete test points.
-  const buttons=[...document.querySelectorAll('#bfs button')];
-  check(buttons.length===2,'pressure selector');
-  for(const [on,rows] of [[1,[[49,1618,2893],[98,4413,5786],[147,7208,8679],[196,9905,11523]]],[0,[[245,2700,0],[343,3950,0]]]]){
-    buttons.find(b=>+b.value===on).click();
-    for(const [n,f,r] of rows){
-      input('bf',n);has('bct',(f/1000).toFixed(3));has('bct',on?(r/1000).toFixed(3):'Rear 0 MPa');
-    }
-  }
-  // Each row enters measurements directly in both units, then converts back.
-  // Near-limit values must preserve the distinction between < and <=.
-  const limits=[
-    ['bpf',1,false],['bpr',1,false],['bsh',1,false],['bdf',30,false],['bdr',16,false],
-    ['brof',.07,true],['bror',.1,true],['bror',.10001,false],['bdrum',230,true],
-    ['bdrum',231,false],['bsg',.24999,true],['bsg',.25,false],['bph',183.7,true],
-    ['bph',193.7,true],['bpp',1,true],['bpp',6,true],['bprv',116,false],['bprv',116.001,true]
-  ];
-  for(const [id,mm,ok] of limits)for(const u of [1,25.4]){
-    unit('bu',u);input(id,mm/u);
-    for(const v of [u,u===1?25.4:1,u]){
-      unit('bu',v);near(id,mm/v);has('bres','class="'+(ok?'ok':'bad')+'"');
-    }
-    input(id,'');
-  }
-  input('bcl',4);unit('bu',1);near('bcl',4);has('bres','class="ok"');
-  input('bcl',4.5);has('bres','class="bad"');
-  input('bcl','');check(!$('bres').innerHTML,'brake reset');
 
   // This rack moves 89 mm per side. These angles are model behavior only.
   T.nav('str');
@@ -151,7 +36,7 @@
     }
     check(Math.sign(parseFloat($('stw').getAttribute('transform').slice(7)))===-sign,
           'diagram and wheel direction');
-    input('stq',-50*sign);has('stqv','0.85 turns');
+    input('stq',-50*sign);has('stqv','% to the ');
   }
   const gear=T.VW.str.J['Remove the steering gear']();
   const atSpec=f=>gear.findIndex(f);
@@ -160,20 +45,20 @@
   const pad=atSpec(q=>q.o?.includes('Steering wheel pad (airbag)'));
   const hub=atSpec(q=>q.o?.includes('Steering wheel nut'));
   const center=atSpec(q=>q.s?.includes('Spiral cable') && /resistance increases/.test(q.t));
-  const nut=atSpec(q=>q.r?.includes('Steering wheel nut') && /50 N·m/.test(q.t));
-  const close=atSpec(q=>q.r?.includes('Steering wheel pad (airbag)') && /8\.8 N·m/.test(q.t));
+  const nut=atSpec(q=>q.r?.includes('Steering wheel nut'));
+  const close=atSpec(q=>q.r?.includes('Steering wheel pad (airbag)'));
   const power=atSpec(q=>q.s?.includes('Negative battery cable') && /reconnect battery/.test(q.t));
   check(isolate>=0 && isolate<loosen && loosen<pad && pad<hub,'isolate before pad and wheel');
   check(hub<center && center<nut && nut<close && close<power,'steering and SRS refit order');
   check(T.moveTogether('Steering wheel').filter(p=>p.d.part==='Steering wheel pad screw').length===2,
         'wheel retains both pad screws');
   for(const [x,side,inside,outside] of [[-100,'left','sal','sar'],[100,'right','sar','sal']]){
-    input('stq',x);has('stm','89 mm to the '+side);has('stqv','1.65 turns to the '+side);
-    has(inside,'34.5°');has(outside,'33.4°');
+    input('stq',x);has('stqv','100% to the '+side);
+    check(parseFloat($(inside).textContent)>parseFloat($(outside).textContent),'inside wheel turns more');
   }
   T.VW.str.beforeJob();
   has('stqv','straight ahead');has('sal','straight');has('sar','straight');
   check(Math.abs(offsetX('Steering wheel',.37,1.29,-1.16))<1e-6,'center wheel before disassembly');
   T.nav('');
-  console.log('DLC3, shock mount sequences, chassis pressure checks, unit conversions, brake limits, SA valve assignments and rack travel passed.');
+  console.log('Steering: rim, wheels, rack, and the order of the airbag steps passed.');
 })();

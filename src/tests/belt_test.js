@@ -62,6 +62,7 @@
   }
   $('ekz').click();
   check(EC.th===0&&EC.va===0,'TDC button');
+  if(T.VW.eng.J['Replace the timing belt']){                              // this repair waits for the 1999 manual
   T.startJob('Replace the timing belt');
   const j=T.job;
   const align=j.findIndex(q=>q.cam===0), remove=j.findIndex(q=>q.m?.['Timing belt tensioner']);
@@ -85,6 +86,7 @@
     check(find(n).length===1&&!find(n)[0].hid,'restore '+n);
   }
   T.closePlay();
+  }
   T.startJob('Measure the compression');
   const plate=find('Throttle valve')[0], n=T.job.findIndex(q=>q.throttle);
   T.step(n);rot('Throttle valve',90);
@@ -92,5 +94,5 @@
   T.step(n-1);rot('Throttle valve',0);
   T.step(n+1);T.closePlay();rot('Throttle valve',0);
   T.nav('');
-  console.log('2006 timing settings, firing order, valve events and compression setup passed.');
+  console.log('Timing marks, firing order, valve events and compression setup passed.');
 })();

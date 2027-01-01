@@ -1,19 +1,6 @@
-// Toyota part numbers: only numbers that a parts catalog ties to the 2006 US truck. A side has its own number where Toyota has two. in: the part is sold inside this one. none: why there is no number
-const pnOf = p => { const e = PN[p.d.part]; return e ? e[p.d.side === 'left' ? 'L' : p.d.side === 'right' ? 'R' : 'n'] || e.n || '' : ''; };
-function pnWhy(p) {
-  const e=PN[p.d.part]||{};
-  const side = p.d.side && (e.L || e.R) ? 'The catalog lists a number for the other side only.' : '';
-  const details = [side, e.in && 'Part of the '+e.in+'.', e.none, e.x].filter(Boolean);
-  return details.join(' ') || 'No catalog match confirmed for this 2006 US build.';
-}
-function pnText(p) {
-  const e=PN[p.d.part]||{}, n=pnOf(p);
-  if (!n) return 'No number selected. '+pnWhy(p);
-  const where = e.in ? 'Catalog number for the '+e.in+', '+n+'.' : n+'.';
-  return [where,e.x,'Check the VIN and fitted equipment before ordering.'].filter(Boolean).join(' ');
-}
+// The card on the picture: the name and the 1999 part number. The numbers are in y1999.json. pn.json holds the numbers of another model year, for the tables in knowledge only
 function card(p) {
-  $('pl').hidden = !p; if (!p) return; const n9 = pn99(p), n = n9 || pnOf(p), e = n9 ? {} : PN[p.d.part] || {}, s = document.createElement('span'); s.className = 'num'; s.textContent = n;
-  $('pln').textContent = p.d.part; $('pls').textContent = [p.d.side ? p.d.side[0].toUpperCase()+p.d.side.slice(1)+' side' : '', p.d.asm].filter(Boolean).join(', '); $('plp').replaceChildren(...(n ? [e.in ? `Part of the ${e.in}, number ` : n9 ? 'Toyota part number for a 1999 ' : 'Toyota part number for a 2006 ', s] : [e.in ? 'Part of the '+e.in+'. See Part details.' : 'No number selected. See Part details.']));
+  $('pl').hidden = !p; if (!p) return; const n = pn99(p), s = MK('span', n, 'num');
+  $('pln').textContent = name99(p.d.part); $('pls').textContent = [p.d.side ? p.d.side[0].toUpperCase()+p.d.side.slice(1)+' side' : '', p.d.asm].filter(Boolean).join(', '); $('plp').replaceChildren(...(n ? ['Toyota part number ', s] : ['No part number on file yet.']));
   $('pld').onclick = () => { document.body.classList.add('part'); if (innerWidth < 900) scrollTo({top: $('part').getBoundingClientRect().top+scrollY-stage.clientHeight, behavior: calm.matches ? 'auto' : 'smooth'}); else $('part').closest('aside').scrollTop = 0; };
 }

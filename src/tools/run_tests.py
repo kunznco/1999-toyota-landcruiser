@@ -1,5 +1,5 @@
 """Run the page tests in a Chrome with no window. Build the page first: python3 -X utf8 src/page/assemble.py test
-run: python3 src/tools/run_tests.py [--port 4191] [fuse y1999 page ...]     a name is a file src/tests/<name>_test.js
+run: python3 src/tools/run_tests.py [--port 4191] [only99 fuse y1999 page ...]     a name is a file src/tests/<name>_test.js
 Each test gets its own Chrome with a fresh page, and up to three run at the same time. One line for each test: pass or fail, the time and the counts.
 The exit code is 0 when each test passed, 1 when one failed and 2 when the tests did not start.
 It needs only Python and Google Chrome, on macOS or Linux. It writes nothing in the repository."""
@@ -98,7 +98,7 @@ def test(name, base, exe, open_now):
 
 def main():
     opt = argparse.ArgumentParser(description='Run the page tests in a Chrome with no window.')
-    opt.add_argument('tests', nargs='*', default=['fuse', 'y1999', 'page'], help='names of tests in src/tests, for example: page sheet service'); opt.add_argument('--port', type=int, default=0, help='port of the test server. With none, a free one')
+    opt.add_argument('tests', nargs='*', default=['only99', 'fuse', 'y1999', 'page'], help='names of tests in src/tests, for example: page sheet service'); opt.add_argument('--port', type=int, default=0, help='port of the test server. With none, a free one')
     opt.add_argument('--jobs', type=int, default=3, help='tests at the same time'); args = opt.parse_args(); stop = lambda m: (print(m, file=sys.stderr), sys.exit(2))
     names = [n[:-8] if n.endswith('_test.js') else n for n in (os.path.basename(t) for t in args.tests)]; names = list(dict.fromkeys(names))
     for n in names:

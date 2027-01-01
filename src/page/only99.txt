@@ -1,0 +1,70 @@
+// ---- only 1999: what the page may show. The steps, the parts and the drawings started from another model year, so this file runs once,
+// after all systems are known and before the page draws anything. It takes out what a 1999 does not have, and it turns each value that
+// no 1999 source gives into a blank. The lists are in y1999.json. A page that is written again for a 1999 clears its own entries there:
+// "hold" (repairs that wait), "drop" (states and symptoms that wait), "keep" (values with a 1999 source) and "bare" (only the facts show)
+const BLANK = '____', O99 = Y99.only;
+// a sentence with one of these words is about hardware or a book of another year
+const NOT99 = /VVT|\bVSC\b|TRAC\b|traction control|stability control|skid control|\bAHC\b|height control|\bA750F?\b|\bACIS\b|air injection|secondary air|navigation|side[- ]airbag|curtain|reset advance|cranking hold|leave the starter|keep cranking|air-fuel|timing tube|oil control valve|tire pressure (?:warning|monitor|valve|transmit|sensor)|\byaw\b|steering angle|leak (?:monitor|check) pump|canister pump|Super Long Life|4Runner|Toyota-capable|test mode|this (?:article|layout|manual)|component (?:plate|drawing)|\b(?:intake|emissions) table|the manual (?:shows|lists|gives)|plate (?:lists|gives)|\bcode tables?\b|specification differs|misprint|§/i,
+  BOOK = /\b20(?:0[2-9]|1\d)\b|\bJanuary\b|Brake Assist|\bA\/F\b|\bCAN\b|\bSLLC\b|\bWS\b|\b(?:RM|EM|NCF|EWD|BRM)\d+[A-Z]?\w*|\bU\.?S\.? (?:model|build|manual|wiring)|\b(?:[Ss]ee|under|[Cc]hoose|in) Wiring\b|circuit in Wiring|\bcited\b|\b(?:original|assembly|housing) figure|\b[Ss]tep \d|\barticles?\b|\b[Tt]erminals? \d|\bproduction\b|\bU\.?S\.? system|\bEG\d{3}|owner’s manual p|\bpins? \d|\b\d \([A-Z+]+\)|\bpositive to \d|\buses \d\b|#\d0\b|\b\d\.\d{3} times|[A-Z]\d{6}E\d\d/;
+const SPLIT99 = /(?<!\bU\.S\.)(?<!\bNo\.)(?<=[.!?][)”"’]?)\s+(?=[A-Z“"(])/;
+const N99 = '[±+−-]?\\d[\\d,]*(?:\\.\\d+)?(?:/\\d+)?', U99 = '(?:N·?m|N·cm|kgf·?cm|kgf·?m|ft[·.-]?\\s?lbf?|in[·.-]?\\s?lbf?|mm²?|cm³?|µm|µF|kPa|MPa|psi|bar|kg/cm²|mmHg|inHg|[kM]?Ω|[kM]?ohms?|mA|mV|rpm|r/min|kgf|kg|lbf|lb|oz|US qt|qt|gal|mL|cc|Hz|kHz|kW|°[CF]?|degrees?|in\\.?|W(?!-)|[VANgL])(?![A-Za-z0-9·])';
+const VAL99 = new RegExp(`(?<![\\w.#])(?:${N99}\\s*(?:to|and|or|x|×|±|-|/)\\s*)*${N99}\\s?-?${U99}(?:\\s*(?:to|±|or)\\s*${N99}\\s?${U99})*(?:\\s*\\((?:[^()]*?\\d[^()]*?)\\))?`, 'g');
+const SST99 = /\bSSTs?\s+\d{5}-\d{5}(?:(?:,| and| or)\s+\d{5}-\d{5})*/g, PIN99 = /\b[A-Z][A-Za-z]?\d{1,2}-\d{1,2}\b/g;
+// a plug code such as BN1 is from another wiring book. T30 and H6 are tool sizes, and O2 is oxygen
+const PLUG99 = /\b(?:[Tt]he |both |plug |connectors? )*(?!(?:T\d\d|H\d{1,2}|O2|V8|K2|B2)\b)[A-Z][A-Za-z]?\d{1,2}((?:,| and| or)(?: and)? [A-Z][A-Za-z]?\d{1,2})*\b|(?<=[Rr]econnect )O2\b|\bconnector O2\b/g;
+const BOOK99 = [[/Follow the column article, tightening/g, 'Install the steering wheel, tightening'], [/, follow the hose article,/g, ','], [/,? (?:in the orientation |as )?shown in (?:RM\w+|\w+ step \d+|step \d+|(?:\w+ )?§\d)(?:, step \d+|\(\w\))*/g, ''],
+  [/,? (?:per|as shown in|following|according to|in) (?:the|Toyota’s)(?: [\w./-]+){0,5}? (?:chapter|drawings?|diagrams?|tables?|figures?|illustrations?|map|article|procedures)\b/g, '']];   // the name of a page in the book goes, the instruction stays
+function t99(t, k, plain) {                                              // plain: a description, so a sentence that would hold a blank goes too
+
+  if (!t) return t; const keep = [...O99.keep, ...((Y99.systems[k] || {}).keep || [])];
+  return BOOK99.reduce((s, [a, b]) => s.replace(a, b), String(t)).split(SPLIT99).filter(s => !NOT99.test(s) && !BOOK.test(s) && !(plain && s.search(PLUG99) >= 0)).join(' ')
+    .replace(SST99, 'the special tool (SST)').replace(PIN99, BLANK).replace(PLUG99, (m, more) => (/^T/.test(m) ? 'The' : 'the')+' connector'+(more ? 's' : ''))
+    .replace(VAL99, m => keep.some(v => m === v || m.startsWith(v+' (')) ? m : BLANK+(/[.]$/.test(m) && !/\.\d/.test(m.slice(-3)) ? '.' : ''))
+    .replace(/\b(the|The|both|each) ((?:[a-z-]+ ){0,2})the connector/g, '$1 $2connector').replace(/connector (?:connector|plug)\b/g, 'connector').replace(/(^|[.!?] )the connector/g, '$1The connector')
+    .split(SPLIT99).filter(x => !plain || !x.includes(BLANK)).join(' ');
+}
+// ==== page
+const name99 = n => O99.names[n] || (/ [LR]$/.test(n) && O99.names[n.slice(0, -2)] ? O99.names[n.slice(0, -2)]+n.slice(-2) : n), HIDE99 = new RegExp(O99.hide), sys99 = k => Y99.systems[k] || {};
+const odd99 = t => NOT99.test(t) || BOOK.test(t) || t.search(VAL99) >= 0;       // text with a word or a value that is not from a 1999
+function step99(s, k) {                                                  // one step: the 1999 text, and no part that a 1999 does not have
+  const ok = n => !lost99(n), o = {...s, t: t99(s.t, k)};
+  if (s.m) o.m = Object.fromEntries(Object.entries(s.m).filter(([n]) => ok(n)));
+  for (const f of ['s', 'v', 'context']) if (s[f]) o[f] = s[f].filter(ok);
+  return o;
+}
+function only99() {
+  for (const k of Object.keys(VW)) if (sys99(k).gone) delete VW[k];
+  for (const k of Object.keys(WIR)) delete WIR[k];                       // no 1999 wiring book yet, so no circuit, no plug face and no pin
+  for (const c of Object.keys(PIN)) delete PIN[c]; plugCodes.length = 0;
+  for (const [k, D] of Object.entries(VW)) {
+    const Y = sys99(k), drop = new Set(Y.drop || []), hold = new Set(Y.hold || []), say = Y.say || {};
+    for (const f of ['i', 'fc']) D[f] = say[f] || t99(D[f], k, true); D.warn = say.warn || t99(D.warn, k, true);
+    for (const n in D.jobWarn || {}) D.jobWarn[n] = t99(D.jobWarn[n], k, true);
+    D.key = D.key.filter(q => !odd99(q[1])); D.src = '';
+    D.J = Object.fromEntries(Object.entries(D.J).filter(([n]) => !hold.has(n)).map(([n, f]) => [n, w => f(w).map(s => step99(s, k))]));
+    D.SYM = Y.bare ? {} : Object.fromEntries(Object.entries(D.SYM).filter(([n]) => !drop.has(n)).map(([n, l]) => [n, l.map(t => t99(t, k)).filter(Boolean)]).filter(([, l]) => l.length));
+    D.CODE = Object.fromEntries(Object.entries(D.CODE || {}).filter(([c]) => O99.codes.includes(c)).map(([c, t]) => [c, c[0] === 'P' ? t.split(SPLIT99)[0] : t99(t, k, true)]));
+    for (const s of Object.values(D.S || {})) if (s.t) s.t = say[s.n] || t99(s.t, k, true);
+    const states = D.states, first = D.first, dia = D.dia, what = D.what;
+    D.states = () => states().filter(([, t]) => !drop.has(t));
+    if (states().length && drop.has(states()[0][1])) D.first = () => { first(); D.go(D.states()[0][0]); };
+    D.dia = (...a) => { const r = dia(...a); $$('#dia text').forEach(e => { if (odd99(e.textContent)) e.style.visibility = 'hidden'; }); return r; };
+    if (what) D.what = n => t99(what(n), k, true);
+  }
+  for (const n of Object.keys(safetyNotes)) { const [h, t] = safetyNotes[n], x = t99(t, '', true); if (x) safetyNotes[n] = [h, x, []]; else delete safetyNotes[n]; }
+  const off = new Set(O99.views), move = new Map(Object.entries(O99.move));
+  for (const a of AREAS) {
+    for (const g of a.groups) g.l = g.l.map(v => ({...v, sys: move.get(v.k) || v.sys})).filter(v => !off.has(v.k) && !sys99(v.sys).gone);
+    a.groups = a.groups.filter(g => g.l.length);
+  }
+  for (let i = AREAS.length-1; i >= 0; i--) if (!AREAS[i].groups.length) AREAS.splice(i, 1);
+  viewAt.clear(); for (const a of AREAS) for (const g of a.groups) for (const v of g.l) viewAt.set(v.k, {a, g, sys: v.sys});
+  for (const k of Object.keys(inspectionViews)) if (!viewAt.has(k)) delete inspectionViews[k]; else { const v = inspectionViews[k]; v[0] = name99(v[0]); if (v[5]) v[5] = t99(v[5], '', true); }
+}
+function extra99(box) {                                                  // the extra sections of a system: only the ones that hold no table of values. The others stay in the page, hidden, because their drawings need them
+  for (const e of box.querySelectorAll('label')) if (odd99(e.textContent)) { const i = $(e.htmlFor); e.hidden = true; if (i) i.hidden = true; }
+  for (const s of box.children) {
+    const h = s.querySelector('h2'); if (h && !O99.extras.includes(h.textContent)) { s.hidden = true; continue; }
+    for (const e of s.querySelectorAll('p,li,figcaption')) { const t = e.textContent; if (!odd99(t)) continue; if (e.childElementCount) { e.hidden = true; continue; } const n = t99(t, SY, true); e.textContent = n; e.hidden = !n; }
+  }
+}

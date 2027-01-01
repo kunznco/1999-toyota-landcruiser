@@ -1,15 +1,14 @@
 # 1999 Land Cruiser 100: interactive 3D repair manual
 
-A 3D manual for the 1999 US Toyota Land Cruiser 100 (UZJ100). It shows the systems, the repairs and the wiring of the truck, and it says how each one fits a 1999.
+A 3D manual for the 1999 US Toyota Land Cruiser 100 (UZJ100). It shows the systems, the repairs, the fuses and the parts of a 1999 truck, and nothing of another model year.
 
 ![The 3D model of the 1999 truck](docs/truck.webp)
 
-This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](https://github.com/guthriealexander/land-cruiser-100), which describes a 2006 truck. The repair steps, the torques and the wiring in this edition still come from that 2006 work. The 3D model shows a stock 1999 truck where a source gives the shape. This edition adds the 1999 layer on top:
+Each value on the page has a 1999 source. Where no 1999 source is on hand, the step stays and the value is a blank, `____`. Look up each blank in the 1999 repair manual (RM661U).
 
-- A mark shows how a system or a repair fits a 1999: same on a 1999, differs on a 1999, not on a 1999, or only with an option. With no mark, nobody compared the 2006 data with a 1999 source yet.
-- Each mark on a system has a note and its sources.
-- [What differs on a 1999](knowledge/1999-DIFFERENCES.md) lists them all, with the facts of a 1999 truck at a glance.
-- The 1999 fuse map, the 1999 fuse list and the 1999 owner values (bulbs, fluids, tire pressures, towing limits) come from the 1999 owner's manual, each with its page. The search marks the trouble codes, circuits, wires and parts that a 1999 does not have.
+- [Facts of a 1999 truck](knowledge/1999-FACTS.md) lists every 1999 fact in this project with its source.
+- The fuse map, the fuse list and the owner values (bulbs, fluids, tire pressures, towing limits) come from the 1999 owner's manual, each with its page.
+- Click a part to see its name and its 1999 part number. A part with no number yet says so.
 - The [service plan for a 1999](knowledge/1999-SERVICE.md) says what Toyota asks for at each mileage. Type the miles on the truck, and the page shows the next stop and opens each repair.
 - The page keeps a copy of itself on the phone or computer after the first visit, about 30 MB. Then the manual opens with no network, and it can be added to the home screen.
 - The service plan keeps your miles and your done marks in your browser only. A button removes them.
@@ -17,12 +16,12 @@ This is the 1999 edition of the [Land Cruiser 100 manual by Guthrie Alexander](h
 
 | Contents | Amount |
 |---|---|
-| Parts that you can select | 2,124 |
-| Systems | 16 |
-| Repairs, step by step in 3D | 85 |
-| Electrical circuits | 92 |
+| Parts that you can select | 1,827 |
+| Systems | 13 |
+| Repairs, step by step in 3D | 47 |
+| Repairs that wait for the 1999 repair manual | 23 |
 
-> **Warning:** Most values here are 2006 values. Before you work on a truck, compare each step, torque and pin with the Toyota manual for your year and your VIN. Wrong values can cause injury or damage. Airbags, brake pressure, fuel and refrigerant are dangerous.
+> **Warning:** Nobody compared the repair steps with the 1999 repair manual yet. Before you work on a truck, read the same job in the Toyota manual for your year and your VIN. Wrong values can cause injury or damage. Airbags, brake pressure, fuel and refrigerant are dangerous.
 
 This is an independent project. It is not connected with Toyota.
 
@@ -46,29 +45,30 @@ The manual opens in your browser. Keep the terminal window open while you use it
 
 | Part | State |
 |---|---|
-| The page, with the 1999 marks and notes | Done |
+| The page shows 1999 systems, parts, codes and values only | Done |
 | Job sheet for each repair, to read on a phone or to print | Done |
 | The manual opens with no network after the first visit | Done |
 | Service plan from Toyota's 1999 maintenance guide | Done. See the [service plan](knowledge/1999-SERVICE.md) |
-| Facts of a 1999 truck, with sources | Started. See [What differs on a 1999](knowledge/1999-DIFFERENCES.md) |
-| Repair steps, torques and part numbers from a 1999 source | Not started. They are 2006 values |
-| Wiring from the 1999 wiring book | Not started. It is the 2006 wiring |
-| 3D model with the 1999 body, dash, engine and transmission | Started. The body, the center of the dash and the shift gate are estimates of a 1999, and the page leaves out the parts that a 1999 does not have. The engine and the transmission are still the 2006 parts. See [the 1999 body](knowledge/1999-BODY.md) |
+| Facts of a 1999 truck, with sources | Started. See [Facts of a 1999 truck](knowledge/1999-FACTS.md) |
+| Part numbers of a 1999 | Started. A few at a time, from Toyota's parts site |
+| Torques and other values from the 1999 repair manual | Not started. They are blanks |
+| Wiring | Not started. It needs the 1999 wiring diagram (EWD353U), so the page has no wiring tab yet |
+| 3D model with the 1999 body, dash, engine and transmission | Started. The body, the center of the dash and the shift gate are estimates of a 1999, and the page leaves out the parts that a 1999 does not have. The case of the transmission does not have the shape of the 1999 4-speed yet. See [the 1999 body](knowledge/1999-BODY.md) |
 
 ## How accurate it is
 
-The 3D model started as the 2006 truck. Its 1999 parts are estimates from Toyota's photos and from the drawings in the owner's manual. Its main body and frame points come from published dimensions, and other shapes come from drawings and photos, so they are estimates. Do not make parts from this model without your own measurements.
+The 3D model started as a 2006 truck. Its 1999 parts are estimates from Toyota's photos and from the drawings in the owner's manual. Its main body and frame points come from published dimensions, and other shapes come from drawings and photos, so they are estimates. Do not make parts from this model without your own measurements.
 
-A 1999 fact in this project counts only when it has a source. A mark of "not checked" means that nobody compared the 2006 value with a 1999 source yet. It does not mean that the value is wrong, and it does not mean that it is right.
+A 1999 fact in this project counts only when it has a source. The order of the repair steps comes from the project that this one started from, and a step that a 1999 does not have is left out.
 
-The repair steps name the Toyota article that they come from. This repository contains no manual pages and no links to copied manuals. You can read the Toyota books in the [Toyota Technical Information System](https://techinfo.toyota.com/).
+This repository contains no manual pages and no links to copied manuals. You can read the Toyota books in the [Toyota Technical Information System](https://techinfo.toyota.com/).
 
 ## What is in the folders
 
 | Folder | Contents |
 |---|---|
 | `viewer` | The finished page and the compressed model |
-| `knowledge` | The 1999 differences, and the 2006 repairs, torques, wiring, trouble codes and part numbers as text and tables |
+| `knowledge` | The facts of a 1999 truck in `1999-FACTS.md`, the service plan and the notes on the body. The other tables are raw data from the original project. They describe a 2006 truck, so do not use them for a 1999 |
 | `model` | The part list and the measured points |
 | `src` | The source of the page, the 1999 data in `src/page/y1999.json`, and the Python code that builds the model in Blender |
 
@@ -82,4 +82,4 @@ If a value is wrong, or you can confirm a value for a 1999 truck, open an issue.
 
 The code has the [MIT license](LICENSE). The model, the pictures and the texts have the [CC BY 4.0 license](LICENSE-CONTENT.md).
 
-The 3D model, the diagrams, the repair texts and the tables are the work of Guthrie Alexander, from [land-cruiser-100](https://github.com/guthriealexander/land-cruiser-100). This edition added the 1999 notes and marks.
+The 3D model, the diagrams, the repair texts and the tables are the work of Guthrie Alexander, from [land-cruiser-100](https://github.com/guthriealexander/land-cruiser-100). That project describes a 2006 truck. This edition rebuilds it as a 1999 truck.
