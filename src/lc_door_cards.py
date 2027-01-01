@@ -22,6 +22,8 @@ PAD=mat('Door elbow pad',(103,86,75),0,.59)
 # 1999: photos of a US truck of this body show the gathered panel in the darker color of the band around it. An estimate
 GATHER=mat('Door gathered panel',(112,94,82),0,.56) if Y99 else LEATHER
 POCKET=mat('Door pocket recess',(90,72,59),0,.87)
+# 1999: the same photos show the cover of the door speaker in a darker color than the trim board around it. An estimate
+SPEAKER=mat('Door speaker cover',(112,94,82),0,.8) if Y99 else GRILL
 def blend(a,b,t):
     return a+(b-a)*t
 def ramp(lo,hi,x):
@@ -250,7 +252,8 @@ def buttons(rear):
                 key(964,763,20,13,'lockout')
                 for a in (1015,1060):
                     for b in (763,783):key(a,b,27,16)
-                label('ALL AUTO',(1086,773,1004.3),4.45,34,INK,(0,-1,0),(-1,0,0))['pid']=nm+' power window switch L'
+                # 1999: only the driver's window opens and closes by itself (OM60850U, pages 19 and 20), so the words ALL AUTO are not there
+                if not Y99: label('ALL AUTO',(1086,773,1004.3),4.45,34,INK,(0,-1,0),(-1,0,0))['pid']=nm+' power window switch L'
             else:
                 key(980,y,25,16,'lock')
                 key(1044,y,28,17)
@@ -343,8 +346,8 @@ def acoustic(rear,face,Y):
             q[:,1]=np.maximum(q[:,1],lim)
         return q
     loft('speaker grille',[fabric(k*np.cos(t),k*np.sin(t)) for k in (1,.982,.92,.84,.77,.68,.55,.42,.26,.12)],
-         GRILL,G,mirror=True,caps=False,sharp=56)
-    mesh('center grille',fabric(.12*np.cos(t),.12*np.sin(t)),[tuple(range(len(t)))],GRILL,G,0,True)
+         SPEAKER,G,mirror=True,caps=False,sharp=56)
+    mesh('center grille',fabric(.12*np.cos(t),.12*np.sin(t)),[tuple(range(len(t)))],SPEAKER,G,0,True)
     # Staggered textile darks at service-view scale.
     uv=np.array([((i+.5*(j%2))*.061,j*.053) for i in range(-16,17) for j in range(-18,19)])
     uv=uv[np.linalg.norm(uv,axis=1)<.94]
@@ -352,7 +355,7 @@ def acoustic(rear,face,Y):
     a,b=pts.reshape(-1,2).T
     q=fabric(a,b)
     q[:,1]-=.44
-    mesh('grille perforation',q,np.arange(len(q)).reshape(-1,4),door.WEAVE,G,0,True)
+    mesh('grille perforation',q,np.arange(len(q)).reshape(-1,4),DOT if Y99 else door.WEAVE,G,0,True)
 
 
 def rail(rear):

@@ -1,6 +1,6 @@
 """Quick pictures of the cabin, to compare a change of the dash with a photo or a drawing.
 blender -b out/work.blend -P src/tools/cabin_views.py -- outdir [view,view]
-Views: dash, stack, wheel, console, gate, consrear, driver, cluster, seats, row2, door, side. The last four show the seats. Each picture takes some seconds. They are not the final stills of render.py."""
+Views: dash, stack, wheel, console, gate, consrear, driver, cluster, seats, row2, door, side, doorf, doorr, dswitch, row2f. The views seats, row2, row2f, door and side show the seats. The views doorf, doorr and dswitch show the door trim. Each picture takes some seconds. They are not the final stills of render.py."""
 import bpy, sys, os, math
 from mathutils import Vector
 a = sys.argv[sys.argv.index('--')+1:]; out = os.path.abspath(a[0]); os.makedirs(out, exist_ok=True)
@@ -14,7 +14,8 @@ W = lambda x, y, z: Vector((mid+y*k, axle+x*k, lo.z+z*k))
 # Each view: the eye, the target and the lens in millimetres
 VIEWS = dict(dash=((1900, 0, 1330), (1050, 0, 1080), 20), stack=((1560, 0, 1150), (1050, 0, 1010), 32), wheel=((1750, 372, 1230), (1150, 372, 1090), 30),
              console=((1700, 0, 1500), (1420, 0, 820), 26), gate=((1420, 150, 1230), (1265, 40, 870), 40), consrear=((2260, 90, 1190), (1900, 0, 830), 35), driver=((1900, 372, 1300), (1050, 200, 1080), 20), cluster=((1560, 372, 1190), (1078, 372, 1128), 55),
-             seats=((900, -150, 1420), (1750, 250, 900), 20), row2=((1500, -100, 1450), (2500, 200, 900), 20), door=((1500, -250, 1150), (1500, 800, 950), 22), side=((1450, -300, 1250), (1150, 700, 1050), 20))
+             seats=((900, -150, 1420), (1750, 250, 900), 20), row2=((1500, -100, 1450), (2500, 200, 900), 20), door=((1500, -250, 1150), (1500, 800, 950), 22), side=((1450, -300, 1250), (1150, 700, 1050), 20),
+             doorf=((1380, -350, 1000), (1380, 800, 930), 24), doorr=((2330, -350, 1000), (2330, 800, 930), 24), dswitch=((1330, 330, 1330), (1230, 760, 930), 40), row2f=((1250, 0, 1350), (2450, 0, 950), 24))
 s.render.engine = 'CYCLES'; s.cycles.samples = 48; s.cycles.use_denoising = True; s.render.resolution_x, s.render.resolution_y = 1400, 840; s.render.image_settings.file_format = 'JPEG'; s.render.image_settings.quality = 88
 try:
     p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = 'METAL' if sys.platform == 'darwin' else p.compute_device_type; p.get_devices()
