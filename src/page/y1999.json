@@ -1751,8 +1751,30 @@
    ]
   ],
   "list": {
+   "A/C clutch armature": {
+    "n": "88410-60410",
+    "x": "This is the number of the whole magnetic clutch."
+   },
+   "A/C clutch coil (stator)": {
+    "n": "88410-60410",
+    "x": "This is the number of the whole magnetic clutch."
+   },
+   "A/C clutch pressure plate": {
+    "n": "88410-60410",
+    "x": "This is the number of the whole magnetic clutch."
+   },
+   "A/C compressor pulley (rotor)": {
+    "n": "88410-60410",
+    "x": "This is the number of the whole magnetic clutch."
+   },
    "A/C condenser": {
     "n": "88460-60903"
+   },
+   "A/C service valve, high pressure": {
+    "n": "88374-30010"
+   },
+   "A/C service valve, low pressure": {
+    "n": "88374-30010"
    },
    "ABS solenoid relay": {
     "n": "88263-24030",
@@ -1822,8 +1844,30 @@
    "Blower motor controller": {
     "n": "87165-22050"
    },
+   "Body mount bracket 1": {
+    "n": "51701-60090"
+   },
+   "Body mount cushion 1": {
+    "n": "52201-60050"
+   },
+   "Body mount cushion 2": {
+    "n": "52203-60060"
+   },
+   "Body mount cushion 3": {
+    "n": "52205-60020"
+   },
+   "Body mount cushion 4": {
+    "n": "52207-60080"
+   },
+   "Body mount cushion 5": {
+    "n": "52209-60071",
+    "x": "Toyota names it the No.6 cabin mounting cushion."
+   },
    "Body mount seat 1": {
     "R": "57211-60010"
+   },
+   "Body mount stopper": {
+    "n": "52216-60030"
    },
    "Brake booster accumulator": {
     "n": "47950-60010"
@@ -1836,6 +1880,9 @@
    },
    "Brake tube junction": {
     "L": "47392-60040"
+   },
+   "Camshaft bearing cap seal washers": {
+    "n": "90210-07003"
    },
    "Camshaft housing plug": {
     "n": "11188-50010"
@@ -1958,6 +2005,9 @@
    "Cylinder head gasket": {
     "L": "11116-50070",
     "R": "11115-50080"
+   },
+   "Dipstick guide O-ring": {
+    "n": "96721-19010"
    },
    "Drive belt": {
     "n": "90916-02586"
@@ -2086,6 +2136,10 @@
     "n": "17405-50030",
     "x": "This is the number of the whole tail pipe."
    },
+   "Exhaust support heat insulator": {
+    "n": "17551-50091",
+    "x": "Toyota names it the muffler insulator."
+   },
    "Exhaust tail pipe": {
     "n": "17405-50030"
    },
@@ -2106,6 +2160,9 @@
    },
    "Fluid coupling": {
     "n": "16210-50051"
+   },
+   "Flywheel housing under cover": {
+    "n": "11361-50030"
    },
    "Fog lamp bulb (9006)": {
     "n": "90981-13047"
@@ -2145,6 +2202,12 @@
    "Front crankshaft oil seal": {
     "n": "90311-A0001"
    },
+   "Front differential drain plug": {
+    "n": "90341-18035"
+   },
+   "Front differential filler plug": {
+    "n": "90341-18032"
+   },
    "Front differential side gear oil seal": {
     "L": "90311-47013",
     "R": "90311-47027"
@@ -2172,6 +2235,10 @@
     "L": "68620-60050",
     "R": "68610-60051",
     "x": "This is the number of the whole door check."
+   },
+   "Front door frame bracket garnish, lower": {
+    "L": "67492-60070",
+    "R": "67491-60070"
    },
    "Front door glass": {
     "L": "68102-60241",
@@ -2215,6 +2282,10 @@
     "L": "67802-60011",
     "R": "67801-60011"
    },
+   "Front door trim screw caps": {
+    "n": "90950-01800-P0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Front door weatherstrip": {
     "L": "67862-60101",
     "R": "67861-60101"
@@ -2225,6 +2296,9 @@
    },
    "Front drive shaft": {
     "n": "43430-60040"
+   },
+   "Front drive shaft dust cover": {
+    "n": "41336-35020"
    },
    "Front drive shaft inboard boot": {
     "R": "04437-60081"
@@ -2328,6 +2402,9 @@
     "n": "48511-69585",
     "x": "Toyota lists the front shock absorbers as a set under this number."
    },
+   "Front shock lower bolt": {
+    "n": "90119-14093"
+   },
    "Front speed sensor": {
     "L": "89543-60010",
     "R": "89542-60040"
@@ -2344,6 +2421,10 @@
    },
    "Front upper ball joint dust cover": {
     "n": "43324-69085"
+   },
+   "Front upper ball joint nut and cotter pin": {
+    "n": "90171-14010",
+    "x": "This is the number of the nut."
    },
    "Front upper ball joint stud": {
     "L": "48630-60010",
@@ -2362,6 +2443,14 @@
    },
    "Front wheel center cap": {
     "n": "42603-60250"
+   },
+   "Front wheelhouse shield, aft": {
+    "L": "53739-60041",
+    "R": "53738-60051"
+   },
+   "Front wheelhouse shield, forward": {
+    "L": "53737-60070",
+    "R": "53736-60081"
    },
    "Front wiper, driver": {
     "n": "85221-60210",
@@ -2464,6 +2553,9 @@
     "L": "68820-95J02",
     "R": "68810-95J02"
    },
+   "Hatch lower stopper": {
+    "n": "67281-60030"
+   },
    "Hatch support (damper stay)": {
     "L": "68960-69017",
     "R": "68950-69057"
@@ -2539,6 +2631,9 @@
    "Ignition coils": {
     "n": "90919-02230"
    },
+   "Injector insulators": {
+    "n": "23291-41010"
+   },
    "Instrument panel under cover No.1": {
     "n": "55606-60010"
    },
@@ -2583,6 +2678,12 @@
     "n": "55302-60031-B2",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Lower arm pivot bolt, front": {
+    "n": "90119-18004"
+   },
+   "Lower arm pivot bolt, rear": {
+    "n": "90119-18004"
+   },
    "Muffler inner pipes and walls": {
     "n": "17403-50151",
     "x": "This is the number of the whole center exhaust pipe."
@@ -2599,6 +2700,9 @@
    },
    "No.2 oil pan": {
     "n": "12102-50090"
+   },
+   "Oil cooler O-ring": {
+    "n": "90301-67004"
    },
    "Oil cooler hose, block side": {
     "n": "15777-50030"
@@ -2638,11 +2742,17 @@
    "Oil pan baffle plate": {
     "n": "12121-50100"
    },
+   "Oil pan drain plug": {
+    "n": "90341-12023"
+   },
    "Oil pressure sender": {
     "n": "83520-60051"
    },
    "Oil pump": {
     "n": "15100-50050"
+   },
+   "Oil pump O-ring": {
+    "n": "96721-24025"
    },
    "Oil pump body cover": {
     "n": "15115-50050"
@@ -2709,6 +2819,10 @@
     "L": "84922-60100",
     "R": "84922-60090"
    },
+   "Power seat switch knobs": {
+    "R": "84921-60051-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Power steering reservoir": {
     "n": "44360-60210"
    },
@@ -2757,14 +2871,27 @@
    "Radiator lower collar": {
     "n": "16549-61010"
    },
+   "Radiator lower insulator": {
+    "n": "16584-61020"
+   },
    "Radiator reserve tank": {
     "n": "16470-50100"
+   },
+   "Radiator reserve tank grommet": {
+    "n": "90480-25025"
    },
    "Radiator support": {
     "R": "53202-60062"
    },
    "Radiator upper collar": {
     "n": "16549-50010"
+   },
+   "Radiator upper insulator": {
+    "n": "16584-66010"
+   },
+   "Rear A/C pipe protector": {
+    "n": "88688-6A130",
+    "x": "Toyota names it a cooler bracket."
    },
    "Rear No.1 seat hinge": {
     "L": "71301-60020"
@@ -2788,6 +2915,10 @@
    },
    "Rear No.1 seat lock cover": {
     "R": "71696-60050-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Rear No.2 seat hook covers": {
+    "n": "72918-60010-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Rear No.2 seat inner belt": {
@@ -2842,6 +2973,13 @@
    },
    "Rear crossmember": {
     "n": "51290-60010"
+   },
+   "Rear differential drain plug": {
+    "n": "90341-18040"
+   },
+   "Rear differential filler plug": {
+    "n": "90341-A0002",
+    "x": "The 2006 list gives 90341-18006 and says that this number replaces it."
    },
    "Rear door belt moulding": {
     "L": "75740-60041",
@@ -2946,6 +3084,9 @@
    "Rear oil seal retainer": {
     "n": "11381-50021"
    },
+   "Rear oil seal retainer O-ring": {
+    "n": "96721-24025"
+   },
    "Rear propeller shaft": {
     "n": "37110-6A610"
    },
@@ -2998,6 +3139,9 @@
    },
    "Remote control mirror switch": {
     "n": "84870-60030"
+   },
+   "Roof drip moulding clips": {
+    "n": "75562-60020"
    },
    "Seat belt lap anchor cover": {
     "n": "73233-33010-B5",
@@ -3122,6 +3266,9 @@
     "n": "45187-50030-C0",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Steering wheel nut": {
+    "n": "90179-12071"
+   },
    "Steering wheel pad screw": {
     "n": "45188-60010"
    },
@@ -3213,6 +3360,9 @@
     "L": "48108-60010",
     "R": "48107-60010"
    },
+   "Torsion bar anchor bracket bolt": {
+    "n": "90119-16005"
+   },
    "Torsion bar anchor bushing": {
     "n": "48177-60010"
    },
@@ -3233,6 +3383,13 @@
    },
    "Transfer case cover": {
     "n": "36122-36010"
+   },
+   "Transfer drain plug": {
+    "n": "90341-18057"
+   },
+   "Transfer filler plug": {
+    "n": "90341-A0002",
+    "x": "The 2006 list gives 90341-18006 and says that this number replaces it."
    },
    "Transfer front extension housing": {
     "n": "36105-60010"
@@ -3295,8 +3452,19 @@
    "Transmission oil cooler hose, return": {
     "n": "32942-60290"
    },
+   "Transmission oil cooler pipe bracket": {
+    "n": "32906-60150",
+    "x": "Toyota names it the oil cooler tube."
+   },
+   "Transmission oil cooler tube union O-rings": {
+    "n": "90301-11006"
+   },
    "Transmission oil pan": {
     "n": "35106-60110"
+   },
+   "Transmission oil pan magnets": {
+    "n": "35394-08010",
+    "x": "Toyota names it the oil cleaner magnet."
    },
    "Transmission oil strainer": {
     "n": "35330-60030"
@@ -3345,6 +3513,9 @@
    },
    "Water inlet housing": {
     "n": "16032-50110"
+   },
+   "Water inlet housing O-ring": {
+    "n": "96761-35035"
    },
    "Water pump": {
     "n": "16100-09201"
