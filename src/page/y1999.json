@@ -1858,11 +1858,26 @@
    "Brake booster accumulator": {
     "n": "47950-60010"
    },
+   "Brake booster pump wire": {
+    "n": "89639-30100"
+   },
    "Brake fluid reservoir cap": {
     "n": "47230-47090"
    },
    "Brake master cylinder and booster": {
     "n": "47050-60010"
+   },
+   "Brake pedal": {
+    "n": "47110-60070",
+    "x": "This is the number of the whole brake pedal support."
+   },
+   "Brake pedal bracket": {
+    "n": "47110-60070",
+    "x": "This is the number of the whole brake pedal support."
+   },
+   "Brake pedal lever and link": {
+    "n": "47110-60070",
+    "x": "This is the number of the whole brake pedal support."
    },
    "Brake tube junction": {
     "L": "47392-60040"
@@ -1893,6 +1908,10 @@
    "Camshaft, intake": {
     "L": "13053-50050",
     "R": "13501-50050"
+   },
+   "Center back door garnish": {
+    "n": "67939-60070-B0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Center differential lock motor": {
     "n": "36410-60061",
@@ -2222,6 +2241,9 @@
     "R": "68610-60051",
     "x": "This is the number of the whole door check."
    },
+   "Front door courtesy switch": {
+    "n": "84231-60070"
+   },
    "Front door frame bracket garnish, lower": {
     "L": "67492-60070",
     "R": "67491-60070"
@@ -2264,6 +2286,10 @@
     "R": "69210-60071-A0",
     "x": "Toyota lists this handle by color. The last two characters are the color code, so yours can differ."
    },
+   "Front door panel": {
+    "L": "67002-60591",
+    "R": "67001-60591"
+   },
    "Front door service hole cover": {
     "L": "67802-60011",
     "R": "67801-60011"
@@ -2280,6 +2306,12 @@
     "L": "69802-60070",
     "R": "69801-60070"
    },
+   "Front drive flange": {
+    "n": "43421-60060"
+   },
+   "Front drive flange cap": {
+    "n": "43423-35010"
+   },
    "Front drive shaft": {
     "n": "43430-60040"
    },
@@ -2288,6 +2320,9 @@
    },
    "Front drive shaft inboard boot": {
     "R": "04437-60081"
+   },
+   "Front drive shaft inboard joint": {
+    "n": "43403-60010"
    },
    "Front drive shaft inner race snap ring": {
     "n": "43425-60010"
@@ -2367,8 +2402,22 @@
     "L": "76622-60060",
     "R": "76621-60070"
    },
+   "Front pad pins and clip": {
+    "n": "90240-06024",
+    "x": "This is the number of the pin."
+   },
+   "Front pad shims and retainers": {
+    "n": "04945-60020",
+    "x": "Toyota names it the front shim kit."
+   },
    "Front propeller shaft": {
     "n": "37140-60370"
+   },
+   "Front propeller shaft flange yoke, front": {
+    "n": "37315-60050"
+   },
+   "Front propeller shaft flange yoke, rear": {
+    "n": "37315-60050"
    },
    "Front seat cushion shield": {
     "R": "71811-60130-B1",
@@ -2449,6 +2498,10 @@
    "Fuel filter": {
     "n": "23300-50090"
    },
+   "Fuel lid release lever": {
+    "n": "77051-30060-A0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Fuel main tube": {
     "n": "77251-60690"
    },
@@ -2460,6 +2513,13 @@
    },
    "Fuel pump": {
     "n": "23221-66040"
+   },
+   "Fuel pump gasket": {
+    "n": "77169-33020",
+    "x": "Toyota names it the gasket of the fuel suction tube."
+   },
+   "Fuel pump hose": {
+    "n": "23239-11010"
    },
    "Fuel return hose, to the frame": {
     "n": "23273-50020"
@@ -2546,6 +2606,10 @@
     "L": "68960-69017",
     "R": "68950-69057"
    },
+   "Hatch trim panel": {
+    "n": "67935-60061-A1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Headlamp cover to hood seal": {
     "n": "53183-60071"
    },
@@ -2620,6 +2684,10 @@
    "Injector insulators": {
     "n": "23291-41010"
    },
+   "Inner rear view mirror": {
+    "n": "87810-60140-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Instrument panel under cover No.1": {
     "n": "55606-60010"
    },
@@ -2657,6 +2725,10 @@
    "Knock sensor": {
     "n": "89615-22030"
    },
+   "Lock-up clutch piston": {
+    "n": "32000-60120",
+    "x": "This is the number of the whole torque converter."
+   },
    "Low beam bulb (9006)": {
     "n": "90981-13047"
    },
@@ -2669,6 +2741,9 @@
    },
    "Lower arm pivot bolt, rear": {
     "n": "90119-18004"
+   },
+   "Meter lens": {
+    "n": "83852-6A840"
    },
    "Muffler inner pipes and walls": {
     "n": "17403-50151",
@@ -2763,6 +2838,11 @@
    "Oil strainer gasket": {
     "n": "15147-50011"
    },
+   "Outer rear view mirror": {
+    "L": "87940-60840-G0",
+    "R": "87910-60801-C0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Parking brake bellcrank": {
     "L": "47625-60022",
     "R": "47624-60022"
@@ -2772,6 +2852,9 @@
    },
    "Parking brake cable, front": {
     "n": "46410-60711"
+   },
+   "Parking brake equalizer": {
+    "n": "46341-35030"
    },
    "Parking brake lever": {
     "n": "46210-60212-C0",
@@ -2808,6 +2891,25 @@
    "Power seat switch knobs": {
     "R": "84921-60051-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Power steering pump": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
+   },
+   "Power steering pump cam ring": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
+   },
+   "Power steering pump pulley": {
+    "n": "44311-60090"
+   },
+   "Power steering pump rear housing": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
+   },
+   "Power steering pump side plate": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
    },
    "Power steering reservoir": {
     "n": "44360-60210"
@@ -2950,6 +3052,10 @@
     "L": "90947-02F26",
     "R": "90947-02F25"
    },
+   "Rear caliper sliding pins": {
+    "n": "47715-60010",
+    "x": "The other pin of each caliper is 47715-60020."
+   },
    "Rear console cup holder": {
     "n": "58803-60012-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
@@ -2984,6 +3090,9 @@
     "L": "68640-60050",
     "R": "68630-60051",
     "x": "This is the number of the whole door check."
+   },
+   "Rear door courtesy switch": {
+    "n": "84231-60070"
    },
    "Rear door glass channel": {
     "L": "69906-60040",
@@ -3034,6 +3143,9 @@
     "R": "69230-60081-A0",
     "x": "Toyota lists this handle by color. The last two characters are the color code, so yours can differ."
    },
+   "Rear door panel": {
+    "R": "67003-60290"
+   },
    "Rear door scuff plate": {
     "L": "67918-60141-B0",
     "R": "67917-60151-B0",
@@ -3073,8 +3185,25 @@
    "Rear oil seal retainer O-ring": {
     "n": "96721-24025"
    },
+   "Rear pad shims and support plates": {
+    "n": "04946-60031",
+    "x": "Toyota names it the rear shim kit."
+   },
+   "Rear power outlet": {
+    "n": "85530-60010"
+   },
    "Rear propeller shaft": {
     "n": "37110-6A610"
+   },
+   "Rear propeller shaft flange yoke, front": {
+    "n": "37315-35060"
+   },
+   "Rear propeller shaft flange yoke, rear": {
+    "n": "37315-35060"
+   },
+   "Rear reflex reflector": {
+    "L": "81920-60051",
+    "R": "81910-60111"
    },
    "Rear room lamp bulb": {
     "n": "90981-14004"
@@ -3163,6 +3292,9 @@
    "Spark plugs": {
     "n": "90080-91180"
    },
+   "Starter armature": {
+    "n": "28160-75120"
+   },
    "Starter brush holder": {
     "n": "28140-54380"
    },
@@ -3236,6 +3368,15 @@
    "Steering shaft lower joint": {
     "n": "45203-60090",
     "x": "This is the number of the whole intermediate shaft."
+   },
+   "Steering sliding yoke": {
+    "n": "45219-60080"
+   },
+   "Steering telescopic motor": {
+    "n": "89232-60022"
+   },
+   "Steering tilt motor": {
+    "n": "89231-60022"
    },
    "Steering turn pressure tubes": {
     "n": "44250-60050",
@@ -3317,6 +3458,9 @@
     "L": "45047-69100",
     "R": "45046-69195"
    },
+   "Tilt and telescopic switch": {
+    "n": "89235-50070"
+   },
    "Timing belt": {
     "n": "13568-09070"
    },
@@ -3338,6 +3482,17 @@
    },
    "Timing belt tensioner": {
     "n": "13540-50030"
+   },
+   "Torque converter": {
+    "n": "32000-60120"
+   },
+   "Torque converter stator": {
+    "n": "32000-60120",
+    "x": "This is the number of the whole torque converter."
+   },
+   "Torque converter turbine": {
+    "n": "32000-60120",
+    "x": "This is the number of the whole torque converter."
    },
    "Torsion bar adjusting seat": {
     "n": "48173-60010"
@@ -3383,6 +3538,9 @@
    "Transfer front output shaft": {
     "n": "36209-60020"
    },
+   "Transfer high gear": {
+    "n": "36203-60100"
+   },
    "Transfer idler clutch sleeve": {
     "n": "36235-60050"
    },
@@ -3425,6 +3583,9 @@
    },
    "Transfer shift lever rod": {
     "n": "36308-60240"
+   },
+   "Transfer speedometer driven gear": {
+    "n": "33403-69305"
    },
    "Transmission crossmember": {
     "n": "51204-60150"
@@ -3491,6 +3652,9 @@
    "Washer nozzles": {
     "n": "85382-60050"
    },
+   "Washer wiring (W1)": {
+    "n": "85327-60100"
+   },
    "Water bypass joint, rear": {
     "n": "16356-50120"
    },
@@ -3525,6 +3689,9 @@
    },
    "Windshield wiper link": {
     "n": "85150-60240"
+   },
+   "Wiper and washer switch": {
+    "n": "84652-60840"
    }
   }
  }
