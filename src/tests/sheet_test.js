@@ -4,7 +4,7 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
   addEventListener('error', e => bad('error '+e.message)); addEventListener('unhandledrejection', e => bad('reject '+e.reason));
   try {
     if (!$('sheet').hidden) bad('the sheet shows at the start');
-    for (const [k, n, at] of [['eng', 'Replace the timing belt', 3], ['brk', 'Replace the front pads', 1], ['drv', 'Change the oil of both differentials', 0], ['coo', 'Change the coolant', 2]]) {
+    for (const [k, n, at] of [['eng', 'Measure the compression', 5], ['brk', 'Replace the front pads', 1], ['drv', 'Change the oil of both differentials', 0], ['coo', 'Change the coolant', 2]]) {
       T.nav(k); await tick(); T.openTab('fix'); T.startJob(n); await tick(); T.step(at); await tick(); const text = $('jt').textContent, len = T.job.length, fast = $('jf').textContent;
       $('jsb').click(); await tick(); c('sheets');
       if (!H.classList.contains('sheet') || $('sheet').hidden) { bad(n+' did not open'); continue; }
