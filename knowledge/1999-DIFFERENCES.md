@@ -13,21 +13,23 @@ This file is made from `src/page/y1999.json`. Change the data there, then run `p
 | Truck | US Land Cruiser 100, UZJ100. The VIN starts with JT3HT05J, and its 10th character is X for 1999. | NHTSA VIN decoder |
 | Engine | 4.7 L 2UZ-FE V8 without VVT-i. 230 hp at 4,800 rpm, 320 lb-ft at 3,400 rpm. | The 2006 engine has VVT-i and 275 hp. Sources print the torque speed as 3,200, 3,400 or 3,600 rpm, and most say 3,400. |
 | Throttle | Electronic throttle control. Owners report a cable from the pedal to a sensor at the throttle body. | The owner's manual names the electronic throttle and its THROTTLE 15 A fuse. The 2006 has the sensor on the pedal and no cable. |
-| Transmission | 4-speed automatic with a second start mode. Fluid: ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt). | Owner guides name it A343F. The 5-speed came in 2003. The 2006 uses Toyota ATF WS. |
+| Transmission | 4-speed automatic with a second start mode. Fluid: ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt). | Owner guides name it A343F. Owners report a dipstick on it. The 5-speed came in 2003. The 2006 uses Toyota ATF WS. |
 | 4WD | Full-time 4WD with a 2-speed transfer. Transfer oil: 1.3 L of 75W-90, GL-4 or GL-5. The dash button locks the center differential. | The transfer oil is the same in the 2006 owner's manual. |
 | Differentials | Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5. | A rear differential lock was a factory option in 1998 and 1999. The 2006 front differential takes 1.6 L. |
 | Suspension | Torsion bars in front, coil springs and a solid axle at the rear. No AHC. | The 1999 fuse list shows the AHC fuses as "No circuit". |
 | Brakes | Hydraulic booster with a pump and an accumulator, and ABS. Fluid: DOT 3. | No stability control (VSC), traction control (A-TRAC) or Brake Assist. Toyota added them for 2000. |
-| Steering | Power rack and pinion. Fluid: ATF Dexron II or III. | Same fluid in the 2006 owner's manual. |
+| Steering | Power rack and pinion. Fluid: ATF Dexron II or III. Manual tilt wheel, or a power tilt and telescopic wheel. | Same fluid in the 2006 owner's manual. An owner guide says that the rack changed for 2003. |
 | Wheels and tires | P275/70R16 on 16x8JJ wheels. 32 psi front and rear. Wheel nuts: 131 N·m (96.6 ft·lbf). | The 2006 has P275/60R18 tires at 29 psi front and 32 psi rear. The wheel nut torque is the same. |
 | Engine oil | 6.8 L (7.2 qt) with the filter, 6.4 L without. | Same in the 2006 owner's manual. |
-| Coolant | 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant. | The 2006 takes 14.7 L or 15.4 L of Super Long Life Coolant. |
+| Coolant | 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant. Replace every 30,000 miles. | The 2006 takes 14.7 L or 15.4 L of Super Long Life Coolant, first replaced at 100,000 miles. |
+| Cooling fans | A fan on the engine, and an electric fan in front with its own fuse, CDS FAN 20 A. | The 2006 owner's manual lists no such fuse. The 3D model does not draw the electric fan. |
 | Spark plugs | Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in). | Same in the 2006 owner's manual. |
-| Fuel | 96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance. | Same tank size in 2006. |
+| Fuel | 96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance. | Same tank size in 2006. The 2006 owner's manual allows 87 octane. |
 | Timing belt | Replace every 90,000 miles. | Toyota 1999 scheduled maintenance guide |
+| Air conditioning | Three dials with AUTO positions. Rear air conditioning was an option. R-134a: 39 oz with the rear system, 28 oz without. | The amounts come from an aftermarket guide. Use the amount on the label under your hood. |
 | Airbags | Driver and front passenger airbags, and seat belt pretensioners. | Side and curtain airbags came in 2003. |
-| Electrical | Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel. | The list of 1999 fuses is below. The fuse map and all wiring in this manual are 2006 data. |
-| Not on a 1999 | VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags. | The 1999 owner's manual (OM60850U) names none of them. The 3D model still shows these parts. |
+| Electrical | Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel. | The fuse map and the fuse list show the 1999 fuses. The wiring in this manual is still 2006 data. |
+| Not on a 1999 | VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags, the cranking hold. | The 1999 owner's manual (OM60850U) names none of them. The whole truck in the 3D model leaves out most of these parts. The case of the 5-speed is still drawn. |
 | Toyota books | Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U. | The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. Toyota's file for OM60850U prints the number OM60811U on its last page. Its file for OM60811U prints OM60793U. The fuse list and the specifications are the same in both files. |
 | Recalls | NHTSA lists no safety recall for the 1999 Land Cruiser. | Checked 2026-12-29. Search your own VIN, because the list can change. |
 
@@ -257,58 +259,85 @@ This is a code of an earlier truck. It is not in the 2006 data, so this manual h
 
 ### Suspension view
 
-**Differs on a 1999.** The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Nobody compared the arms, the ball joints or the shock absorbers here with a 1999 source yet.
+**Differs on a 1999.** The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Dealer catalogs list different shock absorbers for the two years. Nobody compared the arms or the ball joints here with a 1999 source yet.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 shock absorbers](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-shock_absorber.html) · [Toyota dealer parts catalog, 2006 shock absorbers](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-shock_absorber.html)
 
 ### Brakes
 
 **Differs on a 1999.** A 1999 has the same kind of hydraulic booster, with a pump and an accumulator, and ABS. It has no stability control (VSC), traction control (A-TRAC) or Brake Assist. Toyota added them for 2000. The parts, codes and wiring for them here do not apply. Owners report one rear brake line and 5 hoses on a 1999, and two rear lines and 6 hoses from 2000. The fluid is DOT 3 in both years.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2000 Land Cruiser owner's manual, OM60866U](https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Replace the front pads.** Differs on a 1999. Dealer catalogs list different front pads: 04465-60220 is the present number for a 1999, and 04465-60230 for a 2006. The wear limit, 1.0 mm, is the same in both owner's manuals. The disc sizes and the torques are 2006 values.
+- **Replace the rear pads.** 2006 data, not checked for 1999. Dealer catalogs list rear pads 04466-60070 for both years. The wear limit, 1.0 mm, is the same in both owner's manuals. The disc sizes and the torques are not checked.
+- **Adjust the parking brake.** 2006 data, not checked for 1999. The lever travel is the same in both owner's manuals: 4 to 6 clicks with a pull of 196 N (44 lbf). The torques of the locknuts are not checked.
+- **Release the stored pressure.** Same on a 1999. Both owner's manuals give the same way before you fill the reservoir: ignition off, then press the pedal more than 40 times. The fluid is DOT 3 in both (1999: page 223, 2006: page 319).
+- **Bleed the brakes.** Differs on a 1999. The steps with the Toyota tester and the VSC codes are for the 2006 system. A 1999 has no VSC, and dealer catalogs list a different booster and master cylinder. The fluid is DOT 3 in both years. Use the 1999 repair manual for the order of the steps.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2000 Land Cruiser owner's manual, OM60866U](https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/) · [Toyota dealer parts catalog, 1999 brake pads](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_pad_set.html) · [Toyota dealer parts catalog, 2006 brake pads](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-brake_pad_set.html) · [Toyota dealer parts catalog, 1999 brake booster and master cylinder](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_master_cylinder.html) · [Toyota dealer parts catalog, 2006 brake booster and master cylinder](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-brake_master_cylinder.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Power steering
 
-**2006 data, not checked for 1999.** Same kind of steering, power rack and pinion, and the same fluid in both owner's manuals: ATF Dexron II or III. Toyota issued a repair manual correction for the 1998 and 1999 power steering gear (bulletin 5167B).
+**Differs on a 1999.** Both years have a power rack and pinion and the same fluid, ATF Dexron II or III. An owner guide says that the rack got a variable gear for 2003. Dealer catalogs list a different rack, pump and tie rod ends for each year. A 1999 has no stability control (VSC), so the steps that reset VSC after an alignment do not apply. The 1999 owner's manual describes a manual tilt wheel and a power tilt and telescopic wheel (page 76). The 2006 describes the power one only. Toyota issued a repair manual correction for the 1998 and 1999 power steering gear (bulletin 5167B).
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Bleed the system.** 2006 data, not checked for 1999. The fluid is the same in both owner's manuals, ATF Dexron II or III, and so is the way to read the level hot or cold. The limit for the level rise is a 2006 value.
+- **Replace a tie rod end.** Differs on a 1999. The tie rod ends have different numbers: 45046-69195 and 45047-69100 for 1999, 45046-69205 and 45047-69115 for 2006. Leave out the VSC reset at the end. The torques and the toe are 2006 values.
+- **Replace a rack boot.** Differs on a 1999. The rack is a different one on a 1999. Leave out the VSC reset at the end. The torques and the toe are 2006 values.
+- **Replace the pump.** Differs on a 1999. A dealer catalog lists pump 44320-60310 for 1999 and 44310-60390 for 2006. Nobody compared the torques with a 1999 book.
+- **Remove the steering gear.** Differs on a 1999. A dealer catalog lists rack 44250-60050 for 1999 and 44200-60100 for 2006. Leave out the VSC reset at the end. Ask for bulletin 5167B, which corrects the 1999 repair manual for this gear.
+- **Center the steering wheel.** Differs on a 1999. Leave out the VSC reset at the end: a 1999 has no VSC. The free play of the wheel, less than 40 mm, is the same in both owner's manuals. The turn of the wheel for each turn of the rack end can differ, because the rack is a different one.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota dealer parts catalog, 1999 steering rack](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-rack_and_pinion.html) · [Toyota dealer parts catalog, 2006 steering rack](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-rack_and_pinion.html) · [Toyota dealer parts catalog, 1999 power steering pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-power_steering_pump.html) · [Toyota dealer parts catalog, 2006 power steering pump](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-power_steering_pump.html) · [Toyota dealer parts catalog, 1999 tie rod ends](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-tie_rod_end.html) · [Toyota dealer parts catalog, 2006 tie rod ends](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-tie_rod_end.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Cooling
 
-**2006 data, not checked for 1999.** The coolant differs. The other steps are not checked.
+**Differs on a 1999.** A 1999 has an electric cooling fan in front, in addition to the fan on the engine. The 1999 owner's manual shows it in the drawing of the engine compartment (page 214) and gives it a fuse of its own, CDS FAN 20 A (page 244). Dealer catalogs name it the fan for the condenser. The 3D model does not draw this fan. Keep your hands clear of both fans. The coolant also differs: Toyota Long Life Coolant, which Toyota's 1999 guide replaces every 30,000 miles. The 2006 takes Super Long Life Coolant, first replaced at 100,000 miles.
 
-- **Change the coolant.** Differs on a 1999. 1999: 14.8 L, or 15.3 L with the rear heater, of Toyota Long Life Coolant. The 2006 values here are 14.7 L or 15.4 L of Super Long Life Coolant.
+- **Change the coolant.** Differs on a 1999. 1999: 14.8 L, or 15.3 L with the rear heater, of Toyota Long Life Coolant. The owner's manual says to mix it with water, 50 % coolant, and never more than 70 %. Toyota's 1999 guide says to replace it every 30,000 miles or 24 months. The 2006 steps here use Super Long Life Coolant, which comes mixed.
+- **Replace the thermostat.** Differs on a 1999. Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book.
+- **Replace the water pump.** Differs on a 1999. Dealer catalogs list water pump 16100-59275 for both years. The steps here are for the VVT-i engine with the 5-speed: the way to hold the camshafts, the coolant and the transmission fluid differ on a 1999.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf) · Toyota 2006 Land Cruiser scheduled maintenance guide · [Toyota dealer parts catalog, 1999 fan motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html) · [Toyota dealer parts catalog, 1999 fan](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-cooling_fan_assembly.html) · [Toyota dealer parts catalog, 2006 fan](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-cooling_fan_assembly.html) · [Toyota dealer parts catalog, 1999 thermostat](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-thermostat.html) · [Toyota dealer parts catalog, 2006 thermostat](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-thermostat.html) · [Toyota dealer parts catalog, 1999 water pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-water_pump.html) · [Toyota dealer parts catalog, 2006 water pump](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-water_pump.html) · [Toyota dealer parts catalog, 1999 radiator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-radiator.html) · [Toyota dealer parts catalog, 2006 radiator](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-radiator.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Fuel and vapor
 
-**2006 data, not checked for 1999.** The tank holds 96 L in both years. Toyota asks for 91 octane on a 1999. A dealer catalog lists an external fuel filter, 23300-50090, for 1998 and later. The place of the filter and of the charcoal canister on a 1999 is not confirmed.
+**Differs on a 1999.** The tank holds 96 L in both years. The fuel vapor system differs: dealer catalogs list a different charcoal canister for each year, and an owner guide says that Toyota moved the canister to above the spare tire for 2003. The same guide says that the fuel cutoff after an airbag opens came in 2003, so a 1999 does not have it. Toyota asks for 91 octane on a 1999, and 87 octane only for a short time. The 2006 owner's manual allows 87 octane.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota dealer parts catalog, fuel filter 23300-50090](https://www.toyotapartsdeal.com/oem-1998-toyota-land_cruiser-fuel_filter.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Replace the fuel pump.** Differs on a 1999. The steps here are for the late pump housing with four latches. A dealer catalog lists the pump with its filter as one unit (23220-50160) for 2006 only. For 1999 it lists the pump alone, 23221-74110. Compare your parts before you open the tank.
+- **Replace the fuel filter.** 2006 data, not checked for 1999. Dealer catalogs list filter 23300-50090 for both years. Owners of 1998 to 2006 trucks write in one thread about this filter on the driver's side wheel well, and the four pages read for this note name no difference by year. The torques are not checked.
+- **Find a leak in the vapor system.** Differs on a 1999. The canister has a different number and sits in a different place: 77740-60390 for 1999, and 77740-60440 or 77740-60450 for 2006. The test with the canister pump and the key off is a 2006 test. Use the 1999 repair manual for the test.
+- **Remove the injectors.** 2006 data, not checked for 1999. A dealer catalog lists injector 23209-50040 for 1999. For 2006 it lists this one and a newer one, 23209-50080. Compare the seals and the plugs with your parts. The torques are not checked.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota dealer parts catalog, 1999 charcoal canister](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-vapor_canister.html) · [Toyota dealer parts catalog, 2006 charcoal canister](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-vapor_canister.html) · [Toyota dealer parts catalog, 1999 fuel pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_pump.html) · [Toyota dealer parts catalog, 2006 fuel pump](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_pump.html) · [Toyota dealer parts catalog, fuel filter 23300-50090](https://www.toyotapartsdeal.com/oem-1998-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel filter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 2006 fuel filter](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel injector](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_injector.html) · [Toyota dealer parts catalog, 2006 fuel injector](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_injector.html) · [IH8MUD, fuel filter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/how-to-fuel-filter-100-series.965608/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Ignition and engine control
 
 **Differs on a 1999.** A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The sensors, the codes and the engine ECU pins here are for the VVT-i engine.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Replace the spark plugs.** 2006 data, not checked for 1999. The plugs and the gap of 1.1 mm are the same in both owner's manuals. The ignition coils differ: 90919-02230 for 1999 and 90919-02249 for 2006. The torques are not checked.
+- **Replace the crankshaft position sensor.** 2006 data, not checked for 1999. Dealer catalogs list sensor 90919-05035 for both years. The steps and the torques are not checked.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Toyota dealer parts catalog, 1999 ignition coil](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-ignition_coil.html) · [Toyota dealer parts catalog, 2006 ignition coil](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-ignition_coil.html) · [Toyota dealer parts catalog, 1999 crankshaft position sensor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-crankshaft_position_sensor.html) · [Toyota dealer parts catalog, 2006 crankshaft position sensor](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-crankshaft_position_sensor.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Starting and charging
 
-**2006 data, not checked for 1999.** The alternator differs. The starter steps are not checked. Owner guides say that the starter sits under the intake manifold on these engines.
+**Differs on a 1999.** The starter, the alternator and the start control differ. A 1999 cranks only while you hold the key at START. The 2006 has a cranking hold: the starter keeps turning after you release the key. Dealer catalogs list a different starter and a different alternator for each year. The battery voltages are the same in both owner's manuals.
 
+- **Replace the starter.** Differs on a 1999. The starter sits under the intake manifold on these engines. The steps here take off air injection parts and the intake of the VVT-i engine, which a 1999 does not have. A dealer catalog lists starter 28100-50070 (12 V, 2.0 kW) for 1999 and 28100-50101 for 2006. Nobody compared the torques with a 1999 book.
 - **Replace the alternator.** Differs on a 1999. A dealer catalog lists an 80 A or a 100 A alternator for 1999 (27060-50250 or 27060-50260) and a 130 A unit for 2006. Order by VIN.
+- **Find out why it does not turn.** Differs on a 1999. A 1999 has no cranking hold, so the tests of the hold do not apply. The 1999 owner's manual says to hold the key at START until the engine starts, and for 30 seconds at most (page 168). The AM2 fuse is 30 A on a 1999 and 15 A here. The STARTER fuse is 30 A in both years. The pins are those of the 2006.
+- **Service the starter on the bench.** 2006 data, not checked for 1999. The 1999 starter has a different number, 28100-50070, but the same power as the one here, 2.0 kW. Nobody compared the limits with a 1999 book.
 - **Service the alternator on the bench.** Differs on a 1999. The 1999 alternator is a different unit: 80 A or 100 A, not 130 A.
 
-Sources: [Toyota dealer parts catalog, 1999 alternator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html) · [Toyota dealer parts catalog, 2006 alternator](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-alternator.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota dealer parts catalog, 1999 starter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-starter_motor.html) · [Toyota dealer parts catalog, 2006 starter](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-starter_motor.html) · [Toyota dealer parts catalog, 1999 alternator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html) · [Toyota dealer parts catalog, 2006 alternator](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-alternator.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Engine, oil and timing belt
 
 **Differs on a 1999.** Same 4.7 L 2UZ-FE V8, but without VVT-i: 230 hp in 1999 and 275 hp in 2006. The oil amount is the same, 6.8 L with the filter. Toyota's 1999 maintenance guide says to replace the timing belt every 90,000 miles.
 
+- **Change the oil and the filter.** 2006 data, not checked for 1999. The oil amount and SAE 5W-30 are the same in both owner's manuals: 6.8 L with the filter, 6.4 L without. Dealer catalogs list the same oil filter for both years, now 90915-YZZD3. The torques are not checked.
 - **Replace the timing belt.** Differs on a 1999. The steps are for the VVT-i engine. The camshaft parts of a 1999 engine differ. Not checked in a 1999 book.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf) · [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf) · [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/) · [Toyota dealer parts catalog, 1999 oil filter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oil_filter.html) · [Toyota dealer parts catalog, 2006 oil filter](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-oil_filter.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Automatic transmission
 
@@ -316,34 +345,52 @@ Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb
 
 Each repair of this system: Differs on a 1999.
 
-- **Look at the fluid level.** Differs on a 1999. These steps are for the A750F, which has no dipstick. An owner guide says that earlier trucks have a dipstick. Not checked in a 1999 book.
+- **Look at the fluid level.** Differs on a 1999. These steps are for the A750F, which has no dipstick. Owners report a dipstick on the A343F of a 1999, and an owner guide says that Toyota removed the dipstick for 2004. Not checked in a 1999 book. The fluid of a 1999 is ATF D-II or Dexron III, not WS.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### 4WD, shafts and axles
 
 **Differs on a 1999.** Same full-time 4WD with a 2-speed transfer, and the same transfer oil: 1.3 L of 75W-90. The differences: a 1999 could have a factory rear differential lock with a rotary dash switch. Owners report a 2-pinion front differential through 1999 and a 4-pinion from 2000. The front differential takes 1.7 L (2006: 1.6 L). The axle ratio is 4.30 on Toyota's 2000 sheet and 4.10 from 2003.
 
+- **Change the transfer case oil.** 2006 data, not checked for 1999. The oil and the amount are the same in both owner's manuals: 1.3 L of SAE 75W-90, GL-4 or GL-5. The torques of the plugs are not checked.
 - **Change the oil of both differentials.** Differs on a 1999. The amounts differ. 1999: front 1.7 L, rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5.
+- **Grease the propeller shafts.** Differs on a 1999. The grease differs. The 1999 owner's manual asks for lithium base wheel bearing grease, NLGI No. 2 (page 243). The 2006 asks for chassis grease, NLGI No. 2. The torques of the flange nuts are not checked.
+- **Replace the front hub bearings and seal.** 2006 data, not checked for 1999. Dealer catalogs list the same front wheel bearings for both years. The torques and the preload are not checked.
 - **Test the center differential lock.** Differs on a 1999. On a 1999, the dash button locks the center differential in H, and the owner's manual says that the L position locks it. The test here uses the VSC OFF light and 2006 plug pins, which a 1999 does not have.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30) · Toyota 2003 Land Cruiser specification sheet (axle ratio 4.10) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30) · Toyota 2003 Land Cruiser specification sheet (axle ratio 4.10) · [Toyota dealer parts catalog, 1999 wheel bearings](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-wheel_bearing.html) · [Toyota dealer parts catalog, 2006 wheel bearings](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-wheel_bearing.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Air conditioning and heater
 
-**2006 data, not checked for 1999.** Rear air conditioning was available in 1999. The refrigerant amount for a 1999 was not found. Toyota bulletins for 1999 cover expansion valve noise and the blower motor.
+**Differs on a 1999.** The controls differ. A 1999 has three dials with AUTO positions and no display (owner's manual, pages 124 and 125). The 2006 has buttons and a display. The rear air conditioning was an option on a 1999, so a truck can have the front system only. An electric fan cools the condenser of a 1999, and the 3D model does not draw it. For 1998 to 2000, an aftermarket guide gives 39 oz (about 1,106 g) of R-134a with rear air conditioning and 28 oz (about 794 g) without. The 2006 value here is 1,050 g, with rear air conditioning. Use the amount on the label under your hood. Toyota bulletins for 1999 cover expansion valve noise and the blower motor.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Find out why it does not cool.** Differs on a 1999. The way to read the fault codes here uses the buttons and the display of the 2006 panel. A 1999 has dials, and this manual does not have its way to read the codes yet. In both years a flashing A/C light means a fault. Also look at the electric fan at the condenser and at its fuse, CDS FAN 20 A.
+- **Replace the compressor.** 2006 data, not checked for 1999. A dealer catalog lists compressor 88320-60680 for both years. The refrigerant amount here is for a 2006 with rear air conditioning. Use the amount on the label under your hood. The torques are not checked.
+- **Replace the blower motor.** 2006 data, not checked for 1999. Dealer catalogs list front blower motor 87103-60250 for both years. Nobody compared the steps with a 1999 book.
+- **Replace the condenser.** Differs on a 1999. A dealer catalog lists one condenser for a 1999 with front air conditioning only and one for a 1999 with rear air conditioning. The electric fan of a 1999 is not in these steps. The transmission fluid also differs: a 1999 takes ATF D-II or Dexron III, not WS. Use the refrigerant amount on the label under your hood.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Four Seasons refrigerant capacity guide, page 151 (aftermarket source)](https://www.4s.com/media/9782/fourseasonscapacityguide_22.pdf) · [Toyota dealer parts catalog, 1999 condenser](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_condenser.html) · [Toyota dealer parts catalog, 2006 condenser](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-a_c_condenser.html) · [Toyota dealer parts catalog, 1999 fan motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html) · [Toyota dealer parts catalog, 1999 compressor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_compressor.html) · [Toyota dealer parts catalog, 2006 compressor](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-a_c_compressor.html) · [Toyota dealer parts catalog, 1999 blower motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-blower_motor.html) · [Toyota dealer parts catalog, 2006 blower motor](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-blower_motor.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Exhaust
 
-**2006 data, not checked for 1999.** Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.
+**Differs on a 1999.** The sensors and the converters differ. Dealer catalogs list oxygen sensors in front of the converters for a 1999, and air-fuel ratio sensors for a 2006. They also list different front pipes. An owner guide says that the converters changed for 2003. The tail pipe has the same number in both years. The codes and the sensor pins here are for the 2006 engine.
+
+- **Replace the tail pipe or the muffler.** 2006 data, not checked for 1999. Dealer catalogs list tail pipe 17405-50030 for both years. The torques are not checked.
+- **Replace a front pipe with its converter.** Differs on a 1999. A dealer catalog lists front pipe 17410-50250 for 1999 and 17410-50370 for 2006. Nobody compared the torques with a 1999 book.
+- **Check or replace an air-fuel ratio sensor.** Differs on a 1999. A dealer catalog lists an oxygen sensor here on a 1999, 89465-50060, and no air-fuel ratio sensor. Do not use the resistance of this test on a 1999, and do not fit a 2006 sensor.
+- **Check or replace a heated oxygen sensor.** Differs on a 1999. The sensor has a different number: 89465-80011 for a 1999. The resistance and the pins here are 2006 values.
+
+Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oxygen_sensor.html) · [Toyota dealer parts catalog, 2006 oxygen sensors](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-oxygen_sensor.html) · [Toyota dealer parts catalog, 1999 front pipe and converter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-catalytic_converter.html) · [Toyota dealer parts catalog, 2006 front pipe and converter](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-catalytic_converter.html) · [Toyota dealer parts catalog, 1999 tail pipe](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-muffler.html) · [Toyota dealer parts catalog, 2006 tail pipe](https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-muffler.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Front seats
 
 **Differs on a 1999.** A 1999 has front airbags and seat belt pretensioners only. Side airbags in the seats and curtain airbags came in 2003, so the side airbag parts and plugs in these seat steps are not on a 1999. The seat wiring is 2006 wiring.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- **Replace the power and lumbar switches.** 2006 data, not checked for 1999. Both owner's manuals show the same three controls on the seat: one for position and cushion, one for the seatback, and one for the lumbar support. An owner guide says that the passenger's seat got a power lumbar support for 2004. The plugs and the torques are not checked.
+- **Test a front seat heater.** 2006 data, not checked for 1999. Both owner's manuals describe a switch for each front seat with HI and LO. The fuse is SEAT HTR 15 A in both years. The pins and the resistances are not checked.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Body and door locks
 
@@ -404,7 +451,7 @@ The 3D model draws these parts as the 1999 part, an estimate. The part number an
 
 Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.
 
-Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
 
 | Part | 1999 | 2006 |
 |---|---|---|
@@ -414,6 +461,9 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | A/C clutch shims | 88335-14020 | 88335-14020 |
 | A/C compressor pulley (rotor) | 88410-60410 | 88410-60410 |
 | A/C condenser | 88460-60903 | 88460-60903 |
+| A/C condenser core, lower: super cooling part | 88460-60903 | 88461-60052 |
+| A/C condenser core, middle: more turns to liquid | 88460-60903 | 88461-60052 |
+| A/C condenser core, upper: gas turns to liquid | 88460-60903 | 88461-60052 |
 | A/C condenser dryer | 88474-47010 | 88474-17010 |
 | A/C discharge hose | 88711-60470 | 88711-60471 |
 | A/C liquid tube clamps | 88718-6A280 | 88718-6A280 |
@@ -435,12 +485,16 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | ABS solenoid relay | 88263-24030 | 88263-24030 |
 | Air cleaner case | 17700-50170 | 17700-50310 |
 | Air cleaner element | 17801-50040 | 17801-50040 |
+| Air duct (vent) | 87150-60672 | no number |
 | Air flow meter | 22204-75020 | 22204-75030 |
 | Air mix damper | 87150-60672 | 87150-60664 |
 | Air outlet damper | 87150-60672 | 87150-60664 |
 | Alternator | 27060-50250 | 27060-50360 |
 | Alternator brush holder | 27370-75060 | 27370-58460 |
+| Alternator coil | 27060-50250 | 27360-50410 |
 | Alternator pulley | 27411-50190 | 27411-46080 |
+| Alternator rear end cover | 27060-50250 | 27039-50370 |
+| Alternator rotor | 27060-50250 | 27330-33090 |
 | Ambient temperature sensor | 88625-32171 | 88625-32171 |
 | Antenna switch knob | 84761-60010 | 84761-60020 |
 | Assist grip, third row | 74610-60080-B2 | 74610-60080-B2 |
@@ -474,7 +528,10 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Brake pedal bracket | 47110-60070 | 47110-60070 |
 | Brake pedal lever and link | 47110-60070 | 47110-60070 |
 | Brake tube junction | left 47392-60040 | left 47392-60040, right 47391-60090 |
+| Brake tube, front left | 47312-6A160 | no number |
+| Brake tube, front right | 47313-60242 | no number |
 | Camshaft bearing cap seal washers | 90210-07003 | 90210-07003 |
+| Camshaft bearing caps | left 11102-59095, right 11101-59235 | no number |
 | Camshaft housing plug | 11188-50010 | 11188-50010 |
 | Camshaft oil feed pipe | 15044-50020 | 15044-50020 |
 | Camshaft position sensor | 19300-50020 | 19300-50010 |
@@ -653,6 +710,13 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front mud guard | left 76622-60060, right 76621-60070 | left 76622-60060, right 76621-60070 |
 | Front pad pins and clip | 90240-06024 | 90240-06024 |
 | Front pad shims and retainers | 04945-60020 | 04945-60010 |
+| Front planet gear 1, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 1, outer | 35720-30100 | 35720-60080 |
+| Front planet gear 2, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 2, outer | 35720-30100 | 35720-60080 |
+| Front planet gear 3, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 3, outer | 35720-30100 | 35720-60080 |
+| Front planetary carrier | 35720-30100 | 35720-60080 |
 | Front propeller shaft | 37140-60370 | 37140-60520 |
 | Front propeller shaft flange yoke, front | 37315-60050 | 37315-35070 |
 | Front propeller shaft flange yoke, rear | 37315-60050 | 37315-35070 |
@@ -771,6 +835,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Lower arm pivot bolt, front | 90119-18004 | 90119-18004 |
 | Lower arm pivot bolt, rear | 90119-18004 | 90119-18004 |
 | Meter lens | 83852-6A840 | 83852-6D870 |
+| Mode damper control link | 87150-60672 | no number |
 | Moon roof switch | 84862-60021-B0 | no number |
 | Muffler control valve | 17403-50151 | 17403-50151 |
 | Muffler inner pipes and walls | 17403-50151 | 17403-50151 |
@@ -798,6 +863,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Oil pump body cover | 15115-50050 | 15100-50040 |
 | Oil pump drive rotor | 15103-50020 | 15100-50040 |
 | Oil pump driven rotor | 15103-50020 | 15100-50040 |
+| Oil pump relief plug | 15100-50050 | 15133-17010 |
 | Oil pump relief spring | 15132-62010 | 15132-46020 |
 | Oil pump relief valve | 15131-03010 | 15131-46040 |
 | Oil strainer | 15104-50160 | 15104-50160 |
@@ -830,11 +896,13 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Power steering pump cam ring | 44320-60310 | 44310-60390 |
 | Power steering pump pulley | 44311-60090 | 44303-60010 |
 | Power steering pump rear housing | 44320-60310 | 44310-60390 |
+| Power steering pump rotor and vanes | 44320-60310 | 44303-60010 |
 | Power steering pump shaft seal | 44320-60310 | no number |
 | Power steering pump side plate | 44320-60310 | 44310-60390 |
 | Power steering reservoir | 44360-60210 | 44360-60210 |
 | Power steering reservoir cap | 44305-32040 | 44305-32020 |
 | Power steering suction hose | 44348-60240 | 44348-60320 |
+| Power steering suction port union | 44320-60310 | 44337-60140 |
 | Power steering valve spring | 44320-60310 | no number |
 | Quarter outside moulding | left 75652-60170-E1, right 75651-60180-E1 | left 75652-60170, right 75651-60180 |
 | Quarter trim pocket No.1, right | 62594-60040-B1 | 62594-60050-B1 |
@@ -920,6 +988,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear evaporator | 88501-60150 | 88501-60150 |
 | Rear evaporator pipes | 88710-60850 | 88710-60850 |
 | Rear follow spring | 48313-60010 | 48313-60050 |
+| Rear heater inlet cover | 87110-60221 | no number |
 | Rear heater radiator | 87107-35040 | 87107-35040 |
 | Rear heater unit case | 87110-60221 | 87110-60221 |
 | Rear hub nuts | 90942-01103 | 90942-01103 |
@@ -974,6 +1043,8 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Starter armature | 28160-75120 | 28160-75120 |
 | Starter brush holder | 28140-54380 | 28140-54380 |
 | Starter drive housing | 28110-50070 | no number |
+| Starter end cover | 28100-50070-84 | no number |
+| Starter idler gear | 28100-50070-84 | no number |
 | Starter magnetic switch | 28150-50071 | 28150-50110 |
 | Starter motor | 28100-50070-84 | 28100-50101 |
 | Starter pinion | 28011-50060 | 28011-50100 |
@@ -1069,6 +1140,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Transfer shift lever rod | 36308-60240 | 36308-60270 |
 | Transfer speedometer driven gear | 33403-69305 | 33403-19595 |
 | Transmission crossmember | 51204-60150 | 51204-60150 |
+| Transmission inner wire | 82125-60310 | 82125-35150 |
 | Transmission input shaft | 35701-22050 | 35701-60080 |
 | Transmission oil cooler | 32910-60130 | 32910-60130 |
 | Transmission oil cooler hose, from radiator | 32943-60210 | 32943-60210 |
@@ -1080,6 +1152,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Transmission oil strainer | 35330-60030 | 35330-60050 |
 | Transmission pump seal rings | 35617-30020 | 35617-60020 |
 | Transmission pump stator shaft | 35370-50010 | 35370-50030 |
+| Transmission solenoid plug (E1) | 82125-60310 | 82125-35150 |
 | Unlock warning switch | 84052-33040 | 84052-33040 |
 | Upper steering column cover | 45286-60340-B1 | 45286-60340-B1 |
 | V-bank cover | 11209-50080 | 11209-50210 |
@@ -1107,6 +1180,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Ventilation hose | 12261-50050 | 12261-50070 |
 | Visor holder | 74348-50020-A1 | 74348-50020-A1 |
 | Washer jar bolts | 90119-06818 | 90119-06818 |
+| Washer jar cap | 85316-42011 | 85386-60070 |
 | Washer jar filler | 85301-60070 | 85301-60070 |
 | Washer jar protector | 85336-60280 | 85336-60280 |
 | Washer nozzles | 85382-60050 | 85382-60050 |
@@ -1129,13 +1203,16 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 
 ## Not settled yet
 
-- No repair step, torque or part number was compared with the 1999 repair manual (RM661U).
-- No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The fuse map is the 2006 one. The 1999 fuse list comes from the owner's manual, which names no relay and no wire.
+- No repair step or torque was compared with the 1999 repair manual (RM661U). Where a note says that a part has the same number in both years, that does not prove the torque.
+- No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The 1999 fuse map comes from the owner's manual, which gives the order of the fuses and names no relay and no wire.
 - The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.
 - The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.
 - Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.
-- The refrigerant amount, the battery size and the OBD protocol of a 1999 are not confirmed.
-- The place of the fuel filter and of the charcoal canister on a 1999 is not confirmed.
+- The refrigerant amounts of a 1999 come from an aftermarket guide, not from Toyota. The battery size and the OBD protocol are not confirmed.
+- That a 1999 has no cranking hold comes from its owner's manual, which says to hold the key at START and names no hold. No 1999 wiring diagram was read for it.
+- What turns on the electric cooling fan of a 1999, its size and its exact place are not confirmed. A 2006 book also warns of an electric cooling fan, but its drawing and its fuse list show none.
+- This manual does not have the way to read the air conditioning fault codes on a 1999 panel with dials.
+- The place of the charcoal canister on a 1999 is not confirmed. An owner guide says only that Toyota moved it for 2003. The place of the fuel filter comes from owner reports.
 - Which owner's manual covers a 1999 truck built after April 1999 is not known.
 
 ## Where the 1999 facts come from
@@ -1160,6 +1237,11 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 - [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/)
 - [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/)
 - [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/)
+- Toyota 2006 Land Cruiser scheduled maintenance guide
+- [Toyota dealer parts catalog, 1999 and 2006 Land Cruiser pages, seen on 2027-01-01](https://www.toyotapartsdeal.com/)
+- [Four Seasons refrigerant capacity guide, page 151 (aftermarket source)](https://www.4s.com/media/9782/fourseasonscapacityguide_22.pdf)
+- [IH8MUD, fuel filter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/how-to-fuel-filter-100-series.965608/)
+- [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/)
 - [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/)
 - [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
 

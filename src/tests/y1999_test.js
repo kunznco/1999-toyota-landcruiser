@@ -1,6 +1,7 @@
 // checks the 1999 marks in viewer/_t.html: the data names real systems and repairs, the lists show the tags, and the notes open. Result in window.RES
 window.RES = {done: false, err: [], n: {}}; (async () => {
-  const $ = i => document.getElementById(i), R = RES, bad = m => { if (R.err.length < 60) R.err.push(m); }, c = k => { R.n[k] = (R.n[k] || 0)+1; }, tick = () => new Promise(r => setTimeout(r));
+  const $ = i => document.getElementById(i), R = RES, bad = m => { if (R.err.length < 60) R.err.push(m); }, c = k => { R.n[k] = (R.n[k] || 0)+1; };
+  const port = new MessageChannel(), turns = []; port.port1.onmessage = () => turns.shift()(); const tick = () => new Promise(r => { turns.push(r); port.port2.postMessage(0); });   // no timers: a tab in the background runs them once a second or less
   addEventListener('error', e => bad('error '+e.message)); addEventListener('unhandledrejection', e => bad('reject '+e.reason));
   try {
     const Y = T.Y99, kinds = Object.keys(T.FIT);
