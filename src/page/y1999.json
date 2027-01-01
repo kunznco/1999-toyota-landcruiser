@@ -1538,14 +1538,10 @@
   {
    "k": "hitch",
    "fit": "option",
-   "note": "Toyota's 1999 brochure lists a towing hitch receiver as an accessory, so only a truck with the accessory has one. Photos of a US truck of the 1998 model year show none below the rear bumper. The 1999 owner's manual shows an emergency towing hook below the front bumper and one below the rear bumper. The model does not draw these hooks yet. The whole truck leaves the receiver out.",
+   "note": "Toyota's 1999 brochure lists a towing hitch receiver as an accessory, so only a truck with the accessory has one. Photos of a US truck of the 1998 model year show none below the rear bumper. The whole truck leaves the receiver out.",
    "src": [
     [
      "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
-    ],
-    [
-     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 196 and 197",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
@@ -1553,6 +1549,24 @@
    ],
    "names": [
     "Tow hitch receiver"
+   ]
+  },
+  {
+   "k": "towhook",
+   "fit": "differs",
+   "note": "A 1999 truck has two emergency towing hooks. One is below the front bumper, at the passenger side. One is below the rear bumper, at the driver's side. The owner's manual shows both. Each hook is at the towing hook nut of the frame in Toyota's frame dimensions. The shapes and the sizes are estimates. The rear hook in the drawing of the manual hangs lower than the model draws it.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 196 and 197",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Toyota book BRM080E, body dimensions of the frame, pages DI-14 to DI-17"
+    ]
+   ],
+   "names": [
+    "Front towing hook",
+    "Rear towing hook"
    ]
   }
  ],

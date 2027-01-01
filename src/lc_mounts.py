@@ -453,3 +453,17 @@ def receiver():
                 ((31,383),(39,379),(53,393),(70,420),(76,431),(76,444),(64,442),(31,411))],
                 5.8,BLACK,G,12,False,6)
         box('tab',(3865,min(50*s,77*s),430),(3880,max(50*s,77*s),449),BLACK,G,1.5)
+
+def towing_hooks():
+    """1999: the emergency towing hooks. The owner's manual shows one below the front bumper, at the passenger side, and one below the rear
+    bumper, at the driver's side (OM60850U, printed page 196). Each is at the frame nut of Toyota's frame dimensions (lc_points, DI-16 A and E).
+    The shapes and the sizes are estimates. The heights are frame heights: lc_parts.lower puts the parts at the height of the truck.
+    The rear hook is short, because the lower face of the bumper cover is 75 mm below the rail there. The drawing in the manual shows it lower."""
+    with part('Front towing hook','Frame','estimated',40,'2 bolts','',(0,0,-1)):
+        y=-418.; box('hook base',(-688,y-24,566),(-604,y+24,578),BLACK,G,3)
+        tube('hook',[(-672,y,572),(-672,y,540),*[(-648+24*math.cos(t),y,487+24*math.sin(t)) for t in np.radians(np.linspace(180,400,20))]],10,BLACK,G,14)
+        for x in (-644,-620): bolt((x,y,566),12,'z',-1,G,STEEL,'hook bolt')
+    with part('Rear towing hook','Frame','estimated',40,'2 bolts','',(0,0,-1)):
+        y=586.; box('hook base',(3815,y-30,513.7),(3872,y+30,523.7),BLACK,G,3)
+        tube('hook',[(3854,y-20,518),*[(3854,y+20*math.cos(t),488+20*math.sin(t)) for t in np.linspace(math.pi,2*math.pi,15)],(3854,y+20,518)],7,BLACK,G,12)
+        for s in (-1,1): bolt((3829,y+s*17,513.7),12,'z',-1,G,STEEL,'hook bolt')
