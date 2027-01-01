@@ -212,7 +212,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7460279}, {"f": "inside.glb.gz", "n": 9716461}, {"f": "inside2.glb.gz", "n": 9290458}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7459281}, {"f": "inside.glb.gz", "n": 9720060}, {"f": "inside2.glb.gz", "n": 9334943}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19412,6 +19412,20 @@ const Y99 = {
    ],
    "names": [
     "Console rear end panel"
+   ]
+  },
+  {
+   "k": "winsw",
+   "fit": "differs",
+   "note": "The 1999 owner's manual gives automatic operation for the driver's window only (pages 19 and 20). The passengers' windows move as long as you hold the switch. On the 2006 truck all four windows open and close by themselves, and the switch on the driver's door has the words ALL AUTO. The model leaves these words off. The sources do not show the words on the 1999 switch. The part number here is for the 2006 switch.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Front door power window switch"
    ]
   }
  ],
