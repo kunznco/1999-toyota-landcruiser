@@ -355,7 +355,7 @@ def overhead(zr,pill):
         panel('switch body',(1257,-20,1704),(1287,20,1714),BLACK,2.2)
         for y,t in ((10,'SLIDE'),(-10,'TILT')):
             if Y99:
-                # 1999: two small switches between the lamps (OM60850U, printed page 22). No source on hand shows words, so they have none. The sizes are estimates.
+                # 1999: two small switches between the lamps (OM60850U, printed page 28). No source on hand shows words, so they have none. The sizes are estimates.
                 face('key seat',1274,y,9.5,8,.1,2,BLACK)
                 face('rocker',1274,y,8,6.4,2,5.2,pill)
                 continue
