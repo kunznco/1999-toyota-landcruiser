@@ -46,7 +46,7 @@ A stop every 7,500 miles or 6 months.
 ### Every 90,000 miles or 72 months
 
 - **Replace the spark plugs.** Iridium plugs: Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in). The emission control warranty requires this. Repair in the manual: Replace the spark plugs.
-- **Replace the timing belt.** Repair in the manual: Replace the timing belt.
+- **Replace the timing belt.**
 
 ## Hard use
 
@@ -93,7 +93,7 @@ A stop every 5,000 miles or 4 months. Toyota asks for this if you drive mostly o
 ### Every 90,000 miles or 72 months
 
 - **Replace the spark plugs.** Iridium plugs: Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in). The emission control warranty requires this. Repair in the manual: Replace the spark plugs.
-- **Replace the timing belt.** Repair in the manual: Replace the timing belt.
+- **Replace the timing belt.**
 
 ## Good to know
 
