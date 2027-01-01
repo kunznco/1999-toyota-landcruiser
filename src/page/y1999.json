@@ -1763,6 +1763,9 @@
     "n": "88410-60410",
     "x": "This is the number of the whole magnetic clutch."
    },
+   "A/C clutch shims": {
+    "n": "88335-14020"
+   },
    "A/C compressor pulley (rotor)": {
     "n": "88410-60410",
     "x": "This is the number of the whole magnetic clutch."
@@ -1856,9 +1859,15 @@
     "n": "88625-32171",
     "x": "Toyota names it a cooler thermistor."
    },
+   "Antenna switch knob": {
+    "n": "84761-60010"
+   },
    "Assist grip, third row": {
     "n": "74610-60080-B2",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Automatic antenna relay": {
+    "n": "85914-60070"
    },
    "Back door emblem": {
     "n": "75471-24131"
@@ -1917,6 +1926,10 @@
    "Brake booster accumulator": {
     "n": "47950-60010"
    },
+   "Brake booster pump motor": {
+    "n": "47960-60010",
+    "x": "This is the number of the pump assembly."
+   },
    "Brake booster pump wire": {
     "n": "89639-30100"
    },
@@ -1971,9 +1984,15 @@
     "L": "13053-50050",
     "R": "13501-50050"
    },
+   "Cargo tie-down hook": {
+    "n": "58460-35012"
+   },
    "Center back door garnish": {
     "n": "67939-60070-B0",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Center differential case": {
+    "n": "41301-60032"
    },
    "Center differential lock motor": {
     "n": "36410-60061",
@@ -1992,6 +2011,9 @@
    },
    "Center differential pinion 2": {
     "n": "41341-30011"
+   },
+   "Center differential pinion shaft": {
+    "n": "41342-60030"
    },
    "Center differential side gear, front": {
     "n": "41331-60031"
@@ -2068,6 +2090,9 @@
    "Cylinder head cover": {
     "L": "11202-0F020",
     "R": "11201-50041"
+   },
+   "Cylinder head cover fasteners": {
+    "n": "90080-10330"
    },
    "Cylinder head cover gasket": {
     "L": "11214-50011",
@@ -2197,6 +2222,9 @@
    "Exhaust pipe clamp": {
     "n": "17452-50050"
    },
+   "Exhaust pipe gasket, crossover": {
+    "n": "90080-43028"
+   },
    "Exhaust pipe gasket, front": {
     "n": "90080-43036"
    },
@@ -2241,6 +2269,14 @@
    "Fog lamp bulb (9006)": {
     "n": "90981-13047"
    },
+   "Fog light": {
+    "L": "81221-60042",
+    "R": "81211-60122"
+   },
+   "Front airbag sensor": {
+    "L": "89174-69035",
+    "R": "89173-69045"
+   },
    "Front axle hub": {
     "n": "43503-69035"
    },
@@ -2283,15 +2319,28 @@
    "Front crankshaft oil seal": {
     "n": "90311-A0001"
    },
+   "Front differential axle tube": {
+    "n": "41320-60010"
+   },
+   "Front differential carrier cover": {
+    "n": "41108-60011"
+   },
    "Front differential drain plug": {
     "n": "90341-18035"
    },
    "Front differential filler plug": {
     "n": "90341-18032"
    },
+   "Front differential intermediate shaft": {
+    "n": "41337-60010"
+   },
    "Front differential side gear oil seal": {
     "L": "90311-47013",
     "R": "90311-47027"
+   },
+   "Front differential spider": {
+    "n": "41371-60040",
+    "x": "Toyota lists more than one kind of this differential for a 1999. This number is for the kind with a spider."
    },
    "Front differential support, left": {
     "n": "52380-60040"
@@ -2316,6 +2365,10 @@
     "L": "68620-60050",
     "R": "68610-60051",
     "x": "This is the number of the whole door check."
+   },
+   "Front door courtesy lamp": {
+    "L": "81310-33010",
+    "R": "81230-33010"
    },
    "Front door courtesy switch": {
     "n": "84231-60070"
@@ -2519,6 +2572,9 @@
    "Front shock lower bolt": {
     "n": "90119-14093"
    },
+   "Front shock lower bush": {
+    "n": "90903-89016"
+   },
    "Front speed sensor": {
     "L": "89543-60010",
     "R": "89542-60040"
@@ -2555,6 +2611,10 @@
    "Front water bypass joint gaskets": {
     "n": "16341-50020"
    },
+   "Front wheel and tire": {
+    "n": "42611-60182",
+    "x": "This is the number of the wheel without the tire."
+   },
    "Front wheel center cap": {
     "n": "42603-60250"
    },
@@ -2573,6 +2633,9 @@
    "Front wiper, passenger": {
     "n": "85211-60200",
     "x": "This is the number of the arm."
+   },
+   "Fuel filler door": {
+    "n": "77350-60061"
    },
    "Fuel filter": {
     "n": "23300-50090"
@@ -2600,14 +2663,23 @@
    "Fuel pump hose": {
     "n": "23239-11010"
    },
+   "Fuel pump plate and sender gauge": {
+    "n": "77024-60160"
+   },
    "Fuel return hose, to the frame": {
     "n": "23273-50020"
    },
    "Fuel return pipe": {
     "n": "23803-50120"
    },
+   "Fuel return tube": {
+    "n": "77255-60610"
+   },
    "Fuel tank": {
     "n": "77001-60880"
+   },
+   "Fuel tank vent tube set plate": {
+    "n": "77168-33050"
    },
    "Fuse ALT-S 7.5 A": {
     "n": "90080-82020",
@@ -2705,6 +2777,9 @@
    "Headlight dimmer switch": {
     "n": "84140-33020"
    },
+   "Headlight filler": {
+    "R": "53903-60040"
+   },
    "Heater inlet tee": {
     "n": "87248-60460"
    },
@@ -2719,6 +2794,9 @@
    },
    "High beam bulb (9005)": {
     "n": "90981-13046"
+   },
+   "High mounted stop light": {
+    "n": "81570-60062"
    },
    "Hood cushion": {
     "n": "53382-60020"
@@ -2991,6 +3069,9 @@
     "R": "84921-60051-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Power steering air control valve": {
+    "n": "17630-16040"
+   },
    "Power steering pressure hose": {
     "n": "44410-60510"
    },
@@ -3035,11 +3116,21 @@
     "n": "62595-60030-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Quarter vent louver": {
+    "L": "62906-60050",
+    "R": "62905-60050"
+   },
    "Radiator": {
     "n": "16400-50360"
    },
    "Radiator cap": {
     "n": "16401-67150"
+   },
+   "Radiator drain cock": {
+    "n": "16417-15210"
+   },
+   "Radiator drain cock packing": {
+    "n": "16418-15520"
    },
    "Radiator grille emblem": {
     "n": "75311-60090"
@@ -3083,6 +3174,13 @@
     "n": "88688-6A130",
     "x": "Toyota names it a cooler bracket."
    },
+   "Rear A/C side register": {
+    "n": "88570-60090-B0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Rear No.1 seat armrest bushings": {
+    "n": "90080-38034"
+   },
    "Rear No.1 seat hinge": {
     "L": "71301-60020"
    },
@@ -3119,9 +3217,17 @@
     "R": "73560-60121-B0",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Rear No.2 seat outer leg": {
+    "L": "78920-60071",
+    "R": "78910-60061"
+   },
    "Rear No.2 seat release handle": {
     "n": "74610-17020-A1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ. Toyota names it an assist grip."
+   },
+   "Rear No.2 seat stopper strap": {
+    "n": "78960-60070-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Rear air mix damper": {
     "n": "87110-60221",
@@ -3175,6 +3281,9 @@
     "n": "58803-60012-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Rear cooler drain hose No.1": {
+    "n": "88539-60080"
+   },
    "Rear cooler floor tubes": {
     "n": "88710-60860"
    },
@@ -3190,6 +3299,10 @@
    "Rear differential filler plug": {
     "n": "90341-A0002",
     "x": "The 2006 list gives 90341-18006 and says that this number replaces it."
+   },
+   "Rear differential spider": {
+    "n": "41371-36011",
+    "x": "Toyota lists more than one kind of this differential for a 1999. This number is for the kind with a spider."
    },
    "Rear door belt moulding": {
     "L": "75740-60041",
@@ -3208,6 +3321,10 @@
     "L": "68640-60050",
     "R": "68630-60051",
     "x": "This is the number of the whole door check."
+   },
+   "Rear door courtesy lamp": {
+    "L": "81310-33010",
+    "R": "81230-33010"
    },
    "Rear door courtesy switch": {
     "n": "84231-60070"
@@ -3287,6 +3404,9 @@
    "Rear evaporator pipes": {
     "n": "88710-60850"
    },
+   "Rear follow spring": {
+    "n": "48313-60010"
+   },
    "Rear heater radiator": {
     "n": "87107-35040"
    },
@@ -3302,6 +3422,10 @@
    },
    "Rear lower control arm": {
     "n": "48720-60040"
+   },
+   "Rear mud guard": {
+    "L": "76626-60150",
+    "R": "76625-60150"
    },
    "Rear oil seal retainer": {
     "n": "11381-50021"
@@ -3336,6 +3460,9 @@
     "n": "48531-69835",
     "x": "Toyota lists the rear shock absorbers as a set under this number."
    },
+   "Rear shock lower bush": {
+    "n": "90385-19010"
+   },
    "Rear speed sensor": {
     "L": "89546-60030",
     "R": "89545-60030"
@@ -3348,6 +3475,10 @@
    },
    "Rear stabilizer bar bracket": {
     "n": "48824-06020"
+   },
+   "Rear stabilizer link bracket": {
+    "L": "48826-60010",
+    "R": "48825-60050"
    },
    "Rear turn signal bulb (7440)": {
     "n": "90981-13043"
@@ -3365,6 +3496,10 @@
    },
    "Rear water bypass joint gaskets": {
     "n": "16341-50020"
+   },
+   "Rear wheel and tire": {
+    "n": "42611-60182",
+    "x": "This is the number of the wheel without the tire."
    },
    "Rear wheel center cap": {
     "n": "42603-60250"
@@ -3384,6 +3519,10 @@
    },
    "Seat belt lap anchor cover": {
     "n": "73233-33010-B5",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Seat belt shoulder cover": {
+    "n": "73135-22020-B3",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Seat heater switch": {
@@ -3409,6 +3548,10 @@
    "Solar sensor": {
     "n": "88625-47031",
     "x": "Toyota names it a cooler thermistor."
+   },
+   "Spare tire": {
+    "n": "42611-60182",
+    "x": "This is the number of the wheel without the tire."
    },
    "Spare tire carrier": {
     "n": "51900-60194"
@@ -3461,6 +3604,9 @@
    "Steering knuckle arm": {
     "L": "45612-60120",
     "R": "45611-60120"
+   },
+   "Steering knuckle bush": {
+    "n": "90381-35001"
    },
    "Steering knuckle needle bearing": {
     "n": "90364-33011"
@@ -3542,6 +3688,9 @@
     "R": "69380-60040",
     "x": "This is the number of the whole tail gate lock."
    },
+   "Tail gate lock control": {
+    "n": "69690-60030"
+   },
    "Tail gate lower torsion bar": {
     "n": "68870-60010"
    },
@@ -3618,6 +3767,9 @@
     "n": "32000-60120",
     "x": "This is the number of the whole torque converter."
    },
+   "Torsion bar adjusting bolt": {
+    "n": "90101-18010"
+   },
    "Torsion bar adjusting seat": {
     "n": "48173-60010"
    },
@@ -3644,6 +3796,9 @@
    "Torsion bar torque arm": {
     "L": "48167-60020",
     "R": "48167-60010"
+   },
+   "Torsion bar torque arm bolt": {
+    "n": "90105-16061"
    },
    "Torsion bar torque arm nuts": {
     "n": "94130-01601"
@@ -3691,6 +3846,9 @@
    },
    "Transfer oil pump plate": {
     "n": "36183-60012"
+   },
+   "Transfer oil pump relief plug": {
+    "n": "90341-18039"
    },
    "Transfer oil strainer": {
     "n": "36187-60010"
@@ -3826,6 +3984,15 @@
    "Visor holder": {
     "n": "74348-50020-A1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Washer jar bolts": {
+    "n": "90119-06818"
+   },
+   "Washer jar filler": {
+    "n": "85301-60070"
+   },
+   "Washer jar protector": {
+    "n": "85336-60280"
    },
    "Washer nozzles": {
     "n": "85382-60050"
