@@ -1,7 +1,7 @@
 {
  "edition": {
   "year": 1999,
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "short": "The repair steps, the torques and the wiring come from the 2006 truck. The 3D model shows a stock 1999 truck where a source gives the shape, and it leaves out the parts that a 1999 does not have. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
   "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
   "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
@@ -273,23 +273,19 @@
    "repairs": {
     "Replace the front pads": {
      "fit": "differs",
-     "note": "Dealer catalogs list different front pads: 04465-60220 is the present number for a 1999, and 04465-60230 for a 2006. The wear limit, 1.0 mm, is the same in both owner's manuals. The disc sizes and the torques are 2006 values."
+     "note": "Dealer catalogs list the front pads 04465-60220 for a 1999. The wear limit is 1.0 mm. The disc thickness and the torques are not in this manual yet."
     },
     "Replace the rear pads": {
      "fit": "check",
-     "note": "Dealer catalogs list rear pads 04466-60070 for both years. The wear limit, 1.0 mm, is the same in both owner's manuals. The disc sizes and the torques are not checked."
+     "note": "Dealer catalogs list the rear pads 04466-60070. The wear limit is 1.0 mm. The disc thickness and the torques are not in this manual yet."
     },
     "Adjust the parking brake": {
      "fit": "check",
-     "note": "The lever travel is the same in both owner's manuals: 4 to 6 clicks with a pull of 196 N (44 lbf). The torques of the locknuts are not checked."
+     "note": "The lever must move 4 to 6 clicks with a pull of 196 N (44 lbf). The torques of the locknuts are not in this manual yet."
     },
     "Release the stored pressure": {
      "fit": "same",
-     "note": "Both owner's manuals give the same way before you fill the reservoir: ignition off, then press the pedal more than 40 times. The fluid is DOT 3 in both (1999: page 223, 2006: page 319)."
-    },
-    "Bleed the brakes": {
-     "fit": "differs",
-     "note": "The steps with the Toyota tester and the VSC codes are for the 2006 system. A 1999 has no VSC, and dealer catalogs list a different booster and master cylinder. The fluid is DOT 3 in both years. Use the 1999 repair manual for the order of the steps."
+     "note": "Ignition off, then press the pedal more than 40 times. The fluid is DOT 3 (1999 owner's manual, page 223)."
     }
    }
   },
@@ -329,16 +325,12 @@
     "Change the oil and the filter": {
      "fit": "check",
      "note": "The oil amount and SAE 5W-30 are the same in both owner's manuals: 6.8 L with the filter, 6.4 L without. Dealer catalogs list the same oil filter for both years, now 90915-YZZD3. The torques are not checked."
-    },
-    "Replace the timing belt": {
-     "fit": "differs",
-     "note": "The steps are for the VVT-i engine. The camshaft parts of a 1999 engine differ. Not checked in a 1999 book."
     }
    }
   },
   "ign": {
    "fit": "differs",
-   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The sensors, the codes and the engine ECU pins here are for the VVT-i engine.",
+   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The engine ECU pins in the wiring view are for the VVT-i engine.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -428,23 +420,23 @@
    "repairs": {
     "Change the transfer case oil": {
      "fit": "check",
-     "note": "The oil and the amount are the same in both owner's manuals: 1.3 L of SAE 75W-90, GL-4 or GL-5. The torques of the plugs are not checked."
+     "note": "1.3 L of SAE 75W-90, GL-4 or GL-5. The torques of the plugs are not in this manual yet."
     },
     "Change the oil of both differentials": {
      "fit": "differs",
-     "note": "The amounts differ. 1999: front 1.7 L, rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5."
+     "note": "Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5. The torques of the plugs are not in this manual yet."
     },
     "Grease the propeller shafts": {
      "fit": "differs",
-     "note": "The grease differs. The 1999 owner's manual asks for lithium base wheel bearing grease, NLGI No. 2 (page 243). The 2006 asks for chassis grease, NLGI No. 2. The torques of the flange nuts are not checked."
+     "note": "Lithium base wheel bearing grease, NLGI No. 2 (page 243). The torques of the flange nuts are not in this manual yet."
     },
     "Replace the front hub bearings and seal": {
      "fit": "check",
-     "note": "Dealer catalogs list the same front wheel bearings for both years. The torques and the preload are not checked."
+     "note": "Dealer catalogs list the front wheel bearings for a 1999. The torques and the preload are not in this manual yet."
     },
     "Test the center differential lock": {
      "fit": "differs",
-     "note": "On a 1999, the dash button locks the center differential in H, and the owner's manual says that the L position locks it. The test here uses the VSC OFF light and 2006 plug pins, which a 1999 does not have."
+     "note": "The dash button locks the center differential in H, and the L position locks it (pages 104 and 105)."
     }
    }
   },
@@ -609,10 +601,6 @@
     "Replace the thermostat": {
      "fit": "differs",
      "note": "Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book."
-    },
-    "Replace the water pump": {
-     "fit": "differs",
-     "note": "Dealer catalogs list water pump 16100-59275 for both years. The steps here are for the VVT-i engine with the 5-speed: the way to hold the camshafts, the coolant and the transmission fluid differ on a 1999."
     }
    }
   },
@@ -1482,6 +1470,80 @@
    ]
   },
   {
+   "k": "sidemold",
+   "fit": "differs",
+   "note": "A slim, smooth band runs along the front fender, the two doors and the rear quarter, at the height of the top of the bumpers. Its upper face slopes and the face below it is flat. On a truck with two colors, the band has the color of the bumpers. The height, the section and the place are estimates from photos of 1998 to 2001 trucks.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Front fender outside moulding",
+    "Front door outside moulding",
+    "Rear door outside moulding",
+    "Quarter outside moulding"
+   ]
+  },
+  {
+   "k": "mudf",
+   "fit": "absent",
+   "note": "A 1999 truck has a mud guard behind each rear wheel and none behind the front wheels. Press photos of 1999, 2000 and 2001 trucks show this. The whole truck leaves the front mud guards out.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Front mud guard"
+   ]
+  },
+  {
+   "k": "antenna",
+   "fit": "differs",
+   "note": "A power antenna stands on the top of the passenger side front fender, in front of the windshield pillar. A switch on the dash moves the mast up and down, and the mast goes down when the audio system is off. The model draws the base and the top of the mast, with the mast down. The place and the sizes are estimates from photos. The motor below the fender is not drawn. No part number is given here.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 112 and 113",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Power antenna"
+   ]
+  },
+  {
+   "k": "hitch",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure lists a towing hitch receiver as an accessory, so only a truck with the accessory has one. Photos of a US truck of the 1998 model year show none below the rear bumper. The 1999 owner's manual shows an emergency towing hook below the front bumper and one below the rear bumper. The model does not draw these hooks yet. The whole truck leaves the receiver out.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 196 and 197",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Tow hitch receiver"
+   ]
+  },
+  {
    "k": "roofconsole",
    "fit": "differs",
    "note": "The roof console has two personal lights, each with a small switch at its outer end (owner's manual, page 85). The two switches of the moon roof are between them (page 28). The lid in front of them closes a box for your own garage door opener, and a cover in the lid closes the hole for the button of the opener (pages 141 to 144). The places come from the owner's manual and from photos of a 1998 truck, which has the same console. The sizes are estimates. The switches of the moon roof show no words here, because no source in hand shows them.",
@@ -2316,7 +2378,7 @@
   }
  ],
  "pn": {
-  "seen": "2026-12-31",
+  "seen": "2027-01-01",
   "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.",
   "src": [
    [
@@ -2346,6 +2408,18 @@
    },
    "A/C condenser": {
     "n": "88460-60903"
+   },
+   "A/C condenser core, lower: super cooling part": {
+    "n": "88460-60903",
+    "x": "This is the number of the whole condenser."
+   },
+   "A/C condenser core, middle: more turns to liquid": {
+    "n": "88460-60903",
+    "x": "This is the number of the whole condenser."
+   },
+   "A/C condenser core, upper: gas turns to liquid": {
+    "n": "88460-60903",
+    "x": "This is the number of the whole condenser."
    },
    "A/C condenser dryer": {
     "n": "88474-47010"
@@ -2412,6 +2486,10 @@
    "Air cleaner element": {
     "n": "17801-50040"
    },
+   "Air duct (vent)": {
+    "n": "87150-60672",
+    "x": "This is the number of the whole front heater unit."
+   },
    "Air flow meter": {
     "n": "22204-75020"
    },
@@ -2429,8 +2507,20 @@
    "Alternator brush holder": {
     "n": "27370-75060"
    },
+   "Alternator coil": {
+    "n": "27060-50250",
+    "x": "This is the number of the whole alternator."
+   },
    "Alternator pulley": {
     "n": "27411-50190"
+   },
+   "Alternator rear end cover": {
+    "n": "27060-50250",
+    "x": "This is the number of the whole alternator."
+   },
+   "Alternator rotor": {
+    "n": "27060-50250",
+    "x": "This is the number of the whole alternator."
    },
    "Ambient temperature sensor": {
     "n": "88625-32171",
@@ -2542,8 +2632,21 @@
    "Brake tube junction": {
     "L": "47392-60040"
    },
+   "Brake tube, front left": {
+    "n": "47312-6A160",
+    "x": "This is the No.2 tube, from the brake booster to the junction. A second tube, 47314-60232, runs from the junction to the hose."
+   },
+   "Brake tube, front right": {
+    "n": "47313-60242",
+    "x": "This is the No.3 tube, from the junction to the hose. Toyota's site shows no number for the tube before the junction."
+   },
    "Camshaft bearing cap seal washers": {
     "n": "90210-07003"
+   },
+   "Camshaft bearing caps": {
+    "L": "11102-59095",
+    "R": "11101-59235",
+    "x": "This is the number of the whole cylinder head. The caps and the head are a matched set."
    },
    "Camshaft housing plug": {
     "n": "11188-50010"
@@ -3156,6 +3259,34 @@
     "n": "04945-60020",
     "x": "Toyota names it the front shim kit."
    },
+   "Front planet gear 1, inner": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planet gear 1, outer": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planet gear 2, inner": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planet gear 2, outer": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planet gear 3, inner": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planet gear 3, outer": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
+   "Front planetary carrier": {
+    "n": "35720-30100",
+    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+   },
    "Front propeller shaft": {
     "n": "37140-60370"
    },
@@ -3567,6 +3698,10 @@
    "Meter lens": {
     "n": "83852-6A840"
    },
+   "Mode damper control link": {
+    "n": "87150-60672",
+    "x": "This is the number of the whole front heater unit."
+   },
    "Moon roof switch": {
     "n": "84862-60021-B0",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
@@ -3655,6 +3790,10 @@
    "Oil pump driven rotor": {
     "n": "15103-50020",
     "x": "This is the number of the rotor set."
+   },
+   "Oil pump relief plug": {
+    "n": "15100-50050",
+    "x": "This is the number of the whole oil pump."
    },
    "Oil pump relief spring": {
     "n": "15132-62010"
@@ -3774,6 +3913,10 @@
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley."
    },
+   "Power steering pump rotor and vanes": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
+   },
    "Power steering pump shaft seal": {
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley. Toyota also lists a gasket kit for the pump, 04446-06040."
@@ -3790,6 +3933,10 @@
    },
    "Power steering suction hose": {
     "n": "44348-60240"
+   },
+   "Power steering suction port union": {
+    "n": "44320-60310",
+    "x": "This is the number of the pump without the pulley."
    },
    "Power steering valve spring": {
     "n": "44320-60310",
@@ -4106,6 +4253,10 @@
    "Rear follow spring": {
     "n": "48313-60010"
    },
+   "Rear heater inlet cover": {
+    "n": "87110-60221",
+    "x": "This is the number of the whole rear heater unit."
+   },
    "Rear heater radiator": {
     "n": "87107-35040"
    },
@@ -4289,6 +4440,14 @@
    },
    "Starter drive housing": {
     "n": "28110-50070"
+   },
+   "Starter end cover": {
+    "n": "28100-50070-84",
+    "x": "This is the number of the whole starter. Toyota lists a rebuilt starter under it."
+   },
+   "Starter idler gear": {
+    "n": "28100-50070-84",
+    "x": "This is the number of the whole starter. Toyota lists a rebuilt starter under it."
    },
    "Starter magnetic switch": {
     "n": "28150-50071",
@@ -4607,6 +4766,9 @@
    "Transmission crossmember": {
     "n": "51204-60150"
    },
+   "Transmission inner wire": {
+    "n": "82125-60310"
+   },
    "Transmission input shaft": {
     "n": "35701-22050"
    },
@@ -4641,6 +4803,10 @@
    },
    "Transmission pump stator shaft": {
     "n": "35370-50010"
+   },
+   "Transmission solenoid plug (E1)": {
+    "n": "82125-60310",
+    "x": "This is the number of the whole inner wire of the transmission."
    },
    "Unlock warning switch": {
     "n": "84052-33040"
@@ -4725,6 +4891,9 @@
    },
    "Washer jar bolts": {
     "n": "90119-06818"
+   },
+   "Washer jar cap": {
+    "n": "85316-42011"
    },
    "Washer jar filler": {
     "n": "85301-60070"
