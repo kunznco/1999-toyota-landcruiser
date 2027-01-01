@@ -11,6 +11,7 @@ from lc_engine import HOSE,BOLT
 from lc_frame import turn
 from lc_drive import T0,CASE,D,UP,LE,P_,at_,slab,G,A,NT,SP2,E1,SOL
 import lc_controls as ctl
+from lc_year import Y99
 CAST=mat('Transmission casting',(145,147,144),.7,.46)
 RIB=mat('Cast webs',(172,176,171),.73,.39)
 IRON=mat('Range selector pivot',(101,97,85),.63,.46)
@@ -157,7 +158,8 @@ def service_plugs():
             turn('thread',p,LE,[(h,8.35),(h+.61,9),(h+1.2,8.35)],STEEL,24)
         turn('flange',p,LE,[(2.8,7),(2.8,15.2),(4,15.4),(4.65,15),(4.65,7)],BOLT,36)
         turn('24 hex',p,LE,[(3,.1),(3,13.85),(10,13.85),(11,12),(11,.1)],BOLT,6)
-        ctl.label('WS',p+LE*11.56,7.1,16,WS,(1,0,0),UP,G)
+        # 1999: the fluid is ATF D-II or Dexron III (OM60850U, part 8), so the plug has no WS mark
+        if not Y99:ctl.label('WS',p+LE*11.56,7.1,16,WS,(1,0,0),UP,G)
     for name,(s,y),h in (('Transmission drain plug',DRAIN,10),('Transmission overflow plug',OVER,6)):
         p=at_(s,y,-238)
         with part(name,A,'estimated',38,'new gasket','20',(0,0,-1)):
@@ -169,6 +171,22 @@ def service_plugs():
                 turn('plug',p,-UP,[(1,.1),(1,9),(4,9),(6,7.8),(6,.1)],BOLT,22)
                 cylinder('socket',p-UP*5.9,-UP,2.89,.35,BLACK,6)
                 turn('socket lip',p,-UP,[(6,2.9),(6,3.4),(6.4,3.4),(6.4,2.9)],STEEL,6)
+DIPH=mat('Dipstick handle',(226,96,36),.08,.5)
+DIP=[(300,215,1082),(312,234,960),(327,242,810),(372,230,660),(425,196,555),(452,162,519)]
+def dipstick():
+    """1999: the 4-speed A343F has a fluid dipstick. Photos of a 1999 US truck show its orange pull ring behind the left rear
+    corner of the engine cover, and owners say that the tube goes down to the front of the oil pan on the driver's side and that
+    the fluid goes in through it. The 2006 A750F has none. The path of the tube is an estimate."""
+    q=[P_(*v) for v in DIP];d=q[0]-q[1];d/=np.linalg.norm(d)
+    with part('Transmission dipstick guide',A,'estimated',70,out=(0,0,1),move='Transmission dipstick'):
+        pipe('guide tube',q,6.2,STEEL,G,12)
+        turn('guide mouth',q[0],d,[(-9,6.2),(-9,7.6),(0,8.4),(0,6.2)],STEEL,20)
+        e=q[-1]-q[-2];e/=np.linalg.norm(e)
+        turn('guide flange',q[-1],e,[(-7,6.2),(-7,11),(-3,11),(-3,6.2)],STEEL,20)
+    with part('Transmission dipstick',A,'estimated',70,out=(0,0,1)):
+        turn('dipstick cap',q[0],d,[(.6,.1),(.6,9.6),(9,9.6),(11,7.5),(11,.1)],DIPH,22)
+        c=q[0]+d*23;u=np.cross(d,(1,0,0));u/=np.linalg.norm(u)
+        tube('pull ring',[c+13*(math.cos(t)*d+math.sin(t)*u) for t in np.linspace(0,math.tau,29)],2.7,DIPH,G,10,transport=True)
 def skin(points,d):
     return [at_(s,y,d) for s,y in points]
 def pan_outline(inset):
@@ -209,6 +227,7 @@ def sump():
         for s,y in ((287,-37),(287,48),(375,5),(475,5)):
             slab('magnet',s-14,s+14,y-12,y+12,-233.1,-226,3,DARK)
     service_plugs()
+    if Y99:dipstick()
 
 def polygon(n,outline,zlo,zhi,m,r=6):
     path=fillet(np.array(outline,float),r,4) if r else outline

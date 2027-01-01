@@ -212,7 +212,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7459281}, {"f": "inside.glb.gz", "n": 9720060}, {"f": "inside2.glb.gz", "n": 9334943}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7454863}, {"f": "inside.glb.gz", "n": 9755540}, {"f": "inside2.glb.gz", "n": 9311002}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19426,6 +19426,68 @@ const Y99 = {
    ],
    "names": [
     "Front door power window switch"
+   ]
+  },
+  {
+   "k": "vcover",
+   "fit": "differs",
+   "note": "Photos of a 1999 truck show short slots across each black band of the engine cover, in two columns. The 2006 model of the first project has long ribs along each band. The model draws the slots. Their number and their size are estimates from the photos. The rest of the cover agrees with the photos: the silver cap, the V8 and 4700 marks, the Toyota mark and the oil filler at the driver's side.",
+   "src": [
+    [
+     "Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026"
+    ]
+   ],
+   "names": [
+    "V-bank cover"
+   ]
+  },
+  {
+   "k": "atdip",
+   "fit": "differs",
+   "note": "Only a truck with the 4-speed A343F has this part. Photos of a 1999 truck show an orange pull ring behind the driver's side rear corner of the engine cover. Owners say that it is the dipstick of the transmission, that its tube goes down to the front of the oil pan on the driver's side, and that the fluid goes in through this tube. The 2006 A750F has no dipstick. The model draws the ring and the tube. The path of the tube and all sizes are estimates. There is no part number here, because nobody looked it up yet.",
+   "src": [
+    [
+     "Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026"
+    ],
+    [
+     "IH8MUD forum, 1998 transmission question (owner source)",
+     "https://forum.ih8mud.com/threads/1998-transmission-question.886685/"
+    ],
+    [
+     "IH8MUD forum, A343F fill procedure (owner source)",
+     "https://forum.ih8mud.com/threads/a343f-fill-procedure.509458/"
+    ],
+    [
+     "IH8MUD forum, no transmission dipstick (owner source)",
+     "https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/"
+    ]
+   ],
+   "names": [
+    "Transmission dipstick",
+    "Transmission dipstick guide"
+   ]
+  },
+  {
+   "k": "atcase",
+   "fit": "differs",
+   "note": "A 1999 has the 4-speed A343F. The model still draws the case, the oil pan and the inner parts of the 5-speed A750F, because no source on hand shows the A343F. Two things are drawn as 1999: the dipstick with its tube, and a refill plug with no WS mark, because a 1999 uses ATF D-II or Dexron III (owner's manual, part 8). Owners say that the fluid of an A343F goes in through the dipstick tube. Nobody checked if the A343F has a refill plug in this place. The part numbers here are for the 2006 parts.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "IH8MUD forum, A343F fill procedure (owner source)",
+     "https://forum.ih8mud.com/threads/a343f-fill-procedure.509458/"
+    ],
+    [
+     "IH8MUD forum, no transmission dipstick (owner source)",
+     "https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/"
+    ]
+   ],
+   "names": [
+    "Automatic transmission (A750F)",
+    "Transmission refill plug"
    ]
   }
  ],
