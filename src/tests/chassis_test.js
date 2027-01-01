@@ -97,29 +97,22 @@
   for(const id of ['cf','cr','ca','cb'])input(id,'');
   check(!$('cres').innerHTML,'pressure reset');
 
-  // RM000001A5F000X A41-2 SA1 is front right. A41-3 SA2 is front left.
+  // The 1999 brake drawing: one box for the ABS valves, one line to the rear axle, and no state for a system that a 1999 does not have.
   T.nav('brk');
-  T.VW.brk.go('vsc');
-  const d=id=>$(id).getAttribute('d');
-  check(d('v_sa1').includes('H380V') && d('v_sa2').startsWith('M290 '),'front switching valves');
-  check(+$('f_w3').dataset.v===1 && +$('f_w2').dataset.v===0,'right front intervention');
-  T.VW.brk.go('rest');
-  // RM0000019ZG000X §1. The six readings are discrete test points.
-  const buttons=[...document.querySelectorAll('#bfs button')];
-  check(buttons.length===2,'pressure selector');
-  for(const [on,rows] of [[1,[[49,1618,2893],[98,4413,5786],[147,7208,8679],[196,9905,11523]]],[0,[[245,2700,0],[343,3950,0]]]]){
-    buttons.find(b=>+b.value===on).click();
-    for(const [n,f,r] of rows){
-      input('bf',n);has('bct',(f/1000).toFixed(3));has('bct',on?(r/1000).toFixed(3):'Rear 0 MPa');
-    }
-  }
+  const B=T.VW.brk, names=Object.keys(B.S);
+  check(names.join()==='rest,pump,brake,abs,lock,fail,park','brake states '+names);
+  check(!('Bleed the brakes' in B.J),'the bleed waits for a 1999 source');
+  const flow=id=>+$('f_'+id).dataset.v, lit=()=>[...document.querySelectorAll('#dia .lampon')].map(e=>e.dataset.on).join();
+  B.go('brake');check(['mo','rl','w0','w1','w2','w3'].every(k=>flow(k)===1) && !lit(),'normal braking');
+  B.go('abs');check(flow('w2')===-1 && flow('w3')===1 && lit()==='valves','ABS lowers the front left pressure');
+  B.go('lock');check(lit()==='abs' && flow('w0')===1,'ABS light with the rear lock on');
+  B.go('fail');check(lit()==='brake,buzz' && flow('ar')===0,'no booster pressure');
+  B.go('rest');check(!lit(),'lights off at rest');
   // Each row enters measurements directly in both units, then converts back.
   // Near-limit values must preserve the distinction between < and <=.
   const limits=[
-    ['bpf',1,false],['bpr',1,false],['bsh',1,false],['bdf',30,false],['bdr',16,false],
-    ['brof',.07,true],['bror',.1,true],['bror',.10001,false],['bdrum',230,true],
-    ['bdrum',231,false],['bsg',.24999,true],['bsg',.25,false],['bph',183.7,true],
-    ['bph',193.7,true],['bpp',1,true],['bpp',6,true],['bprv',116,false],['bprv',116.001,true]
+    ['bpf',1,false],['bpf',1.00001,true],['bpr',1,false],['bpr',1.00001,true],['bsh',1,false],['bsh',1.00001,true],
+    ['bpp',1,true],['bpp',6,true],['bpp',.99999,false],['bpp',6.00001,false],['bprv',116,true],['bprv',115.999,false]
   ];
   for(const [id,mm,ok] of limits)for(const u of [1,25.4]){
     unit('bu',u);input(id,mm/u);
@@ -128,6 +121,7 @@
     }
     input(id,'');
   }
+  input('bcl',3);has('bres','class="bad"');input('bcl',6);has('bres','class="ok"');input('bcl',7);has('bres','class="bad"');
   input('bcl',4);unit('bu',1);near('bcl',4);has('bres','class="ok"');
   input('bcl',4.5);has('bres','class="bad"');
   input('bcl','');check(!$('bres').innerHTML,'brake reset');
@@ -175,5 +169,5 @@
   has('stqv','straight ahead');has('sal','straight');has('sar','straight');
   check(Math.abs(offsetX('Steering wheel',.37,1.29,-1.16))<1e-6,'center wheel before disassembly');
   T.nav('');
-  console.log('DLC3, shock mount sequences, chassis pressure checks, unit conversions, brake limits, SA valve assignments and rack travel passed.');
+  console.log('DLC3, shock mount sequences, chassis pressure checks, unit conversions, brake limits, brake states and rack travel passed.');
 })();
