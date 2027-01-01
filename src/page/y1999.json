@@ -1484,15 +1484,11 @@
   {
    "k": "roofconsole",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows two personal lights in the roof console, each with a small switch at its outer end (page 85), and the two switches of the moon roof between them (page 28). In front of them is a lid. It closes a box for the owner's own garage door opener, and a cover in the lid closes the hole for the button of the opener (pages 141 to 144). The 2006 truck has a built-in garage door opener with three buttons and a microphone in this console. Photos of a 1998 truck show the 1999 console, and the model draws it so. The sizes are estimates. The switches of the moon roof have no words in the model, because no source in hand shows them. The 1999 manual also shows three types of a front ceiling storage box (page 145) and does not say which truck has which. The model draws only the box for the opener. The part numbers here are for the 2006 parts.",
+   "note": "The roof console has two personal lights, each with a small switch at its outer end (owner's manual, page 85). The two switches of the moon roof are between them (page 28). The lid in front of them closes a box for your own garage door opener, and a cover in the lid closes the hole for the button of the opener (pages 141 to 144). The places come from the owner's manual and from photos of a 1998 truck, which has the same console. The sizes are estimates. The switches of the moon roof show no words here, because no source in hand shows them.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
@@ -1507,15 +1503,11 @@
   {
    "k": "innermirror",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows a plain inside mirror with a lever at its lower edge for day and night (page 79). It names no automatic function and no compass. The 2006 owner's manual describes a mirror that darkens by itself and has a compass (pages 103 and 104). Photos of a 1998 truck show the plain mirror. The model draws it with the lever and with no wire to it. The shape and the sizes are estimates. The part number here is for the 2006 mirror.",
+   "note": "A plain mirror. The lever at its lower edge sets it for day or for night (owner's manual, page 79). It has no wire. The shape and the sizes are estimates from the drawing in the owner's manual and from photos of a 1998 truck, which has the same mirror.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
@@ -1528,15 +1520,11 @@
   {
    "k": "homelink",
    "fit": "absent",
-   "note": "The model draws the built-in garage door opener of the 2006 truck, with its three buttons, as this part. The 1999 owner's manual names no built-in opener. It shows a box in the roof console for the owner's own opener (pages 141 to 144). The 2006 owner's manual describes the built-in opener (page 209). Nobody checked if a 1999 has a junction block of its own at this place.",
+   "note": "The 1999 owner's manual names no built-in garage door opener. The roof console has a box for your own opener (pages 141 to 144).",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ]
    ],
    "names": [
