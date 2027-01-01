@@ -376,8 +376,23 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | A/C clutch pressure plate | 88410-60410 | 88410-60410 |
 | A/C compressor pulley (rotor) | 88410-60410 | 88410-60410 |
 | A/C condenser | 88460-60903 | 88460-60903 |
+| A/C discharge hose | 88711-60470 | 88711-60471 |
+| A/C liquid tube clamps | 88718-6A280 | 88718-6A280 |
+| A/C liquid tube, condenser to pressure switch | 88726-60462 | 88726-60462 |
+| A/C liquid tube, front feed | 88726-60530 | 88726-60531 |
+| A/C liquid tube, rear, across the dash | 88726-60580 | 88726-60580 |
+| A/C liquid tube, rear, beyond the condenser | 88726-60520 | 88726-60521 |
+| A/C liquid tube, rear, by the right sill | 88726-60630 | 88726-60630 |
+| A/C liquid tube, rear, in the engine bay | 88726-60620 | 88726-60620 |
+| A/C liquid tube, rear, under the floor | 88726-60650 | 88726-60650 |
+| A/C liquid tube, to the cooling unit | 88726-60740 | 88726-60740 |
 | A/C service valve, high pressure | 88374-30010 | 88374-30010 |
 | A/C service valve, low pressure | 88374-30010 | 88374-30010 |
+| A/C suction hose | 88712-60850 | 88712-60851 |
+| A/C suction hose, rear | 88704-60230 | 88704-60230 |
+| A/C suction tube, rear, by the right sill | 88717-6A200 | 88717-6A200 |
+| A/C suction tube, rear, in the engine bay | 88717-6A270 | 88717-6A270 |
+| A/C suction tube, rear, under the floor | 88717-6A220 | 88717-6A220 |
 | ABS solenoid relay | 88263-24030 | 88263-24030 |
 | Air cleaner case | 17700-50170 | 17700-50310 |
 | Air cleaner element | 17801-50040 | 17801-50040 |
@@ -408,6 +423,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Body mount stopper | 52216-60030 | 52216-60030 |
 | Brake booster accumulator | 47950-60010 | 47950-60010 |
 | Brake booster pump wire | 89639-30100 | 89639-30100 |
+| Brake fluid reservoir | 47220-60130 | 47220-60130 |
 | Brake fluid reservoir cap | 47230-47090 | 47230-47090 |
 | Brake master cylinder and booster | 47050-60010 | 47050-60043 |
 | Brake pedal | 47110-60070 | 47110-60070 |
@@ -449,6 +465,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Crankshaft position sensor rotor | 19315-50020 | 19315-50020 |
 | Crankshaft pulley | 13407-50090 | 13407-50091 |
 | Crankshaft timing pulley | 13521-0F010 | 13521-50022 |
+| Cylinder head | left 11102-59095, right 11101-59235 | left 11102-59055, right 11101-59195 |
 | Cylinder head cover | left 11202-0F020, right 11201-50041 | left 11202-50041, right 11201-50031 |
 | Cylinder head cover gasket | left 11214-50011, right 11213-50031 | left 11214-50011, right 11213-50031 |
 | Cylinder head gasket | left 11116-50070, right 11115-50080 | left 11116-50070, right 11115-50080 |
@@ -474,6 +491,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Engine under cover No.2 | 51420-60010 | 51420-60010 |
 | Engine under cover No.3 | 51443-60170 | 51443-60170 |
 | Evaporator drain hose | 88539-60080 | 88539-60080 |
+| Evaporator tubes | 88710-6A210 | 88710-6A210 |
 | Exhaust center pipe | 17403-50151 | 17403-50151 |
 | Exhaust front pipe No.2 | 17450-50070 | 17450-50070 |
 | Exhaust hanger 1 | 17565-46040 | 17565-46040 |
@@ -508,6 +526,8 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front brake disc | 43512-60171 | 43512-60171 |
 | Front brake dust cover | left 47782-60110, right 47781-60110 | left 47782-60110, right 47781-60110 |
 | Front brake pads | 04465-60220 | 04465-60230 |
+| Front brake pistons | 47732-60020 | 47732-60010 |
+| Front bump stopper | 48304-60100 | 48304-60100 |
 | Front bumper cover | 52119-6B920 | 52119-60918 |
 | Front bumper energy absorber | 52611-60010 | 52611-60020 |
 | Front bumper reinforcement | 52110-60010 | 52021-60120 |
@@ -545,6 +565,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front drive shaft inboard joint | 43403-60010 | 43403-60010 |
 | Front drive shaft inner race snap ring | 43425-60010 | 43425-60010 |
 | Front drive shaft outboard boot | right 04427-60121 | 04427-60120 |
+| Front drive shaft outboard joint | right 43460-69146 | 43460-69036 |
 | Front drive shaft setting ring | 90521-34003 | 90521-34003 |
 | Front drive shaft tulip snap ring | 43425-60020 | 43425-60020 |
 | Front evaporator | 88501-60190 | 88501-60190 |
@@ -600,6 +621,8 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Fuel pump gasket | 77169-33020 | 77169-33020 |
 | Fuel pump hose | 23239-11010 | 23239-11010 |
 | Fuel return hose, to the frame | 23273-50020 | 23273-50050 |
+| Fuel return pipe | 23803-50120 | 23803-50130 |
+| Fuel tank | 77001-60880 | 77001-60720 |
 | Fuse ALT-S 7.5 A | 90080-82020 | 90982-09008 |
 | Fuse DEFOG 20 A | 90080-82023 | 90982-09011 |
 | Fuse DOME 10 A | 90080-82021 | 90982-09009 |
@@ -630,12 +653,16 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Heater radiator (heater core) | 87107-60350 | 87107-60351 |
 | High and low clutch sleeve | 36235-60040 | 36235-60040 |
 | High beam bulb (9005) | 90981-13046 | 90981-13046 |
+| Hood cushion | 53382-60020 | 53382-60020 |
 | Hood hinge | left 53420-60040, right 53410-60050 | left 53420-60040, right 53410-60050 |
 | Hood hinge leaf | left 53420-60040, right 53410-60050 | left 53420-60040, right 53410-60050 |
+| Hood inner panel | 53301-60510 | 53301-60510 |
 | Hood insulator | 53341-60180 | 53341-60180 |
+| Hood latch loop | 53301-60510 | 53301-60510 |
 | Hood lock | 53510-60130 | 53510-60210 |
 | Hood lock release lever | 53601-20060-C0 | 53601-20060-B6 |
 | Hood lock support | 53209-60051 | 53209-60091 |
+| Hood panel | 53301-60510 | 53301-60510 |
 | Hood release cable | 53630-60060 | 53630-60110 |
 | Hood support | left 53450-69026, right 53440-69026 | left 53450-69025, right 53440-69025 |
 | Hood support rod | left 53450-69026, right 53440-69026 | left 53450-69025, right 53440-69025 |
@@ -706,6 +733,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Positive terminal cover | 82620-60010 | 82620-60030 |
 | Power seat switch | left 84922-60100, right 84922-60090 | left 84922-60100, right 84922-60090 |
 | Power seat switch knobs | right 84921-60051-B1 | left 84921-60061-B1, right 84921-60051-B1 |
+| Power steering pressure hose | 44410-60510 | 44410-60593 |
 | Power steering pump | 44320-60310 | 44310-60390 |
 | Power steering pump cam ring | 44320-60310 | 44310-60390 |
 | Power steering pump pulley | 44311-60090 | 44303-60010 |
@@ -744,15 +772,20 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear No.2 seat release handle | 74610-17020-A1 | 74610-17020-B2 |
 | Rear air mix damper | 87110-60221 | 87110-60221 |
 | Rear axle brake tube | left 47325-60180, right 47324-60240 | left 47325-60252, right 47324-60322 |
+| Rear axle housing | 42110-60731 | 42110-60731 |
+| Rear brake backing plate | left 46504-60060, right 46503-60100 | left 46504-60060, right 46503-60100 |
 | Rear brake bleeder cap | 31478-30010 | 31478-30010 |
 | Rear brake caliper | left 47750-60101, right 47730-60101 | left 47750-60101, right 47730-60101 |
 | Rear brake disc | 42431-60281 | 42431-60281 |
 | Rear brake pads | 04466-60070 | 04466-60070 |
 | Rear brake piston | 47731-60070 | 47731-60070 |
+| Rear bump stopper | 48306-60140 | 48306-60140 |
 | Rear bumper cover | 52159-6A914 | 52159-60907 |
 | Rear caliper hose | left 90947-02F26, right 90947-02F25 | left 90947-02A10, right 90947-02A09 |
 | Rear caliper sliding pins | 47715-60010 | 47715-60010 |
+| Rear caliper torque plate | right 47721-60031 | 47721-60031 |
 | Rear console cup holder | 58803-60012-B1 | 58803-60012-B1 |
+| Rear cooler floor tubes | 88710-60860 | 88710-60860 |
 | Rear crankshaft oil seal | 90311-95013 | 90311-95012 |
 | Rear crossmember | 51290-60010 | 51290-60010 |
 | Rear differential drain plug | 90341-18040 | 90341-18040 |
@@ -779,6 +812,8 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear door weatherstrip | left 67872-60070, right 67871-60070 | left 67872-60080, right 67871-60080 |
 | Rear door window regulator | left 69804-60060, right 69803-60060 | left 69804-60060, right 69803-60060 |
 | Rear evaporator | 88501-60150 | 88501-60150 |
+| Rear evaporator pipes | 88710-60850 | 88710-60850 |
+| Rear heater radiator | 87107-35040 | 87107-35040 |
 | Rear heater unit case | 87110-60221 | 87110-60221 |
 | Rear hub nuts | 90942-01103 | 90942-01103 |
 | Rear lateral control rod | 48740-60080 | 48740-60080 |
@@ -878,11 +913,13 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Torque converter turbine | 32000-60120 | 32000-60280 |
 | Torsion bar adjusting seat | 48173-60010 | 48173-60010 |
 | Torsion bar anchor arm | left 48108-60010, right 48107-60010 | left 48108-60010, right 48107-60010 |
+| Torsion bar anchor bracket | 48680-60010 | 48680-60010 |
 | Torsion bar anchor bracket bolt | 90119-16005 | 90119-16005 |
 | Torsion bar anchor bushing | 48177-60010 | 48177-60010 |
 | Torsion bar anchor swivel | 48169-60010 | 48169-60010 |
 | Torsion bar spring | left 48162-60030, right 48161-60030 | left 48162-60040, right 48161-60040 |
 | Torsion bar torque arm | left 48167-60020, right 48167-60010 | left 48167-60020, right 48167-60010 |
+| Torsion bar torque arm nuts | 94130-01601 | 94130-01601 |
 | Transfer case (HF2A) | 36130-6A221 | 36130-6A490 |
 | Transfer case cover | 36122-36010 | 36122-36010 |
 | Transfer drain plug | 90341-18057 | 90341-18057 |
@@ -921,12 +958,30 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | V-bank cover bracket No.2 | 11256-50020 | 11256-50050 |
 | V-bank cover bracket No.3 | 11257-50020 | 11257-50070 |
 | V8 emblem | 75445-60010 | 75445-60010 |
+| Valve springs, exhaust 1 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 2 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 3 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 4 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 5 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 6 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 7 | 90501-29059 | 90501-29059 |
+| Valve springs, exhaust 8 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 1 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 2 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 3 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 4 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 5 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 6 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 7 | 90501-29059 | 90501-29059 |
+| Valve springs, intake 8 | 90501-29059 | 90501-29059 |
 | Vehicle jack | 09111-60084 | 09111-60084 |
 | Ventilation hose | 12261-50050 | 12261-50070 |
 | Visor holder | 74348-50020-A1 | 74348-50020-A1 |
 | Washer nozzles | 85382-60050 | 85382-60050 |
 | Washer wiring (W1) | 85327-60100 | 85327-60100 |
+| Water bypass joint, front | 16355-50080 | 16355-50110 |
 | Water bypass joint, rear | 16356-50120 | 16356-50130 |
+| Water bypass pipe | 16206-50120 | 16206-50170 |
 | Water inlet | 16321-0F010 | 16321-50020 |
 | Water inlet housing | 16032-50110 | 16032-50110 |
 | Water inlet housing O-ring | 96761-35035 | 96761-35035 |
