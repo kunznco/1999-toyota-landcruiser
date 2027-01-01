@@ -1022,15 +1022,11 @@
   {
    "k": "sidemold",
    "fit": "differs",
-   "note": "Toyota's press photos of 1998 to 2001 trucks and photos of a US truck of the 1998 model year show a slim, smooth band along the fenders and the doors. Its upper face slopes and the face below it is flat. The 2006 truck has a taller band with three ribs. The model draws the slim band. Its height, its section and its place are estimates from the photos. On a truck with two colors, the band has the color of the bumpers. The part numbers here are for the 2006 parts.",
+   "note": "A slim, smooth band runs along the front fender, the two doors and the rear quarter, at the height of the top of the bumpers. Its upper face slopes and the face below it is flat. On a truck with two colors, the band has the color of the bumpers. The height, the section and the place are estimates from photos of 1998 to 2001 trucks.",
    "src": [
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
      "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
-    ],
-    [
-     "Toyota Newsroom, photos of the 2006 to 2007 Land Cruiser",
-     "https://pressroom.toyota.com/album/2006-2007-toyota-land-cruiser/"
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
@@ -1046,7 +1042,7 @@
   {
    "k": "mudf",
    "fit": "absent",
-   "note": "Toyota's press photos of 1999, 2000 and 2001 trucks show a mud guard behind each rear wheel and none behind the front wheels. Photos of a US truck of the 1998 model year agree. The whole truck leaves the front mud guards out.",
+   "note": "A 1999 truck has a mud guard behind each rear wheel and none behind the front wheels. Press photos of 1999, 2000 and 2001 trucks show this. The whole truck leaves the front mud guards out.",
    "src": [
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
@@ -1063,15 +1059,11 @@
   {
    "k": "antenna",
    "fit": "differs",
-   "note": "A 1999 has a power antenna. Its mast goes down into the front fender on the passenger side. The 1999 owner's manual describes the mast and its switch, and photos of a US truck of the 1998 model year show the place. The 2006 owner's manual describes a power antenna too, but the 2006 model of the first project draws none. The model draws the base and the top of the mast, with the mast down. The place and the sizes are estimates. The motor below the fender is not drawn. There is no part number here, because nobody looked it up yet.",
+   "note": "A power antenna stands on the top of the passenger side front fender, in front of the windshield pillar. A switch on the dash moves the mast up and down, and the mast goes down when the audio system is off. The model draws the base and the top of the mast, with the mast down. The place and the sizes are estimates from photos. The motor below the fender is not drawn. No part number is given here.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 112 and 113",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U, page 170",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
