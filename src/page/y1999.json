@@ -685,7 +685,7 @@
   },
   "str": {
    "fit": "differs",
-   "note": "Both years have a power rack and pinion and the same fluid, ATF Dexron II or III. An owner guide says that the rack got a variable gear for 2003. Dealer catalogs list a different rack, pump and tie rod ends for each year. A 1999 has no stability control (VSC), so the steps that reset VSC after an alignment do not apply. The 1999 owner's manual describes a manual tilt wheel and a power tilt and telescopic wheel (page 76). The 2006 describes the power one only. Toyota issued a repair manual correction for the 1998 and 1999 power steering gear (bulletin 5167B).",
+   "note": "A 1999 has a power rack and pinion with ATF Dexron II or III. It has a manual tilt wheel, or a power tilt and telescopic wheel (1999 owner's manual, page 76). It has no stability control (VSC), so nothing needs a reset after an alignment. Toyota issued a correction of the repair manual for the 1998 and 1999 power steering gear (bulletin 5167B). The torques are not in this manual yet.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -734,33 +734,33 @@
    "repairs": {
     "Bleed the system": {
      "fit": "check",
-     "note": "The fluid is the same in both owner's manuals, ATF Dexron II or III, and so is the way to read the level hot or cold. The limit for the level rise is a 2006 value."
+     "note": "The fluid is ATF DEXRON II or III (1999 owner's manual, pages 223, 224 and 243). The limit for the level rise is not in this manual yet."
     },
     "Replace a tie rod end": {
      "fit": "differs",
-     "note": "The tie rod ends have different numbers: 45046-69195 and 45047-69100 for 1999, 45046-69205 and 45047-69115 for 2006. Leave out the VSC reset at the end. The torques and the toe are 2006 values."
+     "note": "Dealer catalogs list 45046-69195 and 45047-69100. The torques and the toe are not in this manual yet."
     },
     "Replace a rack boot": {
      "fit": "differs",
-     "note": "The rack is a different one on a 1999. Leave out the VSC reset at the end. The torques and the toe are 2006 values."
+     "note": "The torques and the toe are not in this manual yet."
     },
     "Replace the pump": {
      "fit": "differs",
-     "note": "A dealer catalog lists pump 44320-60310 for 1999 and 44310-60390 for 2006. Nobody compared the torques with a 1999 book."
+     "note": "A dealer catalog lists pump 44320-60310. The torques are not in this manual yet."
     },
     "Remove the steering gear": {
      "fit": "differs",
-     "note": "A dealer catalog lists rack 44250-60050 for 1999 and 44200-60100 for 2006. Leave out the VSC reset at the end. Ask for bulletin 5167B, which corrects the 1999 repair manual for this gear."
+     "note": "A dealer catalog lists rack 44250-60050. Ask for bulletin 5167B, which corrects the 1999 repair manual for this gear. The torques are not in this manual yet."
     },
     "Center the steering wheel": {
      "fit": "differs",
-     "note": "Leave out the VSC reset at the end: a 1999 has no VSC. The free play of the wheel, less than 40 mm, is the same in both owner's manuals. The turn of the wheel for each turn of the rack end can differ, because the rack is a different one."
+     "note": "The free play of the wheel must be less than 40 mm (page 243). How far one turn of the rack end moves the wheel is not in this manual yet."
     }
    }
   },
   "air": {
    "fit": "differs",
-   "note": "The controls differ. A 1999 has three dials with AUTO positions and no display (owner's manual, pages 124 and 125). The 2006 has buttons and a display. The rear air conditioning was an option on a 1999, so a truck can have the front system only. An electric fan cools the condenser of a 1999, and the 3D model does not draw it. For 1998 to 2000, an aftermarket guide gives 39 oz (about 1,106 g) of R-134a with rear air conditioning and 28 oz (about 794 g) without. The 2006 value here is 1,050 g, with rear air conditioning. Use the amount on the label under your hood. Toyota bulletins for 1999 cover expansion valve noise and the blower motor.",
+   "note": "A 1999 has three dials with AUTO positions and no display (1999 owner's manual, pages 124 and 125). The rear air conditioning was an option, so a truck can have the front system only. An electric fan cools the condenser, and the 3D model does not draw it. For 1998 to 2000, an aftermarket guide gives 39 oz (about 1,106 g) of R-134a with rear air conditioning and 28 oz (about 794 g) without. Use the amount on the label under your hood. Toyota bulletins for 1999 cover expansion valve noise and the blower motor.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -817,19 +817,15 @@
    "repairs": {
     "Find out why it does not cool": {
      "fit": "differs",
-     "note": "The way to read the fault codes here uses the buttons and the display of the 2006 panel. A 1999 has dials, and this manual does not have its way to read the codes yet. In both years a flashing A/C light means a fault. Also look at the electric fan at the condenser and at its fuse, CDS FAN 20 A."
+     "note": "A flashing A/C light means a fault (1999 owner's manual, page 126). The way to read the fault codes is not in this manual yet. Also check the electric fan at the condenser and its fuse, CDS FAN 20 A."
     },
     "Replace the compressor": {
      "fit": "check",
-     "note": "A dealer catalog lists compressor 88320-60680 for both years. The refrigerant amount here is for a 2006 with rear air conditioning. Use the amount on the label under your hood. The torques are not checked."
+     "note": "A dealer catalog lists compressor 88320-60680. Use the amount of refrigerant on the label under your hood. The torques are not in this manual yet."
     },
     "Replace the blower motor": {
      "fit": "check",
-     "note": "Dealer catalogs list front blower motor 87103-60250 for both years. Nobody compared the steps with a 1999 book."
-    },
-    "Replace the condenser": {
-     "fit": "differs",
-     "note": "A dealer catalog lists one condenser for a 1999 with front air conditioning only and one for a 1999 with rear air conditioning. The electric fan of a 1999 is not in these steps. The transmission fluid also differs: a 1999 takes ATF D-II or Dexron III, not WS. Use the refrigerant amount on the label under your hood."
+     "note": "Dealer catalogs list front blower motor 87103-60250. Nobody compared the steps with a 1999 book."
     }
    }
   },
