@@ -371,7 +371,7 @@ The 3D model draws these parts as the 1999 part, an estimate. The part number an
 
 Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.
 
-Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
 
 | Part | 1999 | 2006 |
 |---|---|---|
@@ -381,6 +381,9 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | A/C clutch shims | 88335-14020 | 88335-14020 |
 | A/C compressor pulley (rotor) | 88410-60410 | 88410-60410 |
 | A/C condenser | 88460-60903 | 88460-60903 |
+| A/C condenser core, lower: super cooling part | 88460-60903 | 88461-60052 |
+| A/C condenser core, middle: more turns to liquid | 88460-60903 | 88461-60052 |
+| A/C condenser core, upper: gas turns to liquid | 88460-60903 | 88461-60052 |
 | A/C condenser dryer | 88474-47010 | 88474-17010 |
 | A/C discharge hose | 88711-60470 | 88711-60471 |
 | A/C liquid tube clamps | 88718-6A280 | 88718-6A280 |
@@ -402,12 +405,16 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | ABS solenoid relay | 88263-24030 | 88263-24030 |
 | Air cleaner case | 17700-50170 | 17700-50310 |
 | Air cleaner element | 17801-50040 | 17801-50040 |
+| Air duct (vent) | 87150-60672 | no number |
 | Air flow meter | 22204-75020 | 22204-75030 |
 | Air mix damper | 87150-60672 | 87150-60664 |
 | Air outlet damper | 87150-60672 | 87150-60664 |
 | Alternator | 27060-50250 | 27060-50360 |
 | Alternator brush holder | 27370-75060 | 27370-58460 |
+| Alternator coil | 27060-50250 | 27360-50410 |
 | Alternator pulley | 27411-50190 | 27411-46080 |
+| Alternator rear end cover | 27060-50250 | 27039-50370 |
+| Alternator rotor | 27060-50250 | 27330-33090 |
 | Ambient temperature sensor | 88625-32171 | 88625-32171 |
 | Antenna switch knob | 84761-60010 | 84761-60020 |
 | Assist grip, third row | 74610-60080-B2 | 74610-60080-B2 |
@@ -441,7 +448,10 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Brake pedal bracket | 47110-60070 | 47110-60070 |
 | Brake pedal lever and link | 47110-60070 | 47110-60070 |
 | Brake tube junction | left 47392-60040 | left 47392-60040, right 47391-60090 |
+| Brake tube, front left | 47312-6A160 | no number |
+| Brake tube, front right | 47313-60242 | no number |
 | Camshaft bearing cap seal washers | 90210-07003 | 90210-07003 |
+| Camshaft bearing caps | left 11102-59095, right 11101-59235 | no number |
 | Camshaft housing plug | 11188-50010 | 11188-50010 |
 | Camshaft oil feed pipe | 15044-50020 | 15044-50020 |
 | Camshaft position sensor | 19300-50020 | 19300-50010 |
@@ -620,6 +630,13 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Front mud guard | left 76622-60060, right 76621-60070 | left 76622-60060, right 76621-60070 |
 | Front pad pins and clip | 90240-06024 | 90240-06024 |
 | Front pad shims and retainers | 04945-60020 | 04945-60010 |
+| Front planet gear 1, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 1, outer | 35720-30100 | 35720-60080 |
+| Front planet gear 2, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 2, outer | 35720-30100 | 35720-60080 |
+| Front planet gear 3, inner | 35720-30100 | 35720-60080 |
+| Front planet gear 3, outer | 35720-30100 | 35720-60080 |
+| Front planetary carrier | 35720-30100 | 35720-60080 |
 | Front propeller shaft | 37140-60370 | 37140-60520 |
 | Front propeller shaft flange yoke, front | 37315-60050 | 37315-35070 |
 | Front propeller shaft flange yoke, rear | 37315-60050 | 37315-35070 |
@@ -738,6 +755,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Lower arm pivot bolt, front | 90119-18004 | 90119-18004 |
 | Lower arm pivot bolt, rear | 90119-18004 | 90119-18004 |
 | Meter lens | 83852-6A840 | 83852-6D870 |
+| Mode damper control link | 87150-60672 | no number |
 | Moon roof switch | 84862-60021-B0 | no number |
 | Muffler control valve | 17403-50151 | 17403-50151 |
 | Muffler inner pipes and walls | 17403-50151 | 17403-50151 |
@@ -765,6 +783,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Oil pump body cover | 15115-50050 | 15100-50040 |
 | Oil pump drive rotor | 15103-50020 | 15100-50040 |
 | Oil pump driven rotor | 15103-50020 | 15100-50040 |
+| Oil pump relief plug | 15100-50050 | 15133-17010 |
 | Oil pump relief spring | 15132-62010 | 15132-46020 |
 | Oil pump relief valve | 15131-03010 | 15131-46040 |
 | Oil strainer | 15104-50160 | 15104-50160 |
@@ -797,11 +816,13 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Power steering pump cam ring | 44320-60310 | 44310-60390 |
 | Power steering pump pulley | 44311-60090 | 44303-60010 |
 | Power steering pump rear housing | 44320-60310 | 44310-60390 |
+| Power steering pump rotor and vanes | 44320-60310 | 44303-60010 |
 | Power steering pump shaft seal | 44320-60310 | no number |
 | Power steering pump side plate | 44320-60310 | 44310-60390 |
 | Power steering reservoir | 44360-60210 | 44360-60210 |
 | Power steering reservoir cap | 44305-32040 | 44305-32020 |
 | Power steering suction hose | 44348-60240 | 44348-60320 |
+| Power steering suction port union | 44320-60310 | 44337-60140 |
 | Power steering valve spring | 44320-60310 | no number |
 | Quarter outside moulding | left 75652-60170-E1, right 75651-60180-E1 | left 75652-60170, right 75651-60180 |
 | Quarter trim pocket No.1, right | 62594-60040-B1 | 62594-60050-B1 |
@@ -887,6 +908,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear evaporator | 88501-60150 | 88501-60150 |
 | Rear evaporator pipes | 88710-60850 | 88710-60850 |
 | Rear follow spring | 48313-60010 | 48313-60050 |
+| Rear heater inlet cover | 87110-60221 | no number |
 | Rear heater radiator | 87107-35040 | 87107-35040 |
 | Rear heater unit case | 87110-60221 | 87110-60221 |
 | Rear hub nuts | 90942-01103 | 90942-01103 |
@@ -941,6 +963,8 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Starter armature | 28160-75120 | 28160-75120 |
 | Starter brush holder | 28140-54380 | 28140-54380 |
 | Starter drive housing | 28110-50070 | no number |
+| Starter end cover | 28100-50070-84 | no number |
+| Starter idler gear | 28100-50070-84 | no number |
 | Starter magnetic switch | 28150-50071 | 28150-50110 |
 | Starter motor | 28100-50070-84 | 28100-50101 |
 | Starter pinion | 28011-50060 | 28011-50100 |
@@ -1036,6 +1060,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Transfer shift lever rod | 36308-60240 | 36308-60270 |
 | Transfer speedometer driven gear | 33403-69305 | 33403-19595 |
 | Transmission crossmember | 51204-60150 | 51204-60150 |
+| Transmission inner wire | 82125-60310 | 82125-35150 |
 | Transmission input shaft | 35701-22050 | 35701-60080 |
 | Transmission oil cooler | 32910-60130 | 32910-60130 |
 | Transmission oil cooler hose, from radiator | 32943-60210 | 32943-60210 |
@@ -1047,6 +1072,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Transmission oil strainer | 35330-60030 | 35330-60050 |
 | Transmission pump seal rings | 35617-30020 | 35617-60020 |
 | Transmission pump stator shaft | 35370-50010 | 35370-50030 |
+| Transmission solenoid plug (E1) | 82125-60310 | 82125-35150 |
 | Unlock warning switch | 84052-33040 | 84052-33040 |
 | Upper steering column cover | 45286-60340-B1 | 45286-60340-B1 |
 | V-bank cover | 11209-50080 | 11209-50210 |
@@ -1074,6 +1100,7 @@ Seen on 2026-12-31. Source: [Toyota Parts Center Online, with the vehicle set to
 | Ventilation hose | 12261-50050 | 12261-50070 |
 | Visor holder | 74348-50020-A1 | 74348-50020-A1 |
 | Washer jar bolts | 90119-06818 | 90119-06818 |
+| Washer jar cap | 85316-42011 | 85386-60070 |
 | Washer jar filler | 85301-60070 | 85301-60070 |
 | Washer jar protector | 85336-60280 | 85336-60280 |
 | Washer nozzles | 85382-60050 | 85382-60050 |
