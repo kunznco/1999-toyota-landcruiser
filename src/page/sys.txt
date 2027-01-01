@@ -16,7 +16,7 @@ function mode(k) {
   k = k || ''; if (k === SY) return; openTab('learn'); wkeepC = ''; if (SY && VW[SY].leave) VW[SY].leave(); end(); stopJob(); only = null; if (sel) pick(null); SY = k; AH = k === 'ahc'; const D = VW[k]; document.body.classList.toggle('sys', !!k); document.body.classList.toggle('ahc', AH); 
   if (D) {
     spread = 0; $('spread').value = 0; for (const g in goal) if (goal[g]) setOpen(g, true);
-    $('svh').textContent = D.h; $('svi').textContent = D.i; $('dcap').textContent = D.fc; $('jw').textContent = D.warn; $('jw').hidden = !D.warn; extras(D.x || ''); ['x-learn', 'x-fix', 'x-find'].forEach(i => extra99($(i)));
+    $('svh').textContent = D.h; $('svi').textContent = D.i; $('dcap').textContent = D.fc; $('jw').textContent = D.warn; $('jw').hidden = !D.warn; extras(D.x || ''); $('svs').innerHTML = D.src || ''; ['x-learn', 'x-fix', 'x-find'].forEach(i => extra99($(i)));
     $('key').replaceChildren(...D.key.map(([c, t]) => { const s = document.createElement('span'); s.style.setProperty('--k', c[0] === '-' ? `var(${c})` : c); s.textContent = t; return s; }));
     $('st').replaceChildren(...D.states().map(([v, t]) => { const b = document.createElement('button'); b.type = 'button'; b.value = v; b.textContent = t; b.onclick = () => { stopJob(); D.go(v); }; return b; }));
     D.dia(); closeUps(k); jobList(D); symList(D); opts('co', codeList(k), 'Choose a code'); $('cob').hidden = !codeList(k).length; $('coo').textContent = ''; codeNote(k, ''); $('cow').hidden = true;
