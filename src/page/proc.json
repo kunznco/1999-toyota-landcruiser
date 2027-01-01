@@ -295,7 +295,7 @@
   "Replace the front pads": [
    "A",
    "RM0010U · Front pad removal, inspection and installation",
-   "Pad-only sequence with the hose connected. Toyota places the pad steps inside full caliper service. A leaking or sticking caliper needs separate repair. Confirm the correct pad and hardware kit by VIN.",
+   "You only replace the pads here. The brake hose stays connected. A caliper that leaks or sticks is a separate repair. Order the pads and the small parts for a 1999 truck.",
    {
     "docs": [
      "RM0000018DU000X",
@@ -322,7 +322,6 @@
     "safety": [
      "shop",
      "jack",
-     "ahc",
      "wheel",
      "brake"
     ],
@@ -332,7 +331,7 @@
   "Replace the rear pads": [
    "A",
    "RM0010U · Rear pads, sliding caliper and disc checks",
-   "Pad-only sequence with the hose connected. Have a hanger ready. Keep the slide fasteners separate from the torque plate fasteners. Confirm the shim and fitting kits by VIN.",
+   "You only replace the pads here. The brake hose stays connected. Have a hook ready to hang up the caliper. Order the pads and the small parts for a 1999 truck.",
    {
     "docs": [
      "RM0000018DO000X",
@@ -357,7 +356,6 @@
     "safety": [
      "shop",
      "jack",
-     "ahc",
      "wheel",
      "brake"
     ],
@@ -367,7 +365,7 @@
   "Rear disc and parking brake shoes": [
    "A",
    "RM0010U · Rear disc, parking shoes and linkage",
-   "Chock both front wheels before releasing the lever. Spring tools and the Toyota plate are essential for hardware orientation. The settling test requires a qualified driver on a closed course.",
+   "Chock both front wheels before you release the parking brake. You need a brake spring tool. Take photos, because the small parts must go back the same way. New shoes need a run-in by a dealer or a shop.",
    {
     "docs": [
      "RM0000018DZ000X",
@@ -395,7 +393,6 @@
     "safety": [
      "shop",
      "jack",
-     "ahc",
      "wheel",
      "brake"
     ],
@@ -415,7 +412,7 @@
   "Adjust the parking brake": [
    "A",
    "RM0010U · Shoe, bellcrank and parking lever adjustment",
-   "Secure the truck independently before releasing the parking brake. A tight cable can conceal seized linkage or incorrect shoe clearance.",
+   "Secure the truck with chocks before you release the parking brake. Set the shoes first and the cable last. A tight cable can hide a part that sticks.",
    {
     "docs": [
      "RM0000018E2000X",
@@ -436,7 +433,6 @@
     "safety": [
      "shop",
      "jack",
-     "ahc",
      "wheel"
     ],
     "section": "Use Parking Brake Assembly reassembly steps 1 to 2 and Parking Brake Lever inspection steps 1 to 2. New shoes or discs require the additional settling operation in reassembly step 3."
@@ -445,7 +441,7 @@
   "Release the stored pressure": [
    "A",
    "RM0010U · Release booster hydraulic pressure",
-   "Stationary service only. In motion, use firm continuous pedal force to stop safely. Repeated presses use up the remaining assist. The accumulator retains its gas charge.",
+   "Do this only with the truck parked and the ignition off. It releases the fluid pressure. The gas in the accumulator stays under pressure.",
    {
     "docs": [
      "RM0000019ZD000X",
@@ -464,42 +460,6 @@
      "brake"
     ],
     "section": "Use the booster removal notice and Brake Fluid step 5. For a reservoir refill, compare the owner’s instructions on printed pages 318 to 319. Releasing hydraulic pressure leaves the nitrogen chamber charged."
-   }
-  ],
-  "Bleed the brakes": [
-   "A",
-   "RM0010U · Brake fluid and hydraulic booster bleed",
-   "Use a trained helper and newly opened DOT 3. If the booster was disassembled, a line opened at the booster or the reservoir ran dry, a booster bleed with suitable equipment is required. Keep the cap on for pedal strokes.",
-   {
-    "docs": [
-     "RM0000018DF000X",
-     "RM0000019ZG000X",
-     "RM0000019ZA000X",
-     "RM000001A5O000X",
-     "RM0000019JX000X",
-     "RM0000018DJ000X",
-     "RM0000018DK000X",
-     "RM000001EH6000X",
-     "RM0000018DS000X",
-     "RM0000018DM000X",
-     "OM60B63U",
-     "MUD-brake-flow",
-     "RM0000018UP000X"
-    ],
-    "checks": "Separated ordinary wheel bleeding from both tool procedures. Verified pump and pedal cycles, FR then FL and both wheels under RR, checker cable and selector limits, 11 N·m bleeders, DTC clear, final ignition-off pressure release and level check. Step 4 specifies no fixed corner order or new ignition state. The powered rear example follows step 2.",
-    "safety": [
-     "shop",
-     "brake",
-     "ahc",
-     "jack"
-    ],
-    "section": "Read Brake Fluid steps 1 and 4 to 5 for wheel lines and level. Use either step 2 or 3 for the booster. Keep the checker diagram and tool instructions open for that branch. For ordinary lines the powered rear sequence is taken from step 2, where pump pressure can maintain flow.",
-    "related": [
-     [
-      "brk",
-      "Release the stored pressure"
-     ]
-    ]
    }
   ]
  },
@@ -2034,7 +1994,7 @@
   "Change the transfer case oil": [
    "A",
    "RM0010U · HF2A oil service and level recheck",
-   "Use API GL-4 or GL-5, SAE 75W-90. Fill gradually and wait about five minutes. The settled level is the target. Recheck after driving.",
+   "Use SAE 75W-90 gear oil, API GL-4 or GL-5: 1.3 L (1.4 qt). Fill slowly with the truck level. Check the level again after a short drive.",
    {
     "docs": [
      "RM0000018HG000X",
@@ -2060,7 +2020,7 @@
   "Change the oil of both differentials": [
    "A",
    "RM0010U · Front and rear differential oil",
-   "For stock open differentials. All four plugs take 49 N·m with new gaskets. Make sure each filler opens before draining. Verify level with the truck level.",
+   "Use hypoid gear oil, API GL-5. Open each filler plug before you drain the oil. Use new gaskets, and check the level with the truck level.",
    {
     "docs": [
      "RM0000018UU000X",
@@ -2090,7 +2050,7 @@
   "Grease the propeller shafts": [
    "A",
    "RM0010U · Six grease points and flange re-torque",
-   "Four spiders and two sliding yokes. The grease type, locations and fastener torques are from Toyota. Toyota does not give a universal number of pumps in this maintenance chart.",
+   "Use lithium base wheel bearing grease, NLGI No. 2. The drawing shows three fittings on each shaft. Toyota asks for this job every 15,000 miles, or every 5,000 miles in hard use.",
    {
     "docs": [
      "RM0000018UU000X",
@@ -2117,7 +2077,7 @@
   "Remove a propeller shaft": [
    "A",
    "RM0010U · Propeller shaft removal, inspection and refit",
-   "Choose the front or rear sequence. Support the shaft and matchmark both flanges. A disconnected shaft can defeat Park. Keep the truck secured throughout.",
+   "Choose the front or the rear shaft. Support the shaft and mark both flanges. Without a shaft the truck can roll, also in P.",
    {
     "docs": [
      "RM0000018QR000X",
@@ -2160,7 +2120,7 @@
   "Replace a front drive shaft": [
    "A",
    "RM0010U · Replace a complete front CV shaft",
-   "Choose the side. Support the loaded lower arm separately and use the specified separator. Keep the brake hose sealed and the height-control hydraulics connected. Check the ABS signal before release.",
+   "Choose the side. Support the lower arm on its own, because the torsion bar pushes on it. Leave the brake hose connected. Check the ABS light at the end.",
    {
     "docs": [
      "RM0000018RG000X",
@@ -2211,7 +2171,7 @@
   "Rebuild a front inner CV joint and fit both boots": [
    "A",
    "RM0010U · Six-ball inboard joint and both boots",
-   "Bench procedure for a removed front drive shaft. Wear eye protection. Use the correct kit, snap-ring tools, drivers, press supports and band tools. Replace a defective fixed joint and shaft together.",
+   "This is a job on the bench, with the drive shaft out of the truck. It is for an inner joint with six balls in a cage. Wear eye protection. You need snap-ring pliers, a press and a boot band tool.",
    {
     "docs": [
      "RM0000018RG000X",
@@ -2245,7 +2205,7 @@
   "Adjust the front wheel bearings": [
    "A",
    "RM0010U · Set front hub bearing preload",
-   "For a sound assembled hub. Remove the caliper and drive flange. Measure starting force tangentially at a stud, then repeat after tightening the lock nut. Use a new lock washer and flange hardware as specified.",
+   "For a hub in good condition. The caliper and the drive flange come off. You measure the force that starts to turn the hub, before and after you tighten the lock nut. The values are in the 1999 repair manual.",
    {
     "docs": [
      "RM0000018RQ000X",
@@ -2290,7 +2250,7 @@
   "Replace the front hub bearings and seal": [
    "A",
    "RM0010U · Front axle hub bearing and seal replacement",
-   "With the wheel and caliper off, take the hub and disc to a clean bench. Keep the two new cones with their matching cups. Pack both sets, fit a new seal and verify the starting pull before and after tightening the lock nut.",
+   "The hub and the disc go to a clean bench. Keep each new bearing with its own cup. Pack both bearings with grease and fit a new seal. The torques and the preload are in the 1999 repair manual.",
    {
     "docs": [
      "RM0000018RQ000X",
@@ -2339,7 +2299,7 @@
   "Test the center differential lock": [
    "A",
    "OM60B63U, EM0011U and RM0010U · U.S. center lock checks",
-   "The dashboard button requests lock in either H or L. On this U.S. truck, selecting L alone is not a lock command. Use a straight, loose-surface area. Never apply power to an uncertain relay or actuator terminal.",
+   "The dash button locks the center differential in H. The L position locks it too. Do the test on loose, level ground.",
    {
     "docs": [
      "OM60B63U",
