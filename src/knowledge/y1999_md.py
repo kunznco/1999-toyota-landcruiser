@@ -32,7 +32,12 @@ out += ['Source: ' + ' · '.join(source(s) for s in F['src']), '', '## 1999 spec
 for g in Y['specs']:
     out += ['### ' + g['h'], '', '| Item | 1999 US truck |', '|---|---|'] + [f'| {a} | {b} |' for a, b in g['rows']]
     out += ['', 'Source: ' + ' · '.join(source(s) for s in g['src']), '']
-out += ['## System by system', '']
+C = Y['codes']
+out += ['## 1999 trouble codes', '', C['intro'], '']
+out += [f"- **{', '.join(g['codes'])}.** {FIT[g['fit']]}. {g['note']} Sources: " + ' · '.join(source(s) for s in g['src']) for g in C['groups']]
+out += ['', '| 1999 code | Meaning | Sources |', '|---|---|---|']
+out += [f"| {a['c']} | {a['t']} | {' · '.join(source(s) for s in a['src'])} |" for l in C['add'].values() for a in l]
+out += ['', C['addnote'], '', '## System by system', '']
 order = sorted(NAMES, key=lambda k: Y['systems'].get(k, {}).get('fit') == 'absent')
 for k in order:
     S = Y['systems'].get(k, {'fit': 'check'})

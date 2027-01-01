@@ -14,6 +14,17 @@ function fitBox(e, k) {                                                  // the 
   const f = fitOf(k), [t, c] = FIT[f.fit] || FIT.check, more = MK('button', 'All 1999 notes'); more.type = 'button'; more.onclick = () => fitOpen(k);
   e.className = 'y99n '+c; e.replaceChildren(MK('b', t), MK('p', f.note || Y99.edition.unchecked)); if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); e.append(d); } e.append(more); e.hidden = false;
 }
+// ---- trouble codes. Y99.codes.groups marks the 2006 codes, and Y99.codes.add holds the 1999 codes that the 2006 data does not have
+// A code with no group gets the fit of its system when a 1999 does not have the system
+const C99 = new Map(); for (const g of Y99.codes.groups) for (const c of g.codes) C99.set(c, g);
+const codeAdd = k => Y99.codes.add[k] || [], codeNew = (k, c) => codeAdd(k).find(a => a.c === c);
+const codeList = k => [...Object.keys(VW[k].CODE || {}), ...codeAdd(k).map(a => a.c)], codeText = (k, c) => (VW[k].CODE || {})[c] || (codeNew(k, c) || {}).t || '';
+const codeFit = (k, c) => C99.get(c) || (fitOf(k).fit === 'absent' ? fitOf(k) : {fit: 'check'});
+const codeTag = (k, c) => codeNew(k, c) ? 'new' : ({absent: 'no', differs: 'df'})[codeFit(k, c).fit] || '';   // the tag in the search
+function codeNote(k, c) {                                                // the note under the text of a code
+  const e = $('coy'), a = codeNew(k, c), f = a ? {note: Y99.codes.addnote, src: a.src} : codeFit(k, c), [t, s] = a ? ['1999 code', 'ok'] : FIT[f.fit] || FIT.check; e.hidden = !c || !f.note; if (e.hidden) return e.replaceChildren();
+  const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); e.className = 'y99n '+s; e.replaceChildren(MK('b', t), MK('p', f.note), d);
+}
 function fitNote(k) { for (const id of ['y99sys', 'y99fix']) fitBox($(id), k); }
 function fitOpen(k) {
   const B = $('y99body'), E = Y99.edition, glance = MK('dl'), sys = MK('ul', '', 'ys'), open = MK('ul');
@@ -28,10 +39,12 @@ function fitOpen(k) {
   open.append(...Y99.open.map(t => MK('li', t)));
   const fm = MK('button', 'Open the fuse map'), fb = MK('button', 'Open the 1999 fuse list'), fh = MK('h2', '1999 fuses'), sh = MK('h2', '1999 specifications'), specs = [sh, MK('p', E.specs)]; fb.type = 'button'; fb.onclick = () => f99Open(); fm.type = 'button'; fm.onclick = () => fuseOpen(); fh.id = 'y99-fuses'; sh.id = 'y99-specs'; fh.style.scrollMarginTop = sh.style.scrollMarginTop = '72px';
   for (const g of Y99.specs) { const l = MK('dl'), s = MK('details'); for (const [a, b] of g.rows) l.append(MK('dt', a), MK('dd', b)); s.append(MK('summary', 'Source'), fitSources(g.src)); specs.push(MK('h3', g.h), l, s); }
+  const codes = [MK('h2', '1999 trouble codes'), MK('p', Y99.codes.intro)]; codes[0].id = 'y99-codes';
+  { const u = MK('ul'); for (const g of Y99.codes.groups) { const l = MK('li'), d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(g.src)); l.append(MK('b', g.codes.join(', ')+'. '), (FIT[g.fit] || FIT.check)[0]+'. '+g.note, d); u.append(l); } for (const a of Object.values(Y99.codes.add).flat()) { const l = MK('li'); l.append(MK('b', a.c+'. '), '1999 code. '+a.t); u.append(l); } codes.push(u); }
   const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
   const pnl = MK('ul'); pnl.append(...Object.entries(Y99.pn.list).map(([k, e]) => { const o = PN[k] || {}, same = ['n', 'L', 'R'].every(s => !e[s] || e[s] === o[s]); return MK('li', k+': '+[e.n, e.L && 'left '+e.L, e.R && 'right '+e.R].filter(Boolean).join(', ')+(same ? '. The same number as on a 2006.' : '.')); }));
   const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => !out99(g)).map(count)); left.append(...Y99.parts.filter(out99).map(count));
-  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fm, ' ', fb, ...specs, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', '1999 part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fm, ' ', fb, ...specs, ...codes, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', '1999 part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
 // Y99.parts, by part name or by group. An entry with the fit differs is a part that the model draws as the 1999 part: only its card changes.

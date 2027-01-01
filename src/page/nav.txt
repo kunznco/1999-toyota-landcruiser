@@ -69,7 +69,7 @@ function index() {
     add('System', D.n, '', D.h, () => nav(k), 1, y);
     for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2, y);
     for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1, y);
-    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0, y);
+    for (const c of codeList(k)) add('Trouble code', c, `${D.n}. ${codeText(k, c)}`, codeText(k, c), () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0, codeTag(k, c));
     for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }, 0, y || (C.l.length && C.l.every(w => wire99(w)) ? 'no' : '')); }
   }
   for (const a of AREAS) {
@@ -86,6 +86,7 @@ function index() {
   }
   for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => fuseOpen(f.n), .4);
   add('Reference', '1999 fuse map', 'Positions, ratings and what each fuse feeds', 'fuses box list block kick panel blown 1999', () => fuseOpen(), 2);
+  add('Reference', '1999 trouble codes', 'Codes that differ, and codes that only an earlier truck has', 'dtc obd check engine light trouble codes 1999 igniter throttle', () => fitOpen('codes'), 2);
   add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest
@@ -143,7 +144,7 @@ function lookup(t) {
 function results() {
   const t = $('q').value.trim(), {l, all} = lookup(t), K = {}; l.forEach(r => { (K[r.e.k] ||= []).push(r); }); qQR = []; qi = -1; const box = [], best = g => Math.max(...g.map(r => r.s));
   if (t && !l.length) box.push(MK('li', 'Nothing found. Try fewer words, a trouble code or a plug pin such as E5-21.', 'g')); else if (t && !all) box.push(MK('li', 'No result has all the words. These are close.', 'g'));
-  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', e.y === 'no' ? FIT.absent[0] : e.y === 'op' ? FIT.option[0] : '2006 map', 'fit '+(e.y === 'no' ? 'no' : 'df'))); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
+  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', e.y === 'no' ? FIT.absent[0] : e.y === 'op' ? FIT.option[0] : e.y === 'df' ? FIT.differs[0] : e.y === 'new' ? '1999 code' : '2006 map', 'fit '+(e.y === 'no' ? 'no' : e.y === 'new' ? 'ok' : 'df'))); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
   if (t && !parts.length) box.push(MK('li', 'Parts are added when the 3D model is ready.', 'g'));
   $('ql').replaceChildren(...box); $('ql').scrollTop = 0; listOpen(!!t); if (qQR.length) mark(0); clearTimeout(qt); qt = setTimeout(() => { $('qs').textContent = t ? `${qQR.length} results` : ''; }, 700);
 }

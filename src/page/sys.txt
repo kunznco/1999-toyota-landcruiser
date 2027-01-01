@@ -19,7 +19,7 @@ function mode(k) {
     $('svh').textContent = D.h; $('svi').textContent = D.i; $('dcap').textContent = D.fc; $('jw').textContent = D.warn; $('jw').hidden = !D.warn; extras(D.x || ''); $('svs').innerHTML = D.src || '';
     $('key').replaceChildren(...D.key.map(([c, t]) => { const s = document.createElement('span'); s.style.setProperty('--k', c[0] === '-' ? `var(${c})` : c); s.textContent = t; return s; }));
     $('st').replaceChildren(...D.states().map(([v, t]) => { const b = document.createElement('button'); b.type = 'button'; b.value = v; b.textContent = t; b.onclick = () => { stopJob(); D.go(v); }; return b; }));
-    D.dia(); closeUps(k); jobList(D); symList(D); opts('co', Object.keys(D.CODE || {}), 'Choose a code'); $('cob').hidden = !D.CODE; $('coo').textContent = ''; $('cow').hidden = true;
+    D.dia(); closeUps(k); jobList(D); symList(D); opts('co', codeList(k), 'Choose a code'); $('cob').hidden = !codeList(k).length; $('coo').textContent = ''; codeNote(k, ''); $('cow').hidden = true;
   }
   if (D) fitNote(k); else { $('y99sys').hidden = $('y99fix').hidden = true; }
   SU = false; wireUI(k); ghosts(); beads.visible = false; if (D) { D.first(); if (D.init) D.init(); overview(); } else home(); level0(); chrome(); place(); show(); $$('aside').forEach(a => { a.scrollTop = 0; });
@@ -55,5 +55,5 @@ function sysUI() {
   btn('hb', [[-1, 'Lo'], [0, 'N'], [1, 'Hi']], v => { stopJob(); go(+v); }); heightText();
   $('gas').oninput = glo; initAhcChecks(); glo();
   $('wsel').onchange = e => { stopJob(); wireSet(e.target.value, true); }; $('wall').onclick = () => { ww = -1; wire3d(); wireText(); }; $('wsee').onclick = wireLook;
-  $('co').onchange = e => { const k = e.target.value, D = VW[SY]; $('coo').textContent = (D.CODE || {})[k] || ''; const l = (D.CP || {})[k] ? find(D.CP[k]) : [], w = WIR[SY] && WIR[SY][CW[k]] && CW[k]; $('cow').hidden = !w; $('cow').onclick = () => { openTab('wire'); wireSet(w, true); $('wsel').focus({preventScroll: true}); }; stopJob(); pick(l[0] || null); if (l[0]) frameOn(l); };
+  $('co').onchange = e => { const k = e.target.value, D = VW[SY]; $('coo').textContent = codeText(SY, k); codeNote(SY, k); const cp = (D.CP || {})[k] || (codeNew(SY, k) || {}).part, l = cp ? find(cp) : [], w = WIR[SY] && WIR[SY][CW[k]] && CW[k]; $('cow').hidden = !w; $('cow').onclick = () => { openTab('wire'); wireSet(w, true); $('wsel').focus({preventScroll: true}); }; stopJob(); pick(l[0] || null); if (l[0]) frameOn(l); };
 }
