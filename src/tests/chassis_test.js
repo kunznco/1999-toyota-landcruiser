@@ -1,5 +1,5 @@
-// Run after both meshes load in viewer/_t.html. Exercise the steering slider, the
-// linkage and the order of the steps around the steering wheel airbag.
+// Run after both meshes load in viewer/_t.html. Exercise the installed form
+// handlers, diagram paths and steering linkage.
 (() => {
   const T=window.T, $=id=>document.getElementById(id);
   function check(value,why){if(!value) throw Error('Chassis test failed · '+why);}
@@ -16,6 +16,35 @@
   };
   const has=(id,s)=>check($(id).innerHTML.includes(s),id+' missing '+s);
   const near=(id,v)=>check(Math.abs(+$(id).value-v)<1e-7,id+' conversion '+$(id).value+' vs '+v);
+
+  // The 1999 brake drawing: one box for the ABS valves, one line to the rear axle, and no state for a system that a 1999 does not have.
+  T.nav('brk');
+  const B=T.VW.brk, names=Object.keys(B.S);
+  check(names.join()==='rest,pump,brake,abs,lock,fail,park','brake states '+names);
+  check(!('Bleed the brakes' in B.J),'the bleed waits for a 1999 source');
+  const flow=id=>+$('f_'+id).dataset.v, lit=()=>[...document.querySelectorAll('#dia .lampon')].map(e=>e.dataset.on).join();
+  B.go('brake');check(['mo','rl','w0','w1','w2','w3'].every(k=>flow(k)===1) && !lit(),'normal braking');
+  B.go('abs');check(flow('w2')===-1 && flow('w3')===1 && lit()==='valves','ABS lowers the front left pressure');
+  B.go('lock');check(lit()==='abs' && flow('w0')===1,'ABS light with the rear lock on');
+  B.go('fail');check(lit()==='brake,buzz' && flow('ar')===0,'no booster pressure');
+  B.go('rest');check(!lit(),'lights off at rest');
+  // Each row enters measurements directly in both units, then converts back.
+  // Near-limit values must preserve the distinction between < and <=.
+  const limits=[
+    ['bpf',1,false],['bpf',1.00001,true],['bpr',1,false],['bpr',1.00001,true],['bsh',1,false],['bsh',1.00001,true],
+    ['bpp',1,true],['bpp',6,true],['bpp',.99999,false],['bpp',6.00001,false],['bprv',116,true],['bprv',115.999,false]
+  ];
+  for(const [id,mm,ok] of limits)for(const u of [1,25.4]){
+    unit('bu',u);input(id,mm/u);
+    for(const v of [u,u===1?25.4:1,u]){
+      unit('bu',v);near(id,mm/v);has('bres','class="'+(ok?'ok':'bad')+'"');
+    }
+    input(id,'');
+  }
+  input('bcl',3);has('bres','class="bad"');input('bcl',6);has('bres','class="ok"');input('bcl',7);has('bres','class="bad"');
+  input('bcl',4);unit('bu',1);near('bcl',4);has('bres','class="ok"');
+  input('bcl',4.5);has('bres','class="bad"');
+  input('bcl','');check(!$('bres').innerHTML,'brake reset');
 
   // This rack moves 89 mm per side. These angles are model behavior only.
   T.nav('str');
@@ -60,5 +89,5 @@
   has('stqv','straight ahead');has('sal','straight');has('sar','straight');
   check(Math.abs(offsetX('Steering wheel',.37,1.29,-1.16))<1e-6,'center wheel before disassembly');
   T.nav('');
-  console.log('Steering: rim, wheels, rack, and the order of the airbag steps passed.');
+  console.log('Unit conversions, brake limits, brake states and rack travel passed.');
 })();

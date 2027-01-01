@@ -233,7 +233,8 @@
    "repairs": {
     "Replace the front pads": "Front pads: 04465-60220. Replace them at 1.0 mm (0.04 in) or less.",
     "Replace the rear pads": "Rear pads: 04466-60070. Replace them at 1.0 mm (0.04 in) or less.",
-    "Adjust the parking brake": "The lever moves 4 to 6 clicks with a pull of 196 N (44 lbf)."
+    "Adjust the parking brake": "The lever moves 4 to 6 clicks with a pull of 196 N (44 lbf).",
+    "Release the stored pressure": "Ignition off, then press the pedal more than 40 times."
    },
    "hold": [
     "Bleed the brakes"
@@ -245,12 +246,7 @@
     "116 mm",
     "490 N"
    ],
-   "drop": [
-    "Traction control",
-    "Stability control",
-    "Stability control does not work",
-    "A warning lamp or the VSC buzzer fails its check"
-   ]
+   "done": true
   },
   "eng": {
    "note": "The 4.7 L 2UZ-FE V8 makes 230 hp at 4,800 rpm and 320 lb-ft at 3,400 rpm. It takes 6.8 L (7.2 qt) of oil with the filter. Toyota asks for a new timing belt every 90,000 miles.",
@@ -285,9 +281,7 @@
     "6.8 L",
     "6.4 L"
    ],
-   "say": {
-    "3,000 rpm": "The pump turns faster and moves more oil than the bearings let through, so the pressure rises."
-   }
+   "done": true
   },
   "ign": {
    "note": "The throttle is electronic, and owners report a cable from the pedal to a sensor at the throttle body. The spark plugs are Denso SK20R11 or NGK IFR6A11, with a gap of 1.1 mm (0.043 in).",
@@ -321,15 +315,14 @@
     "Replace the crankshaft position sensor": "Sensor: 90919-05035."
    },
    "hold": [
-    "Replace the camshaft position sensor",
-    "Test for a spark"
+    "Replace the camshaft position sensor"
    ],
    "keep": [
-    "1.1 mm"
+    "1.1 mm",
+    "0.25 mm",
+    "0.35 mm"
    ],
-   "drop": [
-    "Throttle fault"
-   ]
+   "done": true
   },
   "drv": {
    "note": "Full-time 4WD with a 2-speed transfer. The transfer takes 1.3 L (1.4 qt) of 75W-90. The front differential takes 1.7 L (1.8 qt), and the rear one 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. That lock was a factory option with a rotary dash switch.",
@@ -360,14 +353,13 @@
    "repairs": {
     "Change the transfer case oil": "1.3 L (1.4 qt) of SAE 75W-90 gear oil, GL-4 or GL-5.",
     "Change the oil of both differentials": "Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Hypoid gear oil GL-5: SAE 90 above -18 °C (0 °F), SAE 80W or 80W-90 below.",
-    "Grease the propeller shafts": "Lithium base wheel bearing grease, NLGI No. 2."
+    "Grease the propeller shafts": "Lithium base wheel bearing grease, NLGI No. 2.",
+    "Test the center differential lock": "The button on the dash locks the center differential in H, and the L position locks it too."
    },
-   "hold": [
-    "Test the center differential lock"
-   ],
    "keep": [
     "1.3 L"
-   ]
+   ],
+   "done": true
   },
   "seat": {
    "note": "The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Each front seat has one power control for position and cushion, one for the seatback and one for the lumbar support.",
@@ -2227,6 +2219,24 @@
      [
       "iATN, loss of brakes on a 1999 Land Cruiser (shop report)",
       "https://www.iatn.net/techhelp/27/1858/item"
+     ]
+    ]
+   },
+   "C1282": {
+    "note": "A shop reports this code on a truck built in January 1999.",
+    "src": [
+     [
+      "iATN, 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/920/item"
+     ]
+    ]
+   },
+   "C1283": {
+    "note": "A shop reports this code on a truck built in January 1999.",
+    "src": [
+     [
+      "iATN, 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/920/item"
      ]
     ]
    }
@@ -4865,7 +4875,9 @@
    "P0420",
    "P0430",
    "P0500",
-   "P0505"
+   "P0505",
+   "C1282",
+   "C1283"
   ],
   "names": {
    "Automatic transmission (A750F)": "Automatic transmission",

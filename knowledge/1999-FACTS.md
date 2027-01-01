@@ -246,6 +246,8 @@ This meaning comes from owner reports and general Toyota code lists. Look up the
 
 - **C1252.** A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code. Sources: [iATN, loss of brakes on a 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/1858/item)
 - **C1256.** A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code. Sources: [iATN, loss of brakes on a 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/1858/item)
+- **C1282.** A shop reports this code on a truck built in January 1999. Sources: [iATN, 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/920/item)
+- **C1283.** A shop reports this code on a truck built in January 1999. Sources: [iATN, 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/920/item)
 
 ## System by system
 
@@ -262,6 +264,7 @@ A hydraulic booster with a pump and an accumulator gives the brake force, and AB
 - **Replace the front pads.** Front pads: 04465-60220. Replace them at 1.0 mm (0.04 in) or less.
 - **Replace the rear pads.** Rear pads: 04466-60070. Replace them at 1.0 mm (0.04 in) or less.
 - **Adjust the parking brake.** The lever moves 4 to 6 clicks with a pull of 196 N (44 lbf).
+- **Release the stored pressure.** Ignition off, then press the pedal more than 40 times.
 
 Not in this manual yet: Bleed the brakes.
 
@@ -308,7 +311,7 @@ The throttle is electronic, and owners report a cable from the pedal to a sensor
 - **Replace the spark plugs.** Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).
 - **Replace the crankshaft position sensor.** Sensor: 90919-05035.
 
-Not in this manual yet: Replace the camshaft position sensor; Test for a spark.
+Not in this manual yet: Replace the camshaft position sensor.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Toyota dealer parts catalog, 1999 ignition coil](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-ignition_coil.html) · [Toyota dealer parts catalog, 1999 crankshaft position sensor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-crankshaft_position_sensor.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
@@ -348,8 +351,7 @@ Full-time 4WD with a 2-speed transfer. The transfer takes 1.3 L (1.4 qt) of 75W-
 - **Change the transfer case oil.** 1.3 L (1.4 qt) of SAE 75W-90 gear oil, GL-4 or GL-5.
 - **Change the oil of both differentials.** Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Hypoid gear oil GL-5: SAE 90 above -18 °C (0 °F), SAE 80W or 80W-90 below.
 - **Grease the propeller shafts.** Lithium base wheel bearing grease, NLGI No. 2.
-
-Not in this manual yet: Test the center differential lock.
+- **Test the center differential lock.** The button on the dash locks the center differential in H, and the L position locks it too.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30) · [Toyota dealer parts catalog, 1999 wheel bearings](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-wheel_bearing.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 

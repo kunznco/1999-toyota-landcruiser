@@ -96,7 +96,7 @@ def build_body():
     panel('Quarter window gasket', CAB, [s_poly(CAB, fillet(np.array(QGASK, float), 14), 0, cr), s_poly(CAB, fillet(np.array(QWIN, float), 9), 0, cr)], BLACK, 'Glass', off=.5, spacing=14)
     panel('Quarter glass', CAB, [offset(resample(ccw(s_poly(CAB, fillet(np.array(QWIN, float), 9), 0, cr)), 9), -4)], PRIVACY, 'Glass', off=-3, spacing=40, hem=3, r=.5)
     panel('Fuel door', CAB, [s_poly(CAB, fillet(np.array(FUEL, float), 6), 0, cr)], PAINT, 'Body', mirror=False)
-    panel('Rocker', CAB, [s_poly(CAB, [(459,437),(459,416),(987,416),(990,404),(994,404),(996,437)], 0, cr)], PAINT2, 'Body')
+    panel('Rocker', CAB, [s_poly(CAB, [(459,437),(459,416),(987,416),(990,404),(994,404),(996,437)], 0, cr)], PAINT if Y99 else PAINT2, 'Body')      # 1999: the rocker has the body color (press photo of a 2000 truck, photos of a US truck of the 1998 model year)
     # --- front fender, lamp opening, filler
     foot = FRW.inv(resample(np.array([(651.5,1240.5),(690.5,1201)], float), 4, False), (0, 2), (FRW.uk[14], FRW.U))                # seam under the A-pillar, from the hood corner to the door corner
     top = np.c_[np.linspace(FRW.uk[6]+2, foot[0, 0]-1, 180), np.full(180, FRW.V-2.1)]; foot = foot[1:]; foot[:, 1] = np.minimum(foot[:, 1], FRW.V-2.1)

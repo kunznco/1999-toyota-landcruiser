@@ -1,6 +1,7 @@
 // ---- only 1999: what the page may show. The steps, the parts and the drawings started from another model year, so this file runs once,
 // after all systems are known and before the page draws anything. It takes out what a 1999 does not have, and it turns each value that
-// no 1999 source gives into a blank. The lists are in y1999.json. A page that is written again for a 1999 clears its own entries there:
+// no 1999 source gives into a blank. The lists are in y1999.json. When the texts of a system are written again for a 1999,
+// it gets "done" when its texts come from 1999 sources only, and then this file leaves its texts as they are. The other lists are
 // "hold" (repairs that wait), "drop" (states and symptoms that wait), "keep" (values with a 1999 source) and "bare" (only the facts show)
 const BLANK = '____', O99 = Y99.only;
 // a sentence with one of these words is about hardware or a book of another year
@@ -15,8 +16,7 @@ const PLUG99 = /\b(?:[Tt]he |both |plug |connectors? )*(?!(?:T\d\d|H\d{1,2}|O2|V
 const BOOK99 = [[/Follow the column article, tightening/g, 'Install the steering wheel, tightening'], [/, follow the hose article,/g, ','], [/,? (?:in the orientation |as )?shown in (?:RM\w+|\w+ step \d+|step \d+|(?:\w+ )?§\d)(?:, step \d+|\(\w\))*/g, ''],
   [/,? (?:per|as shown in|following|according to|in) (?:the|Toyota’s)(?: [\w./-]+){0,5}? (?:chapter|drawings?|diagrams?|tables?|figures?|illustrations?|map|article|procedures)\b/g, '']];   // the name of a page in the book goes, the instruction stays
 function t99(t, k, plain) {                                              // plain: a description, so a sentence that would hold a blank goes too
-
-  if (!t) return t; const keep = [...O99.keep, ...((Y99.systems[k] || {}).keep || [])];
+  if (!t || (Y99.systems[k] || {}).done) return t; const keep = [...O99.keep, ...((Y99.systems[k] || {}).keep || [])];
   return BOOK99.reduce((s, [a, b]) => s.replace(a, b), String(t)).split(SPLIT99).filter(s => !NOT99.test(s) && !BOOK.test(s) && !(plain && s.search(PLUG99) >= 0)).join(' ')
     .replace(SST99, 'the special tool (SST)').replace(PIN99, BLANK).replace(PLUG99, (m, more) => (/^T/.test(m) ? 'The' : 'the')+' connector'+(more ? 's' : ''))
     .replace(VAL99, m => keep.some(v => m === v || m.startsWith(v+' (')) ? m : BLANK+(/[.]$/.test(m) && !/\.\d/.test(m.slice(-3)) ? '.' : ''))
@@ -40,15 +40,15 @@ function only99() {
     const Y = sys99(k), drop = new Set(Y.drop || []), hold = new Set(Y.hold || []), say = Y.say || {};
     for (const f of ['i', 'fc']) D[f] = say[f] || t99(D[f], k, true); D.warn = say.warn || t99(D.warn, k, true);
     for (const n in D.jobWarn || {}) D.jobWarn[n] = t99(D.jobWarn[n], k, true);
-    D.key = D.key.filter(q => !odd99(q[1])); D.src = '';
+    if (!Y.done) D.key = D.key.filter(q => !odd99(q[1])); if (!Y.done) D.src = '';
     D.J = Object.fromEntries(Object.entries(D.J).filter(([n]) => !hold.has(n)).map(([n, f]) => [n, w => f(w).map(s => step99(s, k))]));
     D.SYM = Y.bare ? {} : Object.fromEntries(Object.entries(D.SYM).filter(([n]) => !drop.has(n)).map(([n, l]) => [n, l.map(t => t99(t, k)).filter(Boolean)]).filter(([, l]) => l.length));
-    D.CODE = Object.fromEntries(Object.entries(D.CODE || {}).filter(([c]) => O99.codes.includes(c)).map(([c, t]) => [c, c[0] === 'P' ? t.split(SPLIT99)[0] : t99(t, k, true)]));
+    D.CODE = Object.fromEntries(Object.entries(D.CODE || {}).filter(([c]) => O99.codes.includes(c)).map(([c, t]) => [c, c[0] === 'P' && !Y.done ? t.split(SPLIT99)[0] : t99(t, k, true)]));
     for (const s of Object.values(D.S || {})) if (s.t) s.t = say[s.n] || t99(s.t, k, true);
     const states = D.states, first = D.first, dia = D.dia, what = D.what;
     D.states = () => states().filter(([, t]) => !drop.has(t));
     if (states().length && drop.has(states()[0][1])) D.first = () => { first(); D.go(D.states()[0][0]); };
-    D.dia = (...a) => { const r = dia(...a); $$('#dia text').forEach(e => { if (odd99(e.textContent)) e.style.visibility = 'hidden'; }); return r; };
+    D.dia = (...a) => { const r = dia(...a); if (!Y.done) $$('#dia text').forEach(e => { if (odd99(e.textContent)) e.style.visibility = 'hidden'; }); return r; };
     if (what) D.what = n => t99(what(n), k, true);
   }
   for (const n of Object.keys(safetyNotes)) { const [h, t] = safetyNotes[n], x = t99(t, '', true); if (x) safetyNotes[n] = [h, x, []]; else delete safetyNotes[n]; }
@@ -62,6 +62,7 @@ function only99() {
   for (const k of Object.keys(inspectionViews)) if (!viewAt.has(k)) delete inspectionViews[k]; else { const v = inspectionViews[k]; v[0] = name99(v[0]); if (v[5]) v[5] = t99(v[5], '', true); }
 }
 function extra99(box) {                                                  // the extra sections of a system: only the ones that hold no table of values. The others stay in the page, hidden, because their drawings need them
+  if (sys99(SY).done) return;
   for (const e of box.querySelectorAll('label')) if (odd99(e.textContent)) { const i = $(e.htmlFor); e.hidden = true; if (i) i.hidden = true; }
   for (const s of box.children) {
     const h = s.querySelector('h2'); if (h && !O99.extras.includes(h.textContent)) { s.hidden = true; continue; }
