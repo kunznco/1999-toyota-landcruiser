@@ -10,6 +10,7 @@ from lc_lib import part,loft,mesh,bolt,tube,lathe_v
 from lc_mat import BLACK,DARK,STEEL,CHROME,mat
 from lc_engine import G,ALU,PLASTIC,BOLT,COVER,VCOVER,BADGE,OILC
 from lc_plenum import drill
+from lc_year import Y99
 
 TAU=2*math.pi
 OX=OILC[0]
@@ -233,7 +234,16 @@ def band(s):
             walls.append([(a,b,ht(b)) for a,b,_ in circle(x,s*v,r,0,32)])
         loft('recessed pad',walls,COVER,G,caps=False)
         hardware(x,s*v,rear)
-    for m in np.linspace(107,175,7):
+    # 1999: photos of a 1999 US truck show short slots across each band, in two columns between the edge ribs.
+    # The 2006 cover has long flutes. The number and the size of the slots are estimates
+    if Y99:
+        for ya,yb in ((113.2,139.6),(142.4,168.8)):
+            x0=max(nose(s,ya),nose(s,yb))+24.
+            for x in np.arange(x0,RE-24.,9.6):
+                if any(abs(x+2.6-c)<17.5 for c,_,_ in stations):continue
+                loft('louver',[[(x+a,s*y,z(y)+d) for a,d in ((0,-.32),(.9,3.7),(4.3,3.7),(5.2,-.32))]
+                     for y in (ya,ya+1.2,yb-1.2,yb)],COVER,G,sharp=27)
+    for m in (np.linspace(107,175,7)[[0,6]] if Y99 else np.linspace(107,175,7)):
         sections=[(None,None)]
         # Round back the end of each interrupted rib around the pocket.
         for x,v,rear in sorted(stations):
