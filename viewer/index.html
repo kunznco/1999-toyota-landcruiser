@@ -212,7 +212,7 @@ body:is(.sys,.sus,.play) #shotHint,#stage:has(#note:not([hidden])) #shotHint{dis
     document.getElementById('prog')?.remove();
   });
   // Ask for the outside of the truck now, before the 3D library arrives. A failed request is tried again later.
-  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7454863}, {"f": "inside.glb.gz", "n": 9755540}, {"f": "inside2.glb.gz", "n": 9311002}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
+  else { self.MODEL = [{"f": "outside.glb.gz", "n": 7381374}, {"f": "inside.glb.gz", "n": 9749811}, {"f": "inside2.glb.gz", "n": 9308189}]; const m = MODEL[0]; m.r = fetch(m.f, {priority: 'low'}); m.r.catch(() => {}); }
 }
 </script>
 </head>
@@ -19950,6 +19950,80 @@ const Y99 = {
    "names": [
     "Automatic transmission (A750F)",
     "Transmission refill plug"
+   ]
+  },
+  {
+   "k": "sidemold",
+   "fit": "differs",
+   "note": "A slim, smooth band runs along the front fender, the two doors and the rear quarter, at the height of the top of the bumpers. Its upper face slopes and the face below it is flat. On a truck with two colors, the band has the color of the bumpers. The height, the section and the place are estimates from photos of 1998 to 2001 trucks.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Front fender outside moulding",
+    "Front door outside moulding",
+    "Rear door outside moulding",
+    "Quarter outside moulding"
+   ]
+  },
+  {
+   "k": "mudf",
+   "fit": "absent",
+   "note": "A 1999 truck has a mud guard behind each rear wheel and none behind the front wheels. Press photos of 1999, 2000 and 2001 trucks show this. The whole truck leaves the front mud guards out.",
+   "src": [
+    [
+     "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
+     "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Front mud guard"
+   ]
+  },
+  {
+   "k": "antenna",
+   "fit": "differs",
+   "note": "A power antenna stands on the top of the passenger side front fender, in front of the windshield pillar. A switch on the dash moves the mast up and down, and the mast goes down when the audio system is off. The model draws the base and the top of the mast, with the mast down. The place and the sizes are estimates from photos. The motor below the fender is not drawn. No part number is given here.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 112 and 113",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Power antenna"
+   ]
+  },
+  {
+   "k": "hitch",
+   "fit": "option",
+   "note": "Toyota's 1999 brochure lists a towing hitch receiver as an accessory, so only a truck with the accessory has one. Photos of a US truck of the 1998 model year show none below the rear bumper. The 1999 owner's manual shows an emergency towing hook below the front bumper and one below the rear bumper. The model does not draw these hooks yet. The whole truck leaves the receiver out.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
+    ],
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 196 and 197",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Tow hitch receiver"
    ]
   }
  ],
