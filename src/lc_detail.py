@@ -31,6 +31,19 @@ def text(name, s, c, height, mat, group, facing='rear', depth=2.0, space=1.05, s
 def strip(name, patch, uv, w, mat, group, off, mirror=True, step=14):
     p = resample(np.asarray(uv, float), step, False); t = np.gradient(p, axis=0); t /= np.linalg.norm(t, axis=1, keepdims=True); n = np.c_[-t[:, 1], t[:, 0]]; a, b = p+n*w/2, p-n*w/2; lim = [patch.U, patch.V]
     a, b = np.clip(a, 0, lim), np.clip(b, 0, lim); V = np.vstack([patch(a)+patch.normal(a)*off, patch(b)+patch.normal(b)*off]); k = len(p); return mesh(name, V, [(i, i+1, k+i+1, k+i) for i in range(k-1)], mat, group, 0, mirror)
+def ledge(name, patch, rg, poly, mat, group, prof, step=16., mirror=True):
+    """a band on a patch with its own section. poly is the outline in side-view pixels, and the ends of the band follow it.
+    prof = (part of the height from the top, mm out of the patch) from the top edge to the bottom edge"""
+    a = np.array(poly, float); v0, v1 = a[:, 1].min(), a[:, 1].max(); E = [(p, q) for p, q in zip(a, np.roll(a, -1, 0)) if abs(p[1]-q[1]) > 1e-9]
+    def span(v): xs = [p[0]+(q[0]-p[0])*(v-p[1])/(q[1]-p[1]) for p, q in E if (p[1]-v)*(q[1]-v) <= 0]; return min(xs), max(xs)
+    n = max(3, int((a[:, 0].max()-a[:, 0].min())*S0/step)+2); V = []; e = 3/S0           # the end walls are 3 mm long
+    for t, d in prof:
+        v = v0+(v1-v0)*min(max(t, .004), .996); xl, xr = span(v); xs = np.r_[xl, np.linspace(xl+e, xr-e, n), xr]; uv = s_poly(patch, [(x, v) for x in xs], 0, rg, close=False)
+        V.append(patch(uv)+patch.normal(uv)*(d*np.r_[0, np.ones(n), 0])[:, None])
+    m = n+2; F = [(i*m+j, i*m+j+1, (i+1)*m+j+1, (i+1)*m+j) for i in range(len(prof)-1) for j in range(m-1)]; V = np.vstack(V)
+    q = V[list(F[(len(prof)//2-1)*(m-1)+m//2])]; c = q.mean(0); uvc = patch.inv(c[None, [0, 2]], (0, 2), rg)
+    if np.cross(q[1]-q[0], q[3]-q[0]) @ patch.normal(uvc)[0] < 0: F = [f[::-1] for f in F]
+    return mesh(name, V, F, mat, group, 40, mirror)
 # ================================================================ wheels: traced from NCF229E p.145 (18 x 8JJ, PCD 150, offset 60), tyre 275/60R18
 from lc_year import Y99, DR, DW, RT
 WZ = 382.0
@@ -418,9 +431,12 @@ def trim():
     aft = lambda y0, y1, arch, sx, d: [(np.interp(q, [p[1] for p in arch], [p[0] for p in arch])+sx*d, q) for q in np.linspace(y0, y1, 9)]
     fa = [p for p in ARCH_F if p[0] > 330]; ra = sorted([p for p in ARCH_R if p[0] < 1100], key=lambda p: p[1])
     dr = sorted([(1064,302),(1050,311),(1030,332),(1012,357),(1000,380)], key=lambda p: p[1]); rb = [p for p in ARCH_R if 1215 <= p[0] <= 1262]
-    seg = [('Fender moulding', FRW, fr, aft(323, 369, fa, 1, 3)+[(454.6,369),(454.6,323)]), ('Front door moulding', CAB, cr, [(459.6,323),(459.6,369),(791.5,369),(792.5,323)]), ('Rear door moulding', CAB, cr, [(796,323),(795,369)]+aft(369, 323, dr, -1, 3.5)),
+    # 1999: a slim band with a sloped upper face and a flat face below it, and no ribs. Estimates from Toyota's press photos of 1998 to 2001 and from photos of a US truck of the 1998 model year
+    mt, mb = (321, 356) if Y99 else (323, 369)
+    seg = [('Fender moulding', FRW, fr, aft(mt, mb, fa, 1, 3)+[(454.6,mb),(454.6,mt)]), ('Front door moulding', CAB, cr, [(459.6,mt),(459.6,mb),(791.5,mb),(792.5,mt)]), ('Rear door moulding', CAB, cr, [(796,mt),(795,mb)]+aft(mb, mt, dr, -1, 3.5)),
            ('Quarter moulding', CAB, (0, CAB.uk[17]), [(1237,318),(1261,344),(1386,343),(1386,317)])]
     for n, p, rg, L in seg:
+        if Y99: ledge(n, p, rg, L, PAINT2, 'Trim', ((0,0),(.03,2.4),(.40,9.5),(.94,9.5),(1,5),(1,0))); continue
         a = np.array(L, float); panel(n, p, [s_poly(p, fillet(a, 1.2), 0, rg)], PAINT2, 'Trim', off=3.2, spacing=14, hem=2.8 if 'door' in n else 8, r=2, crown=1); x0, x1 = a[:, 0].min(), a[:, 0].max()
         rows = ((330,344,0),(349,353.5,8),(357.5,362,12)) if n != 'Quarter moulding' else ((325,337,0),)
         for i, (u, w, e) in enumerate(rows):
@@ -470,6 +486,17 @@ def hardware():
     lc_hood.blades()
     import lc_roofrack
     lc_roofrack.carrier()
+    if Y99: antenna()
+def antenna():
+    """1999: the power antenna on the passenger side front fender, with its mast down. The owner's manual describes the mast and its switch (OM60850U, printed pages 112 and 113).
+    Photos of a US truck of the 1998 model year show the place. The place and all sizes are estimates. Only the parts above the fender are drawn."""
+    rg = (FRW.uk[9], FRW.U); uv = FRW.inv(np.array([[430., 828.]]), (0, 1), rg); c = FRW(uv)[0]*[1, -1, 1]; n = FRW.normal(uv)[0]*[1, -1, 1]
+    def lathe(name, o, d, pr, mat, seg=20):
+        d = np.array(d, float); d /= np.linalg.norm(d); s = np.cross(d, (1, 0, 0)); s /= np.linalg.norm(s); u = np.cross(d, s)
+        return loft(name, [[o+d*t+max(r, .1)*(math.cos(w)*s+math.sin(w)*u) for w in np.linspace(0, TAU, seg, endpoint=False)] for r, t in pr], mat, 'Trim')
+    with part('Power antenna', 'Audio', 'estimated', 40, 'Nut on the fender', out=(0, 0, 1)):
+        lathe('antenna base', c, n, [(.1,-1.5),(15,-1.5),(15,1.5),(13.5,4.5),(10,7),(6,8),(.1,8)], BLACK)
+        lathe('antenna mast', c+n*6, (0, 0, 1), [(.1,0),(4.2,0),(4.2,12),(3.3,13),(3.3,16),(4.6,17.5),(4.6,21),(3.2,22.5),(.1,22.5)], GLOSSBLK, 14)
 def lathe_z(name, c, pr, mat, group='Trim', seg=20, mirror=False):
     R = np.array([[(c[0]+r*math.cos(t), c[1]+r*math.sin(t), c[2]+d) for r, d in pr] for t in np.linspace(0, TAU, seg, endpoint=False)]); n, m = R.shape[:2]; return mesh(name, R.reshape(-1, 3), [(i*m+j, i*m+j+1, ((i+1) % n)*m+j+1, ((i+1) % n)*m+j) for i in range(n) for j in range(m-1)], mat, group, 30, mirror, True)
 # ================================================================ tail
