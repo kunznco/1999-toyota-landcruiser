@@ -433,4 +433,5 @@ def driveline():
     with part('Rear bumper reinforcement', 'Rear body', 'estimated', 30, '6 bolts', out=(1, 0, 0)): loft('rb', [[(x-22,y,642),(x+22,y,642),(x+22,y,662),(x-22,y,662)] for y in np.linspace(-640, 640, 21) for x in [3896-30*(abs(y)/640)**2]], STEEL, G); box('stay', (3780,566,624), (3876,628,662), BLACK, G, 4, True)
     with part('Tow hitch receiver','Rear body','estimated',65,out=(0,0,-1)):
         lc_mounts.receiver()
+    if Y99: lc_mounts.towing_hooks()      # 1999: the emergency towing hooks of the owner's manual
 SECTIONS = [frame, susp, seats, driveline]
