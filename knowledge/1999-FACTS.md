@@ -300,7 +300,7 @@ The tank holds 96 L (25.4 gal). Toyota asks for 91 octane, and allows 87 octane 
 - **Replace the fuel filter.** Fuel filter: 23300-50090.
 - **Remove the injectors.** Injector: 23209-50040.
 
-Not in this manual yet: Replace the fuel pump; Find a leak in the vapor system.
+Not in this manual yet: Replace the fuel pump.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 charcoal canister](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-vapor_canister.html) · [Toyota dealer parts catalog, 1999 fuel pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_pump.html) · [Toyota dealer parts catalog, fuel filter 23300-50090](https://www.toyotapartsdeal.com/oem-1998-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel filter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel injector](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_injector.html) · [IH8MUD, fuel filter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/how-to-fuel-filter-100-series.965608/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 

@@ -460,12 +460,10 @@
     "Change the coolant": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant mixed with water: 50 % coolant, and never more than 70 %. Every 30,000 miles or 24 months.",
     "Replace the thermostat": "Thermostat: 90916-03100. Refill with Toyota Long Life Coolant."
    },
+   "done": true,
    "hold": [
     "Replace the water pump"
-   ],
-   "say": {
-    "Warm": "The thermostat opens when the coolant is warm. Its second valve restricts the bypass. The drawing shows the open position. Hot coolant reaches the radiator at the top and returns to the inlet from the bottom."
-   }
+   ]
   },
   "fue": {
    "note": "The tank holds 96 L (25.4 gal). Toyota asks for 91 octane, and allows 87 octane for a short time if there is no premium.",
@@ -510,13 +508,14 @@
     "Replace the fuel filter": "Fuel filter: 23300-50090.",
     "Remove the injectors": "Injector: 23209-50040."
    },
+   "done": true,
    "hold": [
-    "Replace the fuel pump",
-    "Find a leak in the vapor system"
+    "Replace the fuel pump"
    ],
-   "drop": [
-    "Leak monitor after shutdown",
-    "There is a brief hum several hours after parking"
+   "keep": [
+    "19 mm",
+    "14 mm",
+    "10 mm"
    ]
   },
   "str": {
