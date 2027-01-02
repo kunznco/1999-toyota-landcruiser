@@ -123,12 +123,12 @@ VW.trn = plain({
     'It slips, or waits before it moves': ['Look at the fluid level first. The owner of a 1999 truck had a wait of 2 to 3 seconds at each shift with low fluid. More fluid made it better.', 'If the level is right, stop driving and read the trouble codes. Do not press the gas pedal harder to make the truck move.']
   },
   CODE: {
-    P0750: 'Fault of shift solenoid S1 (A). Look at the fluid level, then have the solenoid and the valve body tested.',
-    P0753: 'Electrical fault in the circuit of shift solenoid S1 (A). Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.',
-    P0755: 'Fault of shift solenoid S2 (B). A source for the A340F from 2000 on lists this code. No report for an A343F is on hand. Look at the fluid level, then have the solenoid and the valve body tested.',
-    P0758: 'Electrical fault in the circuit of shift solenoid S2 (B). Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.',
-    P0770: 'Fault of the lock-up solenoid SL (E). The lock-up clutch in the torque converter can stay open or closed. An owner of a 2000 Land Cruiser reports this code on a truck that shifts normally. Another owner says that the book for the 2000 does not list it.',
-    P0773: 'Electrical fault in the circuit of the lock-up solenoid SL (E). Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.'
+    P0750: 'Fault of shift solenoid A. In the A340 family this is S1. Look at the fluid level, then have the solenoid and the valve body tested.',
+    P0753: 'Electrical fault of shift solenoid A. In the A340 family this is S1. Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.',
+    P0755: 'Fault of shift solenoid B. In the A340 family this is S2. A source for the A340F from 2000 on lists this code. No report for an A343F is on hand. Look at the fluid level, then have the solenoid and the valve body tested.',
+    P0758: 'Electrical fault of shift solenoid B. In the A340 family this is S2. Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.',
+    P0770: 'Fault of shift solenoid E. In the A340 family this is SL, the lock-up solenoid. The lock-up clutch in the torque converter can stay open or closed. An owner of a 2000 Land Cruiser reports this code on a truck that shifts normally. Another owner says that the book for the 2000 does not list it.',
+    P0773: 'Electrical fault of shift solenoid E. In the A340 family this is SL, the lock-up solenoid. Look at the plug on the transmission and its wires first. An owner of a 2000 Land Cruiser got this code after the installation of a transmission from a 1998.'
   },
   src: `<section><details><summary>Sources and limits</summary>
 <p><b>Positions, buttons, warning lights and fluid.</b> ${alink(OM99, 'Toyota 1999 Land Cruiser owner\u2019s manual, OM60850U')}, pages 97, 98, 100 to 104, 199 and 243. The times for the fluid come from Toyota\u2019s 1999 scheduled maintenance guide.</p>

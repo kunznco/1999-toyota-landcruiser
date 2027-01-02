@@ -116,7 +116,7 @@ function fuseInit(){
   $('fuseClose').onclick=()=>$('fuseDialog').close();
   $('fuseAll').onclick=()=>f99Open(+$('fuseList').value);
   $('fuseGridNote').textContent=F99.grid;$('fuseNote').textContent=F99.model;
-  $('fuseSrc').replaceChildren(F99.lid,fitSources(F99.src));
+  $('fuseSrc').replaceChildren(F99.lid,factSources(F99.src));
   const n=Number(new URLSearchParams(window.location.search).get('fuse'));
   if(n&&F99.list[n-1])fuseOpen(n);
 }

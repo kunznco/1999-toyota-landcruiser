@@ -9,7 +9,7 @@ window.RES = {done: false, err: [], n: {}}; (async () => {
       c('items'); if (!it.t || !['do', 'look'].includes(it.kind)) bad('item '+JSON.stringify(it));
       for (const u of ['n', 'h']) if (!Number.isInteger(it[u]) || it[u] < 0 || it[u] % 2500) bad(it.t+' miles '+u); if (!it.n && !it.h) bad(it.t+' is never due');
       if (it.n && it.n % 7500) bad(it.t+' is not on a normal stop'); if (it.job && !it.sys) bad(it.t+' has a repair and no system');
-      if (it.sys && !T.VW[it.sys]) bad(it.t+' unknown system '+it.sys); if (it.job && !(T.VW[it.sys] || {J: {}}).J[it.job]) bad(it.t+' unknown repair '+it.job);
+      if (it.sys && !T.VW[it.sys]) bad(it.t+' unknown system '+it.sys); if (it.job && !(T.VW[it.sys] || {J: {}}).J[it.job] && !(T.Y99.systems[it.sys].hold || []).includes(it.job)) bad(it.t+' unknown repair '+it.job);
     }
     for (const s of S.sources) if (!s[0] || (s[1] && !/^https:\/\//.test(s[1]))) bad('source '+s);
     // the stops of Toyota's guide

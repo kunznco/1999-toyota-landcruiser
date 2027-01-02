@@ -1031,7 +1031,7 @@ const inspectionViews = {
     p=>/^(Rear differential (?!carrier|filler|drain)|Rear axle shaft)/.test(p.d.part),
     'Housing and carrier hidden. Gear profiles are for service orientation.'],
   trans: ['A750F transmission', [1110,1090,430], [626,0,613], 38, atService,
-    'Left side. The refill plug sits behind the selector, below the linkage. Transmission and harness isolated.'],
+    'Left side. The case, the oil pan and the plugs in the model do not have the shape of this transmission yet.'],
   atcover: ['Converter access cover', [-118,107,287], [226,0,490], 37,
     p=>/^(Flywheel housing under cover|Cylinder block|No\.1 oil pan|Automatic transmission|Drive plate and ring gear|Torque converter)/.test(p.d.part),
     'Looking rearward and up behind the oil pan. The one-bolt cover opens the lower bellhousing for access to each converter bolt.'],

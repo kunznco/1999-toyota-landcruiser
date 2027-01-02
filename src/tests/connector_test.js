@@ -1,6 +1,7 @@
 // Run after the model loads in the _t.html test build.
 (() => {
   const {PIN,pinLinks,plugUnits,partPins,pinOpen,WIR,WU,parts}=window.T;
+  if(!Object.keys(PIN).length){console.log('Connectors: the page has none until there is a 1999 wiring book');return;}
   const $=key=>document.getElementById(key);
   function check(v,...a){if(!v)throw new Error('Connector test failed '+a.join(' '));}
   const set=(text)=>{const input=$('pinFilter');input.value=text;input.oninput();};
