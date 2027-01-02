@@ -1547,6 +1547,56 @@
    "names": [
     "Tow hitch receiver"
    ]
+  },
+  {
+   "k": "roofconsole",
+   "fit": "differs",
+   "note": "Two personal lights, each with a small switch at its outer end (owner's manual, page 85). The two switches of the moon roof are between them (page 28). The lid in front closes a box for your own garage door opener, and a cover in the lid closes the hole for its button (pages 141 to 144). The sizes are estimates from photos of a 1998 truck, which has the same console. The switches of the moon roof show no words here, because no source in hand shows them.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Overhead console",
+    "Front personal lamp",
+    "Moon roof switch"
+   ]
+  },
+  {
+   "k": "innermirror",
+   "fit": "differs",
+   "note": "A plain mirror. The lever at its lower edge sets it for day or for night (owner's manual, page 79). It has no wire. The shape and the sizes are estimates from the drawing in the owner's manual and from photos of a 1998 truck, which has the same mirror.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Inner rear view mirror"
+   ]
+  },
+  {
+   "k": "homelink",
+   "fit": "absent",
+   "note": "The 1999 owner's manual names no built-in garage door opener. The roof console has a box for your own opener (pages 141 to 144).",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Overhead junction block"
+   ]
   }
  ],
  "fuses": {
