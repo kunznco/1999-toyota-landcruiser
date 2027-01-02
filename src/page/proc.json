@@ -1419,223 +1419,32 @@
  },
  "trn": {
   "Look at the fluid level": [
-   "B",
-   "RM0010U · A750F level and fill. B exception for final closure",
-   "With the truck secured and level, use Toyota Genuine ATF WS. Read the A/T OIL TEMP warning lamp in detection mode or confirm A/T OIL TEMP 1 with the Toyota tester in that mode. Check at idle in P, 36 to 46 °C. Verify the refill plug closure before starting.",
+   "D",
+   "Owner reports for 1998 and 1999 trucks",
+   "",
    {
-    "docs": [
-     "RM0000013BU004X",
-     "RM000001F8V000X",
-     "RM0000013CL002X",
-     "RM000000U9U009X",
-     "OM60B63U",
-     "T-SB-0129-08",
-     "AT05-fill",
-     "MUD-AT06",
-     "MUD-A750",
-     "AT-plug",
-     "AT-pan",
-     "AT-adapter"
-    ],
-    "checks": "Replaced 2004 service amounts and the D-lamp test. Checked 2006 limits against the 2008 bulletin. Corrected the quart conversion and identified the WS plug O-ring. The pan plate confirms both bottom plugs at 20 N·m. Toyota’s 2006 fluid article ends at step 6(c)(7). The final refill plug torque and closing sequence come from RM1071U AT-3-3 and the 2005 instructions. Confirm this B item against current Toyota information for the VIN before loosening a plug.",
+    "docs": [],
+    "checks": "Text written for a 1999 US truck. Nobody compared the steps with RM661U.",
     "safety": [
-     "shop",
-     "jack",
-     "run",
-     "power"
-    ],
-    "section": "RM0000013BU004X steps 1 to 6 and T-SB-0129-08, Land Cruiser 2UZ-FE row, supersede older temperature data. OM60B63U p. 342 gives a drain reference. Toyota’s 2006 fluid article ends at step 6(c)(7). The final refill plug torque and closing sequence come from RM1071U AT-3-3 and the 2005 instructions. Confirm this B item against current Toyota information for the VIN before loosening a plug. Use the forum for access photos only."
-   }
-  ],
-  "Replace the oil strainer and clean the pan": [
-   "A",
-   "RM0010U · A750F oil pan and strainer",
-   "Catch the fluid still in the pan and strainer after draining. Keep lint and grit out. Prepare the A750F level check and verify the separate refill plug closure before starting.",
-   {
-    "docs": [
-     "RM0000013CL002X",
-     "RM0000013CM003X",
-     "RM0000013CK003X",
-     "RM0000013F0002X",
-     "RM000000U9U009X",
-     "RM0000018UQ000X",
-     "RM0000013BU004X",
-     "T-SB-0129-08",
-     "AT-pan"
-    ],
-    "checks": "Verified drain torque, 20 pan bolts, four magnets and their layout, four strainer bolts, new gasket, O-ring lubrication, initialization and refill. Replaced the earlier 1.3 L instruction.",
-    "safety": [
-     "jack",
-     "battery",
      "run"
-    ],
-    "section": "Removal 1 to 4, installation 3 to 8 and unit reassembly 48 to 50. Use the separate level check, including its B exception for the refill plug.",
-    "related": [
-     [
-      "trn",
-      "Look at the fluid level"
-     ]
     ]
    }
   ],
-  "Replace a solenoid": [
-   "A",
-   "RM0010U · A750F valve body and shift solenoids",
-   "Workshop bench work. Follow the 2006 valve-body removal route. Map the clamp bolts before removal. Two Toyota pages reverse their length key. S1 uses 6.4 N·m and S2 uses 10 N·m.",
+  "Drain and refill the fluid": [
+   "D",
+   "Owner reports for 1998 and 1999 trucks",
+   "",
    {
-    "docs": [
-     "RM000000U9U009X",
-     "RM000000W7100FX",
-     "RM0000013CL002X",
-     "RM0000013CM003X",
-     "RM0000013CN003X",
-     "RM0000013CO003X",
-     "RM0000013CK003X",
-     "RM0000013FF003X",
-     "RM0000013FH003X",
-     "RM0000013F0002X",
-     "RM0000013BZ003X",
-     "RM000001EUH000X",
-     "RM0000018UQ000X",
-     "RM0000013BU004X",
-     "T-SB-0129-08"
-    ],
-    "checks": "Removed the unsupported in-place shortcut. Cross-checked both disassembly routes, new seals, lock pins, manual valve engagement, fastener maps and torques. The A/B labels on the 19-bolt diagrams switch with the captions. The temperature clamp conflict remains.",
-    "safety": [
-     "shop",
-     "battery",
-     "jack",
-     "power",
-     "run"
-    ],
-    "section": "Use RM0000013CO003X and RM0000013FH003X for S1. The individual row at the end of RM000001EUH000X agrees, despite a different grouped row. For the temperature leads use the valve body installation and unit reassembly drawings together. If positions were lost or lengths disagree, stop for current VIN-specific guidance. The linked level check has a B exception for closure.",
-    "related": [
-     [
-      "trn",
-      "Replace the oil strainer and clean the pan"
-     ],
-     [
-      "trn",
-      "Look at the fluid level"
-     ]
-    ]
-   }
-  ],
-  "Replace a speed sensor": [
-   "A",
-   "RM0010U · NT and SP2 speed sensors",
-   "Identify NT and SP2 before testing. The gear-driven speedometer sender on the transfer is a different part.",
-   {
-    "docs": [
-     "RM0000013BX002X",
-     "RM0000013BY002X",
-     "RM0000013BW002X",
-     "RM0000013BV002X",
-     "RM0000018N9003X",
-     "RM0000012TD004X",
-     "RM000000W7400FX",
-     "RM0000018CX000X",
-     "RM0000018CZ000X",
-     "RM000001EZC000X",
-     "RM000000W7E00IX"
-    ],
-    "checks": "Checked IDs, resistance, sensor locations and O-rings. NT and SP2 use 5.4 N·m each. The speedometer and transfer procedures disagree on the separate V2 fastener. Verified SPD (NT) and SPD (SP2) against Data List step 1(g). The ECM terminal table applies to circuit checks.",
+    "docs": [],
+    "checks": "Text written for a 1999 US truck. Nobody compared the steps with RM661U.",
     "safety": [
      "jack",
-     "power",
      "run"
     ],
-    "section": "Use the speed sensor plate with step 2 of removal and installation. Step 1 describes the separate gear-driven speedometer sender. Follow P0717 or P0722 for the affected circuit. For V2 stop and confirm current Toyota guidance for this VIN. Compare RM0000013BV002X step 1(d) at 16 N·m with RM0000018CZ000X step 27 at 11 N·m. Compare the live fields in RM000000W7E00IX step 1(g) with the applicable DTC article.",
     "related": [
      [
       "trn",
       "Look at the fluid level"
-     ]
-    ]
-   }
-  ],
-  "Review a shop stall test": [
-   "A",
-   "RM0010U · Workshop stall-test review. Conflicting published limits",
-   "Do not attempt a stall test from this walkthrough. The 2006 test page and service table disagree. The truck can surge forward or backward and the transmission can overheat. Use a qualified shop with current Toyota instructions.",
-   {
-    "docs": [
-     "RM000000W7A00FX",
-     "RM000001EUG000X",
-     "RM000000W7B00FX",
-     "RM000000W6Z00FX",
-     "RM000000W7300GX",
-     "RM0000013F2002X",
-     "RM000000U9U009X"
-    ],
-    "checks": "Removed the old full-throttle D and R drill. The test chapter and service table conflict on RPM and range. The test page contradicts itself on temperature and cites an F4 absent from the 2006 clutch list.",
-    "safety": [
-     "shop",
-     "run"
-    ],
-    "section": "Compare RM000000W7A00FX step 1 with RM000001EUG000X and NCF275U p. 89. Separate hydraulic tests in RM000000W7B00FX do not define the stall-speed procedure."
-   }
-  ],
-  "Remove the transmission": [
-   "A",
-   "RM0010U · Transmission and transfer removal and installation",
-   "Workshop lift and rated transmission jack required. Confirm the transfer rod nut torque before teardown. Secure the engine and assembly before unloading any mount. Keep the converter seated during removal and check both clearances before joining the transmission to the engine.",
-   {
-    "docs": [
-     "RM0000018ZC000X",
-     "RM0000018ZD000X",
-     "RM0000018ZB000X",
-     "RM0000013F2002X",
-     "RM000001EUH000X",
-     "RM000000U9U009X",
-     "RM0000018CW000X",
-     "RM0000018CU000X",
-     "RM0000018CV000X",
-     "RM000001EZC000X",
-     "RM0000018CR000X",
-     "RM0000018HG000X",
-     "RM000001ATW001X",
-     "RM000001ATU001X",
-     "RM000001BL2000X",
-     "RM000001BKZ000X",
-     "RM000000W6S003X",
-     "RM000000W6P003X",
-     "RM000001A4O000X",
-     "RM0000018YE000X",
-     "RM0000018YC000X",
-     "RM0000018QS000X",
-     "RM0000018QQ000X",
-     "RM000001AMB000X",
-     "RM000001AMC000X",
-     "RM0000018UQ000X",
-     "RM000000W7F00EX",
-     "RM000000W7900FX",
-     "RM0000013BU004X",
-     "T-SB-0129-08",
-     "RM000000W6V003X",
-     "RM000000W6T003X",
-     "EPC-3502",
-     "RM0000013F0002X",
-     "EPC-3514",
-     "Toyota90407"
-    ],
-    "checks": "Rebuilt in factory order. Added cooling and exhaust dependencies, support points, harness and breather counts, transfer oil, seal, converter checks, distinct bolt groups, unions, mount, initialization and road checks. The 2006 A750F chapter and the HF2A lever drawing disagree on the rod end nut. Hold for VIN confirmation. The converter setting bolts share one length. Toyota specifies the first one as green in A750F and black in the engine article. Catalog 32101A lists both finishes for 90119-09026. Verify by VIN. Leave the eight crank bolts in place until the conflicting settings are resolved. Cooler line nuts, retaining clamp and threaded elbows have three different tightening instructions. Keep both elbows in the case during tube service.",
-    "safety": [
-     "shop",
-     "jack",
-     "battery",
-     "cool",
-     "run"
-    ],
-    "section": "Follow RM0000018ZD000X steps 1 to 21 and RM0000018ZB000X steps 1 to 24. For the shield use installation step 7 and plate 2. HF2A removal gives 28 N·m. For the engine covers use step 24. The plate gives 29 N·m. Both values round to 21 ft·lbf. For the reservoir use the dedicated fan installation step 3. The linked ATF check has a B exception for closure. Compare the single cover bolt and six setting bolts in A750F steps 13 and 10 with engine steps 29 to 30. Engine step 28 shows the spacer order. Transmission inspection step 2 gives a different crank bolt procedure. See assembly removal step 14, installation step 9 and unit reassembly step 56 for the distinct elbow joint.",
-    "related": [
-     [
-      "trn",
-      "Look at the fluid level"
-     ],
-     [
-      "drv",
-      "Remove a propeller shaft"
      ]
     ]
    }

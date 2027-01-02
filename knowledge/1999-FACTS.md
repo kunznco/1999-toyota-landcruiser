@@ -338,11 +338,14 @@ Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb
 
 ### Automatic transmission
 
-A 4-speed automatic, which owner guides name A343F, with a second start mode. The fluid is ATF D-II or Dexron III, and a drain and refill takes up to 3.5 L (3.7 qt). Owners report a dipstick at the rear of the engine bay, on the driver's side. The gear diagram and the repairs for this transmission are not in this manual yet.
+A 4-speed automatic, which owner guides name A343F, with a second start mode. The fluid is ATF D-II or Dexron III, and a drain and refill takes up to 3.5 L (3.7 qt). Owners report a dipstick at the rear of the engine bay, on the driver's side. The gear chart comes from sources for the A340 family, because no source on hand gives one for the A343F.
 
-Not in this manual yet: Look at the fluid level; Replace the oil strainer and clean the pan; Replace a solenoid; Replace a speed sensor; Review a shop stall test; Remove the transmission.
+- **Look at the fluid level.** ATF D-II or Dexron III. The 1999 owner's manual does not describe this check, so the steps come from owners of 1998 and 1999 trucks.
+- **Drain and refill the fluid.** ATF D-II or Dexron III, up to 3.5 L (3.7 qt). The steps come from owners of 1998 and 1999 trucks.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Not in this manual yet: Replace the oil strainer and clean the pan; Replace a solenoid; Replace a speed sensor; Review a shop stall test; Remove the transmission.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://sleeoffroad.com/tech-zone/100-series-newbie-guide/) · [GearBoxList, gear ratios of the A343F](https://gearboxlist.com/toyota/a343f/) · [Sonnax booklet A340-LATE-ZIP, page 3, for the A340E and A340F from 2000 on](https://d2q1ebiag300ih.cloudfront.net/uploads/part/instructions/2764/A340-LATE-ZIP-IN.pdf) · [US patent 4,782,724, table 1 (names no model)](https://patents.google.com/patent/US4782724A/en) · [US patent 4,393,467, table 2 (names no model)](https://patents.google.com/patent/US4393467A/en) · [IH8MUD, fluid level check on a 1999 (owner report)](https://forum.ih8mud.com/threads/check-transmission-fluid-level-while-idling-or-not.523905/) · [IH8MUD, overdrive and fluid level on a 1999 (owner report)](https://forum.ih8mud.com/threads/overdrive-transmission-issues.1254496/) · [IH8MUD, dipstick and drain plug on a 1998 (owner report)](https://forum.ih8mud.com/threads/1998-transmission-question.886685/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### 4WD, shafts and axles
 
