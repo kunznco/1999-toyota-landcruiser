@@ -4,31 +4,28 @@ function sheetRows() {
   const at = ji, rows = job.map((s, i) => {
     step(i);
     const f = [...$('jf').querySelectorAll('li')].map(li => { const b = li.querySelector('b'), sm = li.querySelector('small'); return [b.textContent, b.parentNode.textContent.slice(b.textContent.length).trim(), sm ? sm.textContent.trim() : '']; });
-    return {t: $('jt').textContent, f, none: [...$('jf').querySelectorAll('p')].map(e => e.textContent).find(t => t.startsWith('No fastener details')) || '', doc: ($('jo').querySelector('.stepdoc') || {}).textContent || ''};
+    return {t: $('jt').textContent, f, none: [...$('jf').querySelectorAll('p')].map(e => e.textContent).find(t => t.startsWith('No fastener details')) || ''};
   });
   step(at); return rows;
 }
 function sheetOpen() {
   if (!job) return;
-  const D = VW[SY], [grade, label, note, data = {}] = (PROC[SY] || {})[jobN] || [], f = fitOf(SY, jobN), F = FIT[f.fit] || FIT.check, side = $('jc').options.length > 1 ? ', '+$('jc').selectedOptions[0].textContent.toLowerCase() : '';
+  const D = VW[SY], data = ((PROC[SY] || {})[jobN] || [])[3] || {}, fact = jobFact(SY, jobN) || Y99.systems[SY].note, side = $('jc').options.length > 1 ? ', '+$('jc').selectedOptions[0].textContent.toLowerCase() : '';
   const rows = sheetRows(), warn = (D.jobWarn || {})[jobN] || D.warn || '', B = $('sheetb'), fit = MK('div', '', 'box'), ol = MK('ol', '', 'steps'), all = new Map(), kids = [];
-  fit.append(MK('b', F[0]), MK('p', f.note || fitOf(SY).note || Y99.edition.unchecked));
+  fit.append(MK('p', fact));
   rows.forEach(r => {
     const li = MK('li'), d = MK('div'); d.append(MK('p', r.t));
     if (r.f.length) { const u = MK('ul'); u.append(...r.f.map(([n, t, s]) => { const x = MK('li'); x.append(MK('b', n), ' '+t); if (s) x.append(' ', MK('small', s)); all.set(n+'|'+t, [n, t]); return x; })); d.append(u); }
-    if (r.none) d.append(MK('p', r.none, 'soft')); if (r.doc) d.append(MK('p', r.doc, 'doc'));
+    if (r.none) d.append(MK('p', r.none, 'soft'));
     li.append(d, MK('span', '', 'tick')); ol.append(li);
   });
   kids.push(MK('p', '1999 Land Cruiser 100 · '+D.n, 'soft'), MK('h1', jobN+side), fit);
   if (warn) kids.push(MK('p', warn, 'warn'));
-  if (note) kids.push(MK('p', note));
   kids.push(MK('h2', `Steps (${rows.length})`), ol);
   if (all.size) { const t = MK('table'), hd = MK('tr'); hd.append(MK('th', 'Fastener'), MK('th', 'Value on file')); t.append(hd, ...[...all.values()].map(([n, v]) => { const r = MK('tr'); r.append(MK('td', n), MK('td', v)); return r; })); kids.push(MK('h2', 'Fasteners in this repair'), t); }
   const safe = (data.safety || []).map(k => safetyNotes[k]).filter(Boolean);
   if (safe.length) kids.push(MK('h2', 'Precautions'), ...safe.flatMap(([h, t]) => [MK('h3', h), MK('p', t)]));
-  kids.push(MK('h2', 'Where this comes from'));
-  if (grade) kids.push(MK('p', trustName([grade])+'. '+(label || '')));
-  kids.push(MK('p', 'The steps and the values are for the 2006 US Land Cruiser, from the Toyota repair manual RM0010U. A number that starts with RM is an article of that manual. Before you work on a 1999 truck, compare each step and each torque with the Toyota repair manual for 1999 (RM661U).'), MK('p', 'From '+location.host+location.pathname, 'soft'));
+  kids.push(MK('h2', 'Before you start'), MK('p', E99.warn), MK('p', E99.blank), MK('p', 'From '+location.host+location.pathname, 'soft'));
   B.replaceChildren(...kids); sheetY = scrollY; document.documentElement.classList.add('sheet'); $('sheet').hidden = false; scrollTo(0, 0); $('sheetx').focus({preventScroll: true});
 }
 let sheetY = 0;

@@ -1,0 +1,1251 @@
+# Facts of a 1999 truck
+
+These facts are for a stock 1999 US Land Cruiser (UZJ100). Each group has its sources.
+
+> **Warning:** Nobody compared the repair steps with the 1999 repair manual (RM661U) yet. Read the same job there before you work on the truck.
+
+This file is made from `src/page/y1999.json`. Change the data there, then run `python3 -X utf8 src/knowledge/y1999_md.py`.
+
+## A 1999 at a glance
+
+| Item | 1999 US truck | Note |
+|---|---|---|
+| Truck | US Land Cruiser 100, UZJ100. The VIN starts with JT3HT05J, and its 10th character is X for 1999. | NHTSA VIN decoder |
+| Engine | 4.7 L 2UZ-FE V8. 230 hp at 4,800 rpm, 320 lb-ft at 3,400 rpm. | Sources print the torque speed as 3,200, 3,400 or 3,600 rpm, and most say 3,400. |
+| Throttle | Electronic throttle control. Owners report a cable from the pedal to a sensor at the throttle body. | The owner's manual names the electronic throttle and its THROTTLE 15 A fuse. |
+| Transmission | 4-speed automatic with a second start mode. Fluid: ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt). | Owner guides name it A343F. Owners report a dipstick on it. |
+| 4WD | Full-time 4WD with a 2-speed transfer. Transfer oil: 1.3 L (1.4 qt) of 75W-90, GL-4 or GL-5. The dash button locks the center differential. |  |
+| Differentials | Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Gear oil GL-5. | A rear differential lock was a factory option. |
+| Suspension | Torsion bars in front, coil springs and a solid axle at the rear. |  |
+| Brakes | Hydraulic booster with a pump and an accumulator, and ABS. Fluid: DOT 3. |  |
+| Steering | Power rack and pinion. Fluid: ATF Dexron II or III. Manual tilt wheel, or a power tilt and telescopic wheel. |  |
+| Wheels and tires | P275/70R16 on 16x8JJ wheels. 32 psi front and rear. Wheel nuts: 131 N·m (96.6 ft·lbf). |  |
+| Engine oil | 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without. SAE 5W-30. |  |
+| Coolant | 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant. Replace every 30,000 miles. |  |
+| Cooling fans | A fan on the engine, and an electric fan in front with its own fuse, CDS FAN 20 A. | The 3D model does not draw the electric fan. |
+| Spark plugs | Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in). |  |
+| Fuel | 96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance. |  |
+| Timing belt | Replace every 90,000 miles. | Toyota 1999 scheduled maintenance guide |
+| Air conditioning | Three dials with AUTO positions. Rear air conditioning was an option. R-134a: 39 oz with the rear system, 28 oz without. | The amounts come from an aftermarket guide. Use the amount on the label under your hood. |
+| Airbags | Driver and front passenger airbags, and seat belt pretensioners. |  |
+| Electrical | Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel. |  |
+| Toyota books | Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U. | The repair, wiring and features numbers come from book dealers' listings. |
+| Recalls | NHTSA lists no safety recall for the 1999 Land Cruiser. | Checked 2026-12-29. Search your own VIN, because the list can change. |
+
+## 1999 fuses
+
+A 1999 has its fuses in three places. This list gives the number, the name and the rating of each fuse, and what it feeds, from the 1999 owner's manual. The lid of each box has the map for your truck, and the lid comes first.
+
+### Engine compartment, small block
+
+On the driver's side of the engine compartment, next to the main block. It holds one small fuse and three large ones.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 1 | ALT-S | 7.5 A | Charging system |
+| 48 | MAIN | 100 A | No circuit on a US 1999 truck |
+| 49 | ALT | 140 A | The fuses J/B NO.2, MIR HTR, AM1 NO.1, ACC, CDS FAN, HTR and ABS NO.1 |
+| 50 | J/B NO.2 | 100 A | The fuses ECU-B, FR FOG, DEFOG, AHC-B, TAIL, STOP, DOME, POWER, OBD, RR A.C and RR HTR |
+
+### Engine compartment, main block
+
+On the driver's side of the engine compartment, under a lid. The spare fuses are in the lid. The relays sit in the middle of the block.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 2 | AM1 NO.2 | 20 A | Starting system, turn signals, hazard flashers, and the fuses CIGAR, ECU-IG, MIRR and SRS |
+| 3 | A.C | 20 A | Air conditioning |
+| 4 | POWER HTR | 10 A | No circuit on a US 1999 truck |
+| 5 | SEAT HTR | 15 A | Seat heaters |
+| 6 | FUEL HTR | 20 A | No circuit on a US 1999 truck |
+| 7 | MIR HTR | 15 A | Heaters of the outside mirrors |
+| 8 | HEAD CLNER | 20 A | No circuit on a US 1999 truck |
+| 9 | CDS FAN | 20 A | Electric cooling fan |
+| 10 | EFI or ECD | 20 A | Fuel injection, emission control, fuel pump |
+| 11 | HORN | 10 A | Horns |
+| 12 | THROTTLE | 15 A | Electronic throttle control |
+| 13 | RADIO | 20 A | Audio system |
+| 14 | HAZ-TRN | 15 A | Hazard flashers, turn signals |
+| 15 | AM2 | 30 A | Starting system, fuel injection, and the fuse IGN |
+| 16 | ECU-B1 | 10 A | Door locks, power windows, rear wiper and washer, illuminated entry, remote control, power mirrors, gauges, air conditioning, automatic lights, theft deterrent |
+| 17 | HEAD (LH-UPR) | 20 A | Left headlight, high beam |
+| 18 | HEAD (RH-UPR) | 20 A | Right headlight, high beam |
+| 19 | HEAD (LH-LWR) | 10 A | Left headlight, low beam, and the front fog lights |
+| 20 | HEAD (RH-LWR) | 10 A | Right headlight, low beam |
+| 42 | ABS NO.1 | 40 A | ABS |
+| 43 | AHC | 50 A | No circuit on a US 1999 truck |
+| 44 | ACC | 50 A | The fuse PWR OUTLET |
+| 45 | ABS NO.2 | 40 A | ABS |
+| 46 | STARTER | 30 A | Starting system |
+| 51 | AM1 NO.1 | 80 A | Charging system, and the fuses AM1 NO.2, GAUGE, WIPER, DIFF, A.C and SEAT HTR |
+| 52 | HTR | 60 A | Air conditioning |
+| 53 | GLOW | 80 A | No circuit on a US 1999 truck |
+
+### Left kick panel
+
+Inside the truck, low on the driver's side by the door, behind a cover.
+
+| No. | Fuse | Rating | What it feeds |
+|---|---|---|---|
+| 21 | MIRR | 10 A | Power mirrors |
+| 22 | SRS | 15 A | Airbags, seat belt pretensioners |
+| 23 | CIGAR | 15 A | Cigarette lighter, audio system, power antenna |
+| 24 | IGN | 10 A | Fuel injection, ABS, airbags, seat belt pretensioners, discharge warning light |
+| 25 | DOME | 10 A | Interior lights, personal lights |
+| 26 | AHC-IG | 20 A | No circuit on a US 1999 truck |
+| 27 | DIFF | 20 A | Rear differential lock |
+| 28 | GAUGE | 15 A | Gauges, warning lights and buzzer (not the discharge, open door and SRS lights), back-up lights, air conditioning, automatic transmission control, remote control, daytime running lights |
+| 29 | WIPER | 20 A | Windshield wipers and washer, rear wiper and washer |
+| 30 | I/UP | 7.5 A | Engine idle-up |
+| 31 | FR FOG | 15 A | Front fog lights |
+| 32 | STOP | 15 A | Stop lights, high mounted stop light |
+| 33 | RR A.C | 30 A | Air conditioning |
+| 34 | DEFOG | 20 A | Rear window defogger |
+| 35 | ECU-B | 15 A | Power tilt and telescopic steering, daytime running lights, theft deterrent |
+| 36 | TAIL | 15 A | Tail lights, license plate lights, parking lights, instrument panel lights |
+| 37 | AHC-B | 15 A | No circuit on a US 1999 truck |
+| 38 | OBD | 10 A | On-board diagnosis |
+| 39 | RR HTR | 10 A | Air conditioning |
+| 40 | ECU-IG | 15 A | ABS, shift lock, power seats, power antenna, power tilt and telescopic steering |
+| 41 | PWR OUTLET | 15 A | Power outlets |
+| 47 | POWER | 40 A | Door locks, power windows, moon roof, power seat, power tilt and telescopic steering |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 215 and 244 to 246](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+## 1999 specifications
+
+These values come from the 1999 owner's manual. A repair value, such as a torque inside the engine, needs the 1999 repair manual.
+
+### Bulbs
+
+| Item | 1999 US truck |
+|---|---|
+| Headlights, high beam | 9005 (HB3), 60 W |
+| Headlights, low beam | 9006 (HB4), 51 W |
+| Front fog lights | 9006 (HB4), 51 W |
+| Front turn signal and front side marker | 1157NA, 27/8 W, amber |
+| Parking lights | Wedge base, 5 W |
+| Rear turn signal | 7440, 21 W |
+| Stop and tail lights | 7443, 21/5 W |
+| Back-up lights | 7440, 21 W |
+| License plate lights | Wedge base, 5 W |
+| Interior lights | Double end, 8 W |
+| Personal lights | Single end 5 W, or double end 8 W, by type |
+| Glove box light | Wedge base, 1.4 W |
+| Door courtesy lights | Wedge base, 3 W |
+| Vanity lights | Double end, 1.5 W |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 233](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Tires and loads
+
+| Item | 1999 US truck |
+|---|---|
+| Tire pressure, normal driving | 220 kPa (32 psi) front and rear |
+| Tire pressure, trailer towing | 220 kPa (32 psi) front, 240 kPa (35 psi) rear |
+| Tire and wheel | P275/70R16 114S on 16 x 8JJ |
+| Wheel nuts | 131 N·m (96.6 ft·lbf) |
+| Occupants and luggage, most | 590 kg (1,300 lb), or 562 kg (1,240 lb) with the third seats |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 244](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Trailer towing
+
+| Item | 1999 US truck |
+|---|---|
+| Trailer with cargo, most | 2,948 kg (6,500 lb) |
+| Sway control device | Needed over 907 kg (2,000 lb) |
+| Truck, load and trailer together, most | 5,625 kg (12,400 lb) |
+| Tongue load, weight carrying hitch | 9 to 11 % of the trailer weight, at most 295 kg (650 lb) |
+| Tongue load, weight distributing hitch | 15 % of the trailer weight, at most 442 kg (975 lb) |
+| Other limits | The hitch maker's rating, and the GVWR and GAWR on the label of the truck |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 172 and 173](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Fluids and greases
+
+| Item | 1999 US truck |
+|---|---|
+| Engine oil | API SJ "Energy-Conserving" or ILSAC multigrade. 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without |
+| Engine oil viscosity | SAE 5W-30 preferred. 10W-30 above -18 °C (0 °F) |
+| Coolant | Toyota Long Life Coolant or an equal ethylene glycol coolant. 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater |
+| Automatic transmission | ATF D-II or Dexron III (Dexron II). Drain and refill: up to 3.5 L (3.7 qt) |
+| Transfer | Gear oil GL-4 or GL-5, SAE 75W-90. 1.3 L (1.4 qt) |
+| Front differential | Hypoid gear oil GL-5. 1.7 L (1.8 qt) |
+| Rear differential | Hypoid gear oil GL-5. 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock |
+| Differential oil viscosity | SAE 90 above -18 °C (0 °F). SAE 80W or 80W-90 below |
+| Limited slip differential | Hypoid gear oil for limited slip differentials, GL-5 |
+| Brake fluid | DOT 3 (SAE J1703 or FMVSS No. 116) |
+| Power steering fluid | ATF Dexron II or III |
+| Wheel bearings and propeller shafts | Lithium base wheel bearing grease, NLGI No. 2 |
+| Front drive shaft thrust bushings | Synthetic oil and lithium soap base chassis grease, NLGI No. 1 |
+| Fuel | Premium unleaded, 91 octane or higher. 87 octane for a short time if there is no premium. Tank: 96 L (25.4 gal) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 242 and 243](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Engine and battery
+
+| Item | 1999 US truck |
+|---|---|
+| Engine | 2UZ-FE, V8, 4,664 cm³ (284.5 cu in). Bore and stroke 94.0 x 84.0 mm |
+| Valve clearance, engine cold | Intake 0.15 to 0.25 mm (0.006 to 0.010 in). Exhaust 0.25 to 0.35 mm (0.010 to 0.014 in) |
+| Spark plugs | Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in) |
+| Battery, open voltage at 20 °C (68 °F) | 12.6 to 12.8 V fully charged. 12.2 to 12.4 V half charged. 11.8 to 12.0 V discharged. Measure 20 minutes after you take out the key, with all lights off |
+| Battery charging rate | 5 A at most |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 241 and 242](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Brakes and steering
+
+| Item | 1999 US truck |
+|---|---|
+| Brake pad wear limit | 1.0 mm (0.04 in) |
+| Lining wear limit | 1.0 mm (0.04 in) |
+| Brake pedal free play | 1 to 6 mm (0.04 to 0.24 in) |
+| Brake pedal clearance when pressed with 490 N (110 lbf), engine running | At least 116 mm (4.6 in) |
+| Parking brake lever | 4 to 6 clicks with a pull of 196 N (44 lbf) |
+| Steering wheel free play | Less than 40 mm (1.6 in) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 243](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+### Size
+
+| Item | 1999 US truck |
+|---|---|
+| Length | 4,890 mm (192.5 in) |
+| Width | 1,940 mm (76.4 in) |
+| Height, empty truck | 1,875 mm (73.8 in) |
+| Wheelbase | 2,850 mm (112.2 in) |
+| Front tread | 1,620 mm (63.8 in) |
+| Rear tread | 1,615 mm (63.6 in) |
+
+Source: [Toyota 1999 Land Cruiser owner's manual, OM60850U, page 241](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+## 1999 trouble codes
+
+A P0 code has the same meaning on each OBD-II vehicle. Look up the test steps in the 1999 repair manual.
+
+| Code | Meaning | Sources |
+|---|---|---|
+| P1120 | The circuit of the accelerator pedal sensor has a fault. An owner reports it on a 1999. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, P1125 and P1128 on a 1999 (owner report)](https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/) |
+| P1121 | The signal of the accelerator pedal sensor is out of range or not plausible. An owner reports it on a 1999. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, P1128 on a 1999 (owner report)](https://forum.ih8mud.com/threads/p1128-help-needed.1254174/) |
+| P1125 | The circuit of the throttle motor has a fault. An owner reports it on a 1999. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, P1125 and P1128 on a 1999 (owner report)](https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/) |
+| P1126 | The circuit of the magnetic clutch of the throttle has a fault. An owner reports it on a 1999 with limp mode. One shop database gives another meaning, a thermostat that stays open, so confirm the meaning first. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, limp mode on a 1999 (owner report)](https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/) · [iATN, P1126 on a 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/29/8528/item) |
+| P1128 | The throttle motor is locked. Three owners report it on a 1999. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, limp mode on a 1999 (owner report)](https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/) · [IH8MUD, P1125 and P1128 on a 1999 (owner report)](https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/) · [IH8MUD, P1128 on a 1999 (owner report)](https://forum.ih8mud.com/threads/p1128-help-needed.1254174/) |
+| P1129 | The electronic throttle system has a fault. An owner reports it on a 1999 with limp mode. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, limp mode on a 1999 (owner report)](https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/) |
+| P1300 | The circuit of igniter No. 1 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, igniter codes on a 1999 LX 470 (owner report)](https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/) |
+| P1305 | The circuit of igniter No. 2 has a fault. The list does not say which cylinder that is. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) |
+| P1310 | The circuit of igniter No. 3 has a fault. The list does not say which cylinder that is. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) |
+| P1315 | The circuit of igniter No. 4 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, igniter codes on a 1999 LX 470 (owner report)](https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/) |
+| P1320 | The circuit of igniter No. 5 has a fault. The list does not say which cylinder that is. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) |
+| P1325 | The circuit of igniter No. 6 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, igniter codes on a 1999 LX 470 (owner report)](https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/) |
+| P1330 | The circuit of igniter No. 7 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) · [IH8MUD, igniter codes on a 1999 LX 470 (owner report)](https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/) |
+| P1340 | The circuit of igniter No. 8 has a fault. The list does not say which cylinder that is. | [IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser](https://forum.ih8mud.com/threads/200-series-error-codes.259012/) |
+
+This meaning comes from owner reports and general Toyota code lists. Look up the test steps in the 1999 repair manual.
+
+- **C1252.** A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code. Sources: [iATN, loss of brakes on a 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/1858/item)
+- **C1256.** A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code. Sources: [iATN, loss of brakes on a 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/1858/item)
+- **C1282.** A shop reports this code on a truck built in January 1999. Sources: [iATN, 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/920/item)
+- **C1283.** A shop reports this code on a truck built in January 1999. Sources: [iATN, 1999 Land Cruiser (shop report)](https://www.iatn.net/techhelp/27/920/item)
+
+## System by system
+
+### Suspension view
+
+Torsion bars carry the front, and coil springs carry the solid rear axle. Each wheel has a plain shock absorber. The truck has one fixed height.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 shock absorbers](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-shock_absorber.html)
+
+### Brakes
+
+A hydraulic booster with a pump and an accumulator gives the brake force, and ABS keeps the wheels from locking. The fluid is DOT 3. Owners report one brake line to the rear axle and five brake hoses.
+
+- **Replace the front pads.** Front pads: 04465-60220. Replace them at 1.0 mm (0.04 in) or less.
+- **Replace the rear pads.** Rear pads: 04466-60070. Replace them at 1.0 mm (0.04 in) or less.
+- **Adjust the parking brake.** The lever moves 4 to 6 clicks with a pull of 196 N (44 lbf).
+- **Release the stored pressure.** Ignition off, then press the pedal more than 40 times.
+
+Not in this manual yet: Bleed the brakes.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2000 Land Cruiser owner's manual, OM60866U](https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf) · [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/) · [Toyota dealer parts catalog, 1999 brake pads](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_pad_set.html) · [Toyota dealer parts catalog, 1999 brake booster and master cylinder](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_master_cylinder.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Power steering
+
+Power rack and pinion, with ATF Dexron II or III. The steering wheel has a manual tilt, or a power tilt and telescopic column. Toyota issued a correction to the repair manual for the 1999 power steering gear: bulletin 5167B.
+
+- **Bleed the system.** Fluid: ATF Dexron II or III.
+- **Replace a tie rod end.** Tie rod ends: 45046-69195 and 45047-69100.
+- **Replace the pump.** Pump: 44320-60310. Fluid: ATF Dexron II or III.
+- **Remove the steering gear.** Steering gear: 44250-60050. Ask a dealer for bulletin 5167B, which corrects the 1999 repair manual for this gear.
+- **Center the steering wheel.** Steering wheel free play: less than 40 mm (1.6 in).
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 steering rack](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-rack_and_pinion.html) · [Toyota dealer parts catalog, 1999 power steering pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-power_steering_pump.html) · [Toyota dealer parts catalog, 1999 tie rod ends](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-tie_rod_end.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Cooling
+
+The system holds 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater, of Toyota Long Life Coolant. Toyota asks for new coolant every 30,000 miles. There are two fans: one on the engine, and an electric one in front with its own fuse, CDS FAN 20 A. Keep your hands clear of both. The 3D model does not draw the electric fan.
+
+- **Change the coolant.** 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant mixed with water: 50 % coolant, and never more than 70 %. Every 30,000 miles or 24 months.
+- **Replace the thermostat.** Thermostat: 90916-03100. Refill with Toyota Long Life Coolant.
+
+Not in this manual yet: Replace the water pump.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf) · [Toyota dealer parts catalog, 1999 fan motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html) · [Toyota dealer parts catalog, 1999 fan](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-cooling_fan_assembly.html) · [Toyota dealer parts catalog, 1999 thermostat](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-thermostat.html) · [Toyota dealer parts catalog, 1999 water pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-water_pump.html) · [Toyota dealer parts catalog, 1999 radiator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-radiator.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Fuel and vapor
+
+The tank holds 96 L (25.4 gal). Toyota asks for 91 octane, and allows 87 octane for a short time if there is no premium.
+
+- **Replace the fuel filter.** Fuel filter: 23300-50090.
+- **Remove the injectors.** Injector: 23209-50040.
+
+Not in this manual yet: Replace the fuel pump.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 charcoal canister](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-vapor_canister.html) · [Toyota dealer parts catalog, 1999 fuel pump](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_pump.html) · [Toyota dealer parts catalog, fuel filter 23300-50090](https://www.toyotapartsdeal.com/oem-1998-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel filter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_filter.html) · [Toyota dealer parts catalog, 1999 fuel injector](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_injector.html) · [IH8MUD, fuel filter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/how-to-fuel-filter-100-series.965608/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Ignition and engine control
+
+The throttle is electronic, and owners report a cable from the pedal to a sensor at the throttle body. The spark plugs are Denso SK20R11 or NGK IFR6A11, with a gap of 1.1 mm (0.043 in).
+
+- **Replace the spark plugs.** Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).
+- **Replace the crankshaft position sensor.** Sensor: 90919-05035.
+
+Not in this manual yet: Replace the camshaft position sensor.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Toyota dealer parts catalog, 1999 ignition coil](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-ignition_coil.html) · [Toyota dealer parts catalog, 1999 crankshaft position sensor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-crankshaft_position_sensor.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Starting and charging
+
+The starter turns only while you hold the key at START. Hold it for 30 seconds at most. A fully charged battery shows 12.6 to 12.8 V at 20 °C (68 °F), measured 20 minutes after you take out the key.
+
+- **Replace the alternator.** A 1999 has an 80 A or a 100 A alternator, 27060-50250 or 27060-50260. Order by VIN.
+- **Service the starter on the bench.** Starter: 28100-50070, 12 V, 2.0 kW.
+
+Not in this manual yet: Replace the starter; Find out why it does not turn; Service the alternator on the bench.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 starter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-starter_motor.html) · [Toyota dealer parts catalog, 1999 alternator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Engine, oil and timing belt
+
+The 4.7 L 2UZ-FE V8 makes 230 hp at 4,800 rpm and 320 lb-ft at 3,400 rpm. It takes 6.8 L (7.2 qt) of oil with the filter. Toyota asks for a new timing belt every 90,000 miles.
+
+- **Change the oil and the filter.** 6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without. SAE 5W-30. Filter: 90915-YZZD3.
+
+Not in this manual yet: Replace the timing belt.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf) · [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/) · [Toyota dealer parts catalog, 1999 oil filter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oil_filter.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Automatic transmission
+
+A 4-speed automatic, which owner guides name A343F, with a second start mode. The fluid is ATF D-II or Dexron III, and a drain and refill takes up to 3.5 L (3.7 qt). Owners report a dipstick at the rear of the engine bay, on the driver's side. The gear diagram and the repairs for this transmission are not in this manual yet.
+
+Not in this manual yet: Look at the fluid level; Replace the oil strainer and clean the pan; Replace a solenoid; Replace a speed sensor; Review a shop stall test; Remove the transmission.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### 4WD, shafts and axles
+
+Full-time 4WD with a 2-speed transfer. The transfer takes 1.3 L (1.4 qt) of 75W-90. The front differential takes 1.7 L (1.8 qt), and the rear one 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. That lock was a factory option with a rotary dash switch.
+
+- **Change the transfer case oil.** 1.3 L (1.4 qt) of SAE 75W-90 gear oil, GL-4 or GL-5.
+- **Change the oil of both differentials.** Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Hypoid gear oil GL-5: SAE 90 above -18 °C (0 °F), SAE 80W or 80W-90 below.
+- **Grease the propeller shafts.** Lithium base wheel bearing grease, NLGI No. 2.
+- **Test the center differential lock.** The button on the dash locks the center differential in H, and the L position locks it too.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30) · [Toyota dealer parts catalog, 1999 wheel bearings](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-wheel_bearing.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Air conditioning and heater
+
+Three dials with AUTO positions control the front system. Rear air conditioning was an option. An electric fan in front cools the condenser, and the 3D model does not draw it. An aftermarket guide gives 39 oz of R-134a with the rear system and 28 oz without. Use the amount on the label under your hood.
+
+- **Replace the compressor.** Compressor: 88320-60680. For the refrigerant, use the amount on the label under your hood.
+- **Replace the blower motor.** Front blower motor: 87103-60250.
+- **Find out why it does not cool.** A flashing A/C light means a fault. Also check the electric fan at the condenser and its fuse, CDS FAN 20 A.
+
+Not in this manual yet: Check the A/C solar sensor; Replace the condenser; Set the gap of the magnetic clutch.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Four Seasons refrigerant capacity guide, page 151 (aftermarket source)](https://www.4s.com/media/9782/fourseasonscapacityguide_22.pdf) · [Toyota dealer parts catalog, 1999 condenser](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_condenser.html) · [Toyota dealer parts catalog, 1999 fan motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html) · [Toyota dealer parts catalog, 1999 compressor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_compressor.html) · [Toyota dealer parts catalog, 1999 blower motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-blower_motor.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Exhaust
+
+Dealer catalogs list two kinds of oxygen sensor for a 1999: 89465-50060 in front of the converters, and the heated sensor 89465-80011.
+
+- **Replace the tail pipe or the muffler.** Tail pipe: 17405-50030.
+- **Replace a front pipe with its converter.** Front pipe: 17410-50250.
+- **Check or replace a heated oxygen sensor.** Heated oxygen sensor: 89465-80011.
+
+Not in this manual yet: Check or replace an air-fuel ratio sensor.
+
+Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oxygen_sensor.html) · [Toyota dealer parts catalog, 1999 front pipe and converter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-catalytic_converter.html) · [Toyota dealer parts catalog, 1999 tail pipe](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-muffler.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Front seats
+
+The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Each front seat has one power control for position and cushion, one for the seatback and one for the lumbar support.
+
+Not in this manual yet: Test a front seat heater.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+
+### Body and door locks
+
+The power door lock switch locks all side doors and the back door together. The wireless key does the same from about 1 m (3 ft) away. The first turn of the key, or the first push on UNLOCK, opens the driver door only.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+## Systems that a 1999 does not have
+
+- **AHC height control.** A 1999 US Land Cruiser has no AHC. The 1999 owner's manual shows the AHC fuses as "No circuit" and names no height control. The 2006 owner's manual describes AHC. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
+- **VVT-i valve timing and ACIS.** A 1999 engine has no VVT-i. Toyota added it for 2006. One owner guide says that ACIS, the two-path intake, was also new for 2006. Sources: [Cars.com, what is new for the 2006 Land Cruiser](https://www.cars.com/articles/2006-toyota-land-cruiser-whats-new-1420687155770) · [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
+- **Air injection.** A 1999 has no air injection pump. An owner guide says Toyota added it for 2006, and a dealer catalog also lists a pump for 2005. Sources: [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Toyota dealer parts catalog, 2005 air injection pump](https://www.toyotapartsdeal.com/oem-2005-toyota-land_cruiser-air_injection_pump.html)
+
+## Parts of an option
+
+The whole truck leaves these parts out. The search finds them.
+
+- Toyota's 1999 brochure shows a roof rack as an available accessory, so only a truck with the accessory has one. Toyota's press photos of 1998 to 2001 trucks show none, and the 1999 owner's manual names no roof luggage carrier. The whole truck leaves it out. Parts: group Roof rack. Sources: Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN · [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/) · [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- Toyota's 1999 brochure shows running boards as an available accessory, so only a truck with the accessory has side steps. Toyota's press photos of 1998 to 2001 trucks show none. The whole truck leaves them out. Parts: Side step. Sources: Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN · [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/)
+- Toyota's 1999 brochure lists a towing hitch receiver as an accessory, so only a truck with the accessory has one. Photos of a US truck of the 1998 model year show none below the rear bumper. The whole truck leaves the receiver out. Parts: Tow hitch receiver. Sources: Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+
+## Notes on parts of the 3D model
+
+The card of each part shows its note.
+
+- The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, and a strip of warning lamps under the dials. The numbers on the dials are an estimate. Parts: Combination meter. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents. The strip below the radio has one display for the clock and the outside temperature. The model draws the strip as a part of the radio. Parts: Radio receiver. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- The 1999 owner's manual shows an air conditioning panel with three dials. Parts: A/C control assembly. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- The photo of the dash in the 1999 brochure shows a black center panel with round corners. The model draws the panel so. Its outline is an estimate from the brochure and from photos of a 1998 truck. Parts: Center register. Sources: Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026 · Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN · [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- The photos in the 1999 brochure show a black panel around the shift lever. The model draws the panel so. Parts: Front console panel. Sources: Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN
+- The photo of the dash in the 1999 brochure shows a wide pad with the Toyota mark pressed into it and a line across it, open spaces between the spokes, and lower spokes that stand far apart. The model draws the wheel so. Its shape is an estimate from the brochure and from photos of a 1998 truck. Parts: Steering wheel, Steering wheel pad (airbag). Sources: Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026 · [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN
+- The 1999 owner's manual shows the power antenna switch in the strip below the radio, at the left of the clock. The model draws it so. Parts: Antenna switch knob. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN
+- The 1999 owner's manual shows two switches below the left center vent: the emergency flasher switch, and the center differential lock switch below it. The model draws them so. Their shape is an estimate from the 1999 brochure and from photos of a 1998 truck. Parts: Hazard warning switch knob, Center differential lock switch. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN · Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026
+- The 1999 owner's manual shows two buttons on the driver's side of the knob: the lock release button at the top and the overdrive switch below it. The model draws the knob so. Its shape is an estimate from photos of a 1998 truck. Parts: Shift lever knob. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026
+- The 1999 owner's manual shows a plain panel above the cup holder for the second seats. A photo in the 1999 brochure shows a dark rectangle in that panel, and the sources do not say what it is. The model draws the panel so. Its sizes are estimates. Parts: Console rear end panel. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN
+- The 1999 owner's manual gives automatic operation for the driver's window only (pages 19 and 20). The passengers' windows move as long as you hold the switch. Parts: Front door power window switch. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- Photos of a 1999 truck show short slots across each black band of the engine cover, in two columns. The number and the size of the slots in the model are estimates from the photos. Parts: V-bank cover. Sources: Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026
+- Photos of a 1999 truck show an orange pull ring behind the driver's side rear corner of the engine cover. Owners say that it is the dipstick of the transmission, and that the fluid goes in through its tube. The path of the tube and all sizes in the model are estimates. Parts: Transmission dipstick, Transmission dipstick guide. Sources: Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026 · [IH8MUD forum, 1998 transmission question (owner source)](https://forum.ih8mud.com/threads/1998-transmission-question.886685/) · [IH8MUD forum, A343F fill procedure (owner source)](https://forum.ih8mud.com/threads/a343f-fill-procedure.509458/) · [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/)
+- A 1999 has the 4-speed A343F. The shape of the case, the oil pan and the inner parts in the model is not the shape of the A343F yet, because no source on hand shows it. Parts: Automatic transmission (A750F), Transmission refill plug. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [IH8MUD forum, A343F fill procedure (owner source)](https://forum.ih8mud.com/threads/a343f-fill-procedure.509458/) · [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/)
+- A slim, smooth band runs along the front fender, the two doors and the rear quarter, at the height of the top of the bumpers. Its upper face slopes and the face below it is flat. On a truck with two colors, the band has the color of the bumpers. The height, the section and the place are estimates from photos of 1998 to 2001 trucks. Parts: Front fender outside moulding, Front door outside moulding, Rear door outside moulding, Quarter outside moulding. Sources: [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+- A power antenna stands on the top of the passenger side front fender, in front of the windshield pillar. A switch on the dash moves the mast up and down, and the mast goes down when the audio system is off. The model draws the base and the top of the mast, with the mast down. The place and the sizes are estimates from photos. The motor below the fender is not drawn. No part number is given here. Parts: Power antenna. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 112 and 113](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+- Two personal lights, each with a small switch at its outer end (owner's manual, page 85). The two switches of the moon roof are between them (page 28). The lid in front closes a box for your own garage door opener, and a cover in the lid closes the hole for its button (pages 141 to 144). The sizes are estimates from photos of a 1998 truck, which has the same console. The switches of the moon roof show no words here, because no source in hand shows them. Parts: Overhead console, Front personal lamp, Moon roof switch. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+- A plain mirror. The lever at its lower edge sets it for day or for night (owner's manual, page 79). It has no wire. The shape and the sizes are estimates from the drawing in the owner's manual and from photos of a 1998 truck, which has the same mirror. Parts: Inner rear view mirror. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+- A 1999 truck has two emergency towing hooks. One is below the front bumper, at the passenger side. One is below the rear bumper, at the driver's side. The owner's manual shows both. Each hook is at the towing hook nut of the frame in Toyota's frame dimensions. The shapes and the sizes are estimates. The rear hook in the drawing of the manual hangs lower than the model draws it. Parts: Front towing hook, Rear towing hook. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U, pages 196 and 197](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota book BRM080E, body dimensions of the frame, pages DI-14 to DI-17
+- The cup holders of the third seat are behind a lid in the trim at each side (owner's manual, page 148). The lids are closed here. Their places and sizes are estimates from the drawings in the owner's manual and from a photo of a 1998 truck, which has the same trim. Parts: Rear cup holder. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+
+## Parts that a 1999 does not have
+
+The page never shows these parts of the model file.
+
+- A 1999 US truck has no AHC. Its owner's manual shows the AHC fuses as "No circuit". Parts: group Height control (AHC), AHC main relay, Fuse AHC-B 15 A, Fuse AHC-IG 20 A. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
+- A 1999 has no air injection pump. Parts: group Air injection, Air injection control driver, Air injection rail on exhaust manifold, Fuse AIR PUMP 50 A. Sources: [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Toyota dealer parts catalog, 2005 air injection pump](https://www.toyotapartsdeal.com/oem-2005-toyota-land_cruiser-air_injection_pump.html)
+- A 1999 engine has no VVT-i. Parts: Camshaft timing oil control valve, Oil control valve filter, VVT sensor, VVT-i lock pin, VVT-i vane rotor. Sources: [Cars.com, what is new for the 2006 Land Cruiser](https://www.cars.com/articles/2006-toyota-land-cruiser-whats-new-1420687155770) · [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
+- A 1999 has no tire pressure warning system. Its owner's manual names none. Parts: Front tire pressure valve and transmitter, Rear tire pressure valve and transmitter, Spare tire pressure valve and transmitter, Tire pressure antenna, Tire pressure monitor ECU, Tire pressure warning reset switch, Tire pressure warning select switch. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf)
+- The 1999 owner's manual names no navigation system, no rear view monitor, no microphone and no rear seat audio. Parts: Multi-display (navigation), Navigation ECU, Navigation ECU brackets, Navigation disc cover, GPS antenna, GPS antenna cable, Television camera (rear), Television camera ECU, Overhead microphone, Microphone amplifier, Microphone amplifier cover, Microphone bracket, Rear seat audio controls. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf)
+- A 1999 has front airbags only. Side airbags in the seats and curtain airbags came in 2003. Parts: Curtain shield airbag (if equipped), Seat side airbag (if equipped), Side airbag sensor (if equipped), Rear airbag sensor (if equipped), Roll sensing curtain switch (if equipped). Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- A 1999 has no stability control (VSC). Toyota added it for 2000. Parts: VSC warning buzzer, Steering angle sensor. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota 2000 Land Cruiser owner's manual, OM60866U](https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf)
+- A 1999 truck has a mud guard behind each rear wheel and none behind the front wheels. Press photos of 1999, 2000 and 2001 trucks show this. The whole truck leaves the front mud guards out. Parts: Front mud guard. Sources: [Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser](https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/) · Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027
+- The 1999 owner's manual names no built-in garage door opener. The roof console has a box for your own opener (pages 141 to 144). Parts: Overhead junction block. Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+
+## 1999 part numbers
+
+Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Check the VIN and the fitted equipment before you order.
+
+Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+
+| Part | Number |
+|---|---|
+| A/C clutch armature | 88410-60410 |
+| A/C clutch coil (stator) | 88410-60410 |
+| A/C clutch pressure plate | 88410-60410 |
+| A/C clutch shims | 88335-14020 |
+| A/C compressor pulley (rotor) | 88410-60410 |
+| A/C condenser | 88460-60903 |
+| A/C condenser core, lower: super cooling part | 88460-60903 |
+| A/C condenser core, middle: more turns to liquid | 88460-60903 |
+| A/C condenser core, upper: gas turns to liquid | 88460-60903 |
+| A/C condenser dryer | 88474-47010 |
+| A/C discharge hose | 88711-60470 |
+| A/C liquid tube clamps | 88718-6A280 |
+| A/C liquid tube, condenser to pressure switch | 88726-60462 |
+| A/C liquid tube, front feed | 88726-60530 |
+| A/C liquid tube, rear, across the dash | 88726-60580 |
+| A/C liquid tube, rear, beyond the condenser | 88726-60520 |
+| A/C liquid tube, rear, by the right sill | 88726-60630 |
+| A/C liquid tube, rear, in the engine bay | 88726-60620 |
+| A/C liquid tube, rear, under the floor | 88726-60650 |
+| A/C liquid tube, to the cooling unit | 88726-60740 |
+| A/C service valve, high pressure | 88374-30010 |
+| A/C service valve, low pressure | 88374-30010 |
+| A/C suction hose | 88712-60850 |
+| A/C suction hose, rear | 88704-60230 |
+| A/C suction tube, rear, by the right sill | 88717-6A200 |
+| A/C suction tube, rear, in the engine bay | 88717-6A270 |
+| A/C suction tube, rear, under the floor | 88717-6A220 |
+| ABS solenoid relay | 88263-24030 |
+| Air cleaner case | 17700-50170 |
+| Air cleaner element | 17801-50040 |
+| Air duct (vent) | 87150-60672 |
+| Air flow meter | 22204-75020 |
+| Air mix damper | 87150-60672 |
+| Air outlet damper | 87150-60672 |
+| Alternator | 27060-50250 |
+| Alternator brush holder | 27370-75060 |
+| Alternator coil | 27060-50250 |
+| Alternator pulley | 27411-50190 |
+| Alternator rear end cover | 27060-50250 |
+| Alternator rotor | 27060-50250 |
+| Ambient temperature sensor | 88625-32171 |
+| Antenna switch knob | 84761-60010 |
+| Assist grip, front | 74610-60080-B2 |
+| Assist grip, rear | 74620-60090-B0 |
+| Assist grip, third row | 74610-60080-B2 |
+| Automatic antenna relay | 85914-60070 |
+| Back door emblem | 75471-24131 |
+| Back door inside handle | 69209-60040-B0 |
+| Back door lock | 69350-60120 |
+| Back door opening trim (seal) | 67881-60111 |
+| Back door outside handle | 69090-60020 |
+| Back door striker | left 69460-60021, right 69450-60021 |
+| Battery hold-down clamp | 74404-60130 |
+| Battery tray | 74431-0C020 |
+| Blower motor controller | 87165-22050 |
+| Body mount bracket 1 | 51701-60090 |
+| Body mount cushion 1 | 52201-60050 |
+| Body mount cushion 2 | 52203-60060 |
+| Body mount cushion 3 | 52205-60020 |
+| Body mount cushion 4 | 52207-60080 |
+| Body mount cushion 5 | 52209-60071 |
+| Body mount seat 1 | right 57211-60010 |
+| Body mount stopper | 52216-60030 |
+| Brake booster accumulator | 47950-60010 |
+| Brake booster pump brackets | 47967-60010 |
+| Brake booster pump hose and tube | 44571-60010 |
+| Brake booster pump motor | 47960-60010 |
+| Brake booster pump wire | 89639-30100 |
+| Brake fluid reservoir | 47220-60130 |
+| Brake fluid reservoir cap | 47230-47090 |
+| Brake master cylinder and booster | 47050-60010 |
+| Brake pedal | 47110-60070 |
+| Brake pedal bracket | 47110-60070 |
+| Brake pedal lever and link | 47110-60070 |
+| Brake tube junction | left 47392-60040 |
+| Brake tube, front left | 47312-6A160 |
+| Brake tube, front right | 47313-60242 |
+| Camshaft bearing cap seal washers | 90210-07003 |
+| Camshaft bearing caps | left 11102-59095, right 11101-59235 |
+| Camshaft housing plug | 11188-50010 |
+| Camshaft oil feed pipe | 15044-50020 |
+| Camshaft position sensor | 19300-50020 |
+| Camshaft sub gear | 13529-50900 |
+| Camshaft timing pulley | left 13056-50030, right 13523-50040 |
+| Camshaft, exhaust | left 13054-50030, right 13502-50030 |
+| Camshaft, intake | left 13053-50050, right 13501-50050 |
+| Cargo tie-down hook | 58460-35012 |
+| Center assist grip | left 74630-60041-A0, right 74620-60041-B1 |
+| Center back door garnish | 67939-60070-B0 |
+| Center differential case | 41301-60032 |
+| Center differential lock motor | 36410-60061 |
+| Center differential lock relay | 89531-60050 |
+| Center differential lock sleeve | 36236-60060 |
+| Center differential pinion 1 | 41341-30011 |
+| Center differential pinion 2 | 41341-30011 |
+| Center differential pinion shaft | 41342-60030 |
+| Center differential side gear, front | 41331-60031 |
+| Center differential side gear, rear | 41331-60031 |
+| Center pillar garnish, upper | left 62420-60010-B0, right 62410-60010-A0 |
+| Center room lamp bulbs | 90981-14004 |
+| Connecting rod 1 | 13201-50032 |
+| Connecting rod 2 | 13201-50032 |
+| Connecting rod 3 | 13201-50032 |
+| Connecting rod 4 | 13201-50032 |
+| Connecting rod 5 | 13201-50032 |
+| Connecting rod 6 | 13201-50032 |
+| Connecting rod 7 | 13201-50032 |
+| Connecting rod 8 | 13201-50032 |
+| Console box lock | 58908-32050 |
+| Cowl side junction block, right | 82731-60030 |
+| Cowl side trim | left 62112-60112-B1 |
+| Cowl top ventilator louver | 55781-60130 |
+| Crankshaft | 13411-50070 |
+| Crankshaft position sensor | 90919-A5001 |
+| Crankshaft position sensor rotor | 19315-50020 |
+| Crankshaft pulley | 13407-50090 |
+| Crankshaft timing pulley | 13521-0F010 |
+| Cylinder head | left 11102-59095, right 11101-59235 |
+| Cylinder head cover | left 11202-0F020, right 11201-50041 |
+| Cylinder head cover fasteners | 90080-10330 |
+| Cylinder head cover gasket | left 11214-50011, right 11213-50031 |
+| Cylinder head gasket | left 11116-50070, right 11115-50080 |
+| Dipstick guide O-ring | 96721-19010 |
+| Drive belt | 90916-02586 |
+| Drive belt idler cover plate | 16659-50022 |
+| Drive belt idler pulley | 16604-0F010 |
+| Drive belt tensioner | 16620-0W101 |
+| Drive plate and ring gear | 32101-0C010 |
+| Drive plate front spacer | 32116-50010 |
+| Drive plate rear spacer | 32117-50010 |
+| EFI relay | 85915-30050 |
+| EVAP hose, purge valve to manifold | 23829-50070 |
+| EVAP line, canister to purge valve | 77747-60031 |
+| EVAP line, tank to canister | 77261-60310 |
+| Engine coolant temperature sensor | 89422-20010 |
+| Engine drain cock | 90910-09095 |
+| Engine drain plug | 90910-09087 |
+| Engine mount | 12361-50121 |
+| Engine mount bracket | 12311-50090 |
+| Engine oil cooler | 15710-50020 |
+| Engine oil dipstick | 15301-50080 |
+| Engine oil drain plug gasket | 90430-12031 |
+| Engine room relay block (R/B) | 82720-60023 |
+| Engine under cover | 51410-60020 |
+| Engine under cover No.2 | 51420-60010 |
+| Engine under cover No.3 | 51443-60170 |
+| Evaporator drain hose | 88539-60080 |
+| Evaporator drain hose grommet | 87128-08030 |
+| Evaporator tubes | 88710-6A210 |
+| Exhaust center pipe | 17403-50151 |
+| Exhaust front pipe No.2 | 17450-50070 |
+| Exhaust hanger 1 | 17565-46040 |
+| Exhaust hanger 2 | 17565-74280 |
+| Exhaust hanger 3 | 17565-74280 |
+| Exhaust hanger 4 | 17565-74280 |
+| Exhaust hanger 5 | 17565-13030 |
+| Exhaust hanger 6 | 17565-13030 |
+| Exhaust manifold | left 17105-50121, right 17104-50121 |
+| Exhaust manifold gasket | 17173-50021 |
+| Exhaust manifold heat insulator | left 17168-50090, right 17167-50100 |
+| Exhaust muffler | 17403-50151 |
+| Exhaust pipe clamp | 17452-50050 |
+| Exhaust pipe gasket, crossover | 90080-43028 |
+| Exhaust pipe gasket, front | 90080-43036 |
+| Exhaust pipe gasket, rear | 90080-43028 |
+| Exhaust pipe gasket, tail | 17451-50050 |
+| Exhaust resonator | 17405-50030 |
+| Exhaust support heat insulator | 17551-50091 |
+| Exhaust tail pipe | 17405-50030 |
+| Fan | 16361-50040 |
+| Fan bracket | 16307-0F010 |
+| Fan pulley | 16371-0F010 |
+| Fan shroud | 16711-50090 |
+| Fender to hood bumper | 53384-35010 |
+| First-aid compartment cover | 64716-60040-B1 |
+| Fluid coupling | 16210-50051 |
+| Flywheel housing under cover | 11361-50030 |
+| Fog lamp bulb (9006) | 90981-13047 |
+| Fog light | left 81221-60042, right 81211-60122 |
+| Front airbag sensor | left 89174-69035, right 89173-69045 |
+| Front axle hub | 43503-69035 |
+| Front blower motor | 87103-60250 |
+| Front brake bleeder cap | 31478-30010 |
+| Front brake caliper | left 47750-60080, right 47730-60080 |
+| Front brake disc | 43512-60171 |
+| Front brake dust cover | left 47782-60110, right 47781-60110 |
+| Front brake pads | 04465-60220 |
+| Front brake pistons | 47732-60020 |
+| Front bump stopper | 48304-60100 |
+| Front bumper cover | 52119-6B920 |
+| Front bumper energy absorber | 52611-60010 |
+| Front bumper reinforcement | 52110-60010 |
+| Front crankshaft oil seal | 90311-A0001 |
+| Front differential axle tube | 41320-60010 |
+| Front differential carrier cover | 41108-60011 |
+| Front differential drain plug | 90341-18035 |
+| Front differential filler plug | 90341-18032 |
+| Front differential intermediate shaft | 41337-60010 |
+| Front differential side gear oil seal | left 90311-47013, right 90311-47027 |
+| Front differential spider | 41371-60040 |
+| Front differential support, left | 52380-60040 |
+| Front differential support, right | 52380-60030 |
+| Front door belt moulding | left 75720-60061, right 75710-60061 |
+| Front door check | left 68620-60050, right 68610-60051 |
+| Front door check bracket | left 68620-60050, right 68610-60051 |
+| Front door check guide | left 68620-60050, right 68610-60051 |
+| Front door courtesy lamp | left 81310-33010, right 81230-33010 |
+| Front door courtesy switch | 84231-60070 |
+| Front door frame bracket garnish, lower | left 67492-60070, right 67491-60070 |
+| Front door glass | left 68102-60241, right 68101-60241 |
+| Front door hinge leaf, upper | left 68720-22071, right 68710-22081 |
+| Front door hinge, upper | left 68720-22071, right 68710-22081 |
+| Front door inside handle | left 69206-30150-B2, right 69205-30150-B2 |
+| Front door latch cables | left 69040-60081 |
+| Front door lock | left 69040-60081 |
+| Front door lock striker | 69410-20110 |
+| Front door opening trim (seal) | left 62312-60090-B0, right 62311-60090-B0 |
+| Front door outside handle | left 69220-60071-A0, right 69210-60071-A0 |
+| Front door panel | left 67002-60591, right 67001-60591 |
+| Front door service hole cover | left 67802-60011, right 67801-60011 |
+| Front door trim screw caps | 90950-01800-P0 |
+| Front door weatherstrip | left 67862-60101, right 67861-60101 |
+| Front door window regulator | left 69802-60070, right 69801-60070 |
+| Front drive flange | 43421-60060 |
+| Front drive flange cap | 43423-35010 |
+| Front drive shaft | 43430-60040 |
+| Front drive shaft balls | 43403-60010 |
+| Front drive shaft cage | 43403-60010 |
+| Front drive shaft dust cover | 41336-35020 |
+| Front drive shaft inboard boot | right 04437-60081 |
+| Front drive shaft inboard joint | 43403-60010 |
+| Front drive shaft inner race | 43403-60010 |
+| Front drive shaft inner race snap ring | 43425-60010 |
+| Front drive shaft outboard boot | right 04427-60121 |
+| Front drive shaft outboard joint | right 43460-69146 |
+| Front drive shaft setting ring | 90521-34003 |
+| Front drive shaft tulip snap ring | 43425-60020 |
+| Front evaporator | 88501-60190 |
+| Front fender outside moulding | left 75612-60120-E1, right 75611-60120-E1 |
+| Front heater unit case | 87150-60672 |
+| Front hub adjusting nut | 43521-60011 |
+| Front hub claw washer | 90214-42030 |
+| Front hub inner bearing | 90080-36098 |
+| Front hub inner bearing cup | 90080-36098 |
+| Front hub lock nut | 43521-60011 |
+| Front hub lock washer | 90215-42025 |
+| Front hub nuts | 90942-01103 |
+| Front hub oil seal | 90311-70011 |
+| Front hub outer bearing | 90368-45087 |
+| Front hub outer bearing cup | 90368-45087 |
+| Front lower arm bushing No.1 | 48654-60010 |
+| Front lower arm bushing No.2 | 48655-60010 |
+| Front lower ball joint dust cover | 43345-69015 |
+| Front lower ball joint stud | left 48640-60010, right 48620-60010 |
+| Front lower suspension arm | left 48640-60010, right 48620-60010 |
+| Front mud guard | left 76622-60060, right 76621-60070 |
+| Front pad pins and clip | 90240-06024 |
+| Front pad shims and retainers | 04945-60020 |
+| Front planet gear 1, inner | 35720-30100 |
+| Front planet gear 1, outer | 35720-30100 |
+| Front planet gear 2, inner | 35720-30100 |
+| Front planet gear 2, outer | 35720-30100 |
+| Front planet gear 3, inner | 35720-30100 |
+| Front planet gear 3, outer | 35720-30100 |
+| Front planetary carrier | 35720-30100 |
+| Front propeller shaft | 37140-60370 |
+| Front propeller shaft flange yoke, front | 37315-60050 |
+| Front propeller shaft flange yoke, rear | 37315-60050 |
+| Front seat cushion shield | right 71811-60130-B1 |
+| Front seat inner shields | left 71862-60090-B1, right 71861-60090-B1 |
+| Front seat outer belt | left 73220-60322-B0, right 73210-60451-B0 |
+| Front seat track covers | left 72124-60050-B1, right 72123-60060-B1 |
+| Front shock absorber | 48511-69585 |
+| Front shock lower bolt | 90119-14093 |
+| Front shock lower bush | 90903-89016 |
+| Front speed sensor | left 89543-60010, right 89542-60040 |
+| Front stabilizer bar | 48811-60180 |
+| Front stabilizer bar bracket | left 48824-60110, right 48824-60100 |
+| Front stabilizer link | 48820-60032 |
+| Front turn signal socket | 90075-99106 |
+| Front upper ball joint dust cover | 43324-69085 |
+| Front upper ball joint nut and cotter pin | 90171-14010 |
+| Front upper ball joint stud | left 48630-60010, right 48610-60030 |
+| Front upper suspension arm | left 48630-60010, right 48610-60030 |
+| Front washer motor | 85330-35070 |
+| Front water bypass joint gaskets | 16341-50020 |
+| Front wheel and tire | 42611-60182 |
+| Front wheel center cap | 42603-60250 |
+| Front wheelhouse shield, aft | left 53739-60041, right 53738-60051 |
+| Front wheelhouse shield, forward | left 53737-60070, right 53736-60081 |
+| Front wiper, driver | 85221-60210 |
+| Front wiper, passenger | 85211-60200 |
+| Fuel filler door | 77350-60061 |
+| Fuel filter | 23300-50090 |
+| Fuel lid release lever | 77051-30060-A0 |
+| Fuel main tube | 77251-60690 |
+| Fuel pressure pulsation damper | 23270-50012 |
+| Fuel pressure regulator | 23280-50050 |
+| Fuel pump | 23221-66040 |
+| Fuel pump filter | 23217-74021 |
+| Fuel pump gasket | 77169-33020 |
+| Fuel pump hose | 23239-11010 |
+| Fuel pump plate and sender gauge | 77024-60160 |
+| Fuel return hose, to the frame | 23273-50020 |
+| Fuel return pipe | 23803-50120 |
+| Fuel return tube | 77255-60610 |
+| Fuel tank | 77001-60880 |
+| Fuel tank protector | 77606-60120 |
+| Fuel tank vent assembly | 77018-60060 |
+| Fuel tank vent tube set plate | 77168-33050 |
+| Fuse ABS No.2 40 A | 90982-08284 |
+| Fuse ALT-S 7.5 A | 90080-82020 |
+| Fuse DEFOG 20 A | 90080-82023 |
+| Fuse DOME 10 A | 90080-82021 |
+| Fuse FR FOG 15 A | 90080-82022 |
+| Fuse HAZ-TRN 15 A | 90080-82022 |
+| Fuse HEAD LH-LWR 10 A | 90080-82021 |
+| Fuse HEAD LH-UPR 20 A | 90080-82023 |
+| Fuse HEAD RH-LWR 10 A | 90080-82021 |
+| Fuse HEAD RH-UPR 20 A | 90080-82023 |
+| Fuse HORN 10 A | 90080-82021 |
+| Fuse MIR HTR 15 A | 90080-82022 |
+| Fuse PWR OUTLET 15 A | 90080-82022 |
+| Fuse RR A/C 30 A | 90080-82024 |
+| Fuse RR HTR 10 A | 90080-82021 |
+| Fuse SEAT HTR 15 A | 90080-82022 |
+| Fuse STARTER 30 A | 90982-08283 |
+| Fuse STOP 15 A | 90080-82022 |
+| Fuse TAIL 15 A | 90080-82022 |
+| Fusible link block | 82620-60010 |
+| Fusible link block cover | 82620-60010 |
+| Hatch hinge | left 68820-95J02, right 68810-95J02 |
+| Hatch lower stopper | 67281-60030 |
+| Hatch support (damper stay) | left 68960-69017, right 68950-69057 |
+| Hatch trim panel | 67935-60061-A1 |
+| Headlamp cover to hood seal | 53183-60071 |
+| Headlight assembly | left 81050-60072, right 81010-60072 |
+| Headlight dimmer switch | 84140-33020 |
+| Headlight filler | right 53903-60040 |
+| Heater inlet tee | 87248-60460 |
+| Heater outlet tee | 87248-60460 |
+| Heater radiator (heater core) | 87107-60350 |
+| High and low clutch sleeve | 36235-60040 |
+| High beam bulb (9005) | 90981-13046 |
+| High mounted stop light | 81570-60062 |
+| Hood cushion | 53382-60020 |
+| Hood hinge | left 53420-60040, right 53410-60050 |
+| Hood hinge leaf | left 53420-60040, right 53410-60050 |
+| Hood inner panel | 53301-60510 |
+| Hood insulator | 53341-60180 |
+| Hood latch loop | 53301-60510 |
+| Hood lock | 53510-60130 |
+| Hood lock release lever | 53601-20060-C0 |
+| Hood lock support | 53209-60051 |
+| Hood panel | 53301-60510 |
+| Hood release cable | 53630-60060 |
+| Hood support | left 53450-69026, right 53440-69026 |
+| Hood support rod | left 53450-69026, right 53440-69026 |
+| Hood to cowl top seal | 53383-60031 |
+| Hood to radiator support seal | 53381-60041 |
+| Horn relay | 86530-20070 |
+| Ignition coils | 90919-02230 |
+| Injector insulators | 23291-41010 |
+| Inner rear view mirror | 87810-60140-B1 |
+| Input shaft and clutch drum | 35701-22050 |
+| Instrument panel under cover No.1 | 55606-60010 |
+| Intake air connector | 17875-50190 |
+| Intake manifold gasket | 17171-50020 |
+| Intake valves, cylinder 1 | 13711-50060 |
+| Intake valves, cylinder 2 | 13711-50060 |
+| Intake valves, cylinder 3 | 13711-50060 |
+| Intake valves, cylinder 4 | 13711-50060 |
+| Intake valves, cylinder 5 | 13711-50060 |
+| Intake valves, cylinder 6 | 13711-50060 |
+| Intake valves, cylinder 7 | 13711-50060 |
+| Intake valves, cylinder 8 | 13711-50060 |
+| Jack storage cover | 64766-60052-B1 |
+| Knock sensor | 89615-22030 |
+| Lock-up clutch piston | 32000-60120 |
+| Low beam bulb (9006) | 90981-13047 |
+| Lower No.1 panel | 55302-60031-B2 |
+| Lower arm pivot bolt, front | 90119-18004 |
+| Lower arm pivot bolt, rear | 90119-18004 |
+| Meter lens | 83852-6A840 |
+| Mode damper control link | 87150-60672 |
+| Moon roof switch | 84862-60021-B0 |
+| Muffler control valve | 17403-50151 |
+| Muffler inner pipes and walls | 17403-50151 |
+| No.1 oil pan | 12111-50092 |
+| No.1 register | 55650-60120-B0 |
+| No.1 vehicle speed sensor | 83181-12020 |
+| No.2 oil pan | 12102-50090 |
+| Oil cooler O-ring | 90301-67004 |
+| Oil cooler hose, block side | 15777-50030 |
+| Oil cooler hose, lower | 16282-50040 |
+| Oil cooler hose, upper | 16281-50030 |
+| Oil cooler union bolt | 15695-50010 |
+| Oil dipstick guide | 11452-50121 |
+| Oil filler cap | 12180-50031 |
+| Oil filler cap housing | 12185-50020 |
+| Oil filler housing gasket | 12196-50010 |
+| Oil filter | 90915-YZZD3 |
+| Oil filter bracket | 15609-50100 |
+| Oil filter service cover | 51456-60060 |
+| Oil pan baffle plate | 12121-50100 |
+| Oil pan drain plug | 90341-12023 |
+| Oil pressure sender | 83520-60051 |
+| Oil pump | 15100-50050 |
+| Oil pump O-ring | 96721-24025 |
+| Oil pump body cover | 15115-50050 |
+| Oil pump drive rotor | 15103-50020 |
+| Oil pump driven rotor | 15103-50020 |
+| Oil pump relief plug | 15100-50050 |
+| Oil pump relief spring | 15132-62010 |
+| Oil pump relief valve | 15131-03010 |
+| Oil strainer | 15104-50160 |
+| Oil strainer gasket | 15147-50011 |
+| Outer rear view mirror | left 87940-60840-G0, right 87910-60801-C0 |
+| Parking brake bellcrank | left 47625-60022, right 47624-60022 |
+| Parking brake cable | left 46410-60711 |
+| Parking brake cable, front | 46410-60711 |
+| Parking brake equalizer | 46341-35030 |
+| Parking brake lever | 46210-60212-C0 |
+| Parking brake shoe lever | left 47612-60030, right 47611-60030 |
+| Parking brake shoe strut and adjuster | 47613-60020 |
+| Parking brake shoes | left 46580-60050, right 46540-60050 |
+| Parking lock pawl | 35557-60020 |
+| Pattern select switch (PWR, 2nd) | 84720-60120 |
+| Pillar assist grip | 74610-60070-A1 |
+| Piston 1 | 13301-50040-03 |
+| Piston 3 | 13301-50040-03 |
+| Piston 5 | 13301-50040-03 |
+| Piston 7 | 13301-50040-03 |
+| Positive terminal cover | 82620-60010 |
+| Power seat switch | left 84922-60100, right 84922-60090 |
+| Power seat switch knobs | right 84921-60051-B1 |
+| Power steering air control valve | 17630-16040 |
+| Power steering flow control valve | 44320-60310 |
+| Power steering idle-up hoses | 17030-50070 |
+| Power steering port O-ring | 44320-60310 |
+| Power steering pressure hose | 44410-60510 |
+| Power steering pressure port union | 44320-60310 |
+| Power steering pump | 44320-60310 |
+| Power steering pump cam ring | 44320-60310 |
+| Power steering pump pulley | 44311-60090 |
+| Power steering pump rear housing | 44320-60310 |
+| Power steering pump rotor and vanes | 44320-60310 |
+| Power steering pump shaft seal | 44320-60310 |
+| Power steering pump side plate | 44320-60310 |
+| Power steering reservoir | 44360-60210 |
+| Power steering reservoir cap | 44305-32040 |
+| Power steering suction hose | 44348-60240 |
+| Power steering suction port union | 44320-60310 |
+| Power steering valve spring | 44320-60310 |
+| Quarter outside moulding | left 75652-60170-E1, right 75651-60180-E1 |
+| Quarter trim pocket No.1, right | 62594-60040-B1 |
+| Quarter trim pocket No.2, right | 62595-60030-B1 |
+| Quarter vent louver | left 62906-60050, right 62905-60050 |
+| Radiator | 16400-50360 |
+| Radiator cap | 16401-67150 |
+| Radiator drain cock | 16417-15210 |
+| Radiator drain cock packing | 16418-15520 |
+| Radiator grille emblem | 75311-60090 |
+| Radiator hose, lower | 16572-50150 |
+| Radiator hose, upper | 16571-50150 |
+| Radiator lower body stay | 16582-50010 |
+| Radiator lower bracket | 16585-61020 |
+| Radiator lower collar | 16549-61010 |
+| Radiator lower insulator | 16584-61020 |
+| Radiator reserve tank | 16470-50100 |
+| Radiator reserve tank grommet | 90480-25025 |
+| Radiator support | right 53202-60062 |
+| Radiator upper collar | 16549-50010 |
+| Radiator upper insulator | 16584-66010 |
+| Rear A/C duct and registers | 88570-60090-B0 |
+| Rear A/C pipe protector | 88688-6A130 |
+| Rear A/C side register | 88570-60090-B0 |
+| Rear No.1 seat armrest bushings | 90080-38034 |
+| Rear No.1 seat hinge | left 71301-60020 |
+| Rear No.1 seat hook cover inner | 72615-60040-B1 |
+| Rear No.1 seat hook cover outer | 72615-60040-B1 |
+| Rear No.1 seat inner belt | left 73380-60170-B1, right 73380-60180-B1 |
+| Rear No.1 seat leg cover | right 71691-60020-B1 |
+| Rear No.1 seat lock cover | right 71696-60050-B1 |
+| Rear No.2 seat hook covers | 72918-60010-B1 |
+| Rear No.2 seat inner belt | 73580-60090-A1 |
+| Rear No.2 seat outer belt | right 73560-60121-B0 |
+| Rear No.2 seat outer leg | left 78920-60071, right 78910-60061 |
+| Rear No.2 seat release handle | 74610-17020-A1 |
+| Rear No.2 seat stopper strap | 78960-60070-B1 |
+| Rear air mix damper | 87110-60221 |
+| Rear axle brake tube | left 47325-60180, right 47324-60240 |
+| Rear axle housing | 42110-60731 |
+| Rear brake backing plate | left 46504-60060, right 46503-60100 |
+| Rear brake bleeder cap | 31478-30010 |
+| Rear brake caliper | left 47750-60101, right 47730-60101 |
+| Rear brake disc | 42431-60281 |
+| Rear brake pads | 04466-60070 |
+| Rear brake piston | 47731-60070 |
+| Rear bump stopper | 48306-60140 |
+| Rear bumper cover | 52159-6A914 |
+| Rear bumper reinforcement | 52171-60010 |
+| Rear caliper hose | left 90947-02F26, right 90947-02F25 |
+| Rear caliper sliding pins | 47715-60010 |
+| Rear caliper torque plate | right 47721-60031 |
+| Rear console cup holder | 58803-60012-B1 |
+| Rear cooler blower housing | 87030-60021 |
+| Rear cooler drain hose No.1 | 88539-60080 |
+| Rear cooler floor tubes | 88710-60860 |
+| Rear cooling unit case | 87030-60021 |
+| Rear crankshaft oil seal | 90311-95013 |
+| Rear crossmember | 51290-60010 |
+| Rear cup holder | right 66991-60010-A1 |
+| Rear differential drain plug | 90341-18040 |
+| Rear differential filler plug | 90341-A0002 |
+| Rear differential spider | 41371-36011 |
+| Rear door belt moulding | left 75740-60041, right 75730-60041 |
+| Rear door check | left 68640-60050, right 68630-60051 |
+| Rear door check bracket | left 68640-60050, right 68630-60051 |
+| Rear door check guide | left 68640-60050, right 68630-60051 |
+| Rear door courtesy lamp | left 81310-33010, right 81230-33010 |
+| Rear door courtesy switch | 84231-60070 |
+| Rear door glass channel | left 69906-60040, right 69905-60050 |
+| Rear door hinge leaf, lower | left 68780-60031, right 68770-60031 |
+| Rear door hinge leaf, upper | left 68760-60071, right 68750-60071 |
+| Rear door hinge, lower | left 68780-60031, right 68770-60031 |
+| Rear door hinge, upper | left 68760-60071, right 68750-60071 |
+| Rear door inside handle | left 69206-30150-B2, right 69205-30150-B2 |
+| Rear door latch cables | left 69060-60062, right 69050-60062 |
+| Rear door lock | left 69060-60062, right 69050-60062 |
+| Rear door lock striker | 69410-20110 |
+| Rear door opening trim (seal) | left 62332-60031-B0, right 62331-60031-B0 |
+| Rear door outside handle | left 69240-60081-A0, right 69230-60081-A0 |
+| Rear door outside moulding | left 75742-60160-E1 |
+| Rear door panel | right 67003-60290 |
+| Rear door scuff plate | left 67918-60141-B0, right 67917-60151-B0 |
+| Rear door service hole cover | left 67842-60040, right 67841-60090 |
+| Rear door weatherstrip | left 67872-60070, right 67871-60070 |
+| Rear door window regulator | left 69804-60060, right 69803-60060 |
+| Rear evaporator | 88501-60150 |
+| Rear evaporator pipes | 88710-60850 |
+| Rear follow spring | 48313-60010 |
+| Rear heater inlet cover | 87110-60221 |
+| Rear heater radiator | 87107-35040 |
+| Rear heater unit case | 87110-60221 |
+| Rear hub nuts | 90942-01103 |
+| Rear lateral control rod | 48740-60080 |
+| Rear lower control arm | 48720-60040 |
+| Rear mud guard | left 76626-60150, right 76625-60150 |
+| Rear oil seal retainer | 11381-50021 |
+| Rear oil seal retainer O-ring | 96721-24025 |
+| Rear pad shims and support plates | 04946-60031 |
+| Rear power outlet | 85530-60010 |
+| Rear propeller shaft | 37110-6A610 |
+| Rear propeller shaft flange yoke, front | 37315-35060 |
+| Rear propeller shaft flange yoke, rear | 37315-35060 |
+| Rear reflex reflector | left 81920-60051, right 81910-60111 |
+| Rear room lamp bulb | 90981-14004 |
+| Rear seat lock striker | left 78904-60090, right 78903-60090 |
+| Rear shock absorber | 48531-69835 |
+| Rear shock lower bush | 90385-19010 |
+| Rear speed sensor | left 89546-60030, right 89545-60030 |
+| Rear spring insulator | 48257-60020 |
+| Rear stabilizer bar | 48805-60060 |
+| Rear stabilizer bar bracket | 48824-06020 |
+| Rear stabilizer link bracket | left 48826-60010, right 48825-60050 |
+| Rear turn signal bulb (7440) | 90981-13043 |
+| Rear upper control arm | left 48710-60080, right 48710-60070 |
+| Rear washer hose, hatch | 90099-33080 |
+| Rear washer nozzle | 85391-60060 |
+| Rear water bypass joint gaskets | 16341-50020 |
+| Rear wheel and tire | 42611-60182 |
+| Rear wheel center cap | 42603-60250 |
+| Rear wiper | 85241-60070 |
+| Rear wiper motor and link | 85080-60170 |
+| Remote control mirror switch | 84870-60030 |
+| Roof drip moulding clips | 75562-60020 |
+| Seat belt lap anchor cover | 73233-33010-B5 |
+| Seat belt shoulder cover | 73135-22020-B3 |
+| Seat heater switch | left 84751-60100, right 84751-60090 |
+| Shift lock control ECU | 85933-60070 |
+| Side step | left 51782-60141, right 51781-60171 |
+| Sliding roof cable guide casing | 63221-60030 |
+| Sliding roof drain hose, front | right 63249-60122 |
+| Sliding roof drive cable | left 63224-60030, right 63223-60030 |
+| Sliding roof glass | 63201-60063 |
+| Sliding roof guide rail stopper | 63239-60010 |
+| Sliding roof panel stopper | 63239-60010 |
+| Sliding roof side garnish | left 63218-60040, right 63217-60040 |
+| Sliding roof wind deflector | 63209-60031 |
+| Solar sensor | 88625-47031 |
+| Spare tire | 42611-60182 |
+| Spare tire carrier | 51900-60194 |
+| Spark plugs | 90080-91180 |
+| Starter armature | 28160-75120 |
+| Starter brush holder | 28140-54380 |
+| Starter drive housing | 28110-50070 |
+| Starter end cover | 28100-50070-84 |
+| Starter idler gear | 28100-50070-84 |
+| Starter magnetic switch | 28150-50071 |
+| Starter motor | 28100-50070-84 |
+| Starter pinion | 28011-50060 |
+| Steering column | 45250-6A691 |
+| Steering control valve | 44250-60050 |
+| Steering control valve housing | 44250-60050 |
+| Steering gear | 44250-60050 |
+| Steering gear bushings | 44250-60050 |
+| Steering intermediate shaft | 45203-60090 |
+| Steering knuckle | left 43202-60020, right 43201-60020 |
+| Steering knuckle arm | left 45612-60120, right 45611-60120 |
+| Steering knuckle bush | 90381-35001 |
+| Steering knuckle needle bearing | 90364-33011 |
+| Steering knuckle oil seal | 90316-72001 |
+| Steering lock and ignition switch | 84450-12200 |
+| Steering lower joint cross | 45203-60090 |
+| Steering rack | 44250-60050 |
+| Steering rack boot | 45535-60010 |
+| Steering rack end | 45503-69015 |
+| Steering rack guide | 44250-60050 |
+| Steering shaft lower joint | 45203-60090 |
+| Steering sliding yoke | 45219-60080 |
+| Steering telescopic motor | 89232-60022 |
+| Steering tilt motor | 89231-60022 |
+| Steering turn pressure tubes | 44250-60050 |
+| Steering upper intermediate shaft | 45220-60110 |
+| Steering upper joint cross | 45220-60110 |
+| Steering wheel lower cover No.3 | 45187-50030-C0 |
+| Steering wheel nut | 90179-12071 |
+| Steering wheel pad screw | 45188-60010 |
+| Stop light switch | 84340-06010 |
+| Tail gate hinge | left 66120-60010, right 66110-60020 |
+| Tail gate inside handle | 69212-60030 |
+| Tail gate lock | left 69390-60040, right 69380-60040 |
+| Tail gate lock cable | left 69390-60040, right 69380-60040 |
+| Tail gate lock control | 69690-60030 |
+| Tail gate lower torsion bar | 68870-60010 |
+| Tail gate panel | 65061-60231 |
+| Tail gate scuff plate | 58574-60100-B1 |
+| Tail gate stay | right 65706-60021 |
+| Tail gate trim panel | 64780-60261-A0 |
+| Thermostat | 90916-03100 |
+| Thermostat gasket | 16346-50010 |
+| Throttle body | 22030-50142 |
+| Throttle body gasket | 22271-50042 |
+| Throttle body water hose, joint | 16261-50090 |
+| Throttle body water hose, pipe | 16295-50060 |
+| Throttle valve | 22030-50142 |
+| Tie rod end | left 45047-69100, right 45046-69195 |
+| Tilt and telescopic switch | 89235-50070 |
+| Timing belt | 13568-09070 |
+| Timing belt cover No.1 | 11302-50040 |
+| Timing belt cover No.2 | 11303-50030 |
+| Timing belt cover No.3 | left 11308-AC010, right 11304-50020 |
+| Timing belt idler No.1 | 13505-0F010 |
+| Timing belt idler No.2 | 13503-0F010 |
+| Timing belt tensioner | 13540-50030 |
+| Torque converter | 32000-60120 |
+| Torque converter setting bolts | 90080-11739 |
+| Torque converter stator | 32000-60120 |
+| Torque converter turbine | 32000-60120 |
+| Torsion bar adjusting bolt | 90101-18010 |
+| Torsion bar adjusting seat | 48173-60010 |
+| Torsion bar anchor arm | left 48108-60010, right 48107-60010 |
+| Torsion bar anchor bracket | 48680-60010 |
+| Torsion bar anchor bracket bolt | 90119-16005 |
+| Torsion bar anchor bushing | 48177-60010 |
+| Torsion bar anchor swivel | 48169-60010 |
+| Torsion bar spring | left 48162-60030, right 48161-60030 |
+| Torsion bar torque arm | left 48167-60020, right 48167-60010 |
+| Torsion bar torque arm bolt | 90105-16061 |
+| Torsion bar torque arm nuts | 94130-01601 |
+| Transfer case (HF2A) | 36130-6A221 |
+| Transfer case cover | 36122-36010 |
+| Transfer drain plug | 90341-18057 |
+| Transfer filler plug | 90341-A0002 |
+| Transfer front extension housing | 36105-60010 |
+| Transfer front output shaft | 36209-60020 |
+| Transfer high gear | 36203-60100 |
+| Transfer idler clutch sleeve | 36235-60050 |
+| Transfer idler gear | 36221-60140 |
+| Transfer idler low gear | 36224-60020 |
+| Transfer input shaft and gear | 36212-60120 |
+| Transfer low gear | 36242-60170 |
+| Transfer oil pump cover | 36182-60011 |
+| Transfer oil pump plate | 36183-60012 |
+| Transfer oil pump relief plug | 90341-18039 |
+| Transfer oil strainer | 36187-60010 |
+| Transfer rear extension housing | 36109-60061 |
+| Transfer shift fork No.1 | 36311-60120 |
+| Transfer shift fork No.2 | 36312-60050 |
+| Transfer shift lever | 36360-60640 |
+| Transfer shift lever knob | 36303-60240-C0 |
+| Transfer shift lever rod | 36308-60240 |
+| Transfer speedometer driven gear | 33403-69305 |
+| Transmission crossmember | 51204-60150 |
+| Transmission inner wire | 82125-60310 |
+| Transmission input shaft | 35701-22050 |
+| Transmission oil cooler | 32910-60130 |
+| Transmission oil cooler hose, from radiator | 32943-60210 |
+| Transmission oil cooler hose, return | 32942-60290 |
+| Transmission oil cooler pipe bracket | 32906-60150 |
+| Transmission oil cooler tube union O-rings | 90301-11006 |
+| Transmission oil pan | 35106-60110 |
+| Transmission oil pan magnets | 35394-08010 |
+| Transmission oil strainer | 35330-60030 |
+| Transmission pump seal rings | 35617-30020 |
+| Transmission pump stator shaft | 35370-50010 |
+| Transmission solenoid plug (E1) | 82125-60310 |
+| Unlock warning switch | 84052-33040 |
+| Upper steering column cover | 45286-60340-B1 |
+| V-bank cover | 11209-50080 |
+| V-bank cover bracket No.1 | 11254-50030 |
+| V-bank cover bracket No.2 | 11256-50020 |
+| V-bank cover bracket No.3 | 11257-50020 |
+| V8 emblem | 75445-60010 |
+| Valve springs, exhaust 1 | 90501-29059 |
+| Valve springs, exhaust 2 | 90501-29059 |
+| Valve springs, exhaust 3 | 90501-29059 |
+| Valve springs, exhaust 4 | 90501-29059 |
+| Valve springs, exhaust 5 | 90501-29059 |
+| Valve springs, exhaust 6 | 90501-29059 |
+| Valve springs, exhaust 7 | 90501-29059 |
+| Valve springs, exhaust 8 | 90501-29059 |
+| Valve springs, intake 1 | 90501-29059 |
+| Valve springs, intake 2 | 90501-29059 |
+| Valve springs, intake 3 | 90501-29059 |
+| Valve springs, intake 4 | 90501-29059 |
+| Valve springs, intake 5 | 90501-29059 |
+| Valve springs, intake 6 | 90501-29059 |
+| Valve springs, intake 7 | 90501-29059 |
+| Valve springs, intake 8 | 90501-29059 |
+| Vehicle jack | 09111-60084 |
+| Ventilation hose | 12261-50050 |
+| Visor holder | 74348-50020-A1 |
+| Washer jar bolts | 90119-06818 |
+| Washer jar cap | 85316-42011 |
+| Washer jar filler | 85301-60070 |
+| Washer jar protector | 85336-60280 |
+| Washer nozzles | 85382-60050 |
+| Washer wiring (W1) | 85327-60100 |
+| Water bypass joint, front | 16355-50080 |
+| Water bypass joint, rear | 16356-50120 |
+| Water bypass pipe | 16206-50120 |
+| Water inlet | 16321-0F010 |
+| Water inlet housing | 16032-50110 |
+| Water inlet housing O-ring | 96761-35035 |
+| Water pump | 16100-09201 |
+| Water pump gasket | 16271-0F010 |
+| Water pump rotor | 16100-09201 |
+| Windshield | 56111-60292-8N |
+| Windshield washer hose, hood | 90099-33080 |
+| Windshield washer hose, supply | 90099-33080 |
+| Windshield washer jar | 85325-60100 |
+| Windshield wiper link | 85150-60240 |
+| Wiper and washer switch | 84652-60840 |
+
+## Not settled yet
+
+- Torques, pressures, clearances and resistances: each blank needs the 1999 repair manual (RM661U).
+- Wiring: this manual has no circuits until a 1999 wiring diagram (EWD353U) is on hand. The fuse map comes from the owner's manual, which names no relay and no wire.
+- Part numbers: a part with no number on its card was not looked up for a 1999 yet.
+- The 3D model: the wheels, the grille, the lamps, the front bumper, the radio, the air conditioning controls, the instrument cluster, the steering wheel and the shift gate are estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The case of the transmission does not have the shape of the 4-speed yet.
+- The transmission and transfer codes (A343F, HF2A) and the transmission dipstick come from owners, not from a Toyota document.
+- The refrigerant amounts come from an aftermarket guide. The battery size and the OBD protocol are not confirmed.
+- What turns on the electric cooling fan, its size and its exact place are not confirmed.
+- How to read the air conditioning fault codes on the panel with dials is not in this manual yet.
+- The place of the charcoal canister is not confirmed. The place of the fuel filter comes from owner reports.
+- Which owner's manual covers a truck built after April 1999 is not known.
+
+## Where the facts come from
+
+- [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
+- Toyota 1999 Land Cruiser owner's manual for trucks built through September 1998, OM60811U
+- [Toyota 2000 Land Cruiser owner's manual, OM60866U](https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf)
+- [Toyota 1999 scheduled maintenance guide](https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf)
+- Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN
+- Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+- Toyota 1999 Land Cruiser wiring diagram, EWD353U (not read for this edition)
+- Toyota 1999 New Car Features, NCF160U (not read for this edition)
+- Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30)
+- [Toyota pressroom, Land Cruiser history](https://pressroom.toyota.com/after-seven-decades-toyotas-legendary-land-cruiser-keeps-rolling-along/)
+- [NHTSA recall search](https://www.nhtsa.gov/recalls)
+- [NHTSA VIN decoder](https://vpic.nhtsa.dot.gov/decoder/)
+- [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/)
+- [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm)
+- [IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)](https://forum.ih8mud.com/threads/drivetrain-difference-between-99-and-00-100-series.812361/)
+- [IH8MUD, brakes write-up (owner reports)](https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/)
+- [IH8MUD, 2UZ throttle body with a cable (owner reports)](https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/)
+- [Toyota dealer parts catalog, 1999 Land Cruiser pages, seen on 2027-01-01](https://www.toyotapartsdeal.com/)
+- [Four Seasons refrigerant capacity guide, page 151 (aftermarket source)](https://www.4s.com/media/9782/fourseasonscapacityguide_22.pdf)
+- [IH8MUD, fuel filter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/how-to-fuel-filter-100-series.965608/)
+- [IH8MUD forum, no transmission dipstick (owner source)](https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/)
+- [Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser](https://autoparts.toyota.com/)
+
+Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.

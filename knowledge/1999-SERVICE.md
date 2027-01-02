@@ -2,7 +2,7 @@
 
 This plan says what Toyota asks for at each mileage on a 1999 Land Cruiser. It comes from Toyota's 1999 scheduled maintenance guide, which is a 1999 source. The fluids and amounts come from the 1999 owner's manual.
 
-> **Warning:** The repair steps that this plan opens are 2006 steps. The mark on each repair says how it fits a 1999.
+> **Warning:** Nobody compared the repair steps with the 1999 repair manual (RM661U) yet. Read the same job there before you start.
 
 This file is made from `src/page/service.json`. Change the data there, then run `python3 -X utf8 src/knowledge/service_md.py`.
 

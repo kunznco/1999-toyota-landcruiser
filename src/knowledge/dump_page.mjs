@@ -8,11 +8,12 @@ js = js.slice(0, js.lastIndexOf('R.setAnimationLoop('));                        
 const csv = fs.readFileSync(ROOT+'/model/parts.csv', 'utf8').replace(/^\ufeff/, '').trim().split(/\r?\n/).map(l => { const o = []; let c = '', q = false; for (let i = 0; i < l.length; i++) { const k = l[i]; if (q) { if (k === '"') { if (l[i+1] === '"') { c += '"'; i++; } else q = false; } else c += k; } else if (k === '"') q = true; else if (k === ',') { o.push(c); c = ''; } else c += k; } o.push(c); return o; });
 const H = csv.shift(), rows = csv.map(r => Object.fromEntries(H.map((h, i) => [h, r[i]])));
 const stub = () => { const f = function () {}; const p = new Proxy(f, {get: (t, k) => k === Symbol.toPrimitive ? () => 0 : k === Symbol.iterator ? function* () {} : k === 'then' ? undefined : k === 'length' ? 0 : p, set: () => true, apply: () => p, construct: () => p, has: () => true}); return p; };
-const S = stub(), args = ['THREE', 'OrbitControls', 'GLTFLoader', 'RoomEnvironment', 'document', 'window', 'matchMedia', 'devicePixelRatio', 'ResizeObserver', 'addEventListener', 'scrollX', 'scrollY', 'Option', '__rows', 'performance', 'requestAnimationFrame'];
+const load = n => JSON.parse(fs.readFileSync(ROOT+'/src/page/'+n, 'utf8')), data = {pn: load('pn.json'), proc: load('proc.json'), docs: load('evidence.json')};   // the other model year, for the tables only
+const S = stub(), args = ['THREE', 'OrbitControls', 'GLTFLoader', 'RoomEnvironment', 'document', 'window', 'matchMedia', 'devicePixelRatio', 'ResizeObserver', 'addEventListener', 'scrollX', 'scrollY', 'Option', '__rows', '__data', 'performance', 'requestAnimationFrame'];
 const tail = `
 ;for (const r of __rows) { const side = r.Side || undefined; parts.push({d: {part: r.Part, side, asm: r.Assembly, fix: r.Fasteners, tq: r['Torque N.m'], page: r['Torque source page'], first: r['Likely in the way']}, m: []}); }
-const out = {systems: {}, wiring: {}, units: Object.fromEntries(Object.entries(WU).map(([k, v]) => [k, {name: v[0], part: v[1]}])), codeCircuit: CW, partText: {}, pn: PN, fast: typeof FAST === 'object' ? Object.fromEntries(Object.entries(FAST).map(([k, l]) => [k, l.length])) : {}, fadd: FADD, fk: FK};
-out.sources=DOCS; out.safety=safetyNotes; out.articleBase=articleBase;
+const out = {systems: {}, wiring: {}, units: Object.fromEntries(Object.entries(WU).map(([k, v]) => [k, {name: v[0], part: v[1]}])), codeCircuit: CW, partText: {}, pn: __data.pn, fast: typeof FAST === 'object' ? Object.fromEntries(Object.entries(FAST).map(([k, l]) => [k, l.length])) : {}, fadd: FADD, fk: FK};
+out.sources=__data.docs; out.safety=safetyNotes; out.articleBase='';
 for (const [k, D] of Object.entries(VW)) {
   const J = {};
   for (const [n,f] of Object.entries(D.J)) {
@@ -24,7 +25,7 @@ for (const [k, D] of Object.entries(VW)) {
       context:s.context, cam:s.cam, acis:s.acis, throttle:s.throttle, eye:s.eye, close:s.close,
       isolated:s.isolated, original:s.original, see:s.see, section:s.section
     }));
-    J[n]={source:PROC[k]?.[n] || null,side,steps:stepsFor(w),warn:D.jobWarn?.[n] || D.warn || ''};
+    J[n]={source:__data.proc[k]?.[n] || null,side,steps:stepsFor(w),warn:D.jobWarn?.[n] || D.warn || ''};
     if(side) {
       if(D.sideLabel)J[n].choices=D.sideLabel;
       J[n].right=stepsFor(w.replace(' L',' R'));
@@ -54,6 +55,6 @@ for (const s in WIR) {
 }
 for (const n of new Set(parts.map(p => p.d.part))) { const w = what(n); if (w) out.partText[n] = w; }
 return out;`;
-const out = new Function(...args, js+tail)(S, S, S, S, S, S, () => ({matches: true}), 1, S, () => {}, 0, 0, S, rows, {now: () => 0}, () => {});
+const out = new Function(...args, js+tail)(S, S, S, S, S, S, () => ({matches: true}), 1, S, () => {}, 0, 0, S, rows, data, {now: () => 0}, () => {});
 const ah = [...html.matchAll(/<section class="ah">[\s\S]*?<\/section>/g)].map(m => m[0]), src = ah.find(s => /<h2>[^<]*Sources|<summary>[^<]*(Sources|come from)/i.test(s)) || ah.at(-1); if (ah.length < 3) throw new Error('AHC sections not found'); out.html = {ahc: ah.filter(s => s !== src).join('\n'), ahcsrc: src}; out.parts = rows;
 fs.writeFileSync(process.argv[2], JSON.stringify(out)); console.log(Object.entries(out.systems).map(([k, s]) => `${k}: ${Object.keys(s.repairs).length} repairs, ${Object.keys(s.symptoms).length} symptoms, ${Object.keys(s.codes).length} codes, ${Object.keys(out.wiring[k] || {}).length} circuits`).join('\n'));

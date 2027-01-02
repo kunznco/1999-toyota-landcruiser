@@ -17,7 +17,7 @@ const plugWords = code => {                                              // the 
   const m = /^(.+?) and (.+?)(?: \((.+)\))?$/.exec(t); return m ? `Joins the ${low(m[1])} and the ${low(m[2])}.${m[3] ? ` You find it here: ${low(m[3])}.` : ''}` : `Plug of the ${low(t)}.`;
 };
 const swatch = w => { const s = MK('i', '', 'sw'), l = wireSwatches(w)[0]; if (l) { const [a, b] = l.split('-').map(q => (WC[q] || WC.GR)[1]); s.style.background = b ? `linear-gradient(${a} 0 34%,${b} 34% 66%,${a} 66%)` : a; } else s.classList.add('no'); s.setAttribute('aria-hidden', 'true'); return s; };
-const wireRow = (e, f) => { const l = MK('li'), b = MK('button'), t = MK('span', plainWire(e.w)); b.type = 'button'; const c = wireSwatches(e.w)[0]; if (c) t.append(MK('small', cap(wname(c)))); b.append(swatch(e.w), t); b.onclick = f || (() => wireOpen(e)); if (wire99(e.w, e.k)) b.append(MK('span', FIT.absent[0], 'fit no')); l.append(b); return l; };
+const wireRow = (e, f) => { const l = MK('li'), b = MK('button'), t = MK('span', plainWire(e.w)); b.type = 'button'; const c = wireSwatches(e.w)[0]; if (c) t.append(MK('small', cap(wname(c)))); b.append(swatch(e.w), t); b.onclick = f || (() => wireOpen(e)); l.append(b); return l; };
 function wireOpen(e) { jump = true; stopApart(); nav(e.k); openTab('wire'); wireSet(e.c, true); wirePick(e.i); if (innerWidth < 900) scrollTo(0, 0); }
 function wirePick(i) { ww = ww === i ? -1 : i; wire3d(); wireText(); }
 function wireList(h, l, note) {                                          // a short list, the rest folded
@@ -34,6 +34,7 @@ const partWires = p => { const X = wireIndex(), l = new Set([...X.part.get(pid(p
 function wirePanel(p) {                                                  // the wire part of the part panel
   const box = $('pwires'); box.replaceChildren(); box.hidden = true; if (!p || job || steps) return;
   if (isLoom(p)) {
+    if (!Object.keys(WIR).length) return;                                // no wiring book for the 1999 yet
     const near = selAt ? wiresNear(selAt) : []; box.hidden = false;
     if (near.length) box.append(...wireList(`Wires at this place (${near.length})`, byUse(near), 'This harness holds many wires. These ones run through the place that you clicked.')); else box.append(MK('p', selAt ? 'No wire from the diagrams runs through this place. Click another place on the harness.' : 'Click a place on this harness to see which wires run there.', 'soft'));
     return;
