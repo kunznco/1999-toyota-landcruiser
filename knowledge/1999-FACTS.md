@@ -487,6 +487,8 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Alternator rotor | 27060-50250 |
 | Ambient temperature sensor | 88625-32171 |
 | Antenna switch knob | 84761-60010 |
+| Assist grip, front | 74610-60080-B2 |
+| Assist grip, rear | 74620-60090-B0 |
 | Assist grip, third row | 74610-60080-B2 |
 | Automatic antenna relay | 85914-60070 |
 | Back door emblem | 75471-24131 |
@@ -530,6 +532,7 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Camshaft, exhaust | left 13054-50030, right 13502-50030 |
 | Camshaft, intake | left 13053-50050, right 13501-50050 |
 | Cargo tie-down hook | 58460-35012 |
+| Center assist grip | left 74630-60041-A0, right 74620-60041-B1 |
 | Center back door garnish | 67939-60070-B0 |
 | Center differential case | 41301-60032 |
 | Center differential lock motor | 36410-60061 |
@@ -808,6 +811,7 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Inner rear view mirror | 87810-60140-B1 |
 | Input shaft and clutch drum | 35701-22050 |
 | Instrument panel under cover No.1 | 55606-60010 |
+| Intake air connector | 17875-50190 |
 | Intake manifold gasket | 17171-50020 |
 | Intake valves, cylinder 1 | 13711-50060 |
 | Intake valves, cylinder 2 | 13711-50060 |
@@ -879,6 +883,7 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Power seat switch knobs | right 84921-60051-B1 |
 | Power steering air control valve | 17630-16040 |
 | Power steering flow control valve | 44320-60310 |
+| Power steering idle-up hoses | 17030-50070 |
 | Power steering port O-ring | 44320-60310 |
 | Power steering pressure hose | 44410-60510 |
 | Power steering pressure port union | 44320-60310 |
@@ -946,10 +951,13 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear caliper sliding pins | 47715-60010 |
 | Rear caliper torque plate | right 47721-60031 |
 | Rear console cup holder | 58803-60012-B1 |
+| Rear cooler blower housing | 87030-60021 |
 | Rear cooler drain hose No.1 | 88539-60080 |
 | Rear cooler floor tubes | 88710-60860 |
+| Rear cooling unit case | 87030-60021 |
 | Rear crankshaft oil seal | 90311-95013 |
 | Rear crossmember | 51290-60010 |
+| Rear cup holder | right 66991-60010-A1 |
 | Rear differential drain plug | 90341-18040 |
 | Rear differential filler plug | 90341-A0002 |
 | Rear differential spider | 41371-36011 |
@@ -970,6 +978,7 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Rear door lock striker | 69410-20110 |
 | Rear door opening trim (seal) | left 62332-60031-B0, right 62331-60031-B0 |
 | Rear door outside handle | left 69240-60081-A0, right 69230-60081-A0 |
+| Rear door outside moulding | left 75742-60160-E1 |
 | Rear door panel | right 67003-60290 |
 | Rear door scuff plate | left 67918-60141-B0, right 67917-60151-B0 |
 | Rear door service hole cover | left 67842-60040, right 67841-60090 |
@@ -1073,6 +1082,7 @@ Seen on 2027-01-01. Source: [Toyota Parts Center Online, with the vehicle set to
 | Tail gate lock control | 69690-60030 |
 | Tail gate lower torsion bar | 68870-60010 |
 | Tail gate panel | 65061-60231 |
+| Tail gate scuff plate | 58574-60100-B1 |
 | Tail gate stay | right 65706-60021 |
 | Tail gate trim panel | 64780-60261-A0 |
 | Thermostat | 90916-03100 |
