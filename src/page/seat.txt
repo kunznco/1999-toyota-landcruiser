@@ -1,4 +1,4 @@
-// ---- front seats, U.S. Land Cruiser, built in 2005
+// ---- front seats of a 1999. Only the driver's seat has a power lumbar support
 // Keep the restraint system distinct from the power, lighting and heating circuits.
 const seatParts = /^(Front seat(?! outer belt)|Seat No\.2 wire|Seat heater switch|Power seat switch|Lumbar support switch|Seat position sensor|Passenger seat belt reminder sensor|Seat side airbag|Connector (?:BM[23]|BO[23]|BN1|Ba1)$)/;
 const seatConsole = /^(Front console (?:box|panel)|Rear console box|Transfer shift lever|Shift lever knob|Pattern select switch|AHC height and damping switches)/;
@@ -28,19 +28,15 @@ function seatDiagram(){
     const l=r?'R':'L', x=r?231:9, dx=x+94;
     const box=(name,title,sym,y,w=88,a=x)=>item(name+' '+l,title,sym,a,y,w);
     const part=(name,title,ys)=>box('Front seat '+name+' motor',title,'drive',ys,104,dx);
-    return tx(x+99,18,r?'PASSENGER  /  RH':'DRIVER  /  LH','b')+
-      '<path d="M'+(x+41)+' 66V173 M'+(x+41)+' 44H'+(dx+26)+'V169 M'+(x+41)+' 200H'+(dx+16)+' M'+(x+41)+' 241H'+(dx+16)+'V275" stroke="var(--pipe)" fill="none" stroke-width="3"/>'+
-      item('Connector '+(r?'BO3':'BM3'),r?'BO3':'BM3','wire',x,28,88)+
-      box('Power seat switch',r?'P24':'P23','ctl',91)+
-      part('slide',r?'P33  Slide':'P29  Slide',28)+
-      part('front lift',r?'P30  Tilt':'P25  Tilt',67)+
-      part('rear lift',r?'P31  Lift':'P27  Lift',106)+
-      part('recline',r?'P32  Back':'P28  Back',145)+
-      box('Lumbar support switch',r?'L4':'L3','ctl',184)+
-      box('Front seat lumbar adjuster',r?'P34  Lumbar':'P26  Lumbar','drive',184,104,dx)+
-      box('Seat heater switch',r?'S4':'S3','heat',225)+
-      box('Front seatback heater',r?'S10  Back':'S9  Back','heat',225,104,dx)+
-      box('Front seat heater mat',r?'S16  Base':'S15  Base','heat',264,104,dx);
+    return tx(x+99,18,r?'PASSENGER':'DRIVER','b')+
+      '<path d="M'+(x+41)+' 60V'+(r?91:184)+' M'+(x+41)+' 44H'+(dx+26)+'V169'+(r?'':' M'+(x+41)+' 200H'+(dx+16))+' M'+(x+41)+' 241H'+(dx+16)+'V275" stroke="var(--pipe)" fill="none" stroke-width="3"/>'+
+      item('Connector '+(r?'BO3':'BM3'),'Floor plug','wire',x,28,88)+
+      box('Power seat switch','Switch','ctl',91)+
+      part('slide','Slide',28)+part('front lift','Front height',67)+part('rear lift','Rear height',106)+part('recline','Backrest',145)+
+      (r?'':box('Lumbar support switch','Lumbar','ctl',184)+box('Front seat lumbar adjuster','Lumbar motor','drive',184,104,dx))+
+      box('Seat heater switch','HI / LO','heat',225)+
+      box('Front seatback heater','Back heater','heat',225,104,dx)+
+      box('Front seat heater mat','Base heater','heat',264,104,dx);
   };
   return bank(false)+bank(true);
 }
@@ -57,7 +53,6 @@ function seatWork(w){
         split=right?'Connector Ba1':'Connector BN1',
         floor=(right?['BO2','BO3']:['BM2','BM3']).map(v=>'Connector '+v),
         protection=[q('Seat side airbag (if equipped)'),right?'Passenger seat belt reminder sensor':'Seat position sensor'];
-  const [m,ls,cap,mat,top]=right?['P24','L4','S4','S16','S10']:['P23','L3','S3','S15','S9'];
   const pieces=['cushion','back','cushion frame','inner shields','lumbar adjuster','power drive',
                 'slide motor','front lift motor','rear lift motor','recline motor','armrest'].map(f)
      .concat([rail,wire,split,buckle,back,rest,sh,knobs,main,lumbar,q('Seat No.2 wire'),
@@ -66,45 +61,45 @@ function seatWork(w){
   const move=(names,v)=>Object.fromEntries(names.map(k=>[k,v]));
   const lift=Object.fromEntries(pieces.map(k=>[k,[0,(/ [LR]$/.test(k)?1:sign)*.40,.22]]));
   const prep=[
-    {see:'RM000001AAA000X',section:'May to December 2005 plates · side airbag checks in RM000000VPS008X steps 1 to 2',t:'Use the U.S. front-seat procedure for production before January 2006. Check the fitted seat and side-airbag equipment, particularly if the seat has been swapped. Collision damage or an SRS fault requires the applicable Toyota inspection before routine work.',s:[rail,buckle],eye:outside},
-    {see:'RM0000018UO000X',section:'Steps 2 and 3(a)(2) to (3) · preserve codes and settings',t:'Park securely in P, set the parking brake and keep hands clear of the adjusters. Record diagnostic codes and settings. Switch the ignition and lights OFF. The power seats can still move with the key out.',s:[main,lumbar],eye:outside},
-    {see:'RM0000018UO000X',section:'Step 2 · SRS isolation, 90-second wait and memory precautions',t:'Isolate the negative battery cable. Wait at least 90 seconds before work. Do not use a memory saver. Never probe, bridge or apply power to any restraint connector. Follow the Toyota connector lock illustrations.',s:['Battery'],eye:[-.8,.4,.8]}
+    {see:'OM60850U',section:'Pages 51 to 53',t:'Look at the seat, the belt and the wires below the seat. If the truck had a crash, or the airbag light is on, stop and have the airbag system checked first. Both front belts have a pretensioner (a small charge that pulls the belt tight in a crash).',s:[rail,buckle],eye:outside},
+    {see:'OM60850U',section:'Page 32',t:'Park on level ground, put the selector in P and set the parking brake. Move the seat so that you can reach all four bolts. Keep your hands away from the parts that move. Then switch the ignition off and take the key.',s:[main,rail],eye:outside},
+    {see:'RM0000018UO000X',section:'Step 2',t:'Disconnect the negative battery cable and keep it away from the battery. Wait at least 90 seconds. Never put a meter or a wire on a plug of the airbags or the belts.',s:['Battery'],eye:[-.8,.4,.8]}
   ];
   const finish=[
-    {see:'RM0000019Z4006X',section:'Step 3 · reconnect and initialize per RM0000018UQ000X step 1',t:'Check every connector and wire retainer. Keep wiring away from the rails. Leave the ignition OFF. With no one in a deployment path, reconnect battery negative. Restore settings and perform the required initializations, including the combination meter compass where fitted.',s:[wire,rail],eye:below},
-    {see:'RM000000XFD00BX',section:'Steps 3(a)(1), 3(b) and 4(a) to (b) · primary and constant checks',t:'Check the SRS lamp. Leave the ignition OFF for at least two seconds, then switch ON. The lamp should light for about six seconds and go out. If it fails this check or comes back on, stop and have the fault diagnosed before returning the truck to service.',s:['Combination meter']},
-    {see:'OM60B63U',section:right?'Pages 38, 51 to 53 and 127(c) · passenger checks':'Pages 38, 51 to 53 and 127(b) · driver checks',t:'While parked, switch the ignition ON with the '+(right?'front passenger seated and unbuckled. The passenger reminder should flash.':'driver unbuckled. The driver reminder should flash and the buzzer sound for 4 to 8 seconds.')+' Confirm the buckle latches and releases. Keep hands clear and check seat travel. Stop for binding, trapped wiring or a loose seat. Verify secure mounting before driving.',s:[main,buckle,rail],eye:outside}
+    {see:'RM0000019Z4006X',section:'Step 3',t:'Check that each plug is locked and that no wire touches a rail. Leave the ignition off. Reconnect the negative battery cable. Set the clock.',s:[wire,rail],eye:below},
+    {see:'OM60850U',section:'Page 97',t:'Turn the key to ON. The airbag light must come on and go off after about 6 seconds. If it stays off, stays on or comes back, do not drive. Have the airbag system checked.',s:['Combination meter']},
+    {see:'OM60850U',section:right?'Pages 32, 46, 96 and 97':'Pages 32, 46 and 96',t:''+(right?'Let a person sit in the seat with the belt open and turn the key to ON. The passenger belt light must flash.':'Sit in the seat with the belt open and turn the key to ON. The belt light must flash, and the buzzer sounds for 4 to 8 seconds.')+' Close and open the buckle. It must lock and release. Move the seat in each direction. Stop if it sticks, pulls a wire or is loose.',s:[main,buckle,rail],eye:outside}
   ];
   const take=[
     ...prep,
-    {see:'RM0000019Z6000X',section:'Step 2(a) and hint · four track covers',t:'Protect the sill and trim. Wrap the screwdriver tip with tape. Disengage the claws on the four seat-track covers and remove them.',m:move([cover],[0,0,.11]),o:[cover],eye:outside},
-    {see:'RM0000019Z6000X',section:'Step 3(a) · four seat bolts',t:'Support the seat and remove all four seat-to-floor bolts. The front pair enter at an angle. Leave the bolts between cushion, seatback and adjuster installed.',m:move([bolts],[-.025,0,.085]),o:[bolts],eye:[-.4,.55*sign,.49]},
-    {see:'EW-SeatL-W',section:right?'Sheet 1 · BO2, BO3 and Ba1 · removal step 3(b)':'Sheet 1 · BM2, BM3 and BN1 · removal step 3(b)',t:'Support the seat without pulling the wires. Identify '+(right?'BO2 and BO3':'BM2 and BM3')+' at the front and the separate side-airbag connector where equipped. Release all locks correctly. Disconnect by the housings. '+(right?'Ba1':'BN1')+' is an internal lumbar lead, not a floor connection.',s:[wire,...floor,protection[0]],eye:below},
-    {see:'RM0000019Z6000X',section:'Step 3(b) and notice · connectors and seat removal',t:'Lift the complete seat clear with a helper. Protect the harness, body and mounting feet. Keep the seat stable, upright and clear of the airbag deployment area. The animation illustrates what stays together.',s:[rail,wire],m:lift,o:pieces,eye:outside}
+    {see:'RM0000019Z6000X',section:'Step 2',t:'Put tape on the tip of a screwdriver. Pry off the four covers at the ends of the seat rails. Do not scratch the trim.',m:move([cover],[0,0,.11]),o:[cover],eye:outside},
+    {see:'RM0000019Z6000X',section:'Step 3',t:'Remove the four bolts that hold the seat to the floor. The two front bolts sit at an angle. Do not loosen the bolts between the cushion, the backrest and the rails.',m:move([bolts],[-.025,0,.085]),o:[bolts],eye:[-.4,.55*sign,.49]},
+    {see:'RM0000019Z6000X',section:'Step 3',t:'Tilt the seat a little and hold it. Do not pull the wires. Find the plugs below the front of the seat. Release each lock and pull the plugs apart by their housings. Take a photo of the wires first.',s:[wire,...floor],eye:below},
+    {see:'RM0000019Z6000X',section:'Step 3',t:'The seat is heavy. Lift it out with a second person. Protect the door frame and the paint. Put the seat upright on a soft, clean surface. The 3D view shows the parts that stay together.',s:[rail,wire],m:lift,o:pieces,eye:outside}
   ];
   const refit=[
-    {see:'RM0000019Z4006X',section:'Step 1(a) and notices · seat connectors and routing',t:'Position the complete seat on its original mounts and connect every seat-to-floor plug, including SRS where equipped. Confirm secondary locks and routing before fitting the bolts. Do not trap wires under the rails.',r:pieces,s:[...floor,wire],eye:below},
-    {see:'RM0000019Z4006X',section:'Step 1(b) · four floor bolts',t:'Start and seat all four floor bolts. Tighten each to 42 N·m (31 ft·lbf). Do not apply this value to the cushion fasteners.',s:[bolts],r:[bolts],eye:outside},
-    {see:'RM0000019Z4006X',section:'Step 2 · track covers',t:'Refit all four track covers and check claw engagement.',s:[cover],r:[cover],eye:outside},...finish
+    {see:'RM0000019Z4006X',section:'Step 1',t:'Set the seat on its four places with a second person. Connect each plug below the seat and check the locks. No wire may lie below a rail.',r:pieces,s:[...floor,wire],eye:below},
+    {see:'RM0000019Z4006X',section:'Step 1',t:'Start all four bolts by hand. Then tighten them to the torque in the 1999 repair manual. A loose seat can move in a crash.',s:[bolts],r:[bolts],eye:outside},
+    {see:'RM0000019Z4006X',section:'Step 2',t:'Press the four covers on the ends of the rails until they click.',s:[cover],r:[cover],eye:outside},...finish
   ];
   return {right,l,q,f,sh,knobs,main,lumbar,cover,bolts,back,rail,wire,buckle,rest,pads,toggle,
-          m,ls,cap,mat,top,outside,below,rear,move,pieces,prep,finish,take,refit};
+          outside,below,rear,move,pieces,prep,finish,take,refit};
 }
 function changeSeatSwitch(w) {
-  const {right,l,sh,knobs,main,lumbar,cover,bolts,back,rail,wire,rest,m,ls,outside,rear,move,pieces,take,refit}=seatWork(w);
+  const {right,sh,knobs,main,lumbar,back,rest,outside,rear,move,pieces,take,refit}=seatWork(w);
   const shield=[sh,main,lumbar],shift=[0,.19,.045], hold=move(shield,shift);
   return [
     ...take,
-    {see:'RM0000019Z7000X',section:'Caution, side hint and step 1 · head restraint',t:'With the seat secured on a clean work surface, wear protective gloves for sharp frame edges. Remove the head restraint. Protect the seatback airbag and lead. This view places the seat at its original position for reference.',r:pieces,m:move([rest],[.085,0,.24]),o:[rest],eye:rear},
-    {see:'RM0000019Z7000X',section:'Step 2(a) to (b) · board claws and hooks',t:'Pull the top of the back board away to release the two upper claws. Then lift the board off the two lower hooks. Refer to the two arrows in disassembly step 2.',m:move([back],[.17,0,.09]),o:[back],eye:rear},
-    {see:'RM0000019Z7000X',section:'Step 3(a) and hint · two knobs',t:'Protect the tip of a screwdriver with tape. Ease off both controls for slide and recline. Leave the lumbar rocker in its own opening.',m:move([knobs],[0,.12,0]),o:[knobs],eye:outside},
-    {see:'RM0000019Z7000X',section:'Step 3(b) to (c) and figures · shield and connectors',t:'Remove four outer cushion shield screws, three below and one at the rear. Support the shield. Disconnect '+m+' and '+ls+' and release the wiring retainers shown in step 3(c). Draw the assembly away carefully.',s:shield,m:hold,o:shield,eye:[.23,.81*(right?-1:1),-.44]},
-    {see:'RM0000019Z7000X',section:'Step 3(d) · power switch',t:'Remove the three screws on the back of the shield for the main seat switch and lift the switch out. The other two screws secure the separate lumbar switch.',s:[main],m:{...hold,[main]:[0,.19,-.12]},eye:outside},
-    {see:'RM0000019Z7000X',section:'Step 3(e) · lumbar switch',t:'Remove the two lumbar-switch screws and the switch. Check the mounting tabs, actuator fit and sockets. Confirm side and trim before ordering.',s:[lumbar],m:{...hold,[main]:[0,.19,-.12],[lumbar]:[.07,.15,-.095]},eye:outside},
-    {see:'RM000001CDX001X',section:right?'Step 2(a) RH · lumbar switch in RM000001CDX002X step 2(a)':'Step 1(a) LH · lumbar switch in RM000001CDX002X step 1(a)',t:'For a switch fault, test only the isolated switch with an ohmmeter. Use the '+(right?'passenger':'driver')+' continuity table for '+m+' in Wiring and the separate '+ls+' lumbar table. Never bridge a motor or SRS terminal. Replace a switch that fails the specified contact tests.',s:[main,lumbar],m:{[main]:[0,.14,-.14],[lumbar]:[.07,.14,-.12]},eye:outside},
-    {see:'RM000001A8Y000X',section:'Step 15(a) to (b) · lumbar and power switches',t:'Secure the lumbar switch with two screws, then the main switch with three. Seat each actuator in its matching opening. Do not use a floor-bolt torque on these screws.',s:[main,lumbar],m:hold,eye:outside},
-    {see:'RM000001A8Y000X',section:'Step 15(c) to (e) · connectors, shield and knobs',t:'Reconnect the plugs and wire retainers. Seat the shield with no pinched leads and install its four screws. Press the slide and recline knobs onto their respective shafts.',r:[...shield,knobs],s:[sh,knobs],eye:outside},
-    {see:'RM000001A8Y000X',section:'Steps 16(a) to (b) and 17 · board and head restraint',t:'Engage both lower hooks on the back board, slide it into place and seat both upper claws. Refit and lock the head restraint.',r:[back,rest],s:[back,rest],eye:rear},
+    {see:'RM0000019Z7000X',section:'Step 1',t:'Put the seat on a clean bench. Wear gloves, because the frame has sharp edges. Press the lock button and pull out the head restraint. The 3D view shows the seat in its place in the truck.',r:pieces,m:move([rest],[.085,0,.24]),o:[rest],eye:rear},
+    {see:'RM0000019Z7000X',section:'Step 2',t:'Pull the top of the back panel away until its two clips open. Then lift the panel off its two lower hooks.',m:move([back],[.17,0,.09]),o:[back],eye:rear},
+    {see:'RM0000019Z7000X',section:'Step 3',t:'Put tape on the tip of a screwdriver. Pull off the two knobs of the seat switch.'+(right?'':' The lumbar switch has no knob and stays in the cover.'),m:move([knobs],[0,.12,0]),o:[knobs],eye:outside},
+    {see:'RM0000019Z7000X',section:'Step 3',t:'Remove the four screws of the side cover: three below and one at the rear. Hold the cover. Unplug '+(right?'the switch':'both switches')+' and open the wire clips. Take the cover off.',s:shield,m:hold,o:shield,eye:[.23,.81*(right?-1:1),-.44]},
+    {see:'RM0000019Z7000X',section:'Step 3',t:'Turn the cover over. Remove the three screws of the seat switch and take the switch out.'+(right?'':' The other two screws hold the lumbar switch.'),s:[main],m:{...hold,[main]:[0,.19,-.12]},eye:outside},
+    ...(right?[]:[{see:'RM0000019Z7000X',section:'Step 3',t:'Remove the two screws of the lumbar switch and take it out.',s:[lumbar],m:{...hold,[main]:[0,.19,-.12],[lumbar]:[.07,.15,-.095]},eye:outside}]),
+    {see:'RM000001CDX001X',section:'Switch',t:'Order the switch for a 1999 truck and for the correct side. Compare the plug and the screw holes with the old one. The way to test the old switch with a meter is in the 1999 repair manual. Do not connect a battery to a motor or a plug.',s:right?[main]:[main,lumbar],m:{[main]:[0,.14,-.14],[lumbar]:[.07,.14,-.12]},eye:outside},
+    {see:'RM000001A8Y000X',section:'Step 15',t:(right?'Fit the seat switch with its three screws.':'Fit the lumbar switch with two screws and the seat switch with three.')+' The screws go into plastic, so do not tighten them too much.',s:right?[main]:[main,lumbar],m:hold,eye:outside},
+    {see:'RM000001A8Y000X',section:'Step 15',t:'Connect '+(right?'the plug':'both plugs')+' and close the wire clips. Set the cover in place and do not pinch a wire. Fit its four screws. Press on the two knobs.',r:[...shield,knobs],s:[sh,knobs],eye:outside},
+    {see:'RM000001A8Y000X',section:'Steps 16 and 17',t:'Hang the back panel on its two lower hooks and press the top until both clips close. Fit the head restraint and check that it locks.',r:[back,rest],s:[back,rest],eye:rear},
     ...refit
   ];
 }
@@ -112,30 +107,27 @@ function changeSeatBuckle(w) {
   const {right,buckle,wire,rail,move,prep,finish}=seatWork(w);
   const inside=[-.56,right?1:-1,.25];
   return [
-    {...prep[0],see:'RM0000018UO000X',section:'Step 2 · check SRS equipment and prior collision damage'}, ...prep.slice(1),
-    {see:'RM0000018ZV003X',section:'Side hint and steps 1 to 2 · inner belt',t:'Use the dedicated front inner belt procedure. Check the exact side and build date. Replace damaged restraint equipment only as Toyota directs. If access requires moving the whole seat out, use that procedure and its separate floor torque.',s:[buckle],eye:inside},
-    {see:'RM0000018ZV003X',section:right?'Step 2(a) to (b) · B6 on SeatL-P1 sheet 1':'Step 2(a) to (b) · B5 on SeatL-P1 sheet 1',t:'Identify the early '+(right?'B6 passenger':'B5 driver')+' buckle connector. Disconnect it by the housing and detach the buckle wire clamp. Do not substitute the later electrical test or touch the separate airbag leads.',s:[buckle],eye:[-.2,right?1:-1,-.32]},
-    {see:'RM0000018ZV003X',section:'Step 2(c) · bolt and inner belt',t:'Remove the single buckle mounting bolt and the inner belt assembly. Retain the original routing and mounting orientation for comparison. Check the mounting area for damage.',m:move([buckle],[-.02,-.15,.04]),o:[buckle],eye:inside},
-    {see:'RM0000018ZT001X',section:'Step 1(a) · buckle anchor torque',t:'Fit the correct new buckle. Check orientation and secure it with its bolt at 42 N·m (31 ft·lbf). Do not twist the stalk or pinch the lead.',r:[buckle],s:[buckle],eye:inside},
-    {see:'RM0000018ZT001X',section:'Step 1(b) to (c) · clamp and connector',t:'Attach the harness clamp and reconnect the buckle plug. Verify the latch and the routing through the seat travel area with power isolated.',s:[buckle],eye:[-.2,right?1:-1,-.32]},
-    {...finish[0],see:'RM0000018ZT001X',section:'Steps 2 and 3(a) · reconnect and initialize'}, ...finish.slice(1)
+    ...prep,
+    {see:'OM60850U',section:'Page 45',t:'Order the buckle for a 1999 truck and for the correct side. Do not use a used buckle. After a severe crash, replace the whole belt with its bolts, also when you see no damage.',s:[buckle],eye:inside},
+    {see:'RM0000018ZV003X',section:'Step 2',t:'Find the wire of the buckle below the cushion. Open its clip and pull the plug off by its housing. If you cannot reach it, take the seat out first with “Remove and refit a front seat”.',s:[buckle],eye:[-.2,right?1:-1,-.32]},
+    {see:'RM0000018ZV003X',section:'Step 2',t:'Take a photo of the buckle and of its angle. Remove its one bolt and take the buckle off. Look for cracks and rust at the bolt hole.',m:move([buckle],[-.02,-.15,.04]),o:[buckle],eye:inside},
+    {see:'RM0000018ZT001X',section:'Step 1',t:'Set the new buckle at the same angle and start the bolt by hand. Do not twist the buckle. Tighten the bolt to the torque in the 1999 repair manual. This bolt holds a person in a crash, so do not guess the torque.',r:[buckle],s:[buckle],eye:inside},
+    {see:'RM0000018ZT001X',section:'Step 1',t:'Connect the plug and close the wire clip. The wire must not touch the rail when the seat moves.',s:[buckle],eye:[-.2,right?1:-1,-.32]},
+    ...finish
   ];
 }
 function checkSeatHeat(w){
-  const {right,q,main,pads,toggle,wire,m,ls,cap,mat,top,prep,finish}=seatWork(w);
+  const {right,pads,toggle,wire,rail,prep,finish}=seatWork(w);
   return [
-    {see:'RM000001EX5000X',section:'Both heaters cold · checks 1 to 2 and excessive heat rows',t:'Stop using a seat that overheats, has damaged trim or wiring, smells hot or has been soaked. Test only when dry and safe. If both seats are cold, start with the 15 A SEAT HTR fuse and common wiring. Do not bypass the fuse or thermal switches.',s:['Seat heater switch']},
-    {see:'RM000001EX5000X',section:right?'Front seat heater RH cold · checks 1 to 4':'Front seat heater LH cold · checks 1 to 4',t:'When one side is cold, Toyota lists the console switch, back heater, cushion heater and harness in that order. Use the Wiring tab to identify the selected side. Panel backlighting uses another circuit.',s:[toggle,...pads]},
+    {see:'OM60850U',section:'Pages 43 and 44',t:'Do not use the heater if the seat gets too hot, smells burned, is wet or has a torn cover. Leave the switch off and have the seat repaired.',s:[toggle,...pads]},
+    {see:'OM60850U',section:'Pages 43 and 44',t:'Start the engine, because the heater needs the key at ON and uses the battery. Push the switch to HI. Feel the cushion and the backrest after a few minutes. Then try LO. Write down what gets warm. Do the same for the other seat.',s:[toggle,...pads]},
+    {see:'OM60850U',section:'Page 245',t:'If both seats stay cold, switch the ignition off and check the fuse SEAT HTR 15 A in the engine compartment. Replace a bad fuse once, with the same size. If the new one blows too, stop and have the wires checked.',s:[toggle]},
+    {see:'RM000001EX5000X',section:'Order of the checks',t:'If only the '+(right?'passenger':'driver')+' seat is cold, the fuse is good. The fault is in the switch of this seat, in one of its two heaters or in the wires. If only the cushion or only the backrest is cold, look at that heater first.',s:[toggle,...pads]},
     ...prep.slice(1),
-    {see:'EW-SeatL-P1',section:right?'Sheet 1 · S10 and S16 · before January 2006':'Sheet 1 · S9 and S15 · before January 2006',t:'For component tests follow Toyota trim and seat removal instructions to access the plugs, unplug each device and use the device face. Isolate all power first. Stop if a connector cannot be positively identified. Keep probes away from the seat airbag and position sensor.',s:[toggle,wire]},
-    {see:'RM000001CFU001X',section:'Step 1(a) · HI, OFF, LO and illumination',t:cap+' heater switch, ohmmeter only. HI closes 3 to 4 and 5 to 6. OFF opens those two pairs and 4 to 5. LO closes 4 to 5. The separate illumination circuit has continuity between 1 and 2. Replace a faulty switch.',s:[toggle],isolated:true,eye:[-.51,.31,-.46]},
-    {see:'RM000001CFU001X',section:'Step 1(b) · isolated indicator test',t:'An indicator check uses a separate power test in RM000001CFU001X. Have it done on the isolated switch with the correct protected leads. A working indicator alone cannot confirm current through either mat.',s:[toggle],isolated:true,eye:[-.49,.15,.90]},
-    {see:'RM000001CFU002X',section:'Step 1(a)(1) to (2) · seatback table',t:top+' backrest heater. With the heater unplugged, 1 to 2 should have continuity. Use a lamp as specified to warm the thermostat gently, monitor its temperature and prevent scorching. Check 2 to 3 for continuity at 25 to 35 °C and open circuit at 35 to 45 °C. Use interior values such as 30 and 40 °C to avoid the shared boundary.',s:[pads[1]],isolated:true,eye:[-1,.21,.05]},
-    {see:'RM000001CFU003X',section:'Step 1(a)(1) to (2) · cushion table',t:mat+' cushion heater. Check for continuity between 1 and 4. Use the same controlled lamp test at its thermostat. Pins 2 to 3 should conduct at 30 °C and be open at 40 °C. Replace a heater that fails the test. Do not bypass or jumper it.',s:[pads[0]],isolated:true,eye:[-.65,.21,1]},
-    {see:'RM000001A8Y000X',section:'Steps 4 to 5 and 8 to 9 · heater attachment and covers',t:'If both mats and the switch pass, inspect the harness and ground using the correct side of the SH diagram. Mat replacement requires trim work, new hog rings and the specified tack pins or sewn attachment. Follow the seat reassembly procedure, including side-airbag cover precautions.',s:[wire,...pads],isolated:true},
-    {see:'RM0000019Z4006X',section:'Step 1(a) to (b) and step 2 · if the seat was removed',t:'Reconnect and secure all leads. Reinstall any removed parts using their individual procedures. A removed seat takes 42 N·m at each of its four floor bolts. Keep the harness clear of the rails.',s:[wire,toggle]},
+    {see:'RM000001EX5000X',section:'Wires and plugs',t:'Look below the seat with a lamp. Check that the plugs are closed and that no wire is cut, pinched or burned. Move the wires gently, but do not open a plug that you do not know.',s:[wire,rail]},
+    {see:'RM000001CFU001X',section:'Switch and heaters',t:'If you find nothing, have the switch and both heaters tested. The pins and the values are in the 1999 repair manual. The heaters sit below the seat cover, so a new one needs the work of a trim shop. Never connect a heater to a battery.',s:[toggle,...pads]},
     ...finish,
-    {see:'OM60B63U',section:'Pages 49 to 50 · seat heater use and cautions',t:'With the seat clear, check HI and LO operation and the indicator briefly. Return the switch to OFF. Stop immediately if there is a hot spot or the heater will not switch off.',s:[toggle],isolated:true,eye:[-.49,.15,.90]}
+    {see:'OM60850U',section:'Pages 43 and 44',t:'Start the engine and try HI and LO once more. Push the other side of the switch lightly to turn the heater off. Stop if one spot gets hot or the heater stays on.',s:[toggle],isolated:true,eye:[-.49,.15,.90]}
   ];
 }
 const seatJobs={
@@ -145,19 +137,19 @@ const seatJobs={
   'Test a front seat heater':checkSeatHeat
 };
 VW.seat=plain({
-  n:'Front seats', h:'Power seats and heaters',
-  i:'For a 2006 U.S. truck built in 2005. The long outboard control runs the slide and both lifts. The vertical control reclines the backrest. The lumbar rocker and the two heater switches are separate.',
-  key:[['#247f84','Motors'],['#446aa8','Switches'],['#bf5635','Heaters'],['#746095','Seat looms']],
-  fc:'Select a part in either column. Open Wiring for the actual paths, connector faces and switch tests.',
+  n:'Front seats', h:'How the front seats work',
+  i:'Electric motors move each front seat. One switch on the side of the seat moves it forward and back and changes the height and the angle of the cushion. A second switch moves the backrest. The driver can also change the support for the lower back. Each seat has a heater with two settings, HI and LO.',
+  key:[['#247f84','Motors'],['#446aa8','Switches'],['#bf5635','Heaters'],['#746095','Seat wires']],
+  fc:'Click a part to find it on the truck. The lines only show which parts belong together.',
   own:p=>seatParts.test(p.d.part), keep:seatConsole, veil:()=>true,
   tg:[0,1.0,-1.62],cm:[1.37,.56,1.06], mat:{drive:0x247f84,ctl:0x446aa8,heat:0xbf5635,wire:0x746095},
-  H:307,al:'Driver and passenger power seat components. Left and right use different connectors.',
+  H:307,al:'Parts of the driver seat and the passenger seat.',
   P:{}, c0:{}, E:seatDiagram,
   S:{
-    seats:{n:'Installed',on:['ctl'],cm:[1.49,.72,1.30],t:'The adjusters have separate 30 A feeds, LH SEAT and RH SEAT. Either can move with the key out. The two console heater switches use ignition power.'},
-    drives:{n:'Drives',on:['drive'],cm:[1.21,-.32,1.01],t:'The slide and two lift motors cluster under the front edge. The recline drive sits at the outer hinge. The separate lumbar adjuster operates a bow inside the seatback.'},
-    heat:{n:'Heater mats',on:['heat'],cm:[.96,.47,1.22],t:'Each seat has a cushion mat and a backrest mat. HI and LO use different current paths. Each mat contains a thermostat. The orange traces show the two heated areas, not an exact winding layout.'},
-    wire:{n:'Seat wiring',on:['wire'],cm:[1.12,-.54,1.31],t:'The driver seat connects at BM2 and BM3. The passenger side uses BO2 and BO3. BN1 and Ba1 connect the separate lumbar leads. Side airbags, where fitted, have their own floor connections. Do not probe them.'}
+    seats:{n:'Installed',on:['ctl'],cm:[1.49,.72,1.30],t:'The seats as they sit in the truck. The switches are on the outer side of each seat. The two heater switches are on the console.'},
+    drives:{n:'Motors',on:['drive'],cm:[1.21,-.32,1.01],t:'Three motors sit below the cushion: one for forward and back, and two for the height. One more motor at the hinge moves the backrest. In the driver seat, a small motor bends a support in the backrest.'},
+    heat:{n:'Heater mats',on:['heat'],cm:[.96,.47,1.22],t:'Each seat has one heater in the cushion and one in the backrest. The orange areas show where it gets warm. They do not show the real path of the wire.'},
+    wire:{n:'Seat wiring',on:['wire'],cm:[1.12,-.54,1.31],t:'The wires of each seat run to plugs on the floor below the front of the seat. They move with the seat, so a pinched wire is a common fault. Do not touch the plugs of the belts with a meter.'}
   },
   set:(k,s)=>{
     seatLayer=k;
@@ -170,54 +162,54 @@ VW.seat=plain({
     if(seatLayer!=='seats') VW.seat.go('seats');
   },
   tint:(n,s)=>s===VW.seat.S.seats?null:seatType(n),
-  x:`<section><h2>Connector guide</h2>
-    ${tab(['Device','Driver','Passenger'],[
-      ['Main switch','P23','P24'],['Slide','P29','P33'],['Front lift','P25','P30'],
-      ['Rear lift','P27','P31'],['Recline','P28','P32'],['Lumbar switch','L3','L4'],
-      ['Lumbar motor','P26','P34'],['Heater switch','S3','S4'],['Seatback heater','S9','S10'],
-      ['Cushion heater','S15','S16'],['Buckle','B5','B6']])}
-    <p>Before January 2006, S17 detects driver seat position and S8 senses occupancy for the passenger belt reminder. The later passenger classification ECU and its related procedures do not apply.</p>
-    <p><strong>BM3 feed discrepancy.</strong> Power Seat sheet 1 labels the yellow/red feed as cavity 3. Overall sheet 24 labels it 10. Do not probe or repin either based on this diagram. See the main and lumbar switch ends in Wiring.</p>
+  x:`<section><h2>Using the controls</h2>
+    <h3>Seat switches</h3><p>Hold the switch until the seat is where you want it. The seat stops when you let go. Do not move the driver seat while you drive. Keep your hands out from under the seat.</p>
+    <h3>Support for the lower back</h3><p>Push the front or the rear of the lumbar switch. An owner guide says that only the driver seat has it on a 1999.</p>
+    <h3>Head restraint</h3><p>Pull it up to raise it. Press the lock button and push it down to lower it. The front ones also move forward and back. The middle must be level with the top of your ears.</p>
+    <h3>Seat heater</h3><p>The key must be at ON. Push the switch to HI or LO. Push the other side lightly to turn it off. Use it with the engine running, so that the battery stays charged. Do not cover the seat with a blanket.</p>
   </section>
-  <section><h2>Torques for front seats</h2>
-    ${tab(['Attachment','Torque'],[
-      ['Seat to floor, four bolts',Nm(42,31)],['Buckle to seat',Nm(42,31)],
-      ['Cushion to adjuster, four bolts',Nm(21,15)],['Seatback to adjuster, four bolts',Nm(43,32)],
-      ['Armrest pivot',Nm(37,27)]])}
-    <p>The two 4.7 N·m bolts in seat reassembly step 5 are for the side-airbag <em>cover clamps</em> where fitted. Do not apply this value to the inflator.</p></section>
-  <section><h2>Check the seat safely</h2>
-    <p>The seat, lumbar and heater diagrams identify separate circuits. Both sides share a layout but differ in connector codes and some cavity assignments. Refer to the correct side before meter tests.</p>
-    <p>Inspect a trapped or cut harness before fitting another fuse. Stop if the replacement fuse opens. Never supply power to an unknown pin or bypass a motor breaker, thermal switch or restraint circuit.</p>
+  <section><h2>Checks and limits</h2>
+    ${tab(['Check','1999 value'],[
+      ['Fuses of the power seats','POWER 40 A and ECU-IG 15 A, at the left kick panel'],
+      ['Fuse of the seat heaters','SEAT HTR 15 A, in the engine compartment'],
+      ['Driver belt open, key at ON','The light flashes, and the buzzer sounds for 4 to 8 seconds'],
+      ['Passenger belt open, key at ON','The light flashes when a person sits in the seat'],
+      ['Airbag light, key at ACC or ON','Goes off after about 6 seconds']])}
+    <p>Luggage on the passenger seat can turn on the belt light too. All torques and the tests with a meter are in the 1999 repair manual.</p>
   </section>`,
-  warn:'Ignition OFF. Disconnect battery negative and wait at least 90 seconds before seat work. Keep clear of the rails. Never probe or energize a restraint circuit.',
+  warn:'Before you work on a seat, switch the ignition off, disconnect the negative battery cable and wait at least 90 seconds. Keep your hands away from the rails. The front belts have a small charge that pulls them tight in a crash. Never open it, hit it or put a meter on its plug.',
   sideLabel:['Seat','Driver (left)','Passenger (right)'],
   J:seatJobs,side:Object.fromEntries(Object.keys(seatJobs).map(name=>[name,'front'])),
   SYM:{
-    'One seat has no power adjustment':['Start with LH SEAT for the driver or RH SEAT for the passenger. Both are 30 A. Check the correct fuse first, then the supply and return in Wiring. Do not increase the fuse size.','If only lumbar still works, check the main switch connections. Inspect for damage where the loom bends at the rails. Use Toyota’s restraint precautions before disturbing wiring.'],
-    'One direction or one axis is dead':['Check for a foreign object without reaching into a powered mechanism. Stop immediately if the rails move unevenly.','Toyota lists the switch, the relevant motor in the adjuster, then the harness. Use Wiring for the isolated switch continuity table. A running motor with no movement also warrants inspection of that axis for a detached or damaged drive.'],
-    'Only lumbar support is dead':['Check the isolated L3 or L4 switch before condemning the lumbar adjuster. Trace its two conductors through BN1 or Ba1.','Toyota’s switch and direct motor checks give conflicting direction labels. Use the isolated switch test. Avoid jumper tests and prolonged stall tests.'],
-    'Both seat heaters are cold':['Check the common 15 A SEAT HTR fuse and ignition feed first. The adjuster fuses are separate.','A lit panel symbol only confirms backlighting. Look for a common open before removing either seat.'],
-    'One seat is cold or works only on one setting':['Check its console switch, seatback element, cushion element and harness in order. Use the heater test to distinguish the thermostat pair from the heater circuit.','Stop for overheating or a damaged harness. Never bridge the thermostat.'],
-    'The seat belt reminder is wrong':['Check which buckle and seat are involved. Remove objects from the passenger seat. This build uses B5 on the left and B6 with S8 on the right. The later five-position driver buckle test does not apply.','If the buckle fails to retain or release the tongue, do not use the seat. An SRS lamp requires proper diagnosis before the truck is driven.']
+    'One seat has no power adjustment':['Check the fuses POWER 40 A and ECU-IG 15 A. Other systems use them too. If the windows and the other seat work, the fuses are good.','Look for a pinched wire or an open plug below the seat, with the battery disconnected.','If the plugs are good, the switch can be bad. Use “Replace the power and lumbar switches”.'],
+    'One direction or one axis is dead':['Look for an object below the seat. Stop at once if one side of the seat moves and the other does not.','If you hear the motor but the seat does not move, the drive behind the motor is broken.','If you hear nothing, the switch or the motor is bad. Have both tested before you buy a part.'],
+    'Only lumbar support is dead':['Only the driver seat has this support on a 1999, as an owner guide says.','Check the plug of the lumbar switch behind the side cover. Then have the switch and the motor tested.'],
+    'Both seat heaters are cold':['The key must be at ON.','Check the fuse SEAT HTR 15 A in the engine compartment.'],
+    'One seat is cold or works only on one setting':['Use “Test a front seat heater”. It tells you which part to look at first.','Do not use a heater that gets too hot in one spot.'],
+    'The seat belt reminder is wrong':['Take all objects off the passenger seat. A weight on the cushion can turn on the light.','Check the plug of the buckle below the seat, with the battery disconnected.','If a buckle does not lock or release, do not use the seat. If the airbag light is on, have the system checked before you drive.']
   },
-  CODE:{B1153:'Driver seat position sensor circuit, also blink code 25. Follow the pre-January 2006 airbag procedure RM0000017QT002X. S17 and BM2 are in the driver seat path. Do not bridge, power or probe the circuit from this viewer.'},
-  CP:{B1153:'Seat position sensor'},
   what:n=>({
-    'Front seat wire':'The adjustment and heater branches beneath the cushion. On this 2005 build use the two floor connectors for the selected side. Follow SRS precautions before disconnecting anything.',
-    'Seat No.2 wire':'The short lead between BN1 or Ba1 and the lumbar adjuster in the backrest.',
-    'Front seat cushion frame':'The separate sprung pan bolts to the adjuster. The four floor bolts secure the complete seat at a different torque.',
-    'Front seatback frame':'Spring frame behind the back pad. The lumbar drive and both head restraint guides mount here.',
-    'Front seat back board':'Release the two upper claws first. Lift off both lower hooks before pulling the board away.',
-    'Front seat power drive':'The slide drive connects to both rails. Two separate lifts act on the cushion. The gear teeth and shaft lengths are illustrative.',
-    'Front seat lumbar adjuster':'Motor and cross-seat bow behind the lower back pad. Follow the disassembly procedure before reaching this unit.',
-    'Passenger seat belt reminder sensor':'Two-wire occupant detection sensor S8 in the early passenger cushion. Its outline is illustrative. See EM0011U SBW sheet 2, branch *6.',
-    'Front seat heater mat':'Seat cushion element and thermostat. The pad construction is schematic. Use the correct terminals in the heater test.',
-    'Front seatback heater':'Backrest element and thermostat. The mat is fitted to the cover. Observe the side-airbag instructions on equipped seats.',
-    'Seat heater switch':'HI and LO on the console, one switch per seat. Illumination has its own supply and dimmer return.',
-    'Power seat switch':'The slide, lift and recline switches reverse motor polarity. Check the selected side in Wiring.',
-    'Lumbar support switch':'Separate rocker behind the two adjuster knobs. Observe the different left and right cavity numbers.'
+    'Front seat wire':'The wires for the motors and the heaters below the cushion. They end at plugs on the floor. Disconnect the battery before you open a plug.',
+    'Seat No.2 wire':'The short wire to the lumbar motor in the backrest. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
+    'Front seat cushion frame':'The metal frame below the cushion. Its bolts hold it to the rails. Four other bolts hold the whole seat to the floor.',
+    'Front seatback frame':'The metal frame inside the backrest. The head restraint sits in its two guides.',
+    'Front seat back board':'The panel on the back of the seat. Two clips hold it at the top and two hooks at the bottom. Open the clips first.',
+    'Front seat power drive':'The drive below the cushion that moves the seat forward and back on both rails. The teeth and the lengths in the 3D view are estimates.',
+    'Front seat lumbar adjuster':'A small motor and a bent support for the lower back. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
+    'Lumbar support switch':'The switch for the support of the lower back. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
+    'Passenger seat belt reminder sensor':'A sensor in the cushion that feels when a person sits in the seat. It turns on the belt light. A heavy bag can do the same. Its shape in the 3D view is an estimate.',
+    'Seat position sensor':'The 1999 owner’s manual names no such sensor in its list of the airbag parts.',
+    'Seat side airbag (if equipped)':'A 1999 truck does not have side airbags.',
+    'Front seat inner belt':'The buckle of the front belt. One bolt holds it to the seat. Its wire tells the belt light if the belt is closed.',
+    'Front seat heater mat':'The heater in the cushion, below the seat cover. The lines in the 3D view do not show the real path of the wire.',
+    'Front seatback heater':'The heater in the backrest, below the seat cover.',
+    'Seat heater switch':'One switch for each seat, with HI and LO. It works only with the key at ON.',
+    'Power seat switch':'The switch for forward and back, the height and the backrest. It turns each motor one way or the other.'
   })[n],
-  src:`<section><details><summary>Sources and limits</summary>
-    <p>Toyota RM0010U, front seats before January 2006. Use the seat, power seat control, heater, front inner belt and SRS articles cited in each repair. EM0011U sheets SeatL-P1, SeatL-W, PST, SH, ILL, SBW and SRS-BE cover routing and circuit identity.</p>
-    <p>The illustration combines the original equipment options shown in the manual. Check side-airbag equipment on the vehicle. Positions, harness bends, gear profiles and heater traces are approximate. The three-motor layout was cross-checked against <a href="https://forum.ih8mud.com/threads/seat-tilt-mechanism-replacement.1385425/" target="_blank" rel="noopener noreferrer">owner photographs on IH8MUD</a>.</p></details></section>`
+  src:`<section><details><summary>Where the facts come from</summary><ul style="font-size:.9375rem">
+    <li>The switches, the head restraints, the heaters, the belts, the lights and the fuses come from the <a target="_blank" rel="noopener noreferrer" href="https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf">1999 owner’s manual, OM60850U</a>, pages 32, 33, 43 to 46, 51 to 53, 96, 97, 245 and 246.</li>
+    <li>That the passenger seat has no power support for the lower back comes from an <a target="_blank" rel="noopener noreferrer" href="https://www.sleeoffroad.com/newbie/newbieUZJ100.htm">owner guide</a>. Toyota does not say it in the owner’s manual.</li>
+    <li>The order of the steps and the number of screws were not compared with the 1999 repair manual (RM661U) yet. Use that book for each torque and each test with a meter.</li>
+    <li>The places of the motors, the wires and the heaters in the 3D view are estimates. <a target="_blank" rel="noopener noreferrer" href="https://forum.ih8mud.com/threads/seat-tilt-mechanism-replacement.1385425/">Photos of an owner</a> show the three motors below the cushion.</li>
+  </ul></details></section>`
 });

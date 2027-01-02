@@ -2683,7 +2683,7 @@
   "Remove and refit a front seat": [
    "A",
    "RM0010U · Front seat, removal and installation",
-   "Applies to a 2005-built U.S. truck. Use the Toyota connector release instructions for your installed equipment.",
+   "You need a second person, because the seat is heavy. Disconnect the battery first. The torque of the four floor bolts is in the 1999 repair manual.",
    {
     "docs": [
      "RM000001AAA000X",
@@ -2714,7 +2714,7 @@
   "Replace the power and lumbar switches": [
    "A",
    "RM0010U · Front power seat controls, early production",
-   "Applies to a 2005-built U.S. truck. Use the Toyota connector release instructions for your installed equipment. Use the isolated switch tables in Wiring. Do not test the disputed BM3 cavities.",
+   "The seat must come out first. Choose the side. An owner guide says that only the driver seat of a 1999 has the lumbar switch.",
    {
     "docs": [
      "RM0000019Z7000X",
@@ -2761,7 +2761,7 @@
   "Replace the front seat buckle": [
    "A",
    "RM0010U · Front seat inner belt assembly",
-   "Early B5 and B6 buckle connectors. The later inspection sheet RM00000279S000X starts in January 2006.",
+   "Choose the side and order the buckle for a 1999. Do not use a used one. The torque of its bolt is in the 1999 repair manual.",
    {
     "docs": [
      "RM0000018ZU001X",
@@ -2798,7 +2798,7 @@
   "Test a front seat heater": [
    "A",
    "RM0010U · Seat heater checks",
-   "These are component tests on disconnected switches and heaters. Follow the separate trim and seat procedures to obtain access.",
+   "You find the part that fails without a meter. The values for a test with a meter are in the 1999 repair manual.",
    {
     "docs": [
      "RM000001CFT000X",
@@ -2844,7 +2844,7 @@
   "Check door and hatch inputs": [
    "A",
    "RM0010U · Power door lock control · DTC check and Data List",
-   "Requires a Toyota-compatible tester with body ECU access. The two rear doors share a readout.",
+   "You need no tool. You look at the door light in the gauges while you open one door at a time.",
    {
     "docs": [
      "RM0000018AR000X",

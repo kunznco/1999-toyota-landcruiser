@@ -1,12 +1,12 @@
-// EM0011U. Group the four related circuits without exposing an unsafe pin test.
+// ---- door locks and entry of a 1999
 const bodyUnit=/^(?:(?:Front|Rear|Back) door |Body ECU$|Door control receiver$|Pillar No.1 wire|Instrument panel$|Diagnostic connector|Unlock warning switch)/;
 function bodyMap(){
   return [['Front door power window switch L','Driver switch','Front door power window switch R','Passenger switch','locks'],
           ['Front door lock L','Left front latch','Front door lock R','Right front latch','actuators'],
           ['Rear door lock L','Left rear latch','Rear door lock R','Right rear latch','actuators'],
-          ['Rear door courtesy switch L','D16 · Left rear','Rear door courtesy switch R','D17 · Right rear','courtesy'],
-          ['Back door lock','Hatch latch','Door control receiver','D27 · Receiver','remote'],
-          ['Body ECU','Body ECU','Diagnostic connector (DLC3)','DLC3','courtesy']].map(([a,b,c,d,k],i)=>{
+          ['Rear door courtesy switch L','Left rear door','Rear door courtesy switch R','Right rear door','courtesy'],
+          ['Back door lock','Back door latch','Door control receiver','Remote receiver','remote'],
+          ['Body ECU','Control unit','Unlock warning switch','Key switch','courtesy']].map(([a,b,c,d,k],i)=>{
     const y=7+38*i;
     const box=(p,t,x)=>el(p,t,'<rect class="bx" data-on="'+k+'" x="'+x+'" y="'+y+'" width="204" height="32" rx="6"/>'+tx(x+102,y+20,t,'b'));
     return box(a,b,10)+box(c,d,226);
@@ -15,30 +15,51 @@ function bodyMap(){
 let bodyView='locks';
 VW.body=plain({
   n:'Body and door locks',h:'Door locks and entry',
-  i:'The body ECU reads the door switches and controls the latches. The wireless receiver is behind the left rear trim. Choose a circuit in Wiring for connector views and test points.',
+  i:'Each door has a latch with an electric motor. One switch, one key or the remote locks and unlocks all the doors together. A small switch in each door tells the truck that the door is open. This turns on the door light in the gauges and the lights in the cabin.',
   key:[['#227f82','Switches'],['#b36631','Latches'],['#5369ad','Control units']],
-  fc:'Select a device to find it on the truck. Left is the driver side.',
+  fc:'Click a part to find it on the truck. Left is the driver side.',
   own:p=>bodyUnit.test(p.d.part),keep:/^Instrument panel$/,veil:()=>true,
   tg:[0,.97,-1.4],cm:[.18,1.7,-1.3],mat:{sw:0x227f82,motor:0xb36631,control:0x5369ad},
-  H:240,al:'Switches, latches, receiver, body ECU and diagnostic port',P:{},c0:{},E:bodyMap,
+  H:240,al:'Switches, latches, remote receiver, control unit and key switch',P:{},c0:{},E:bodyMap,
   S:{
-    locks:{n:'Switches',on:['locks'],t:'P12 is the driver master switch. The passenger lock rocker D20 is separate from the window switch. D18 and D19 detect key operation at the cylinders.',tg:[0,.98,-1.37],cm:[.18,1.7,-1.3]},
-    actuators:{n:'Latches',on:['actuators'],t:'Each door latch has an electric actuator. Compare a single unresponsive door with the other three before tracing a shared feed.',tg:[0,.93,-2.32],cm:[.34,2.1,-1.9]},
-    courtesy:{n:'Door inputs',on:['courtesy'],t:'The instrument reads the rear doors together. Open each one separately with the opposite door shut.',tg:[0,.83,-2.55],cm:[1.55,2.55,-1.3]},
-    remote:{n:'Receiver',on:['remote'],t:'Find D27 at the left rear pillar. Toyota’s test table and power diagram disagree on the supply. Do not apply voltage or use a guessed threshold.',tg:[.744,1.326,-3.613],cm:[-.49,.15,-.28]}
+    locks:{n:'Switches',on:['locks'],t:'Push the front of the lock switch to lock all doors and the rear to unlock them. The key does the same at either front door. At the driver door, turn the key once for this door and twice for all doors.',tg:[0,.98,-1.37],cm:[.18,1.7,-1.3]},
+    actuators:{n:'Latches',on:['actuators'],t:'Each latch has its own electric motor. If one door does not move, the fault is at this door. If no door moves, look for the fuse or the control unit.',tg:[0,.93,-2.32],cm:[.34,2.1,-1.9]},
+    courtesy:{n:'Door switches',on:['courtesy'],t:'A switch at each door feels if it is open. The door light in the gauges stays on until all side doors and the back door are closed. A switch at the ignition feels the key, so that you cannot lock it in by mistake.',tg:[0,.83,-2.55],cm:[1.55,2.55,-1.3]},
+    remote:{n:'Receiver',on:['remote'],t:'The receiver hears the button on your key. The remote works from about 1 m (3 ft) away. It does not lock while a door is open or the key is in the ignition.',tg:[.744,1.326,-3.613],cm:[-.49,.15,-.28]}
   },
   set:(k,s)=>{bodyView=k;VW.body.cm=s.cm;VW.body.tg=s.tg;if(SY==='body'){show();overview();}},
-  partMask:p=>!!job||({locks:/power window switch|unlock switch|lock cylinder|Body ECU/,actuators:/door lock$|Body ECU/,courtesy:/courtesy switch|Back door lock$|Body ECU|Diagnostic connector/,remote:/Door control receiver|Pillar No.1 wire/})[bodyView].test(p.d.part),
+  partMask:p=>!!job||({locks:/power window switch|unlock switch|lock cylinder|Body ECU/,actuators:/door lock$|Body ECU/,courtesy:/courtesy switch|Back door lock$|Body ECU|Unlock warning switch/,remote:/Door control receiver|Pillar No.1 wire/})[bodyView].test(p.d.part),
   tint:n=>/switch|cylinder/.test(n)?'sw':/door lock$/.test(n)?'motor':/ECU|receiver/.test(n)?'control':null,
-  warn:'Park in P, apply the parking brake and keep the engine off. Keep a spare key outside. Keep fingers clear of the latches. Leave restraint and airbag wiring alone.',
+  warn:'Park in P, set the parking brake and switch the engine off. Keep a spare key outside the truck when you test the locks. Keep your fingers away from the latches.',
+  x:`<section><h2>Using the controls</h2>
+    <h3>Key</h3><p>At a front door, turn the key forward to lock and backward to unlock. At the back door, turn it clockwise to lock and counterclockwise to unlock.</p>
+    <h3>Remote</h3><p>Push LOCK once. The parking lights and the tail lights flash once. Push UNLOCK once for the driver door, and twice within 3 seconds for all doors. The lights flash twice. If you open no door in 30 seconds, all doors lock again.</p>
+    <h3>Panic</h3><p>Hold PANIC for 1 second. The horn sounds and the lights flash for one minute. PANIC or UNLOCK stops it. It does not work with the key at ON.</p>
+    <h3>Child locks</h3><p>A small lever at each rear door and at the back door stops the door from opening from the inside. It still opens from the outside.</p>
+    <h3>Key left inside</h3><p>The front doors do not lock while the key is in the ignition.</p></section>
+  <section><h2>Checks and limits</h2><div class="scr"><table><thead><tr><th>Item</th><th>1999 value</th></tr></thead><tbody>${[
+    ['Fuse of the locks, the remote and the entry light','ECU-B1 10 A, in the engine compartment'],
+    ['Fuse of the lock motors, the windows and the moon roof','POWER 40 A, at the left kick panel'],
+    ['Fuse of the cabin lights','DOME 10 A, at the left kick panel'],
+    ['Battery of the remote','CR1616'],
+    ['Range of the remote','About 1 m (3 ft)'],
+    ['Remotes for one truck','Up to 4']
+  ].map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('')}</tbody></table></div></section>`,
   J:{'Check door and hatch inputs':()=>[
-    {s:['Diagnostic connector (DLC3)'],see:'RM0000018AR000X',section:'Step 1 · read codes',t:'With the ignition OFF, connect a Toyota-compatible tester at DLC3. Toyota specifies the intelligent tester with CAN VIM. Turn the ignition ON and record body codes before clearing anything.'},
-    {s:['Front door courtesy switch L','Front door courtesy switch R'],see:'RM0000018AV000X',section:'Step 1 · front courtesy switches',t:'Open the door courtesy Data List. Watch D DOR CTY SW for the driver and P DOR CTY SW for the passenger. With the other doors shut, open and close each front door. Its input should read ON when open and OFF when shut.'},
-    {s:['Rear door courtesy switch L','Rear door courtesy switch R'],see:'RM0000018AV000X',section:'Step 1 · shared rear input',t:'Close both rear doors. Rr DOR CTY SW should be OFF. Open only the left rear door and check for ON. Shut it, confirm OFF and repeat on the right. Use the scan reading because Toyota’s rear switch bench table conflicts with the wiring diagram.'},
-    {s:['Back door lock'],see:'RM0000018AV000X',section:'Step 1 · luggage compartment',t:'Monitor LUGG COURTSY SW. Expect ON with the back door open and OFF with it securely latched. Record the results, switch the ignition OFF and disconnect the tester. For an incorrect state, trace that input in Wiring before replacing a latch.'}
+    {s:['Combination meter'],see:'OM60850U',section:'Pages 97 and 98',t:'Park on level ground and close all side doors and the back door. Look at the door light in the gauges. It must be off. If it is on, one door is not closed or its switch is bad.'},
+    {s:['Front door courtesy switch L','Front door courtesy switch R'],see:'OM60850U',section:'Page 98',t:'Open only the driver door. The door light must come on. Close the door, and the light must go off. Do the same with the front passenger door.'},
+    {s:['Rear door courtesy switch L','Rear door courtesy switch R'],see:'OM60850U',section:'Pages 85 and 98',t:'Open only the left rear door and look at the door light. Close it and do the same on the right. Then set the cabin light switch to DOOR, at the rear. In this position only the rear doors and the back door turn on the light.'},
+    {s:['Back door lock'],see:'OM60850U',section:'Pages 85 and 98',t:'Open the back door and look at the door light. Close it firmly. If the light is wrong for one door only, look at the switch and the plug of that door. If it is wrong for all doors, the fault is in the gauges, in the wires or in the control unit.'}
   ]},
-  SYM:{'Door shown open when closed':['Check each door separately in the Data List.','Follow the affected courtesy input in Wiring. The rear doors share one signal.'],'Key works, remote does not':['Compare both transmitters away from radio interference.','Check for B1242 and review the receiver circuit before replacing parts.']},
-  CODE:{B1222:'Driver door lock switch circuit. Check P12 and the driver key switch. See Wiring for the input paths.',B1242:'Wireless door lock tuner circuit. Check the D27 signal path. The supply test is unresolved. Follow the Toyota diagnostic chart.'},
-  CP:{B1222:'Front door power window switch L',B1242:'Door control receiver'},
-  src:'<section><details><summary>Sources and limits</summary><p>Toyota RM0010U, power door lock and wireless control. EM0011U, DLC, WDLC and interior light diagrams. See the cited articles in the repair. Switch locations and harness bends are estimates.</p></details></section>'
+  SYM:{
+    'Door shown open when closed':['Close each door again and push it firmly. Then close the back door again.','Use “Check door and hatch inputs” to find the door.','Look for dirt at the switch of that door.'],
+    'Key works, remote does not':['Check that all doors are closed and that the key is not in the ignition.','Go close to the truck, about 1 m (3 ft). Try again away from a radio station or an airport.','Look at the small light on the key. If it is weak or stays off, fit a new CR1616 battery.','Try the second key. If that one works, the first key is bad.'],
+    'No door locks with the switch':['If you locked the doors from the outside, the switch works again only after you unlock a front door.','Check the fuses ECU-B1 10 A and POWER 40 A. If the windows do not work either, one of these fuses is likely.'],
+    'One door does not lock':['Try the lock knob by hand. If it is stiff, the latch sticks.','If the knob moves freely, the motor in the latch or its wires are bad.']
+  },
+  src:`<section><details><summary>Where the facts come from</summary><ul style="font-size:.9375rem">
+    <li>The locks, the remote, the lights and the fuses come from the <a target="_blank" rel="noopener noreferrer" href="https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf">1999 owner’s manual, OM60850U</a>, pages 13 to 18, 22 to 24, 85, 97, 98, 245 and 246.</li>
+    <li>The place of the control unit and the way to read its fault codes were not compared with the 1999 repair manual (RM661U) yet.</li>
+    <li>The places of the switches and the wires in the 3D view are estimates.</li>
+  </ul></details></section>`
 });

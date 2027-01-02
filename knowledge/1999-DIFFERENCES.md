@@ -347,16 +347,18 @@ Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapa
 
 ### Front seats
 
-**Differs on a 1999.** A 1999 has front airbags and seat belt pretensioners only. Side airbags in the seats and curtain airbags came in 2003, so the side airbag parts and plugs in these seat steps are not on a 1999. The seat wiring is 2006 wiring.
+**Differs on a 1999.** A 1999 has power front seats with a heater in each one. It has front airbags and seat belt pretensioners only, so there is no airbag in the seats (1999 owner's manual, pages 51 to 53). An owner guide says that only the driver seat has a power lumbar support. The torques and the tests with a meter are not in this manual yet.
 
-- **Replace the power and lumbar switches.** 2006 data, not checked for 1999. Both owner's manuals show the same three controls on the seat: one for position and cushion, one for the seatback, and one for the lumbar support. An owner guide says that the passenger's seat got a power lumbar support for 2004. The plugs and the torques are not checked.
-- **Test a front seat heater.** 2006 data, not checked for 1999. Both owner's manuals describe a switch for each front seat with HI and LO. The fuse is SEAT HTR 15 A in both years. The pins and the resistances are not checked.
+- **Replace the power and lumbar switches.** 2006 data, not checked for 1999. The owner's manual shows three controls: one for position and cushion, one for the seatback, and one for the lumbar support (page 33). An owner guide says that the passenger's seat got a power lumbar support for 2004. The order of the steps is not checked.
+- **Test a front seat heater.** 2006 data, not checked for 1999. Each front seat has a switch with HI and LO (1999 owner's manual, page 43). The fuse is SEAT HTR 15 A. The pins and the resistances are not in this manual yet.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota press release for the 2003 model, August 2002](https://www.theautochannel.com/news/2002/08/16/145840.html) · [Toyota 2006 Land Cruiser owner's manual, OM60B63U](https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Body and door locks
 
-**2006 data, not checked for 1999.** Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.
+**Differs on a 1999.** A 1999 locks all doors and the back door with one switch, with the key or with the remote in the key. The remote works from about 1 m (3 ft) away (1999 owner's manual, pages 13 to 18). The way to read fault codes of the locks is not in this manual yet.
+
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### AHC height control
 
