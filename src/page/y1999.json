@@ -2,16 +2,17 @@
  "edition": {
   "year": 1999,
   "checked": "2027-01-01",
-  "short": "The repair steps, the torques and the wiring come from the 2006 truck. The 3D model shows a stock 1999 truck where a source gives the shape, and it leaves out the parts that a 1999 does not have. A mark shows where a 1999 differs or does not have the part. With no mark, nobody compared the 2006 data with a 1999 source yet.",
-  "intro": "This edition starts from a manual for the 2006 US Land Cruiser 100. A 1999 is the same truck family, but Toyota changed a lot between the two years. This list says what is known about a 1999 US truck (UZJ100), with the source of each fact.",
-  "warn": "A mark of \"not checked\" means that nobody compared the 2006 value with a 1999 source yet. Before you work on a 1999 truck, use the Toyota repair manual for 1999 (RM661U) and the parts catalog for your VIN.",
-  "unchecked": "Nobody compared this system with a 1999 source yet. Use every value here as a 2006 value.",
+  "short": "This manual is for a stock 1999 US Land Cruiser (UZJ100). Where no 1999 source gives a value, the page leaves a blank. Look up each blank in the 1999 repair manual (RM661U).",
+  "intro": "These facts are for a stock 1999 US Land Cruiser (UZJ100). Each group has its sources.",
+  "warn": "Nobody compared the repair steps with the 1999 repair manual (RM661U) yet. Read the same job there before you work on the truck.",
+  "blank": "____ = look up in the 1999 repair manual (RM661U).",
+  "look": "Look up in the 1999 repair manual",
+  "hold": "Not in this manual yet",
+  "pn": "Toyota's parts site lists this number for a 1999 truck. Check the VIN and the fitted equipment before you order.",
+  "nopn": "Not on file yet. Look it up by VIN in a Toyota parts catalog.",
   "help": "Can you confirm a value for a 1999 truck? Open an issue on GitHub. Give the value and its source: the book, the page and the year.",
-  "left": "The 3D model started as the 2006 truck. The whole truck leaves out these parts. A 1999 does not have them, or it has them only with an option. You still see them in a repair, in a system that a 1999 does not have, and when you search for the part. A removal plan does not list them as parts to remove first.",
-  "drawn": "The 3D model draws these parts as the 1999 part, an estimate. The part number and the steps are still those of the 2006 part.",
-  "specs": "These values come from the 1999 owner's manual. They are owner values. A repair value, such as a torque inside the engine, still needs the 1999 repair manual.",
-  "wire": "Not on a 1999: a 1999 does not have this system, or the part at one end of this wire.",
-  "fuses": "The fuse map shows the position of each fuse in a 1999 truck. The fuse list has all of them on one page."
+  "specs": "These values come from the 1999 owner's manual. A repair value, such as a torque inside the engine, needs the 1999 repair manual.",
+  "fuses": "The fuse map shows the position of each fuse. The fuse list has all of them on one page."
  },
  "glance": [
   {
@@ -21,73 +22,64 @@
   },
   {
    "k": "Engine",
-   "v": "4.7 L 2UZ-FE V8 without VVT-i. 230 hp at 4,800 rpm, 320 lb-ft at 3,400 rpm.",
-   "note": "The 2006 engine has VVT-i and 275 hp. Sources print the torque speed as 3,200, 3,400 or 3,600 rpm, and most say 3,400."
+   "v": "4.7 L 2UZ-FE V8. 230 hp at 4,800 rpm, 320 lb-ft at 3,400 rpm.",
+   "note": "Sources print the torque speed as 3,200, 3,400 or 3,600 rpm, and most say 3,400."
   },
   {
    "k": "Throttle",
    "v": "Electronic throttle control. Owners report a cable from the pedal to a sensor at the throttle body.",
-   "note": "The owner's manual names the electronic throttle and its THROTTLE 15 A fuse. The 2006 has the sensor on the pedal and no cable."
+   "note": "The owner's manual names the electronic throttle and its THROTTLE 15 A fuse."
   },
   {
    "k": "Transmission",
    "v": "4-speed automatic with a second start mode. Fluid: ATF D-II or Dexron III. Drain and refill: up to 3.5 L (3.7 qt).",
-   "note": "Owner guides name it A343F. Owners report a dipstick on it. The 5-speed came in 2003. The 2006 uses Toyota ATF WS."
+   "note": "Owner guides name it A343F. Owners report a dipstick on it."
   },
   {
    "k": "4WD",
-   "v": "Full-time 4WD with a 2-speed transfer. Transfer oil: 1.3 L of 75W-90, GL-4 or GL-5. The dash button locks the center differential.",
-   "note": "The transfer oil is the same in the 2006 owner's manual."
+   "v": "Full-time 4WD with a 2-speed transfer. Transfer oil: 1.3 L (1.4 qt) of 75W-90, GL-4 or GL-5. The dash button locks the center differential."
   },
   {
    "k": "Differentials",
-   "v": "Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5.",
-   "note": "A rear differential lock was a factory option in 1998 and 1999. The 2006 front differential takes 1.6 L."
+   "v": "Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Gear oil GL-5.",
+   "note": "A rear differential lock was a factory option."
   },
   {
    "k": "Suspension",
-   "v": "Torsion bars in front, coil springs and a solid axle at the rear. No AHC.",
-   "note": "The 1999 fuse list shows the AHC fuses as \"No circuit\"."
+   "v": "Torsion bars in front, coil springs and a solid axle at the rear."
   },
   {
    "k": "Brakes",
-   "v": "Hydraulic booster with a pump and an accumulator, and ABS. Fluid: DOT 3.",
-   "note": "No stability control (VSC), traction control (A-TRAC) or Brake Assist. Toyota added them for 2000."
+   "v": "Hydraulic booster with a pump and an accumulator, and ABS. Fluid: DOT 3."
   },
   {
    "k": "Steering",
-   "v": "Power rack and pinion. Fluid: ATF Dexron II or III. Manual tilt wheel, or a power tilt and telescopic wheel.",
-   "note": "Same fluid in the 2006 owner's manual. An owner guide says that the rack changed for 2003."
+   "v": "Power rack and pinion. Fluid: ATF Dexron II or III. Manual tilt wheel, or a power tilt and telescopic wheel."
   },
   {
    "k": "Wheels and tires",
-   "v": "P275/70R16 on 16x8JJ wheels. 32 psi front and rear. Wheel nuts: 131 N·m (96.6 ft·lbf).",
-   "note": "The 2006 has P275/60R18 tires at 29 psi front and 32 psi rear. The wheel nut torque is the same."
+   "v": "P275/70R16 on 16x8JJ wheels. 32 psi front and rear. Wheel nuts: 131 N·m (96.6 ft·lbf)."
   },
   {
    "k": "Engine oil",
-   "v": "6.8 L (7.2 qt) with the filter, 6.4 L without.",
-   "note": "Same in the 2006 owner's manual."
+   "v": "6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without. SAE 5W-30."
   },
   {
    "k": "Coolant",
-   "v": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant. Replace every 30,000 miles.",
-   "note": "The 2006 takes 14.7 L or 15.4 L of Super Long Life Coolant, first replaced at 100,000 miles."
+   "v": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant. Replace every 30,000 miles."
   },
   {
    "k": "Cooling fans",
    "v": "A fan on the engine, and an electric fan in front with its own fuse, CDS FAN 20 A.",
-   "note": "The 2006 owner's manual lists no such fuse. The 3D model does not draw the electric fan."
+   "note": "The 3D model does not draw the electric fan."
   },
   {
    "k": "Spark plugs",
-   "v": "Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).",
-   "note": "Same in the 2006 owner's manual."
+   "v": "Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in)."
   },
   {
    "k": "Fuel",
-   "v": "96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance.",
-   "note": "Same tank size in 2006. The 2006 owner's manual allows 87 octane."
+   "v": "96 L (25.4 gal) tank. Toyota asks for 91 octane for best performance."
   },
   {
    "k": "Timing belt",
@@ -101,23 +93,16 @@
   },
   {
    "k": "Airbags",
-   "v": "Driver and front passenger airbags, and seat belt pretensioners.",
-   "note": "Side and curtain airbags came in 2003."
+   "v": "Driver and front passenger airbags, and seat belt pretensioners."
   },
   {
    "k": "Electrical",
-   "v": "Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel.",
-   "note": "The fuse map and the fuse list show the 1999 fuses. The wiring in this manual is still 2006 data."
-  },
-  {
-   "k": "Not on a 1999",
-   "v": "VVT-i, the 5-speed transmission, AHC, stability and traction control, tire pressure warning, navigation, side and curtain airbags, the cranking hold.",
-   "note": "The 1999 owner's manual (OM60850U) names none of them. The whole truck in the 3D model leaves out most of these parts. The case of the 5-speed is still drawn."
+   "v": "Engine immobilizer with transponder keys. OBD-II. Fuses in two blocks in the engine compartment and at the left kick panel."
   },
   {
    "k": "Toyota books",
    "v": "Owner's manual OM60811U (built through September 1998) or OM60850U (October 1998 through April 1999). Repair manual RM661U1 and RM661U2. Wiring diagram EWD353U. New Car Features NCF160U.",
-   "note": "The repair, wiring and features numbers come from book dealers' listings. Toyota TIS has the service books by paid subscription. Toyota's file for OM60850U prints the number OM60811U on its last page. Its file for OM60811U prints OM60793U. The fuse list and the specifications are the same in both files."
+   "note": "The repair, wiring and features numbers come from book dealers' listings."
   },
   {
    "k": "Recalls",
@@ -127,8 +112,7 @@
  ],
  "systems": {
   "sus": {
-   "fit": "differs",
-   "note": "The height buttons Lo, N and Hi show AHC, which a 1999 US truck does not have. A 1999 has one fixed height, with torsion bars at the front and coil springs at the rear. Dealer catalogs list different shock absorbers for the two years. Nobody compared the arms or the ball joints here with a 1999 source yet.",
+   "note": "Torsion bars carry the front, and coil springs carry the solid rear axle. Each wheel has a plain shock absorber. The truck has one fixed height.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -137,15 +121,11 @@
     [
      "Toyota dealer parts catalog, 1999 shock absorbers",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-shock_absorber.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 shock absorbers",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-shock_absorber.html"
     ]
    ]
   },
   "ahc": {
-   "fit": "absent",
+   "gone": true,
    "note": "A 1999 US Land Cruiser has no AHC. The 1999 owner's manual shows the AHC fuses as \"No circuit\" and names no height control. The 2006 owner's manual describes AHC. A 1999 has plain torsion bars, coil springs and shock absorbers, so the shock absorber and torsion bar steps here, which are for AHC parts, do not apply.",
    "src": [
     [
@@ -163,7 +143,7 @@
    ]
   },
   "vvt": {
-   "fit": "absent",
+   "gone": true,
    "note": "A 1999 engine has no VVT-i. Toyota added it for 2006. One owner guide says that ACIS, the two-path intake, was also new for 2006.",
    "src": [
     [
@@ -181,7 +161,7 @@
    ]
   },
   "inj": {
-   "fit": "absent",
+   "gone": true,
    "note": "A 1999 has no air injection pump. An owner guide says Toyota added it for 2006, and a dealer catalog also lists a pump for 2005.",
    "src": [
     [
@@ -195,21 +175,11 @@
    ]
   },
   "trn": {
-   "fit": "differs",
-   "all": "differs",
-   "note": "A 1999 has a 4-speed automatic, which owner guides name A343F. The 5-speed A750F in this view came in 2003. The gear diagram, the solenoids, the codes and every repair here are for the A750F. The fluid differs too: a 1999 uses ATF D-II or Dexron III and takes up to 3.5 L at a drain and refill. The 2006 uses Toyota ATF WS.",
+   "note": "A 4-speed automatic, which owner guides name A343F, with a second start mode. The fluid is ATF D-II or Dexron III, and a drain and refill takes up to 3.5 L (3.7 qt). Owners report a dipstick at the rear of the engine bay, on the driver's side. The gear diagram and the repairs for this transmission are not in this manual yet.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
-    ],
-    [
-     "Toyota press release for the 2003 model, August 2002",
-     "https://www.theautochannel.com/news/2002/08/16/145840.html"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -223,16 +193,18 @@
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
-   "repairs": {
-    "Look at the fluid level": {
-     "fit": "differs",
-     "note": "These steps are for the A750F, which has no dipstick. Owners report a dipstick on the A343F of a 1999, and an owner guide says that Toyota removed the dipstick for 2004. Not checked in a 1999 book. The fluid of a 1999 is ATF D-II or Dexron III, not WS."
-    }
-   }
+   "hold": [
+    "Look at the fluid level",
+    "Replace the oil strainer and clean the pan",
+    "Replace a solenoid",
+    "Replace a speed sensor",
+    "Review a shop stall test",
+    "Remove the transmission"
+   ],
+   "bare": true
   },
   "brk": {
-   "fit": "differs",
-   "note": "A 1999 has the same kind of hydraulic booster, with a pump and an accumulator, and ABS. It has no stability control (VSC), traction control (A-TRAC) or Brake Assist. Toyota added them for 2000. The parts, codes and wiring for them here do not apply. Owners report one rear brake line and 5 hoses on a 1999, and two rear lines and 6 hoses from 2000. The fluid is DOT 3 in both years.",
+   "note": "A hydraulic booster with a pump and an accumulator gives the brake force, and ABS keeps the wheels from locking. The fluid is DOT 3. Owners report one brake line to the rear axle and five brake hoses.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -243,10 +215,6 @@
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf"
     ],
     [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
-    ],
-    [
      "IH8MUD, brakes write-up (owner reports)",
      "https://forum.ih8mud.com/threads/brakes-overdue-write-up.1230968/"
     ],
@@ -255,51 +223,37 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_pad_set.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 brake pads",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-brake_pad_set.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 brake booster and master cylinder",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-brake_master_cylinder.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 brake booster and master cylinder",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-brake_master_cylinder.html"
     ],
     [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
-    "Replace the front pads": {
-     "fit": "differs",
-     "note": "Dealer catalogs list the front pads 04465-60220 for a 1999. The wear limit is 1.0 mm. The disc thickness and the torques are not in this manual yet."
-    },
-    "Replace the rear pads": {
-     "fit": "check",
-     "note": "Dealer catalogs list the rear pads 04466-60070. The wear limit is 1.0 mm. The disc thickness and the torques are not in this manual yet."
-    },
-    "Adjust the parking brake": {
-     "fit": "check",
-     "note": "The lever must move 4 to 6 clicks with a pull of 196 N (44 lbf). The torques of the locknuts are not in this manual yet."
-    },
-    "Release the stored pressure": {
-     "fit": "same",
-     "note": "Ignition off, then press the pedal more than 40 times. The fluid is DOT 3 (1999 owner's manual, page 223)."
-    }
-   }
+    "Replace the front pads": "Front pads: 04465-60220. Replace them at 1.0 mm (0.04 in) or less.",
+    "Replace the rear pads": "Rear pads: 04466-60070. Replace them at 1.0 mm (0.04 in) or less.",
+    "Adjust the parking brake": "The lever moves 4 to 6 clicks with a pull of 196 N (44 lbf).",
+    "Release the stored pressure": "Ignition off, then press the pedal more than 40 times."
+   },
+   "keep": [
+    "1.0 mm",
+    "4 to 6 clicks",
+    "196 N",
+    "116 mm",
+    "490 N"
+   ],
+   "done": true,
+   "hold": [
+    "Bleed the brakes"
+   ]
   },
   "eng": {
-   "fit": "differs",
-   "note": "Same 4.7 L 2UZ-FE V8, but without VVT-i: 230 hp in 1999 and 275 hp in 2006. The oil amount is the same, 6.8 L with the filter. Toyota's 1999 maintenance guide says to replace the timing belt every 90,000 miles.",
+   "note": "The 4.7 L 2UZ-FE V8 makes 230 hp at 4,800 rpm and 320 lb-ft at 3,400 rpm. It takes 6.8 L (7.2 qt) of oil with the filter. Toyota asks for a new timing belt every 90,000 miles.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Toyota 1999 scheduled maintenance guide",
@@ -314,31 +268,27 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oil_filter.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 oil filter",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-oil_filter.html"
-    ],
-    [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
-    "Change the oil and the filter": {
-     "fit": "check",
-     "note": "The oil amount and SAE 5W-30 are the same in both owner's manuals: 6.8 L with the filter, 6.4 L without. Dealer catalogs list the same oil filter for both years, now 90915-YZZD3. The torques are not checked."
-    }
-   }
+    "Change the oil and the filter": "6.8 L (7.2 qt) with the filter, 6.4 L (6.8 qt) without. SAE 5W-30. Filter: 90915-YZZD3."
+   },
+   "keep": [
+    "6.8 L",
+    "6.4 L"
+   ],
+   "done": true,
+   "hold": [
+    "Replace the timing belt"
+   ]
   },
   "ign": {
-   "fit": "differs",
-   "note": "A 1999 has electronic throttle control, but owners report a cable from the pedal to a sensor at the throttle body. The 2006 has the sensor on the pedal and no cable. The spark plugs are the same in both owner's manuals: Denso SK20R11 or NGK IFR6A11, gap 1.1 mm. The engine ECU pins in the wiring view are for the VVT-i engine.",
+   "note": "The throttle is electronic, and owners report a cable from the pedal to a sensor at the throttle body. The spark plugs are Denso SK20R11 or NGK IFR6A11, with a gap of 1.1 mm (0.043 in).",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "IH8MUD, 2UZ throttle body with a cable (owner reports)",
@@ -353,43 +303,33 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-ignition_coil.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 ignition coil",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-ignition_coil.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 crankshaft position sensor",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-crankshaft_position_sensor.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 crankshaft position sensor",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-crankshaft_position_sensor.html"
     ],
     [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
-    "Replace the spark plugs": {
-     "fit": "check",
-     "note": "The plugs and the gap of 1.1 mm are the same in both owner's manuals. The ignition coils differ: 90919-02230 for 1999 and 90919-02249 for 2006. The torques are not checked."
-    },
-    "Replace the crankshaft position sensor": {
-     "fit": "check",
-     "note": "Dealer catalogs list sensor 90919-05035 for both years. The steps and the torques are not checked."
-    }
-   }
+    "Replace the spark plugs": "Denso SK20R11 or NGK IFR6A11. Gap 1.1 mm (0.043 in).",
+    "Replace the crankshaft position sensor": "Sensor: 90919-05035."
+   },
+   "keep": [
+    "1.1 mm",
+    "0.25 mm",
+    "0.35 mm"
+   ],
+   "done": true,
+   "hold": [
+    "Replace the camshaft position sensor"
+   ]
   },
   "drv": {
-   "fit": "differs",
-   "note": "Same full-time 4WD with a 2-speed transfer, and the same transfer oil: 1.3 L of 75W-90. The differences: a 1999 could have a factory rear differential lock with a rotary dash switch. Owners report a 2-pinion front differential through 1999 and a 4-pinion from 2000. The front differential takes 1.7 L (2006: 1.6 L). The axle ratio is 4.30 on Toyota's 2000 sheet and 4.10 from 2003.",
+   "note": "Full-time 4WD with a 2-speed transfer. The transfer takes 1.3 L (1.4 qt) of 75W-90. The front differential takes 1.7 L (1.8 qt), and the rear one 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. That lock was a factory option with a rotary dash switch.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "IH8MUD, drivetrain difference between 1999 and 2000 (owner reports)",
@@ -403,58 +343,30 @@
      "Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30)"
     ],
     [
-     "Toyota 2003 Land Cruiser specification sheet (axle ratio 4.10)"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 wheel bearings",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-wheel_bearing.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 wheel bearings",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-wheel_bearing.html"
     ],
     [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
-    "Change the transfer case oil": {
-     "fit": "check",
-     "note": "1.3 L of SAE 75W-90, GL-4 or GL-5. The torques of the plugs are not in this manual yet."
-    },
-    "Change the oil of both differentials": {
-     "fit": "differs",
-     "note": "Front 1.7 L. Rear 3.3 L, or 3.2 L with the rear differential lock. Gear oil GL-5. The torques of the plugs are not in this manual yet."
-    },
-    "Grease the propeller shafts": {
-     "fit": "differs",
-     "note": "Lithium base wheel bearing grease, NLGI No. 2 (page 243). The torques of the flange nuts are not in this manual yet."
-    },
-    "Replace the front hub bearings and seal": {
-     "fit": "check",
-     "note": "Dealer catalogs list the front wheel bearings for a 1999. The torques and the preload are not in this manual yet."
-    },
-    "Test the center differential lock": {
-     "fit": "differs",
-     "note": "The dash button locks the center differential in H, and the L position locks it (pages 104 and 105)."
-    }
-   }
+    "Change the transfer case oil": "1.3 L (1.4 qt) of SAE 75W-90 gear oil, GL-4 or GL-5.",
+    "Change the oil of both differentials": "Front 1.7 L (1.8 qt). Rear 3.3 L (3.5 qt), or 3.2 L (3.4 qt) with the rear differential lock. Hypoid gear oil GL-5: SAE 90 above -18 °C (0 °F), SAE 80W or 80W-90 below.",
+    "Grease the propeller shafts": "Lithium base wheel bearing grease, NLGI No. 2.",
+    "Test the center differential lock": "The button on the dash locks the center differential in H, and the L position locks it too."
+   },
+   "keep": [
+    "1.3 L"
+   ],
+   "done": true
   },
   "seat": {
-   "fit": "differs",
-   "note": "A 1999 has front airbags and seat belt pretensioners only. Side airbags in the seats and curtain airbags came in 2003, so the side airbag parts and plugs in these seat steps are not on a 1999. The seat wiring is 2006 wiring.",
+   "note": "The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Each front seat has one power control for position and cushion, one for the seatback and one for the lumbar support.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota press release for the 2003 model, August 2002",
-     "https://www.theautochannel.com/news/2002/08/16/145840.html"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -464,44 +376,27 @@
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
-   "repairs": {
-    "Replace the power and lumbar switches": {
-     "fit": "check",
-     "note": "Both owner's manuals show the same three controls on the seat: one for position and cushion, one for the seatback, and one for the lumbar support. An owner guide says that the passenger's seat got a power lumbar support for 2004. The plugs and the torques are not checked."
-    },
-    "Test a front seat heater": {
-     "fit": "check",
-     "note": "Both owner's manuals describe a switch for each front seat with HI and LO. The fuse is SEAT HTR 15 A in both years. The pins and the resistances are not checked."
-    }
+   "hold": [
+    "Test a front seat heater"
+   ],
+   "say": {
+    "Seat wiring": "The wires of each front seat connect under the seat. Do not probe the airbag and belt wires."
    }
   },
   "sta": {
-   "fit": "differs",
-   "note": "The starter, the alternator and the start control differ. A 1999 cranks only while you hold the key at START. The 2006 has a cranking hold: the starter keeps turning after you release the key. Dealer catalogs list a different starter and a different alternator for each year. The battery voltages are the same in both owner's manuals.",
+   "note": "The starter turns only while you hold the key at START. Hold it for 30 seconds at most. A fully charged battery shows 12.6 to 12.8 V at 20 °C (68 °F), measured 20 minutes after you take out the key.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Toyota dealer parts catalog, 1999 starter",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-starter_motor.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 starter",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-starter_motor.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 alternator",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 alternator",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-alternator.html"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -512,46 +407,30 @@
     ]
    ],
    "repairs": {
-    "Replace the starter": {
-     "fit": "differs",
-     "note": "The starter sits under the intake manifold on these engines. The steps here take off air injection parts and the intake of the VVT-i engine, which a 1999 does not have. A dealer catalog lists starter 28100-50070 (12 V, 2.0 kW) for 1999 and 28100-50101 for 2006. Nobody compared the torques with a 1999 book."
-    },
-    "Replace the alternator": {
-     "fit": "differs",
-     "note": "A dealer catalog lists an 80 A or a 100 A alternator for 1999 (27060-50250 or 27060-50260) and a 130 A unit for 2006. Order by VIN."
-    },
-    "Find out why it does not turn": {
-     "fit": "differs",
-     "note": "A 1999 has no cranking hold, so the tests of the hold do not apply. The 1999 owner's manual says to hold the key at START until the engine starts, and for 30 seconds at most (page 168). The AM2 fuse is 30 A on a 1999 and 15 A here. The STARTER fuse is 30 A in both years. The pins are those of the 2006."
-    },
-    "Service the starter on the bench": {
-     "fit": "check",
-     "note": "The 1999 starter has a different number, 28100-50070, but the same power as the one here, 2.0 kW. Nobody compared the limits with a 1999 book."
-    },
-    "Service the alternator on the bench": {
-     "fit": "differs",
-     "note": "The 1999 alternator is a different unit: 80 A or 100 A, not 130 A."
-    }
-   }
+    "Replace the alternator": "A 1999 has an 80 A or a 100 A alternator, 27060-50250 or 27060-50260. Order by VIN.",
+    "Service the starter on the bench": "Starter: 28100-50070, 12 V, 2.0 kW."
+   },
+   "hold": [
+    "Replace the starter",
+    "Find out why it does not turn",
+    "Service the alternator on the bench"
+   ],
+   "drop": [
+    "Start",
+    "Key released",
+    "Starter stays on after you release the key"
+   ]
   },
   "coo": {
-   "fit": "differs",
-   "note": "A 1999 has an electric cooling fan in front, in addition to the fan on the engine. The 1999 owner's manual shows it in the drawing of the engine compartment (page 214) and gives it a fuse of its own, CDS FAN 20 A (page 244). Dealer catalogs name it the fan for the condenser. The 3D model does not draw this fan. Keep your hands clear of both fans. The coolant also differs: Toyota Long Life Coolant, which Toyota's 1999 guide replaces every 30,000 miles. The 2006 takes Super Long Life Coolant, first replaced at 100,000 miles.",
+   "note": "The system holds 14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater, of Toyota Long Life Coolant. Toyota asks for new coolant every 30,000 miles. There are two fans: one on the engine, and an electric one in front with its own fuse, CDS FAN 20 A. Keep your hands clear of both. The 3D model does not draw the electric fan.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
     ],
     [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
-    ],
-    [
      "Toyota 1999 scheduled maintenance guide",
      "https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser scheduled maintenance guide"
     ],
     [
      "Toyota dealer parts catalog, 1999 fan motor",
@@ -562,75 +441,44 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-cooling_fan_assembly.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 fan",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-cooling_fan_assembly.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 thermostat",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-thermostat.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 thermostat",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-thermostat.html"
     ],
     [
      "Toyota dealer parts catalog, 1999 water pump",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-water_pump.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 water pump",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-water_pump.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 radiator",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-radiator.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 radiator",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-radiator.html"
     ],
     [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
-    "Change the coolant": {
-     "fit": "differs",
-     "note": "1999: 14.8 L, or 15.3 L with the rear heater, of Toyota Long Life Coolant. The owner's manual says to mix it with water, 50 % coolant, and never more than 70 %. Toyota's 1999 guide says to replace it every 30,000 miles or 24 months. The 2006 steps here use Super Long Life Coolant, which comes mixed."
-    },
-    "Replace the thermostat": {
-     "fit": "differs",
-     "note": "Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book."
-    }
-   }
+    "Change the coolant": "14.8 L (15.6 qt), or 15.3 L (16.2 qt) with the rear heater. Toyota Long Life Coolant mixed with water: 50 % coolant, and never more than 70 %. Every 30,000 miles or 24 months.",
+    "Replace the thermostat": "Thermostat: 90916-03100. Refill with Toyota Long Life Coolant."
+   },
+   "done": true,
+   "hold": [
+    "Replace the water pump"
+   ]
   },
   "fue": {
-   "fit": "differs",
-   "note": "The tank holds 96 L in both years. The fuel vapor system differs: dealer catalogs list a different charcoal canister for each year, and an owner guide says that Toyota moved the canister to above the spare tire for 2003. The same guide says that the fuel cutoff after an airbag opens came in 2003, so a 1999 does not have it. Toyota asks for 91 octane on a 1999, and 87 octane only for a short time. The 2006 owner's manual allows 87 octane.",
+   "note": "The tank holds 96 L (25.4 gal). Toyota asks for 91 octane, and allows 87 octane for a short time if there is no premium.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
     ],
     [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 charcoal canister",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-vapor_canister.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 charcoal canister",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-vapor_canister.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 fuel pump",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_pump.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 fuel pump",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_pump.html"
     ],
     [
      "Toyota dealer parts catalog, fuel filter 23300-50090",
@@ -641,16 +489,8 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_filter.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 fuel filter",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_filter.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 fuel injector",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fuel_injector.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 fuel injector",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-fuel_injector.html"
     ],
     [
      "IH8MUD, fuel filter of the 100 Series (owner reports)",
@@ -665,59 +505,37 @@
     ]
    ],
    "repairs": {
-    "Replace the fuel pump": {
-     "fit": "differs",
-     "note": "The steps here are for the late pump housing with four latches. A dealer catalog lists the pump with its filter as one unit (23220-50160) for 2006 only. For 1999 it lists the pump alone, 23221-74110. Compare your parts before you open the tank."
-    },
-    "Replace the fuel filter": {
-     "fit": "check",
-     "note": "Dealer catalogs list filter 23300-50090 for both years. Owners of 1998 to 2006 trucks write in one thread about this filter on the driver's side wheel well, and the four pages read for this note name no difference by year. The torques are not checked."
-    },
-    "Find a leak in the vapor system": {
-     "fit": "differs",
-     "note": "The canister has a different number and sits in a different place: 77740-60390 for 1999, and 77740-60440 or 77740-60450 for 2006. The test with the canister pump and the key off is a 2006 test. Use the 1999 repair manual for the test."
-    },
-    "Remove the injectors": {
-     "fit": "check",
-     "note": "A dealer catalog lists injector 23209-50040 for 1999. For 2006 it lists this one and a newer one, 23209-50080. Compare the seals and the plugs with your parts. The torques are not checked."
-    }
-   }
+    "Replace the fuel filter": "Fuel filter: 23300-50090.",
+    "Remove the injectors": "Injector: 23209-50040."
+   },
+   "done": true,
+   "hold": [
+    "Replace the fuel pump"
+   ],
+   "keep": [
+    "19 mm",
+    "14 mm",
+    "10 mm"
+   ]
   },
   "str": {
-   "fit": "differs",
-   "note": "Both years have a power rack and pinion and the same fluid, ATF Dexron II or III. An owner guide says that the rack got a variable gear for 2003. Dealer catalogs list a different rack, pump and tie rod ends for each year. A 1999 has no stability control (VSC), so the steps that reset VSC after an alignment do not apply. The 1999 owner's manual describes a manual tilt wheel and a power tilt and telescopic wheel (page 76). The 2006 describes the power one only. Toyota issued a repair manual correction for the 1998 and 1999 power steering gear (bulletin 5167B).",
+   "note": "Power rack and pinion, with ATF Dexron II or III. The steering wheel has a manual tilt, or a power tilt and telescopic column. Toyota issued a correction to the repair manual for the 1999 power steering gear: bulletin 5167B.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
     ],
     [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 steering rack",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-rack_and_pinion.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 steering rack",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-rack_and_pinion.html"
     ],
     [
      "Toyota dealer parts catalog, 1999 power steering pump",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-power_steering_pump.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 power steering pump",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-power_steering_pump.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 tie rod ends",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-tie_rod_end.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 tie rod ends",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-tie_rod_end.html"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -732,43 +550,24 @@
     ]
    ],
    "repairs": {
-    "Bleed the system": {
-     "fit": "check",
-     "note": "The fluid is the same in both owner's manuals, ATF Dexron II or III, and so is the way to read the level hot or cold. The limit for the level rise is a 2006 value."
-    },
-    "Replace a tie rod end": {
-     "fit": "differs",
-     "note": "The tie rod ends have different numbers: 45046-69195 and 45047-69100 for 1999, 45046-69205 and 45047-69115 for 2006. Leave out the VSC reset at the end. The torques and the toe are 2006 values."
-    },
-    "Replace a rack boot": {
-     "fit": "differs",
-     "note": "The rack is a different one on a 1999. Leave out the VSC reset at the end. The torques and the toe are 2006 values."
-    },
-    "Replace the pump": {
-     "fit": "differs",
-     "note": "A dealer catalog lists pump 44320-60310 for 1999 and 44310-60390 for 2006. Nobody compared the torques with a 1999 book."
-    },
-    "Remove the steering gear": {
-     "fit": "differs",
-     "note": "A dealer catalog lists rack 44250-60050 for 1999 and 44200-60100 for 2006. Leave out the VSC reset at the end. Ask for bulletin 5167B, which corrects the 1999 repair manual for this gear."
-    },
-    "Center the steering wheel": {
-     "fit": "differs",
-     "note": "Leave out the VSC reset at the end: a 1999 has no VSC. The free play of the wheel, less than 40 mm, is the same in both owner's manuals. The turn of the wheel for each turn of the rack end can differ, because the rack is a different one."
-    }
-   }
+    "Bleed the system": "Fluid: ATF Dexron II or III.",
+    "Replace a tie rod end": "Tie rod ends: 45046-69195 and 45047-69100.",
+    "Replace the pump": "Pump: 44320-60310. Fluid: ATF Dexron II or III.",
+    "Remove the steering gear": "Steering gear: 44250-60050. Ask a dealer for bulletin 5167B, which corrects the 1999 repair manual for this gear.",
+    "Center the steering wheel": "Steering wheel free play: less than 40 mm (1.6 in)."
+   },
+   "keep": [
+    "40 mm",
+    "32 psi"
+   ],
+   "done": true
   },
   "air": {
-   "fit": "differs",
-   "note": "The controls differ. A 1999 has three dials with AUTO positions and no display (owner's manual, pages 124 and 125). The 2006 has buttons and a display. The rear air conditioning was an option on a 1999, so a truck can have the front system only. An electric fan cools the condenser of a 1999, and the 3D model does not draw it. For 1998 to 2000, an aftermarket guide gives 39 oz (about 1,106 g) of R-134a with rear air conditioning and 28 oz (about 794 g) without. The 2006 value here is 1,050 g, with rear air conditioning. Use the amount on the label under your hood. Toyota bulletins for 1999 cover expansion valve noise and the blower motor.",
+   "note": "Three dials with AUTO positions control the front system. Rear air conditioning was an option. An electric fan in front cools the condenser, and the 3D model does not draw it. An aftermarket guide gives 39 oz of R-134a with the rear system and 28 oz without. Use the amount on the label under your hood.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ],
     [
      "Four Seasons refrigerant capacity guide, page 151 (aftermarket source)",
@@ -779,10 +578,6 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_condenser.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 condenser",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-a_c_condenser.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 fan motor",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html"
     ],
@@ -791,16 +586,8 @@
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_compressor.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 compressor",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-a_c_compressor.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 blower motor",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-blower_motor.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 blower motor",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-blower_motor.html"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -815,51 +602,31 @@
     ]
    ],
    "repairs": {
-    "Find out why it does not cool": {
-     "fit": "differs",
-     "note": "The way to read the fault codes here uses the buttons and the display of the 2006 panel. A 1999 has dials, and this manual does not have its way to read the codes yet. In both years a flashing A/C light means a fault. Also look at the electric fan at the condenser and at its fuse, CDS FAN 20 A."
-    },
-    "Replace the compressor": {
-     "fit": "check",
-     "note": "A dealer catalog lists compressor 88320-60680 for both years. The refrigerant amount here is for a 2006 with rear air conditioning. Use the amount on the label under your hood. The torques are not checked."
-    },
-    "Replace the blower motor": {
-     "fit": "check",
-     "note": "Dealer catalogs list front blower motor 87103-60250 for both years. Nobody compared the steps with a 1999 book."
-    },
-    "Replace the condenser": {
-     "fit": "differs",
-     "note": "A dealer catalog lists one condenser for a 1999 with front air conditioning only and one for a 1999 with rear air conditioning. The electric fan of a 1999 is not in these steps. The transmission fluid also differs: a 1999 takes ATF D-II or Dexron III, not WS. Use the refrigerant amount on the label under your hood."
-    }
-   }
+    "Replace the compressor": "Compressor: 88320-60680. For the refrigerant, use the amount on the label under your hood.",
+    "Replace the blower motor": "Front blower motor: 87103-60250.",
+    "Find out why it does not cool": "A flashing A/C light means a fault. Also check the electric fan at the condenser and its fuse, CDS FAN 20 A."
+   },
+   "done": true,
+   "hold": [
+    "Check the A/C solar sensor",
+    "Replace the condenser",
+    "Set the gap of the magnetic clutch"
+   ]
   },
   "exh": {
-   "fit": "differs",
-   "note": "The sensors and the converters differ. Dealer catalogs list oxygen sensors in front of the converters for a 1999, and air-fuel ratio sensors for a 2006. They also list different front pipes. An owner guide says that the converters changed for 2003. The tail pipe has the same number in both years. The codes and the sensor pins here are for the 2006 engine.",
+   "note": "Dealer catalogs list two kinds of oxygen sensor for a 1999: 89465-50060 in front of the converters, and the heated sensor 89465-80011.",
    "src": [
     [
      "Toyota dealer parts catalog, 1999 oxygen sensors",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oxygen_sensor.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 oxygen sensors",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-oxygen_sensor.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 front pipe and converter",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-catalytic_converter.html"
     ],
     [
-     "Toyota dealer parts catalog, 2006 front pipe and converter",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-catalytic_converter.html"
-    ],
-    [
      "Toyota dealer parts catalog, 1999 tail pipe",
      "https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-muffler.html"
-    ],
-    [
-     "Toyota dealer parts catalog, 2006 tail pipe",
-     "https://www.toyotapartsdeal.com/oem-2006-toyota-land_cruiser-muffler.html"
     ],
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -870,37 +637,39 @@
     ]
    ],
    "repairs": {
-    "Replace the tail pipe or the muffler": {
-     "fit": "check",
-     "note": "Dealer catalogs list tail pipe 17405-50030 for both years. The torques are not checked."
-    },
-    "Replace a front pipe with its converter": {
-     "fit": "differs",
-     "note": "A dealer catalog lists front pipe 17410-50250 for 1999 and 17410-50370 for 2006. Nobody compared the torques with a 1999 book."
-    },
-    "Check or replace an air-fuel ratio sensor": {
-     "fit": "differs",
-     "note": "A dealer catalog lists an oxygen sensor here on a 1999, 89465-50060, and no air-fuel ratio sensor. Do not use the resistance of this test on a 1999, and do not fit a 2006 sensor."
-    },
-    "Check or replace a heated oxygen sensor": {
-     "fit": "differs",
-     "note": "The sensor has a different number: 89465-80011 for a 1999. The resistance and the pins here are 2006 values."
-    }
+    "Replace the tail pipe or the muffler": "Tail pipe: 17405-50030.",
+    "Replace a front pipe with its converter": "Front pipe: 17410-50250.",
+    "Check or replace a heated oxygen sensor": "Heated oxygen sensor: 89465-80011."
+   },
+   "hold": [
+    "Check or replace an air-fuel ratio sensor"
+   ]
+  },
+  "body": {
+   "note": "The power door lock switch locks all side doors and the back door together. The wireless key does the same from about 1 m (3 ft) away. The first turn of the key, or the first push on UNLOCK, opens the driver door only.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "say": {
+    "Switches": "The driver has a master switch. Each door also has a switch. Two more switches detect the key in the lock cylinders.",
+    "Receiver": "The receiver of the wireless key is behind the left rear trim."
    }
   }
  },
  "open": [
-  "No repair step or torque was compared with the 1999 repair manual (RM661U). Where a note says that a part has the same number in both years, that does not prove the torque.",
-  "No circuit, pin or wire color was compared with the 1999 wiring diagram (EWD353U). The 1999 fuse map comes from the owner's manual, which gives the order of the fuses and names no relay and no wire.",
-  "The 3D model shows the 1999 wheels, grille, lamps, front bumper, radio, air conditioning controls, instrument cluster, steering wheel and shift gate as estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The numbers on the speedometer and on the tachometer are those of the 2006 meter. The engine, the transmission and the parts under the truck are still drawn as the 2006 parts.",
-  "The transmission and transfer codes (A343F, HF2A) come from owner guides, not from a Toyota document.",
-  "Whether the 1999 transmission has a dipstick is not confirmed in a Toyota book.",
-  "The refrigerant amounts of a 1999 come from an aftermarket guide, not from Toyota. The battery size and the OBD protocol are not confirmed.",
-  "That a 1999 has no cranking hold comes from its owner's manual, which says to hold the key at START and names no hold. No 1999 wiring diagram was read for it.",
-  "What turns on the electric cooling fan of a 1999, its size and its exact place are not confirmed. A 2006 book also warns of an electric cooling fan, but its drawing and its fuse list show none.",
-  "This manual does not have the way to read the air conditioning fault codes on a 1999 panel with dials.",
-  "The place of the charcoal canister on a 1999 is not confirmed. An owner guide says only that Toyota moved it for 2003. The place of the fuel filter comes from owner reports.",
-  "Which owner's manual covers a 1999 truck built after April 1999 is not known."
+  "Torques, pressures, clearances and resistances: each blank needs the 1999 repair manual (RM661U).",
+  "Wiring: this manual has no circuits until a 1999 wiring diagram (EWD353U) is on hand. The fuse map comes from the owner's manual, which names no relay and no wire.",
+  "Part numbers: a part with no number on its card was not looked up for a 1999 yet.",
+  "The 3D model: the wheels, the grille, the lamps, the front bumper, the radio, the air conditioning controls, the instrument cluster, the steering wheel and the shift gate are estimates from Toyota's photos and from the drawings in the owner's manual. Nobody measured a 1999 truck. The case of the transmission does not have the shape of the 4-speed yet.",
+  "The transmission and transfer codes (A343F, HF2A) and the transmission dipstick come from owners, not from a Toyota document.",
+  "The refrigerant amounts come from an aftermarket guide. The battery size and the OBD protocol are not confirmed.",
+  "What turns on the electric cooling fan, its size and its exact place are not confirmed.",
+  "How to read the air conditioning fault codes on the panel with dials is not in this manual yet.",
+  "The place of the charcoal canister is not confirmed. The place of the fuel filter comes from owner reports.",
+  "Which owner's manual covers a truck built after April 1999 is not known."
  ],
  "sources": [
   [
@@ -913,10 +682,6 @@
   [
    "Toyota 2000 Land Cruiser owner's manual, OM60866U",
    "https://assets.sipb.toyota.com/publications/en/om-s/OM60866U/pdf/OM60866U_edited.pdf"
-  ],
-  [
-   "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-   "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
   ],
   [
    "Toyota 1999 scheduled maintenance guide",
@@ -935,14 +700,7 @@
    "Toyota 1999 New Car Features, NCF160U (not read for this edition)"
   ],
   [
-   "Toyota press release for the 2003 model, August 2002",
-   "https://www.theautochannel.com/news/2002/08/16/145840.html"
-  ],
-  [
    "Toyota 2000 Land Cruiser brochure, specifications (axle ratio 4.30)"
-  ],
-  [
-   "Toyota 2003 Land Cruiser specification sheet (axle ratio 4.10)"
   ],
   [
    "Toyota pressroom, Land Cruiser history",
@@ -977,10 +735,7 @@
    "https://forum.ih8mud.com/threads/2uz-hybrid-throttle-body-to-full-cable.1232485/"
   ],
   [
-   "Toyota 2006 Land Cruiser scheduled maintenance guide"
-  ],
-  [
-   "Toyota dealer parts catalog, 1999 and 2006 Land Cruiser pages, seen on 2027-01-01",
+   "Toyota dealer parts catalog, 1999 Land Cruiser pages, seen on 2027-01-01",
    "https://www.toyotapartsdeal.com/"
   ],
   [
@@ -994,10 +749,6 @@
   [
    "IH8MUD forum, no transmission dipstick (owner source)",
    "https://forum.ih8mud.com/threads/no-transmission-dipstick.713949/"
-  ],
-  [
-   "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
-   "https://pressroom.toyota.com/album/1998-2002-toyota-land-cruiser/"
   ],
   [
    "Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser",
@@ -1035,7 +786,7 @@
   {
    "k": "inj",
    "fit": "absent",
-   "note": "A 1999 has no air injection pump. Toyota added it later.",
+   "note": "A 1999 has no air injection pump.",
    "src": [
     [
      "Slee Off Road, 100 Series guide (owner source)",
@@ -1058,7 +809,7 @@
   {
    "k": "vvt",
    "fit": "absent",
-   "note": "A 1999 engine has no VVT-i. Toyota added it for 2006.",
+   "note": "A 1999 engine has no VVT-i.",
    "src": [
     [
      "Cars.com, what is new for the 2006 Land Cruiser",
@@ -1084,7 +835,7 @@
   {
    "k": "tpw",
    "fit": "absent",
-   "note": "A 1999 has no tire pressure warning system. Its owner's manual names none. The 2006 owner's manual describes it.",
+   "note": "A 1999 has no tire pressure warning system. Its owner's manual names none.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1108,7 +859,7 @@
   {
    "k": "nav",
    "fit": "absent",
-   "note": "The 1999 owner's manual names no navigation system, no rear view monitor, no microphone and no rear seat audio. The 2006 owner's manual describes them.",
+   "note": "The 1999 owner's manual names no navigation system, no rear view monitor, no microphone and no rear seat audio.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1198,10 +949,6 @@
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
-    ],
-    [
-     "Toyota 2006 Land Cruiser owner's manual, OM60B63U",
-     "https://assets.sipb.toyota.com/publications/en/om-s/OM60B63U/pdf/OM60B63U_edited.pdf"
     ]
    ],
    "groups": [
@@ -1228,7 +975,7 @@
   {
    "k": "meter",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, a strip of warning lamps under the dials and no height control lamps. The part number here is for the 2006 meter with AHC.",
+   "note": "The 1999 owner's manual shows six selector lamps (P, R, N, D, 2, L) between the dials, and a strip of warning lamps under the dials. The numbers on the dials are an estimate.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1242,7 +989,7 @@
   {
    "k": "radio",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents, and no navigation display. The strip below the radio has one display for the clock and the outside temperature. The model draws the strip as a part of the radio. The part number and the steps here are for the 2006 radio with navigation.",
+   "note": "The 1999 owner's manual shows a radio with a cassette player and a compact disc player between the center vents. The strip below the radio has one display for the clock and the outside temperature. The model draws the strip as a part of the radio.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1256,7 +1003,7 @@
   {
    "k": "heat",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows an air conditioning panel with three dials. The part number here is for the 2006 panel, which goes with navigation.",
+   "note": "The 1999 owner's manual shows an air conditioning panel with three dials.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1270,7 +1017,7 @@
   {
    "k": "centervent",
    "fit": "differs",
-   "note": "The photo of the dash in the 1999 brochure shows a black center panel with round corners. The 1999 owner's manual names no lamp for the passenger airbag beside the right vent. The model draws the panel so. Its outline is an estimate from the brochure and from photos of a 1998 truck. The part number here is for the 2006 part.",
+   "note": "The photo of the dash in the 1999 brochure shows a black center panel with round corners. The model draws the panel so. Its outline is an estimate from the brochure and from photos of a 1998 truck.",
    "src": [
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026"
@@ -1290,7 +1037,7 @@
   {
    "k": "conspanel",
    "fit": "differs",
-   "note": "The photos in the 1999 brochure show a black panel around the shift lever, where the 2006 truck has a silver plate. The model draws the panel black. The part number here is for the 2006 panel.",
+   "note": "The photos in the 1999 brochure show a black panel around the shift lever. The model draws the panel so.",
    "src": [
     [
      "Toyota 1999 Land Cruiser brochure, PT9-011 (9/98), 00617-99LAN"
@@ -1303,7 +1050,7 @@
   {
    "k": "wheel",
    "fit": "differs",
-   "note": "The 1999 owner's manual names no audio switches on the steering wheel. The photo of the dash in the 1999 brochure shows a wide pad with the Toyota mark pressed into it and a line across it, open spaces between the spokes, and lower spokes that stand far apart. The model draws the wheel so. Its shape is an estimate from the brochure and from photos of a 1998 truck. The part numbers here are those of the 2006 truck.",
+   "note": "The photo of the dash in the 1999 brochure shows a wide pad with the Toyota mark pressed into it and a line across it, open spaces between the spokes, and lower spokes that stand far apart. The model draws the wheel so. Its shape is an estimate from the brochure and from photos of a 1998 truck.",
    "src": [
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in December 2026"
@@ -1324,7 +1071,7 @@
   {
    "k": "antsw",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows the power antenna switch in the strip below the radio, at the left of the clock. On the 2006 truck it is below the left center vent. The model draws it as on a 1999. The part number here is for the 2006 key.",
+   "note": "The 1999 owner's manual shows the power antenna switch in the strip below the radio, at the left of the clock. The model draws it so.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1341,7 +1088,7 @@
   {
    "k": "panelsw",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows two switches below the left center vent: the emergency flasher switch, and the center differential lock switch below it. The model draws them so. Their shape is an estimate from the 1999 brochure and from photos of a 1998 truck. The part numbers here are those of the 2006 truck.",
+   "note": "The 1999 owner's manual shows two switches below the left center vent: the emergency flasher switch, and the center differential lock switch below it. The model draws them so. Their shape is an estimate from the 1999 brochure and from photos of a 1998 truck.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1362,7 +1109,7 @@
   {
    "k": "shiftknob",
    "fit": "differs",
-   "note": "The 1999 owner's manual shows two buttons on the driver's side of the knob: the lock release button at the top and the overdrive switch below it. The model draws the knob so. Its shape is an estimate from photos of a 1998 truck. The part number here is for the 2006 knob.",
+   "note": "The 1999 owner's manual shows two buttons on the driver's side of the knob: the lock release button at the top and the overdrive switch below it. The model draws the knob so. Its shape is an estimate from photos of a 1998 truck.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1379,7 +1126,7 @@
   {
    "k": "consend",
    "fit": "differs",
-   "note": "The 1999 owner's manual names no rear seat audio. Its drawing of the cup holder for the second seats shows a plain panel above the cup holder, where the 2006 truck has the rear seat audio controls. A photo in the 1999 brochure shows a dark rectangle in that panel. The model draws the panel so. Its sizes are estimates, and the sources do not say what the dark rectangle is. The part number here is for the 2006 panel.",
+   "note": "The 1999 owner's manual shows a plain panel above the cup holder for the second seats. A photo in the 1999 brochure shows a dark rectangle in that panel, and the sources do not say what it is. The model draws the panel so. Its sizes are estimates.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1396,7 +1143,7 @@
   {
    "k": "winsw",
    "fit": "differs",
-   "note": "The 1999 owner's manual gives automatic operation for the driver's window only (pages 19 and 20). The passengers' windows move as long as you hold the switch. On the 2006 truck all four windows open and close by themselves, and the switch on the driver's door has the words ALL AUTO. The model leaves these words off. The sources do not show the words on the 1999 switch. The part number here is for the 2006 switch.",
+   "note": "The 1999 owner's manual gives automatic operation for the driver's window only (pages 19 and 20). The passengers' windows move as long as you hold the switch.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1410,7 +1157,7 @@
   {
    "k": "vcover",
    "fit": "differs",
-   "note": "Photos of a 1999 truck show short slots across each black band of the engine cover, in two columns. The 2006 model of the first project has long ribs along each band. The model draws the slots. Their number and their size are estimates from the photos. The rest of the cover agrees with the photos: the silver cap, the V8 and 4700 marks, the Toyota mark and the oil filler at the driver's side.",
+   "note": "Photos of a 1999 truck show short slots across each black band of the engine cover, in two columns. The number and the size of the slots in the model are estimates from the photos.",
    "src": [
     [
      "Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026"
@@ -1423,7 +1170,7 @@
   {
    "k": "atdip",
    "fit": "differs",
-   "note": "Only a truck with the 4-speed A343F has this part. Photos of a 1999 truck show an orange pull ring behind the driver's side rear corner of the engine cover. Owners say that it is the dipstick of the transmission, that its tube goes down to the front of the oil pan on the driver's side, and that the fluid goes in through this tube. The 2006 A750F has no dipstick. The model draws the ring and the tube. The path of the tube and all sizes are estimates. There is no part number here, because nobody looked it up yet.",
+   "note": "Photos of a 1999 truck show an orange pull ring behind the driver's side rear corner of the engine cover. Owners say that it is the dipstick of the transmission, and that the fluid goes in through its tube. The path of the tube and all sizes in the model are estimates.",
    "src": [
     [
      "Photos of a US truck of the 1999 model year in an auction listing, seen in December 2026"
@@ -1449,7 +1196,7 @@
   {
    "k": "atcase",
    "fit": "differs",
-   "note": "A 1999 has the 4-speed A343F. The model still draws the case, the oil pan and the inner parts of the 5-speed A750F, because no source on hand shows the A343F. Two things are drawn as 1999: the dipstick with its tube, and a refill plug with no WS mark, because a 1999 uses ATF D-II or Dexron III (owner's manual, part 8). Owners say that the fluid of an A343F goes in through the dipstick tube. Nobody checked if the A343F has a refill plug in this place. The part numbers here are for the 2006 parts.",
+   "note": "A 1999 has the 4-speed A343F. The shape of the case, the oil pan and the inner parts in the model is not the shape of the A343F yet, because no source on hand shows it.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -1540,6 +1287,56 @@
    ]
   },
   {
+   "k": "roofconsole",
+   "fit": "differs",
+   "note": "Two personal lights, each with a small switch at its outer end (owner's manual, page 85). The two switches of the moon roof are between them (page 28). The lid in front closes a box for your own garage door opener, and a cover in the lid closes the hole for its button (pages 141 to 144). The sizes are estimates from photos of a 1998 truck, which has the same console. The switches of the moon roof show no words here, because no source in hand shows them.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Overhead console",
+    "Front personal lamp",
+    "Moon roof switch"
+   ]
+  },
+  {
+   "k": "innermirror",
+   "fit": "differs",
+   "note": "A plain mirror. The lever at its lower edge sets it for day or for night (owner's manual, page 79). It has no wire. The shape and the sizes are estimates from the drawing in the owner's manual and from photos of a 1998 truck, which has the same mirror.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Inner rear view mirror"
+   ]
+  },
+  {
+   "k": "homelink",
+   "fit": "absent",
+   "note": "The 1999 owner's manual names no built-in garage door opener. The roof console has a box for your own opener (pages 141 to 144).",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ]
+   ],
+   "names": [
+    "Overhead junction block"
+   ]
+  },
+  {
    "k": "towhook",
    "fit": "differs",
    "note": "A 1999 truck has two emergency towing hooks. One is below the front bumper, at the passenger side. One is below the rear bumper, at the driver's side. The owner's manual shows both. Each hook is at the towing hook nut of the frame in Toyota's frame dimensions. The shapes and the sizes are estimates. The rear hook in the drawing of the manual hangs lower than the model draws it.",
@@ -1563,7 +1360,7 @@
   "none": "No circuit on a US 1999 truck",
   "grid": "The grid gives the order of the positions. It is not the exact shape of the block.",
   "lid": "The lid of each box has the map for your truck, and the lid comes first.",
-  "model": "The 3D model still has the 2006 fuse boxes. On a 1999 this fuse can sit in another place in the box.",
+  "model": "The box in the 3D model is an estimate, and the fuse can sit in another place in it. The lid of each box has the map for your truck, and the lid comes first.",
   "same": {
    "1": 45,
    "6": 7,
@@ -2341,9 +2138,253 @@
    ]
   }
  ],
+ "codes": {
+  "generic": "A P0 code has the same meaning on each OBD-II vehicle. Look up the test steps in the 1999 repair manual.",
+  "owner": "This meaning comes from owner reports and general Toyota code lists. Look up the test steps in the 1999 repair manual.",
+  "add": {
+   "ign": [
+    {
+     "c": "P1120",
+     "t": "The circuit of the accelerator pedal sensor has a fault. An owner reports it on a 1999.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, P1125 and P1128 on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/"
+      ]
+     ]
+    },
+    {
+     "c": "P1121",
+     "t": "The signal of the accelerator pedal sensor is out of range or not plausible. An owner reports it on a 1999.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, P1128 on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/p1128-help-needed.1254174/"
+      ]
+     ]
+    },
+    {
+     "c": "P1125",
+     "t": "The circuit of the throttle motor has a fault. An owner reports it on a 1999.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, P1125 and P1128 on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/"
+      ]
+     ]
+    },
+    {
+     "c": "P1126",
+     "t": "The circuit of the magnetic clutch of the throttle has a fault. An owner reports it on a 1999 with limp mode. One shop database gives another meaning, a thermostat that stays open, so confirm the meaning first.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, limp mode on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/"
+      ],
+      [
+       "iATN, P1126 on a 1999 Land Cruiser (shop report)",
+       "https://www.iatn.net/techhelp/29/8528/item"
+      ]
+     ]
+    },
+    {
+     "c": "P1128",
+     "t": "The throttle motor is locked. Three owners report it on a 1999.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, limp mode on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/"
+      ],
+      [
+       "IH8MUD, P1125 and P1128 on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/my-journey-to-codes-p1125-and-p1128.822297/"
+      ],
+      [
+       "IH8MUD, P1128 on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/p1128-help-needed.1254174/"
+      ]
+     ]
+    },
+    {
+     "c": "P1129",
+     "t": "The electronic throttle system has a fault. An owner reports it on a 1999 with limp mode.",
+     "part": "Throttle body",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, limp mode on a 1999 (owner report)",
+       "https://forum.ih8mud.com/threads/limp-mode-issues-1999-land-cruiser.1371264/"
+      ]
+     ]
+    },
+    {
+     "c": "P1300",
+     "t": "The circuit of igniter No. 1 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, igniter codes on a 1999 LX 470 (owner report)",
+       "https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/"
+      ]
+     ]
+    },
+    {
+     "c": "P1305",
+     "t": "The circuit of igniter No. 2 has a fault. The list does not say which cylinder that is.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ]
+     ]
+    },
+    {
+     "c": "P1310",
+     "t": "The circuit of igniter No. 3 has a fault. The list does not say which cylinder that is.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ]
+     ]
+    },
+    {
+     "c": "P1315",
+     "t": "The circuit of igniter No. 4 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, igniter codes on a 1999 LX 470 (owner report)",
+       "https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/"
+      ]
+     ]
+    },
+    {
+     "c": "P1320",
+     "t": "The circuit of igniter No. 5 has a fault. The list does not say which cylinder that is.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ]
+     ]
+    },
+    {
+     "c": "P1325",
+     "t": "The circuit of igniter No. 6 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, igniter codes on a 1999 LX 470 (owner report)",
+       "https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/"
+      ]
+     ]
+    },
+    {
+     "c": "P1330",
+     "t": "The circuit of igniter No. 7 has a fault. The list does not say which cylinder that is. An owner reports it on a 1999 LX 470, which has the same engine.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ],
+      [
+       "IH8MUD, igniter codes on a 1999 LX 470 (owner report)",
+       "https://forum.ih8mud.com/threads/lx470-1999-cel-codes-p1300-p1315-p1325-p1330.1377272/"
+      ]
+     ]
+    },
+    {
+     "c": "P1340",
+     "t": "The circuit of igniter No. 8 has a fault. The list does not say which cylinder that is.",
+     "src": [
+      [
+       "IH8MUD, a general list of Toyota codes that names the 1998 to 2000 Land Cruiser",
+       "https://forum.ih8mud.com/threads/200-series-error-codes.259012/"
+      ]
+     ]
+    }
+   ]
+  },
+  "notes": {
+   "C1252": {
+    "note": "A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code.",
+    "src": [
+     [
+      "iATN, loss of brakes on a 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/1858/item"
+     ]
+    ]
+   },
+   "C1256": {
+    "note": "A shop reports this code on a 1999 that lost its brakes. Do not drive the truck with this code.",
+    "src": [
+     [
+      "iATN, loss of brakes on a 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/1858/item"
+     ]
+    ]
+   },
+   "C1282": {
+    "note": "A shop reports this code on a truck built in January 1999.",
+    "src": [
+     [
+      "iATN, 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/920/item"
+     ]
+    ]
+   },
+   "C1283": {
+    "note": "A shop reports this code on a truck built in January 1999.",
+    "src": [
+     [
+      "iATN, 1999 Land Cruiser (shop report)",
+      "https://www.iatn.net/techhelp/27/920/item"
+     ]
+    ]
+   }
+  }
+ },
  "pn": {
   "seen": "2027-01-01",
-  "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Each other part shows the number of the 2006 truck, which nobody compared with a 1999 catalog yet. Check the VIN and the fitted equipment before you order.",
+  "note": "Toyota's parts site lists these numbers for a 1999 Land Cruiser. A number can be newer than the one in the 1999 parts catalog, because Toyota replaces old numbers with new ones. Check the VIN and the fitted equipment before you order.",
   "src": [
    [
     "Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser",
@@ -2493,6 +2534,14 @@
    "Antenna switch knob": {
     "n": "84761-60010"
    },
+   "Assist grip, front": {
+    "n": "74610-60080-B2",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
+   "Assist grip, rear": {
+    "n": "74620-60090-B0",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Assist grip, third row": {
     "n": "74610-60080-B2",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
@@ -2638,6 +2687,11 @@
    },
    "Cargo tie-down hook": {
     "n": "58460-35012"
+   },
+   "Center assist grip": {
+    "L": "74630-60041-A0",
+    "R": "74620-60041-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Center back door garnish": {
     "n": "67939-60070-B0",
@@ -2846,27 +2900,27 @@
    },
    "Exhaust hanger 1": {
     "n": "17565-46040",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust hanger 2": {
     "n": "17565-74280",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust hanger 3": {
     "n": "17565-74280",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust hanger 4": {
     "n": "17565-74280",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust hanger 5": {
     "n": "17565-13030",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust hanger 6": {
     "n": "17565-13030",
-    "x": "Toyota lists three hangers for a 1999 and gives no position. The position comes from the 2006 list."
+    "x": "Toyota lists three hangers for a 1999 and gives no position for them."
    },
    "Exhaust manifold": {
     "L": "17105-50121",
@@ -3225,31 +3279,31 @@
    },
    "Front planet gear 1, inner": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planet gear 1, outer": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planet gear 2, inner": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planet gear 2, outer": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planet gear 3, inner": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planet gear 3, outer": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front planetary carrier": {
     "n": "35720-30100",
-    "x": "This is the number of the whole front planetary gear of the 4-speed transmission. The model draws the 5-speed one of 2006."
+    "x": "This is the whole front planetary gear of the 4-speed transmission."
    },
    "Front propeller shaft": {
     "n": "37140-60370"
@@ -3608,6 +3662,9 @@
    "Instrument panel under cover No.1": {
     "n": "55606-60010"
    },
+   "Intake air connector": {
+    "n": "17875-50190"
+   },
    "Intake manifold gasket": {
     "n": "17171-50020"
    },
@@ -3851,6 +3908,10 @@
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley."
    },
+   "Power steering idle-up hoses": {
+    "n": "17030-50070",
+    "x": "Toyota names it the air hose assembly."
+   },
    "Power steering port O-ring": {
     "n": "44320-60310",
     "x": "This is the number of the pump without the pulley. Toyota also lists a gasket kit for the pump, 04446-06040."
@@ -4091,11 +4152,19 @@
     "n": "58803-60012-B1",
     "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
+   "Rear cooler blower housing": {
+    "n": "87030-60021",
+    "x": "This is the number of the whole rear cooling unit."
+   },
    "Rear cooler drain hose No.1": {
     "n": "88539-60080"
    },
    "Rear cooler floor tubes": {
     "n": "88710-60860"
+   },
+   "Rear cooling unit case": {
+    "n": "87030-60021",
+    "x": "This is the number of the whole rear cooling unit."
    },
    "Rear crankshaft oil seal": {
     "n": "90311-95013"
@@ -4103,12 +4172,15 @@
    "Rear crossmember": {
     "n": "51290-60010"
    },
+   "Rear cup holder": {
+    "R": "66991-60010-A1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
+   },
    "Rear differential drain plug": {
     "n": "90341-18040"
    },
    "Rear differential filler plug": {
-    "n": "90341-A0002",
-    "x": "The 2006 list gives 90341-18006 and says that this number replaces it."
+    "n": "90341-A0002"
    },
    "Rear differential spider": {
     "n": "41371-36011",
@@ -4187,6 +4259,10 @@
     "L": "69240-60081-A0",
     "R": "69230-60081-A0",
     "x": "Toyota lists this handle by color. The last two characters are the color code, so yours can differ."
+   },
+   "Rear door outside moulding": {
+    "L": "75742-60160-E1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ."
    },
    "Rear door panel": {
     "R": "67003-60290"
@@ -4545,6 +4621,10 @@
    "Tail gate panel": {
     "n": "65061-60231"
    },
+   "Tail gate scuff plate": {
+    "n": "58574-60100-B1",
+    "x": "Toyota lists this part by color. The last two characters are the color code, so yours can differ. Toyota names it a rear floor mat support plate."
+   },
    "Tail gate stay": {
     "R": "65706-60021"
    },
@@ -4666,8 +4746,7 @@
     "n": "90341-18057"
    },
    "Transfer filler plug": {
-    "n": "90341-A0002",
-    "x": "The 2006 list gives 90341-18006 and says that this number replaces it."
+    "n": "90341-A0002"
    },
    "Transfer front extension housing": {
     "n": "36105-60010"
@@ -4920,5 +4999,156 @@
     "n": "84652-60840"
    }
   }
+ },
+ "only": {
+  "keep": [
+   "12 V",
+   "131 N·m",
+   "100 m",
+   "1 L"
+  ],
+  "codes": [
+   "C1252",
+   "C1256",
+   "P0115",
+   "P0116",
+   "P0117",
+   "P0118",
+   "P0125",
+   "P0171",
+   "P0172",
+   "P0174",
+   "P0175",
+   "P0441",
+   "P0450",
+   "P0100",
+   "P0101",
+   "P0102",
+   "P0103",
+   "P0110",
+   "P0112",
+   "P0113",
+   "P0120",
+   "P0121",
+   "P0122",
+   "P0123",
+   "P0136",
+   "P0137",
+   "P0138",
+   "P0156",
+   "P0157",
+   "P0158",
+   "P0300",
+   "P0301",
+   "P0302",
+   "P0303",
+   "P0304",
+   "P0305",
+   "P0306",
+   "P0307",
+   "P0308",
+   "P0327",
+   "P0328",
+   "P0332",
+   "P0333",
+   "P0335",
+   "P0420",
+   "P0430",
+   "P0500",
+   "P0505",
+   "C1282",
+   "C1283"
+  ],
+  "names": {
+   "Automatic transmission (A750F)": "Automatic transmission",
+   "Air-fuel ratio sensor": "Oxygen sensor, front of the converter",
+   "Curtain shield airbag (if equipped)": "Curtain shield airbag",
+   "Check or replace an air-fuel ratio sensor": "Check or replace an oxygen sensor in front of the converter",
+   "Intake manifold & ACIS": "Intake manifold",
+   "A750F transmission": "Automatic transmission",
+   "Accelerator & A14": "Accelerator pedal",
+   "A18 solar sensor": "Solar sensor",
+   "A31 automatic light sensor": "Automatic light sensor",
+   "A25 · air mix servo": "Air mix servo",
+   "A26 · outlet and link": "Outlet servo and link",
+   "A26 · seven leads": "Outlet servo plug",
+   "R7 · cabin sensor": "Cabin temperature sensor",
+   "Center lock switch · C28": "Center lock switch",
+   "C28 and the two register leads": "Center panel leads",
+   "D1 under the hood": "Diagnostic socket under the hood",
+   "Roof drive and M2": "Roof drive motor",
+   "Washer pumps & W1": "Washer pumps and plug",
+   "Pump and sender plug F12": "Pump and sender plug",
+   "Throttle body & T16": "Throttle body plug",
+   "Ignition wiring · N1 & N5": "Ignition wiring",
+   "Knock sensors · K1 & K2": "Knock sensors",
+   "A4 & switch mount": "Pressure switch mount",
+   "R9 air mix servo": "Rear air mix servo",
+   "Cam sensor & C31": "Cam sensor plug",
+   "A/C compressor & A5": "A/C compressor plug",
+   "Remote lock receiver D27": "Remote lock receiver",
+   "Key reminder switch U1": "Key reminder switch",
+   "Alternator cable at F19": "Alternator cable at the fuse block"
+  },
+  "torque": {
+   "Front hub nuts": "131 N·m (96.6 ft·lbf)",
+   "Rear hub nuts": "131 N·m (96.6 ft·lbf)"
+  },
+  "views": [
+   "acisvalves",
+   "acisrod",
+   "acisvsv",
+   "v9",
+   "camnose",
+   "camplate",
+   "camrotor",
+   "camgears",
+   "ocvs",
+   "screenL",
+   "camlobe",
+   "camseal",
+   "secondary",
+   "airpump",
+   "airports",
+   "tpvalve",
+   "tpws",
+   "gpstap",
+   "canjoin",
+   "canpump",
+   "afsensor",
+   "roofmic",
+   "passRear",
+   "seatharness",
+   "atcover",
+   "atdrive",
+   "atpump",
+   "atlines",
+   "atf",
+   "atpan",
+   "atlevel",
+   "atfilter",
+   "atsols",
+   "atplug",
+   "atswitch",
+   "stackplugs",
+   "columnplugs"
+  ],
+  "hide": "^Connector |^CAN junction|^A/F sensor heater relay$|^AHC |^VVT|ACIS|^Intake air control valve",
+  "move": {
+   "plenum": "ign",
+   "ports": "ign",
+   "coverL": "eng",
+   "headL": "eng",
+   "capbolts": "eng",
+   "rearcrank": "eng"
+  },
+  "extras": [
+   "Turn the steering wheel",
+   "Turn the crankshaft",
+   "Turn the shafts",
+   "Using the controls",
+   "Turn the compressor",
+   "Look inside"
+  ]
  }
 }

@@ -57,6 +57,7 @@
  for(const [name,a] of T.fuseParts){
     const p=T.find(name)[0];
     check(p,'part',name);
+    check(T.never99(p)===!F.same[a],'a fuse with no pair shows',name);
     T.pick(p);
     check($('partFuse').hidden===!F.same[a],'card',name);
     if(F.same[a]){check($('partFuse').textContent==='Fuse map · '+label(F.list[F.same[a]-1]),'card text',name);cards++}
@@ -72,7 +73,7 @@
     for(const n of want)used.add(n);
  }
  T.wirePins(null);
- check(used.size>5,'wiring links',[...used]);
+ check(used.size>5 || !Object.keys(T.WIR).length,'wiring links',[...used]);                  // the page has no circuits until there is a 1999 wiring book
  T.inspectView('');
  console.log('Fuse map OK',numbers.length,'positions',linked.length,'with a 3D button',cards,'part cards',used.size,'circuit-linked');
 })();

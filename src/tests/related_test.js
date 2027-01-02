@@ -11,6 +11,8 @@
   let count=0;
   for(const [sys,group] of Object.entries(T.PROC))for(const [n,rec] of Object.entries(group)){
     for(const [k,other,side] of rec[3]?.related||[]){
+      const S=T.Y99.systems;
+      if(S[k].gone || S[sys].gone || S[k].hold?.includes(other) || S[sys].hold?.includes(n))continue;
       check(T.VW[k].J[other],n+' → '+other);
       check(!side||side==='front L'||side==='rear L',other+' side');
       count++;
@@ -35,9 +37,10 @@
   T.step(T.job.length-1);$('jn').click();
   checkStep('air',ac,idx);
   check(!T.jobTrail.length && !btn('back').length,'empty trail');
-  const clutch='Set the gap of the magnetic clutch';
-  btn('open').find(b=>b.textContent.includes(clutch)).click();
-  checkStep('air',clutch,0);
+  check(!btn('open').some(b=>T.Y99.systems.air.hold.some(h=>b.textContent.includes(h))),'a repair that waits has a link');
+  const cool='Find out why it does not cool';
+  btn('open').find(b=>b.textContent.includes(cool)).click();
+  checkStep('air',cool,0);
   check(!btn('open').some(b=>b.textContent.includes(ac)),'no recursive loop');
   $('je').click();checkStep('air',ac,idx);
   $('je').click();check(!T.job && !T.jobTrail.length,'closed');

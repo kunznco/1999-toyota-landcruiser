@@ -56,13 +56,6 @@ function fastTex(kind, est, no) {                                        // hexa
   g.fillStyle = est ? '#123f66' : '#fff'; if (no) { g.font = '700 40px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(no, 48, 51); } else { g.beginPath(); g.arc(48, 48, 9, 0, 7); g.fill(); }
   return FT[key] = c;
 }
-const tqBook = t => {
-  if (/^RM0010U/.test(t)) return '2006 US repair manual, '+t;
-  if (/^RM1071U/.test(t)) return '2004 US repair manual, '+t;
-  if (/^RM1165U/.test(t)) return 'US 4Runner VVT-i repair manual, '+t;
-  if (/^RM\d+E/.test(t)) return 'Toyota manual for other markets, '+t;
-  return t;
-};
 const fastCount = l => {
   const c = {};
   for (const q of l) c[q[0]] = (c[q[0]] || 0)+1;
@@ -76,21 +69,18 @@ function fastSentence(s) {
 function fastText(f, withTorque=true) {
   const d = f.p.d, review=jointReview(f.p), info = [];
   if (f.of) info.push('See '+label(f.p)+'.');
-  if (review.attachment || d.fix) info.push(fastSentence(review.attachment || d.fix));
-  if (f.note) info.push(fastSentence(f.note));
-  if (!info.length && f.l.length) info.push('Model only, '+fastCount(f.l)+'.');
-  if (withTorque && review.mismatch) info.push('Torque withheld. The part data changed after review.');
-  if (review.torque && withTorque) {
-    const torque = nm(review.torque);
-    info.push(fastSentence(/^In N·m,|^by hand|^hand tight/i.test(torque) ? torque : 'Torque '+torque));
-  }
+  if (review.attachment || d.fix) info.push(t99(fastSentence(review.attachment || d.fix), '', true));
+  if (f.note) info.push(t99(fastSentence(f.note), '', true));
+  if (!info.filter(Boolean).length && f.l.length) info.push('Model only, '+fastCount(f.l)+'.');
+  const torque = withTorque ? torque99(f.p) : '';
+  if (torque && torque !== 'None on file') info.push(torque === E99.look ? 'Torque: look it up in the 1999 repair manual.' : fastSentence(/^by|^hand/i.test(torque) ? torque : 'Torque '+torque));
   if (!info.length) return '';
   if (withTorque && f.count) {
     if (!f.l.length) info.push('Locations are unmarked.');
     else if (f.l.length < f.count) info.push('The model marks '+f.l.length+' of '+f.count+' locations.');
   }
   if (withTorque && f.est) info.push('Light blue places are estimates.');
-  return info.join(' ');
+  return info.filter(Boolean).join(' ');
 }
 // Each fastener is a small bolt, nut, screw, clip or clamp in its true place and direction. It turns out first, then the part moves and takes it along.
 // A fastener behind another part shows as a pale shape, so that it does not seem to float in front.
@@ -116,8 +106,7 @@ function fastShow(box, ps, quiet) {
     if (seen.has(k)) continue;
     seen.add(k);
     const t = fastText(f);
-    const caution = /hold for confirmation|on hold|verify by VIN|stop and confirm/i.test(t);
-    if (t && (f.l.length || ps.includes(p) || caution)) rows.push({f,t,p});
+    if (t && (f.l.length || ps.includes(p))) rows.push({f,t,p});
     else if (ps.includes(p)) none.push(label(p));
   }
   if (!rows.length && !none.length) return;
@@ -160,20 +149,13 @@ function fastShow(box, ps, quiet) {
       li.append(tx);
       li.className = 'nof';
     }
-    // Keep the source numbers outside the camera button, even on hold rows.
-    const page = jointReview(f.p).source || f.p.d.page;
-    if (page) {
-      const source = E('small',tqBook(page).replace(/(?:\s*·\s*)?RM[0-9A-Z]{13}/g,'').trim());
-      citeJoint(source,f.p);
-      li.append(source);
-    }
     ul.append(li);
   }
   $(box).append(E('h3','Fasteners'));
   if (rows.length) $(box).append(ul);
   if (none.length) $(box).append(E('p','No fastener details on file for '+none.join(', ')+'.','soft'));
   if (rows.some(r => r.f.l.length)) {
-    $(box).append(E('p','The blue bolts come out first and then stay with the part. A thin line leads from each one to its hole. A pale bolt is behind another part. Light blue places are estimated. Check the article diagrams for bolt types and tightening order.','soft'));
+    $(box).append(E('p','The blue bolts come out first and then stay with the part. A thin line leads from each one to its hole. A pale bolt is behind another part. Light blue places are estimated. Look up the bolt types and the tightening order in the 1999 repair manual.','soft'));
   }
   if (bare.length) { fastBare(bare); FX = calm.matches ? 1 : 0; }
   $(box).hidden = false;

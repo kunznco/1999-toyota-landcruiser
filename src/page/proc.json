@@ -467,7 +467,7 @@
   "Bleed the system": [
    "A",
    "RM0010U · Hydraulic steering bleed and level rise",
-   "Use ATF DEXRON II or III. The AHC reservoir needs its own specified suspension fluid.",
+   "Use only ATF DEXRON II or III. Repair a leak before you bleed the system. The fluid and the reservoir can be hot.",
    {
     "docs": [
      "RM0000018MT000X",
@@ -490,7 +490,7 @@
   "Replace a tie rod end": [
    "A",
    "RM0010U · Outer tie rod, alignment and calibration",
-   "Use 122 N·m for the outer tie rod at the knuckle. The gear page can link to the nearby lower ball joint, which uses a different torque.",
+   "Choose the side. You need a ball joint puller and a new cotter pin. The truck needs an alignment after this job.",
    {
     "docs": [
      "RM0000018RZ000X",
@@ -525,7 +525,7 @@
   "Replace a rack boot": [
    "A",
    "RM0010U · Rack bellows and vent with an access variation",
-   "Toyota shows the gear in a vise. The on-vehicle boot-only access shown here is an owner-reported variation. Use a new crimp clamp. Stop for gear service if hydraulic fluid is trapped inside.",
+   "Choose the side. The steering gear stays in the truck. You need a new clamp for the inner end. If there is fluid in the old boot, the gear itself leaks.",
    {
     "docs": [
      "RM0000018O4000X",
@@ -562,7 +562,7 @@
   "Replace the pump": [
    "A",
    "RM0010U · Vane pump removal, installation and bleed",
-   "Pressure feed bolt differs between Toyota references. Step 2 and the component plate give 50 N·m, the summary 56 N·m. Confirm the installed fitting. The 69 N·m pressure port union beneath is a different joint.",
+   "You need two new gaskets for the pressure pipe and ATF DEXRON II or III. Bleed the system at the end.",
    {
     "docs": [
      "RM0000018NY000X",
@@ -602,7 +602,7 @@
   "Remove the steering gear": [
    "A",
    "RM0010U · Rack removal and installation, with SRS safeguards",
-   "Before disassembly, confirm the return union tool and torque. 44 direct and 40 with SST on the plate conflict with 50 N·m in the installation step using a parallel adapter. Confirm how to access the No.2 shaft while keeping the spiral cable centered.",
+   "This is a large job for a shop. The airbag, the steering wheel, the oil filter and its bracket come off too. Get the 1999 repair manual and Toyota bulletin 5167B first.",
    {
     "docs": [
      "RM0000018O4000X",
@@ -673,7 +673,7 @@
   "Center the steering wheel": [
    "A",
    "RM0010U · Centering the wheel, toe and VSC reset",
-   "Make marks only when safely stopped. A pull or a large steering error requires diagnosis. Use the printed metric scale of 1 mm per degree. The inch equivalent in the repair article is misplaced by a factor of ten.",
+   "Only for a truck that goes straight while the steering wheel stands crooked. If the truck pulls to one side, have the alignment checked first.",
    {
     "docs": [
      "RM0000018JQ000X",
@@ -697,7 +697,7 @@
   "Change the coolant": [
    "A",
    "RM0010U · Coolant replacement",
-   "Start cold. If you cannot reach the hoses safely without approaching the fan or belts, have a qualified shop perform the bleed.",
+   "Start only when the engine is cold. If you cannot reach the hoses without coming near the fans or the belts, let a shop do this job.",
    {
     "docs": [
      "RM000001A4O000X",
@@ -707,7 +707,7 @@
      "US06-tee",
      "MUD-tee"
     ],
-    "checks": "Checked both block plugs, radiator drain, MAX HOT setting, bleed speed and ambient-temperature recheck. Toyota gives 15.3 L for dual heat in the repair article versus 15.4 L on owner’s manual p. 341. Fill by level. The U.S. catalog and field photos identify the two tees.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "cool",
      "jack",
@@ -718,7 +718,7 @@
   "Find a leak with pressure": [
    "A",
    "RM0010U · System pressure and radiator cap",
-   "Fit the system tester cold. Never remove the tester hot. Test the cap separately with its own adapter.",
+   "Put the tester on when the engine is cold, and never take it off when it is hot. Test the cap with its own adapter. Look up both test pressures in the 1999 repair manual.",
    {
     "docs": [
      "RM000000V1Q009X",
@@ -732,7 +732,7 @@
      "US06-tee",
      "MUD-tee"
     ],
-    "checks": "Verified system test pressure, cold setup before warm-up, cap test angle, pump rates and the minimum versus standard reading. The heater photos are for identification only.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "cool",
      "run"
@@ -742,7 +742,7 @@
   "Replace the thermostat": [
    "A",
    "RM0010U · Thermostat",
-   "Never operate with the thermostat omitted. Renew its gasket. The jiggle valve belongs at the top.",
+   "Never run the engine without a thermostat. Use a new gasket. The small valve goes to the top.",
    {
     "docs": [
      "RM000000V2C003X",
@@ -760,7 +760,7 @@
      "RM0000017FW001X",
      "RM0000018UP000X"
     ],
-    "checks": "Verified three inlet nuts, the 80 to 84 °C opening range, lift at 95 °C and closure below 40 °C. For P0125 the production split is January 2006, so use the earlier chart.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "cool",
      "jack",
@@ -783,7 +783,7 @@
   "Release the pressure": [
    "A",
    "RM0010U · Fuel pressure release and seat access",
-   "Use the connector at the tank. The filler cap vents the tank only. If the engine will not run or fuel is already leaking, stop and use qualified fuel-system service.",
+   "Use the connector at the tank. The filler cap lets out only the pressure of the tank. If the engine does not run, or if fuel leaks, stop and get help.",
    {
     "docs": [
      "RM0000018R6000X",
@@ -801,20 +801,19 @@
      "OM60B63U",
      "RM0000018Y4000X"
     ],
-    "checks": "Checked the pump connector, 90-second wait, stall and restart check, tank venting and seat hinge torque. Removed the relay shortcut and separated electrical isolation from the controlled stall. Pump inspection 1(k) says remove during refit. The installation sequence explicitly reinstalls the hardware. The 37 N·m floor bolts differ from the horizontal seat hardware.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "fuel",
      "battery",
      "run",
      "shop"
-    ],
-    "section": "Fuel precautions step 1 and injector removal steps 1 to 2. Pump component plate 1 and pump installation steps 8 to 12 cover the floor. See both rear No. 1 seat procedures and hinge torque rows."
+    ]
    }
   ],
   "Measure the pressure": [
    "A",
-   "RM0010U · Fuel pump command and rail pressure",
-   "Use the specified gauge stack at the left delivery pipe. Do not open a connection with the pump energized or before a fresh pressure release.",
+   "RM0010U · Fuel pump and rail pressure",
+   "The gauge goes on the left fuel rail. Never open a joint while the pump can run, or before you release the pressure again. Look up the limits in the 1999 repair manual before you start.",
    {
     "docs": [
      "RM0000018R7000X",
@@ -827,68 +826,25 @@
      "RM0000017FJ001X",
      "RM0000018UQ000X"
     ],
-    "checks": "Verified tool stack, 39 N·m test fitting, battery threshold, engine-off and idle checks, residual pressure, new gaskets and post-service leak check. The calculator honors Toyota’s rounded unit limits.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "fuel",
      "battery",
      "run",
      "shop"
     ],
-    "section": "Fuel system on-vehicle inspection §§1 to 2 and diagram 2(e). Injector installation §1(h) for the normal pipe mount.",
     "related": [
      [
       "fue",
       "Release the pressure"
-     ]
-    ]
-   }
-  ],
-  "Replace the fuel pump": [
-   "A",
-   "RM0010U · Tank pump, sender and floor access",
-   "The 2006 design uses four latches, a new pump O-ring and a new plate gasket. Confirm the replacement housing, strainer and cushion before opening the tank.",
-   {
-    "docs": [
-     "RM0000018Y6000X",
-     "RM0000018Y4000X",
-     "RM0000018R6000X",
-     "RM0000018Y5000X",
-     "RM00000197E000X",
-     "RM000001A8O000X",
-     "RM000001A8M000X",
-     "RM000001A8T000X",
-     "RM000001A8R000X",
-     "RM000001FZ6000X",
-     "RM0000018R7000X",
-     "RM0000018UQ000X",
-     "MUD-pump",
-     "RM0000017FM001X",
-     "RM0000017FJ001X"
-    ],
-    "checks": "Checked fuel-level sender protection, hand-released tube clips, set plate, pump hose and cushion, four latches and O-ring. IH8MUD corroborates the late housing. Used both seat procedures for 37 N·m at the floor. For damper visibility the cover comes off using timing oil valve removal step 2 and goes back on per installation step 4. Leave the intake connected. Defer driving-based initialization until after the leak checks and full refit.",
-    "safety": [
-     "fuel",
-     "battery",
-     "run",
-     "shop"
-    ],
-    "section": "Pump plates 1 to 3, removal steps 1 to 12 and installation steps 1 to 13. The engine cover operation is supplemental access for the engine-off pump test.",
-    "related": [
-     [
-      "fue",
-      "Release the pressure"
-     ],
-     [
-      "fue",
-      "Measure the pressure"
      ]
     ]
    }
   ],
   "Replace the fuel filter": [
    "D",
-   "IH8MUD access · RM0010U fuel connection requirements",
-   "The bracket access comes from owner reports. Toyota gives the line nut torque and Type B connector method. Confirm the bracket torque and correct retainer by VIN before starting.",
+   "IH8MUD access · RM0010U fuel connections",
+   "The way to the filter comes from owner reports. Look up the torques of the nut and the bracket in the 1999 repair manual before you start.",
    {
     "docs": [
      "RM0000018R6000X",
@@ -901,14 +857,13 @@
      "RM0000017FM001X",
      "RM0000017FJ001X"
     ],
-    "checks": "No standalone 2006 U.S. filter replacement or bracket torque found. Distinguished flare nut and support bolts, Type B outlet and retainer, tool-dependent torque and leak check. Tool sizes are field reports. A removed pipe retainer cannot be transferred despite the field suggestion. For damper visibility the cover comes off using timing oil valve removal step 2 and goes back on per installation step 4. Leave the intake connected. Defer driving-based initialization until after the leak checks and full refit.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "fuel",
      "battery",
      "run",
      "shop"
     ],
-    "section": "Fuel precautions 2(c), (h) to (j) and injector inspection 2(a), (c) identify the line and Type B fitting. IH8MUD supplies access and alignment only. Follow Toyota for pressure release and retainer replacement.",
     "related": [
      [
       "fue",
@@ -922,35 +877,27 @@
    }
   ],
   "Find a leak in the vapor system": [
-   "A",
-   "RM0010U · Pre-January 2006 EVAP system",
-   "For the 2005 build with the green-capped purge-line service port. Check the equipment and follow the early SFI tree. Stop for current Toyota guidance if a branch is missing.",
+   "D",
+   "RM0010U · Visual checks",
+   "These are checks that you can do by eye. The test for each code is in the 1999 repair manual.",
    {
     "docs": [
-     "RM000000YEQ00CX",
-     "RM000000SWH00AX",
-     "RM000000SWF00DX",
-     "RM0000017S2001X",
-     "RM0000018C0000X",
-     "RM0000018C1000X",
-     "RM0000017S8001X",
-     "RM000000SXM005X"
+     "RM0000017S2001X"
     ],
-    "checks": "Used pre-January articles. Corrected P2419/P2420, specified tester-only branch, fuel level, temperature, standalone cap and whole-system tests. Removed the older one-minute tank test and distinguished the routine emission inspection. In the early EVAP System manual check, step 10 result C for P0456 lacks a printed destination. Step 11 lists P043F and P2401. No continuation has been inferred.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "fuel",
      "jack",
      "power",
      "shop",
      "run"
-    ],
-    "section": "Early EVAP System steps 1 to 3, 10, 13, 27 to 29, 37 and both monitor confirmations. The emission inspection step 5 line test has different conditions. For a missing diagnostic path, check the current Toyota procedure."
+    ]
    }
   ],
   "Remove the injectors": [
    "A",
    "RM0010U · Injectors and delivery pipes",
-   "Use eight new O-rings and eight new lower insulators. Check rotation before tightening. Confirm the purge VSV mount and specification against current Toyota information. Test for leaks before starting.",
+   "Use eight new O-rings, grommets and insulators. Each injector must turn by hand before you tighten the rails. Test for leaks before you start the engine. Look up the torques in the 1999 repair manual.",
    {
     "docs": [
      "RM0000018RB000X",
@@ -971,14 +918,13 @@
      "US-23250C",
      "US-1708-V4"
     ],
-    "checks": "Verified four spacers, eight seals and insulators, connector orientation, crossover before final rail torque, regulator return connection, tool-dependent damper torque and post-service leak check. The return-pipe N·m value matches the torque table despite the step’s inch-pound typo. Regulator remains on the right rail for injector service. Disconnect and restore its sensing line. Purge No. 1, illustrated with 91511-B0812, has 18 N·m in both plates and the emission table, 7.5 N·m in the intake table. Keep the intake secure and leave the cover off through the engine-off leak check for visibility. The cover goes on after that check, as in regulator installation steps 2 to 3.",
+    "checks": "Text written for a 1999 US truck. Each value without a 1999 source was taken out. Nobody compared the steps with RM661U.",
     "safety": [
      "fuel",
      "battery",
      "run",
      "shop"
     ],
-    "section": "Injector components plate 2 and installation steps 1 to 6. The return pipe takes 7.5 N·m (66 in·lbf). The 13 in·lbf conversion in step 2 conflicts with the fuel torque table. Confirm the purge VSV bolt before tightening.",
     "related": [
      [
       "fue",
@@ -2332,7 +2278,7 @@
   "Find out why it does not cool": [
    "A",
    "RM0010U · Climate control, refrigerant and electrical diagnosis",
-   "Start with the engine off. Record the fault, the settings and the two-digit climate codes first. Leave sealed-system tests to an equipped A/C shop.",
+   "You do the simple checks: the controls, the fuses, the air flow and the electric fan. A shop must do all work on the refrigerant.",
    {
     "docs": [
      "RM000001CFX000X",
@@ -2384,7 +2330,7 @@
      ],
      [
       "air",
-      "Check the A/C solar sensor"
+      "Replace the compressor"
      ]
     ]
    }
@@ -2392,7 +2338,7 @@
   "Replace the compressor": [
    "A",
    "RM0010U · Compressor assembly and left front drive shaft",
-   "Workshop job. This route requires left front CV shaft removal, approved recovery equipment and an oil balance for the actual replacement compressor. Read both procedures before work.",
+   "This is work for a shop that can empty and fill the air conditioning. The left front drive shaft must come out. Use the amount of refrigerant on the label under the hood.",
    {
     "docs": [
      "RM0000018QH000X",
@@ -2435,40 +2381,7 @@
      ],
      [
       "air",
-      "Set the gap of the magnetic clutch"
-     ]
-    ]
-   }
-  ],
-  "Set the gap of the magnetic clutch": [
-   "A",
-   "RM0010U · Magnetic clutch on a removed compressor",
-   "Bench job. Start with the compressor removed as in the adjacent procedure. No part of this test requires the engine to run or a jumper at the vehicle harness.",
-   {
-    "docs": [
-     "RM0000018QH000X",
-     "RM0000018QL000X",
-     "RM0000018QJ000X",
-     "RM0000018QK000X",
-     "RM0000018QI000X",
-     "RM0000018QG000X",
-     "EW-AC-FRO",
-     "RM0000012HI002X",
-     "RM000000VTE005X",
-     "EPA-609",
-     "EPC-magnet06"
-    ],
-    "checks": "Cross-checked positive terminal 3 and case ground against A5, indicator travel, tool numbers, torque and shim sizes. The illustration shows three shims but the reassembly text gives three thicknesses without a stated count limit.",
-    "safety": [
-     "shop",
-     "ac",
-     "power"
-    ],
-    "section": "Component and inspection drawings. Disassembly step 1 and the reassembly check. Rotor and stator removal are separate operations.",
-    "related": [
-     [
-      "air",
-      "Replace the compressor"
+      "Find out why it does not cool"
      ]
     ]
    }
@@ -2476,7 +2389,7 @@
   "Clear the evaporator drain": [
    "D",
    "Drain outlet inspection · Toyota hose reference and owner photos",
-   "General guidance for the exposed hose only. Toyota identifies the hose in cooling unit disassembly and reassembly. The photos show the installed outlet. Toyota gives no in-place cleaning procedure here.",
+   "You only clean the end of the hose that you can see. Do not push a tool or compressed air into it.",
    {
     "docs": [
      "RM0000018Q3000X",
@@ -2501,44 +2414,10 @@
     "section": "Front cooling unit, disassembly step 4 and reassembly step 1. See the owner photos for the installed hose."
    }
   ],
-  "Check the A/C solar sensor": [
-   "A",
-   "RM0010U · Code 21 and the A18 component check",
-   "Covers identification, isolation, removal, the digital ohmmeter check and installation. A persistent 21 calls for the full factory diagnosis. The two dash sensors are not interchangeable.",
-   {
-    "docs": [
-     "RM0000018N4000X",
-     "RM000001BL7000X",
-     "RM000001BL8000X",
-     "RM000001BL6000X",
-     "RM000001BL5000X",
-     "RM0000018T2000X",
-     "RM0000018NR000X",
-     "EW-AC-FRO",
-     "EW-InpaneL-P1",
-     "RM0000018UQ000X",
-     "RM0000018UO000X",
-     "OM60B63U"
-    ],
-    "checks": "Confirmed illumination conditions, sensor polarity, two sky blue leads, connector location and installation notes. The amplifier test is withheld here because the voltage references differ.",
-    "safety": [
-     "power",
-     "battery",
-     "srs"
-    ],
-    "section": "RM0000018N4000X DTC 21, step 2. RM000001BL8000X steps 1 and 2 and the reverse installation instruction.",
-    "related": [
-     [
-      "air",
-      "Find out why it does not cool"
-     ]
-    ]
-   }
-  ],
   "Replace the blower motor": [
    "A",
    "RM0010U · Front blower motor only",
-   "The three screws hold the fan and motor underneath the passenger side of the dash. The full blower unit, cooling unit, controller and glove box stay installed for the Toyota motor-only procedure.",
+   "Three screws hold the motor below the dash on the passenger side. The glove box and the air conditioning stay in place.",
    {
     "docs": [
      "RM000001BCJ000X",
@@ -2571,54 +2450,10 @@
     "section": "Blower motor removal step 2. For the isolated motor use blower motor circuit step 2 and its two-terminal illustration. Identify the fitted motor and controller by the connectors."
    }
   ],
-  "Replace the condenser": [
-   "A",
-   "RM0010U · Condenser, discharge tube and A/T oil cooler",
-   "Plan for refrigerant recovery and refill plus an A750F fluid-level check. Read the WS level procedure and confirm the final refill plug specification before disconnecting any hoses.",
-   {
-    "docs": [
-     "RM0000018QM000X",
-     "RM0000018QN000X",
-     "RM0000018QW000X",
-     "RM0000018QV000X",
-     "RM0000018PJ000X",
-     "RM000001BZD000X",
-     "RM000001BZB000X",
-     "RM000000SLE004X",
-     "RM0000018UQ000X",
-     "RM000000VTF005X",
-     "RM0000013BU004X",
-     "T-SB-0129-08",
-     "EPC-lines2006",
-     "RM0000012HI002X",
-     "RM000000VTE005X",
-     "EPA-609",
-     "RM0000018NR000X",
-     "RM0000018UP000X",
-     "RM0000018UO000X"
-    ],
-    "checks": "Four upper, four lower and two center bracket bolts. Distinguished the two tube bolts from the discharge union and from the bracket hardware. Accounted for three line seals and the replacement-only condenser oil allowance. No battery removal is called out.",
-    "safety": [
-     "shop",
-     "ac",
-     "battery",
-     "srs",
-     "jack",
-     "run"
-    ],
-    "section": "Condenser removal 1 to 7 and reverse installation. Air-cooled transmission oil cooler removal through step 3 and corresponding installation. Use the transmission fluid job to complete the WS level check.",
-    "related": [
-     [
-      "trn",
-      "Look at the fluid level"
-     ]
-    ]
-   }
-  ],
   "Replace the heater core on the bench": [
    "A",
    "RM0010U · Front heater radiator and packing",
-   "The removed unit stays assembled except for the core, supports and new packing. The drawings show fastener counts. Do not assume a torque for the plastic mounting points.",
+   "The heater must be out of the truck already. You need a new packing for the pipes. Take photos before you remove a part.",
    {
     "docs": [
      "RM0000018PM000X",
@@ -2675,7 +2510,7 @@
   "Service the front heater on the bench": [
    "A",
    "RM0010U · Front heater, dampers, motors and ducts",
-   "Includes full disassembly and reassembly of the removed heater. For the radiator alone choose the shorter core procedure. The drawings show fastener counts. Do not assume a torque for the plastic mounting points.",
+   "The heater must be out of the truck already. You take it apart and put it back together. To replace only the heater core, use the shorter job.",
    {
     "docs": [
      "RM0000018PM000X",

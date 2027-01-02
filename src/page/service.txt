@@ -23,17 +23,17 @@ function svcKept() {                                                     // the 
   P.replaceChildren(MK('span', 'Kept in this browser only'+(d.miles !== null ? ': '+svcNum(d.miles)+' miles' : '')+(d.done.length ? `, ${d.done.length} done` : '')+(day ? ', saved '+day : '')+'.'), b);
 }
 const svcStops = (miles, use, count) => { const e = SVC.use[use].every, first = Math.max(1, Math.ceil(miles/e)); return Array.from({length: count}, (_, i) => (first+i)*e); };
+const svcJob = it => it.job && VW[it.sys]?.J[it.job];                     // a repair that waits for the 1999 manual is not on the page yet
 function svcGo(it) {                                                     // open the repair, or the system if the plan names no repair
   $('svc').close(); leaveBrowse(); jump = true;
-  if (it.job) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
+  if (svcJob(it)) { nav(it.sys); openTab('fix'); startJob(it.job); } else sysHome(it.sys);
 }
 function svcItem(it, stop) {
-  const li = MK('li'), tag = it.job && fitTag(it.sys, it.job), k = stop+'|'+it.t, box = MK('input'), lab = MK('label', '', 'svd'); li.append(MK('span', it.t));
+  const li = MK('li'), k = stop+'|'+it.t, box = MK('input'), lab = MK('label', '', 'svd'); li.append(MK('span', it.t));
   box.type = 'checkbox'; box.checked = svcDone.has(k); li.classList.toggle('done', box.checked); lab.append(box, 'Done at this stop');
   box.onchange = () => { box.checked ? svcDone.add(k) : svcDone.delete(k); li.classList.toggle('done', box.checked); svcKeep(); };
-  if (tag) li.append(' ', tag);
   for (const k of ['spec', 'note']) if (it[k]) li.append(MK('small', it[k]));
-  if (it.sys && VW[it.sys]) { const b = MK('button', it.job ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
+  if (it.sys && VW[it.sys]) { const b = MK('button', svcJob(it) ? 'Open the repair' : 'Open '+VW[it.sys].n); b.type = 'button'; b.onclick = () => svcGo(it); li.append(b); }
   li.append(lab); return li;
 }
 function svcStop(stop, use) {                                            // the two lists of one stop
@@ -79,7 +79,7 @@ function svcOpen() {
     u.id = 'svcu'; u.append(...Object.entries(SVC.use).map(([k, v]) => { const o = MK('option', v.name); o.value = k; return o; })); u.onchange = () => { svcShow(); svcKeep(); }; lu.append(u); f.append(lm, lu);
     out.id = 'svco'; out.setAttribute('aria-live', 'polite');
     const kept = MK('p', '', 'soft'), mem = svcMem(); kept.id = 'svck';
-    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, kept, out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), fitSources(SVC.sources));
+    B.append(MK('p', SVC.intro), MK('p', SVC.warn), f, kept, out, MK('h2', 'Good to know'), MK('p', SVC.months), MK('p', SVC.offroad), MK('p', SVC.airbag), MK('h2', 'Not settled yet'), open, MK('h2', 'Where the plan comes from'), factSources(SVC.sources));
     if (mem) { if (mem.miles !== null) m.value = mem.miles; u.value = mem.use; mem.done.forEach(k => svcDone.add(k)); }
     svcKept();
   }

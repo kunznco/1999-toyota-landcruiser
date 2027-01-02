@@ -1569,7 +1569,7 @@ function wireText() {
     const path=w.k.length?' through '+w.k.map(wlong).join(', '):'';
     const {runs,missing}=wireRuns(w);
     const location=missing?' Part of this route has no modeled loom.':!runs.length?' Both ends are at this block. The orange marker locates the block.':'';
-    text=(w.s?w.s+' · ':'')+colors+'. From '+WU[w.a][0]+', '+w.p+path+' to '+WU[w.b][0]+', '+w.e+'.'+(w.note?' '+w.note:'')+location+(wire99(w,SY)?' '+Y99.edition.wire:'');
+    text=(w.s?w.s+' · ':'')+colors+'. From '+WU[w.a][0]+', '+w.p+path+' to '+WU[w.b][0]+', '+w.e+'.'+(w.note?' '+w.note:'')+location;
   }
   $('wplain').hidden=!w; $('wplain').textContent=w?plainWire(w):'';
   $('wsay').textContent=text; $('wsay').classList.toggle('soft',!!w);

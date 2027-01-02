@@ -5,9 +5,9 @@ const hotCircuit = {u:1, l:1, n:1, p:1, ...heatBranch};
 const setCirculation = open => ({ctMain:open, ctBypass:!open});
 VW.coo = plain({
   n:'Cooling', h:'How the cooling system works',
-  i:'The timing belt drives the water pump. While the engine warms, the thermostat recirculates coolant through the bypass. As it opens, more coolant can return through the lower radiator hose. Two tees behind the engine feed the front and rear heaters.',
+  i:'The timing belt turns the water pump. While the engine is cold, the thermostat keeps the coolant in the engine. When the coolant is warm, the thermostat opens and the coolant flows through the radiator. A fan on the engine and an electric fan in front move air through it. Two tees behind the engine feed the front heater and, if the truck has one, the rear heater.',
   key:[['--hi','Warmer coolant'],['--lo','Cooler coolant'],['#c2913a','Moving parts'],['#5b83b0','Temperature sensor']],
-  fc:'US truck with rear heat. Select a component to find it on the truck. A bar along a pipe shows an open passage. Flow and temperatures are illustrative.',
+  fc:'Truck with the rear heater, not to scale. In a valve, a bar along the pipe means open, and a bar across the pipe means closed. Click a unit to find it on the truck. The electric fan is not drawn.',
   own:p => (p.d.asm==='Cooling' && p.d.part!=='Fan shroud') || /^(Throttle body|Oil filter|Heater radiator \(heater core\)|Rear heater radiator( pipes)?|Rear heater pipe O-rings)$/.test(p.d.part),
   keep:/^Cylinder (block|head)|^Timing belt|^Engine ECU|^A\/C unit|^Camshaft timing pulley|^Crankshaft pulley|^Drive belt|^Fan shroud/,
   veil:p=>GONE.includes(p.sys)||/Fuel|Exhaust|Underbody|Driveline|Height|Brakes|Pedals|Steering|suspension|Wheels|Intake|Wiring|Washer|Starting/.test(p.d.asm)||(/Frame/.test(p.d.asm)&&!/^Frame side/.test(p.d.part)),
@@ -35,17 +35,17 @@ VW.coo = plain({
       w:'hi',m:'hi',e:'hi',g:'hi',r:'lo'},
   V:{ctMain:[143,248,false,true],ctBypass:[183,212,true,false]},
   S:{
-    cold:{n:'Warming up',q:45,v:setCirculation(false),c:Object.fromEntries('ublnpothyzwgrjkem'.split('').map(k=>[k,'lo'])),
+    cold:{n:'Warming up',v:setCirculation(false),c:Object.fromEntries('ublnpothyzwgrjkem'.split('').map(k=>[k,'lo'])),
           f:{b:1,n:1,p:1,...heatBranch},
-          t:'The main valve limits flow through the radiator. The bypass is open. Coolant also circulates through the heater, oil cooler and throttle branches.'},
-    hot:{n:'Warm',q:90,v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},
-         t:'The thermostat starts opening at 80 to 84 °C (176 to 183 °F). Its second valve restricts the bypass. The schematic shows the open position. Hot coolant reaches the radiator at the top and returns to the inlet from the bottom.'},
-    heat:{n:'Cabin heat',q:88,v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},on:['core'],
-          t:'An air mix damper directs air through the hot core. Follow the supply from the rear crossover to the inlet tee, then the front and underfloor branches. The outlet tee joins both returns to the pipe under the intake manifold.'},
-    over:{n:'Pressure relief',q:105,v:setCirculation(true),f:{...hotCircuit,r:1},on:['cap'],c:{l:'hi',r:'hi'},
-          t:'Expansion raises system pressure. The cap can pass coolant to the reservoir. The relief valve responds to pressure. The temperature shown is only an example. Never remove a hot cap.'},
-    down:{n:'Cooling down',q:60,v:setCirculation(false),on:['cap'],f:{r:-1},c:{l:'lo'},
-          t:'With the engine off, the pump stops. As the coolant contracts, the vacuum valve lets it return from the reservoir. A blocked return path can leave the radiator low even when the reservoir looks full.'}
+          t:'The thermostat is closed, so little coolant flows through the radiator. The bypass is open. Coolant also flows through the heaters, the oil cooler and the throttle body.'},
+    hot:{n:'Warm',v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},
+         t:'The thermostat is open, and its second valve closes the bypass. Hot coolant goes into the radiator at the top. Cooler coolant goes back to the engine from the bottom.'},
+    heat:{n:'Cabin heat',v:setCirculation(true),f:hotCircuit,c:{n:'lo',p:'lo'},on:['core'],
+          t:'Hot coolant flows through the heater cores behind the dash and under the floor. A door in the heater case sends air through the hot core. Both return hoses meet at the outlet tee, and the coolant goes back to the engine.'},
+    over:{n:'Pressure relief',v:setCirculation(true),f:{...hotCircuit,r:1},on:['cap'],c:{l:'hi',r:'hi'},
+          t:'Hot coolant needs more space, so the pressure rises. At a set pressure the cap lets coolant out to the reserve tank. Never remove the cap when the engine is hot.'},
+    down:{n:'Cooling down',v:setCirculation(false),on:['cap'],f:{r:-1},c:{l:'lo'},
+          t:'The engine is off and the pump stands still. The coolant shrinks, and a small valve in the cap lets coolant back in from the reserve tank. If this path is blocked, the radiator can be low although the tank looks full.'}
   },
   E:()=>el('Radiator','Radiator',`<rect class="bx" x="17" y="103" width="68" height="174" rx="6"/>${Array.from({length:10},(_,i)=>`<path class="nl" d="M25 ${128+i*13}H77"/>`).join('')}`)+tx(51,296,'Radiator','b')+
     el('Radiator cap','Radiator cap',`<rect class="bx" data-on="cap" x="35" y="87" width="32" height="16" rx="4"/>`)+tx(75,98,'Cap','b','start')+
@@ -64,7 +64,6 @@ VW.coo = plain({
   set:(k,s)=>{
     $('crt').setAttribute('y',k==='over'?25:40);
     $('crt').setAttribute('height',k==='over'?35:20);
-    if($('ctq') && !D0.tempDrag){$('ctq').value=s.q;coolDraw();}
   },
   tick:(dt,s)=>{
     if(s.n==='Cooling down'||calm.matches||job)return;
@@ -81,128 +80,105 @@ VW.coo = plain({
     if(s.n==='Pressure relief' && n==='Radiator hose, lower')return 'hi';
     return s.n==='Warming up'||/Radiator hose, lower|reserve|reservoir|^Water inlet$/.test(n)?'lo':'hi';
   },
-  x:`<section><h2>Coolant temperature</h2>
-    <label for="ctq">Illustration at <output id="ctv"></output></label>
-    <input id="ctq" type="range" min="-20" max="120" step="1" value="45">
-    <table><tbody><tr><td>Thermostat</td><td id="cto"></td></tr>
-      <tr><td>Main path</td><td id="ctw"></td></tr><tr><td>Sensor E2</td><td id="ctr"></td></tr></tbody></table>
-    <p>The illustration switches paths at 82 °C. It cannot predict lift, pressure or sensor resistance between test points. Check the actual thermostat stamp. Measure a disconnected sensor across pins 1 and 2 with its tip in a water bath and the connector dry.</p></section>
-    <section><h2>Checks and limits</h2><div class="scr"><table><tbody>${[
-      ['Thermostat begins to open','80 to 84 °C (176 to 183 °F)'],
-      ['Lift at 95 °C (203 °F)','At least 10 mm (0.39 in)'],
-      ['Below 40 °C (104 °F)','Fully closed'],
-      ['Sensor at 20 °C (68 °F)','2.32 to 2.59 kΩ'],
-      ['Sensor at 80 °C (176 °F)','310 to 326 Ω'],
-      ['Cap opening pressure','93 to 123 kPa standard. 78 kPa minimum.'],
-      ['System pressure test','118 kPa (17 psi), no drop'],
-      ['Coolant, rear heater fitted','15.3 L per RM0010U. Owner’s manual p. 341 lists 15.4 L.'],
-      ['Front heater only','14.8 L per RM0010U. Owner’s manual lists 14.7 L.'],
-      ['First scheduled replacement','100,000 miles or 120 months'],
-      ['Subsequent changes','50,000 miles or 60 months']
+  x:`<section><h2>Checks and limits</h2><div class="scr"><table><thead><tr><th>Check</th><th>1999 value</th></tr></thead><tbody>${[
+      ['Coolant','14.8 L (15.6 US qt)'],
+      ['Coolant with the rear heater','15.3 L (16.2 US qt)'],
+      ['Type','Toyota Long Life Coolant or an equal ethylene glycol coolant'],
+      ['Mix with water','50 % coolant. It protects to about -35 °C (-31 °F).'],
+      ['In great cold','60 % coolant. It protects to about -50 °C (-58 °F). Never more than 70 %.'],
+      ['Replace the coolant','Every 30,000 miles or 24 months'],
+      ['Coolant level, engine cold','Between LOW and FULL on the reserve tank'],
+      ['Electric fan','Fuse CDS FAN 20 A'],
+      ['Thermostat, cap and system pressure','Look up in the 1999 repair manual'],
+      ['Resistance of the temperature sensor','Look up in the 1999 repair manual']
     ].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</tbody></table></div>
-    <p>Use the earlier of mileage or time. Capacities are total-system estimates. Fill and bleed by level. The U.S. Toyota Super Long Life Coolant premix contains equal parts coolant and deionized water.</p></section>`,
-  init:()=>{
-    $('ctq').oninput=e=>{
-      stopJob();
-      const k=+e.target.value<82?'cold':'hot';
-      D0.tempDrag=true;
-      try{if($('st').querySelector('[aria-pressed=true]')?.value!==k)VW.coo.go(k);}
-      finally{D0.tempDrag=false;}
-      coolDraw();
-    };
-    coolDraw();
-  },
+    <p>Use plain water only to mix, best with distilled water. Water alone and alcohol antifreeze damage the engine. The amounts are for the whole system. Some coolant stays in the engine when you drain it, so fill by the level.</p></section>`,
   leave:()=>{turnBelt(0);unspin();},
-  warn:'Work on a cold engine and radiator. Hot coolant and steam can cause severe burns. Keep hands, clothing and tools clear of belts and the fan. Collect all coolant away from children and pets.',
+  warn:'Work only on a cold engine and a cold radiator. Hot coolant and steam burn you badly. Keep your hands, clothing and tools away from the belts and from both fans: the electric fan in front can start on its own. Coolant is a poison. Collect all of it and keep it away from children and pets.',
   J: {
     'Change the coolant': () => [
-      {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000001A4O000X',section:'Step 1 · cold-engine caution', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'When completely cold, check the level and look for oil in the coolant or deposits around the filler neck. Place a catch pan below. Remove the radiator cap slowly. Stop if pressure remains.',see:'RM000000V1Q009X',section:'Steps 2 to 3 · level and quality', s: ['Radiator cap'], o: ['Radiator cap'], 'work': 'open'},
-      {t: 'Identify the winged plug on the engine side of the lower tank. You can fit a clear drain hose over the separate spout below. Loosen the plug to collect the coolant. Inspect the packing if you remove the plug.',see:'RM000001A4O000X',section:'Step 1(b) · radiator diagram', s: ['Radiator drain cock'], 'eye': [1, -0.2, -0.73]},
-      {t: 'Drain both cylinder banks. Loosen the smaller plug on each side. Leave the larger brass fitting in place. Keep clear of the streams.',see:'RM000001A4O000X',section:'Step 1(b) · both block drains', s: ['Engine drain plug L', 'Engine drain plug R'], 'eye': [0.5, 0, -1]},
-      {t: 'Contain and dispose of old coolant according to local requirements. Clean up spills immediately. Close the radiator plug by hand. Tighten the two block drain plugs to 12.7 N·m (9 ft·lbf).',see:'RM000001A4O000X',section:'Step 1(b) and 2(a) to (b)', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R'], 'work': 'close'},
-      {t: 'Use Toyota Super Long Life Coolant or an equivalent long-life hybrid organic acid, ethylene glycol coolant without silicate, amine, nitrite or borate. U.S. Toyota SLLC is a 50/50 premix with deionized water. Do not dilute it or use plain water.',see:'RM000001A4O000X',section:'Step 2(c) · coolant requirements', s: ['Radiator', 'Radiator reserve tank'], 'work': 'fill'},
-      {t: 'Fill the cold radiator. Slowly fill the reservoir to FULL. With two heaters Toyota lists 15.3 L total in the repair manual and 15.4 L in the owner’s manual. Some coolant remains during a drain. Use the level as the refill target.',see:'RM000001A4O000X',section:'Steps 2(c) to (d) · compare owner’s manual p. 341', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'With the engine off and cold, squeeze the upper and lower radiator hoses several times. Recheck levels and top up if needed.',see:'RM000001A4O000X',section:'Step 2(e)', s: ['Radiator hose, upper', 'Radiator hose, lower']},
-      {t: 'Install the radiator cap. Check the fan, shroud, hoses, guards and wiring. Clear tools and people from underneath. Complete mechanical reassembly before starting.',see:'RM000001A4O000X',section:'Step 2(f)', s: ['Radiator cap'], r: ['Radiator cap']},
-      {t: 'Work outdoors or with exhaust extraction. Set the climate control to MAX HOT. Warm up until the thermostat opens. Allow several minutes of circulation. Watch the gauge. Stop for leaks, steam or overheating.',see:'RM000001A4O000X',section:'Step 2(g)(1) · temperature setting', s: ['Thermostat', 'A/C control assembly'], 'work': 'bleed'},
-      {t: 'Toyota calls for 2,000 to 2,500 rpm during the bleed. Keep the vehicle secured in Park. The following hose step requires protective gloves and safe access. The hoses are hot. Keep clear of the fan, pulleys and belts. Stop for professional service if access is unsafe.',see:'RM000001A4O000X',section:'Step 2(g)(2) and caution', s: ['Radiator hose, upper', 'Radiator hose, lower', 'Fan']},
-      {t: 'Only where both hoses are safely accessible, Toyota calls for repeated gentle compression of the inlet and outlet hoses during the bleed. Do not loosen a cap or connection. Stop the engine and let the coolant return to ambient temperature.',see:'RM000001A4O000X',section:'Step 2(g)(3) and 2(h) · hot hoses and fan', s: ['Radiator hose, upper', 'Radiator hose, lower']},
-      {t: 'Recheck the reservoir at ambient temperature. Bring it to FULL if low. Inspect for leaks as in the pressure-test procedure.',see:'RM000001A4O000X',section:'Step 2(i) and 3(a)', s: ['Radiator reserve tank'], 'work': 'check'},
-      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2 · leak and level checks', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
+      {t: 'Park on level ground in P and set the parking brake. Wait until the engine and the radiator are fully cold. Have covered containers, gloves and eye protection ready. If you go under the truck, put it on stands.',see:'RM000001A4O000X',section:'Step 1 · cold-engine caution', s: ['Radiator', 'Radiator reserve tank']},
+      {t: 'With the engine cold, look at the coolant. Oil in it, or dirt around the filler neck, points to another fault. Put a drain pan below. Turn the radiator cap slowly. Stop if there is still pressure.',see:'RM000000V1Q009X',section:'Steps 2 to 3 · level and quality', s: ['Radiator cap'], o: ['Radiator cap'], 'work': 'open'},
+      {t: 'Find the drain plug with wings at the bottom tank of the radiator, on the side of the engine. Open it and collect the coolant. Look at its packing if you take the plug out.',see:'RM000001A4O000X',section:'Step 1(b) · radiator diagram', s: ['Radiator drain cock'], 'eye': [1, -0.2, -0.73]},
+      {t: 'Drain both sides of the engine block. There is one small drain plug on each side. Loosen only this plug, and not the larger fitting that holds it. Keep clear of the coolant.',see:'RM000001A4O000X',section:'Step 1(b) · both block drains', s: ['Engine drain plug L', 'Engine drain plug R'], 'eye': [0.5, 0, -1]},
+      {t: 'Take the old coolant to a collection point and clean up spills at once. Close the radiator plug by hand. Tighten both plugs of the block to the torque in the 1999 repair manual.',see:'RM000001A4O000X',section:'Step 1(b) and 2(a) to (b)', s: ['Radiator drain cock', 'Engine drain plug L', 'Engine drain plug R'], 'work': 'close'},
+      {t: 'Mix Toyota Long Life Coolant, or an equal ethylene glycol coolant, with the same amount of distilled water. The system holds 14.8 L (15.6 US qt), or 15.3 L (16.2 US qt) with the rear heater.',see:'RM000001A4O000X',section:'Step 2(c) · coolant requirements', s: ['Radiator', 'Radiator reserve tank'], 'work': 'fill'},
+      {t: 'Fill the cold radiator slowly. Then fill the reserve tank to FULL. Some old coolant stayed in the engine, so the amount is less than the full amount. Go by the level.',see:'RM000001A4O000X',section:'Steps 2(c) to (d) · compare owner’s manual p. 341', s: ['Radiator', 'Radiator reserve tank']},
+      {t: 'With the engine off and cold, squeeze the upper and the lower radiator hose several times. Look at the level again and add coolant.',see:'RM000001A4O000X',section:'Step 2(e)', s: ['Radiator hose, upper', 'Radiator hose, lower']},
+      {t: 'Put the radiator cap back. Check the fan, its shroud, the hoses and the wires. Take away all tools, and make sure that nobody is under the truck.',see:'RM000001A4O000X',section:'Step 2(f)', s: ['Radiator cap'], r: ['Radiator cap']},
+      {t: 'Work outdoors or with an exhaust fan. Set the heater to the hottest position, front and rear. Let the engine run until the thermostat opens and the upper radiator hose gets hot. Watch the gauge. Stop the engine if you see a leak or steam.',see:'RM000001A4O000X',section:'Step 2(g)(1) · temperature setting', s: ['Thermostat', 'A/C control assembly'], 'work': 'bleed'},
+      {t: 'Keep the truck in P with the parking brake set. Let the engine run for some minutes more, so that the air leaves the system. Keep away from both fans, the pulleys and the belts. The hoses are hot.',see:'RM000001A4O000X',section:'Step 2(g)(2) and caution', s: ['Radiator hose, upper', 'Radiator hose, lower', 'Fan']},
+      {t: 'Stop the engine and let it cool fully. Do not open the cap or a hose while it is hot. Air that is still in the system moves to the top, and the level in the tank goes down.',see:'RM000001A4O000X',section:'Step 2(g)(3) and 2(h) · hot hoses and fan', s: ['Radiator hose, upper', 'Radiator hose, lower']},
+      {t: 'When the engine is cold, look at the reserve tank. Fill it to FULL if it is low. Look for leaks at the plugs and the hoses.',see:'RM000001A4O000X',section:'Step 2(i) and 3(a)', s: ['Radiator reserve tank'], 'work': 'check'},
+      {t: 'Look at the level again after the next drives. If it still goes down, if there is steam or if the gauge climbs, find the cause before you drive on.',see:'RM000000V1Q009X',section:'Steps 1 to 2 · leak and level checks', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}],
     'Find a leak with pressure': () => [
-      {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000000V1Q009X',section:'Step 1 · cooling system caution', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'Verify the cold level between LOW and FULL. Check the cap and neck for rust or scale, and look for oil in the coolant. Investigate excessive contamination.',see:'RM000000V1Q009X',section:'Steps 2 to 3', s: ['Radiator cap', 'Radiator reserve tank']},
-      {t: 'Remove the cold cap slowly. Fill the radiator and fit the tester to its neck. Confirm a tight seal before warming the engine.',see:'RM000000V1Q009X',section:'Step 1(a)', m: {'Radiator cap': [0, 0, 0.13]}, o: ['Radiator cap']},
-      {t: 'Work outdoors or with exhaust extraction. Warm the engine with the tester fitted. Keep clear of the fan and belts. Watch for leaks and overheating.',see:'RM000000V1Q009X',section:'Step 1(b)', s: ['Radiator', 'Fan']},
-      {t: 'Raise pressure with the tester to 118 kPa (17 psi). Do not exceed this system test pressure. The reading should hold. Stop the engine. Never remove the tester while hot.',see:'RM000000V1Q009X',section:'Step 1(c) · system test', s: ['Radiator', 'Radiator hose, upper', 'Radiator hose, lower']},
-      {t: 'After full cool-down, check for leakage. Examine the radiator, hoses and pump. Follow wet tracks to the source. Check both heater tees.',see:'RM000000V1Q009X',section:'Step 1(c) · heater tees in the catalog and IH8MUD photos', s: ['Radiator', 'Water pump', 'Heater inlet tee', 'Heater outlet tee']},
-      {t: 'Inspect the block-side hose, the hoses at both ends of the oil cooler pipe and the two small throttle hoses.',see:'RM000000SLB004X',section:'Step 10 · three hose positions at the pipe', s: ['Oil cooler hose, upper', 'Oil cooler hose, lower', 'Oil cooler hose, block side', 'Oil cooler pipe', 'Throttle body water hose, pipe', 'Throttle body water hose, joint']},
-      {t: 'For unexplained pressure loss, inspect both heater cores and investigate internal leaks in the block and heads. Do not drive with unresolved coolant loss. Once cold, release residual pressure per the tester instructions and remove the tester.',see:'RM000000V1Q009X',section:'Step 1(c) · unexplained loss', s: ['Heater radiator (heater core)', 'Rear heater radiator', 'Cylinder block', 'Cylinder head L', 'Cylinder head R']},
-      {t: 'For the separate cap test, rinse off any debris and wet both valve surfaces with water or coolant. Attach the correct adapter. Hold the tester at least 30° above horizontal for both checks.',see:'RM000000XYW00EX',section:'Step 1 · wet valves and tester angle', s: ['Radiator cap'], 'isolated': true},
-      {t: 'Pump slowly at a constant rate, one stroke every three seconds or slower. Air should escape through the vacuum valve. If it does not, replace the cap.',see:'RM000000XYW00EX',section:'Step 1(a) · vacuum valve', s: ['Radiator cap'], 'isolated': true},
-      {t: 'For the relief test, complete the first stroke within one second to close the vacuum valve. Then slow down. Read the peak pressure. Standard is 93 to 123 kPa. Replace below 78 kPa. Investigate readings outside the standard range.',see:'RM000000XYW00EX',section:'Step 1(b) · relief valve', s: ['Radiator cap'], 'isolated': true},
-      {t: 'Remove the adapter safely. Correct any leaks and restore coolant and cap when cold. Bleed if coolant was lost and repeat checks after repair.',see:'RM000001A4O000X',section:'Steps 2 to 3 · refill, bleed and recheck', s: ['Radiator cap', 'Radiator reserve tank'], r: ['Radiator cap', 'Radiator reserve tank']}],
+      {t: 'Park on level ground in P and set the parking brake. Wait until the engine and the radiator are fully cold. Have covered containers, gloves and eye protection ready. If you go under the truck, put it on stands.',see:'RM000000V1Q009X',section:'Step 1 · cooling system caution', s: ['Radiator', 'Radiator reserve tank']},
+      {t: 'The level must be between LOW and FULL on the reserve tank. Look for rust and scale at the cap and the neck, and for oil in the coolant.',see:'RM000000V1Q009X',section:'Steps 2 to 3', s: ['Radiator cap', 'Radiator reserve tank']},
+      {t: 'Turn the cold cap slowly and take it off. Fill the radiator. Put the pressure tester on the neck and make sure that it seals.',see:'RM000000V1Q009X',section:'Step 1(a)', m: {'Radiator cap': [0, 0, 0.13]}, o: ['Radiator cap']},
+      {t: 'Work outdoors or with an exhaust fan. Start the engine and let it warm up with the tester on. Keep away from both fans and the belts. Look for leaks and watch the gauge.',see:'RM000000V1Q009X',section:'Step 1(b)', s: ['Radiator', 'Fan']},
+      {t: 'Stop the engine. Pump the tester up to the test pressure in the 1999 repair manual, and never higher. The reading must hold. Never take the tester off while the engine is hot.',see:'RM000000V1Q009X',section:'Step 1(c) · system test', s: ['Radiator', 'Radiator hose, upper', 'Radiator hose, lower']},
+      {t: 'Let the engine cool. Look at the radiator, the hoses and the water pump. Follow each wet line to its start. Look at both heater tees behind the engine.',see:'RM000000V1Q009X',section:'Step 1(c) · heater tees in the catalog and IH8MUD photos', s: ['Radiator', 'Water pump', 'Heater inlet tee', 'Heater outlet tee']},
+      {t: 'Look at the hoses of the oil cooler and at the two small hoses of the throttle body.',see:'RM000000SLB004X',section:'Step 10 · three hose positions at the pipe', s: ['Oil cooler hose, upper', 'Oil cooler hose, lower', 'Oil cooler hose, block side', 'Oil cooler pipe', 'Throttle body water hose, pipe', 'Throttle body water hose, joint']},
+      {t: 'If the pressure falls and you find no leak, look at the heater cores, front and rear, and have the head gaskets checked. Do not drive with a leak. When the engine is cold, let the pressure out of the tester and take it off.',see:'RM000000V1Q009X',section:'Step 1(c) · unexplained loss', s: ['Heater radiator (heater core)', 'Rear heater radiator', 'Cylinder block', 'Cylinder head L', 'Cylinder head R']},
+      {t: 'Test the cap too. Rinse it and wet its seals. Put it on the tester with the correct adapter.',see:'RM000000XYW00EX',section:'Step 1 · wet valves and tester angle', s: ['Radiator cap'], 'isolated': true},
+      {t: 'Pump slowly until the cap lets air out. Read the highest pressure.',see:'RM000000XYW00EX',section:'Step 1(a) · vacuum valve', s: ['Radiator cap'], 'isolated': true},
+      {t: 'Compare it with the limits in the 1999 repair manual. Replace the cap if it opens too early, or if a seal is hard, cracked or dirty.',see:'RM000000XYW00EX',section:'Step 1(b) · relief valve', s: ['Radiator cap'], 'isolated': true},
+      {t: 'Repair each leak. Fill the system when it is cold and put the cap back. If coolant was lost, do the last steps of "Change the coolant" and test again.',see:'RM000001A4O000X',section:'Steps 2 to 3 · refill, bleed and recheck', s: ['Radiator cap', 'Radiator reserve tank'], r: ['Radiator cap', 'Radiator reserve tank']}],
     'Replace the thermostat': () => [
-      {t: 'Park level in P with the parking brake set. Wait for a completely cold engine and radiator. For access underneath follow Toyota’s AHC and lifting precautions. Prepare covered catch containers, gloves and eye protection.',see:'RM000001A4O000X',section:'Step 1 · cool completely', s: ['Radiator', 'Radiator reserve tank']},
-      {t: 'Follow the lifting and AHC precautions. Verify the stands or lift carry the load and the jack is clear of the guard. Support and remove the No. 1 engine under cover. Keep the small service covers with it.',see:'RM000000V2C003X',section:'Step 1 · see support diagram RM0000018UP000X', m: {'Engine under cover': [0, 0, -0.29], 'Engine under cover No.3': [0, 0, -0.29], 'Oil filter service cover': [0, 0, -0.29]}, o: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
+      {t: 'Park on level ground in P and set the parking brake. Wait until the engine and the radiator are fully cold. Have covered containers, gloves and eye protection ready. If you go under the truck, put it on stands.',see:'RM000001A4O000X',section:'Step 1 · cool completely', s: ['Radiator', 'Radiator reserve tank']},
+      {t: 'Put the truck on stands or on a lift. The jack must not touch the under cover. Support the No. 1 under cover, remove its bolts and lower it with the two small covers on it.',see:'RM000000V2C003X',section:'Step 1 · see support diagram RM0000018UP000X', m: {'Engine under cover': [0, 0, -0.29], 'Engine under cover No.3': [0, 0, -0.29], 'Oil filter service cover': [0, 0, -0.29]}, o: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
       ...coolantWork('open', 'close'),
-      {t: 'Support the inlet and attached lower radiator hose. Remove the three inlet nuts. Draw the water inlet off its studs. Keep strain off the hose.',see:'RM000000V2C003X',section:'Step 3(a)', m: {'Water inlet': [-0.05, -0.16, 0.03]}, o: ['Water inlet']},
-      {t: 'Remove the thermostat from its seat. Discard the gasket. Clean both seats without gouging them.',see:'RM000000V2C003X',section:'Steps 4(a) to (b)', m: {'Thermostat': [-0.03, -0.14, 0.03], 'Thermostat gasket': [-0.03, -0.14, 0.03]}, o: ['Thermostat', 'Thermostat gasket']},
-      {t: 'To test, read the thermostat stamp. Immerse the part in water and heat gradually, using a thermometer and hot-water protection. Opening must start at 80 to 84 °C (176 to 183 °F).',see:'RM000000V2A003X',section:'Steps 1(a) to (b) · opening temperature', s: ['Thermostat'], 'isolated': true},
-      {t: 'Check for at least 10 mm of lift at 95 °C (203 °F) and full closure below 40 °C (104 °F). Replace for any failed check. Never omit the thermostat to address overheating.',see:'RM000000V2A003X',section:'Steps 1(c) to (d) · lift and closure', s: ['Thermostat'], 'isolated': true},
-      {t: 'Fit a new gasket around the rim. Seat the thermostat in the housing with the jiggle valve straight up. Toyota allows 30° either side of vertical.',see:'RM000000V29003X',section:'Steps 1(a) to (b) · orientation', s: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], r: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], 'isolated': true, 'eye': [-0.12, -1, 0.2]},
-      {t: 'Seat the inlet squarely. Tighten the three nuts to 19 N·m (14 ft·lbf). Check lower hose seating and clip retention.',see:'RM000000V29003X',section:'Step 2(a)', s: ['Water inlet'], r: ['Water inlet']},
+      {t: 'Support the water inlet and the lower radiator hose. Remove the nuts of the inlet and pull it off its studs. Do not let it hang on the hose.',see:'RM000000V2C003X',section:'Step 3(a)', m: {'Water inlet': [-0.05, -0.16, 0.03]}, o: ['Water inlet']},
+      {t: 'Take the thermostat out and throw the gasket away. Clean both faces and do not scratch them.',see:'RM000000V2C003X',section:'Steps 4(a) to (b)', m: {'Thermostat': [-0.03, -0.14, 0.03], 'Thermostat gasket': [-0.03, -0.14, 0.03]}, o: ['Thermostat', 'Thermostat gasket']},
+      {t: 'To test a thermostat, hang it in water with a thermometer and warm the water slowly. Protect yourself from the hot water. Note the temperature at which it starts to open, and compare it with the 1999 repair manual.',see:'RM000000V2A003X',section:'Steps 1(a) to (b) · opening temperature', s: ['Thermostat'], 'isolated': true},
+      {t: 'Check also that it opens wide when the water is hotter and that it closes fully when it cools. Replace it if it fails. Never drive without a thermostat: the engine can overheat.',see:'RM000000V2A003X',section:'Steps 1(c) to (d) · lift and closure', s: ['Thermostat'], 'isolated': true},
+      {t: 'Put a new gasket around the rim of the thermostat. Put the thermostat in with its small valve at the top.',see:'RM000000V29003X',section:'Steps 1(a) to (b) · orientation', s: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], r: ['Thermostat', 'Thermostat gasket', 'Water inlet housing'], 'isolated': true, 'eye': [-0.12, -1, 0.2]},
+      {t: 'Put the inlet on straight. Tighten its nuts to the torque in the 1999 repair manual. Check that the lower hose and its clip sit correctly.',see:'RM000000V29003X',section:'Step 2(a)', s: ['Water inlet'], r: ['Water inlet']},
       ...coolantWork('close', 'check'),
-      {t: 'When cold, restore the reservoir to FULL if needed. Inspect the system, including the new thermostat gasket, for leaks.',see:'RM000000V29003X',section:'Steps 3 to 4', s: ['Water inlet', 'Radiator reserve tank']},
-      {t: 'Once safe to work underneath, refit the No. 1 under cover. Confirm the hardware is secure. Restore normal height control after lowering.',see:'RM000000V29003X',section:'Step 5', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
-      {t: 'Confirm a stable cold level, normal temperature and no leaks. Stop and investigate if the temperature climbs abnormally, there is steam or the level keeps falling.',see:'RM000000V1Q009X',section:'Steps 1 to 2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}]
+      {t: 'When the engine is cold, fill the reserve tank to FULL if it is low. Look for leaks at the inlet.',see:'RM000000V29003X',section:'Steps 3 to 4', s: ['Water inlet', 'Radiator reserve tank']},
+      {t: 'Support the under cover and start its bolts by hand. Tighten them to the torque in the 1999 repair manual. Then lower the truck.',see:'RM000000V29003X',section:'Step 5', s: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover'], r: ['Engine under cover', 'Engine under cover No.3', 'Oil filter service cover']},
+      {t: 'Look at the level again after the next drives. If it still goes down, if there is steam or if the gauge climbs, find the cause before you drive on.',see:'RM000000V1Q009X',section:'Steps 1 to 2', s: ['Radiator reserve tank', 'Engine coolant temperature sensor']}]
   },
   SYM:{
     'The gauge climbs or steam appears':[
-      'Pull over safely. Use hazard lights, Park and the parking brake. Switch off A/C. Follow the emergency instructions on pages 274 to 275 of the owner’s manual.',
-      'With steam or boiling over, stop the engine. Keep the hood closed until steam stops. Never open a hot cap.',
-      'Without steam or boil-over, Toyota calls for a visual check while idling. Keep clear of the fan and belts. Shut down immediately for a failed belt or visible coolant leak. If unsure, stop and arrange assistance.',
-      'After full cool-down, investigate any loss of coolant before driving. A major leak or continued overheating requires service.'],
+      'Stop in a safe place, switch on the hazard lights, select P and set the parking brake. Switch off the air conditioning.',
+      'If coolant boils over or you see steam, stop the engine. Keep the hood closed until the steam is gone. Never open a hot radiator cap.',
+      'If there is no steam, let the engine run and look at the drive belt and for leaks. Keep away from the fans and the belts. If the belt is broken or coolant leaks, stop the engine at once.',
+      'If the belt is good and nothing leaks, run the engine at about 1,500 rpm for a few minutes with the pedal lightly pressed. This helps it to cool.',
+      'When the engine is cool, look at the reserve tank. If much coolant is gone, there is a leak. Find it before you drive.'],
     'It gets hot at low speed':[
-      'After cooling completely, check for coolant loss and inspect the drive belt, radiator and condenser for damage or blocked airflow.',
-      'Check the shroud, fan blades and fluid coupling with the engine off. Use the fan inspection procedure. Do not reach into a running fan.'],
+      'When the engine is cold, look at the coolant level. Look for dirt and damage at the radiator and the condenser.',
+      'With the engine off, look at the fan, its shroud, the fluid coupling and the drive belt.',
+      'Look at the electric fan in front. Check its fuse, CDS FAN 20 A. Never put your hand into a fan: it can start on its own.'],
     'The heater is weak or the engine stays cool':[
-      'Check the cold level and look for leaks at both tees, heater pipes and cores. Review live ECT data and stored codes.',
-      'If the engine warms slowly, check the thermostat. If coolant is hot but the vents stay cold, check core circulation and air mix operation. Test the front and rear branches separately.'],
+      'Look at the cold coolant level and look for leaks at both heater tees and the heater hoses.',
+      'If the engine warms up slowly, suspect a thermostat that stays open.',
+      'If the coolant is hot but the air stays cold, feel the two hoses of the heater with care. If one is cold, the coolant does not flow through the core.'],
     'The coolant level falls':[
-      'Check the cold reservoir level. Inspect the radiator cap and neck, reservoir hose, engine and heater lines for leakage. Use the pressure test.',
-      'Inspect the pump drain, both heater cores and the pipes by the driver seat. With pressure loss and no external leak, follow the internal leak checks for the block and heads.'],
+      'Look at the radiator, the cap, the hoses, the drain plugs and the water pump. Do the repair "Find a leak with pressure".',
+      'Look at the heater cores, front and rear, and at the pipes under the floor. If the pressure falls and nothing is wet, have the head gaskets checked.'],
     'There is coolant at the water pump':[
-      'Look for an active leak from the water drain hole separately from the air hole. Check bearing noise and roughness with the belt off.',
-      'The timing belt installation inspection requires a new pump and belt for confirmed leakage. Rough or noisy pump rotation also requires a new pump.'],
+      'Coolant from the small hole of the pump means that its seal leaks. Replace the pump.',
+      'The timing belt turns the pump, so the belt must come off for this job. This manual has no steps for it. Use the 1999 repair manual.'],
     'The gauge or scan reading looks wrong':[
-      'Record DTCs and freeze-frame data. Check the cold live reading against ambient conditions. Distinguish the ECM reading from the instrument display.',
-      'Use the wiring view and Toyota fault chart to isolate the sensor and harness. Use only the stated resistance test points.']
+      'Read the trouble codes. Before the first start of the day, the coolant temperature on a scan tool must be almost the same as the air temperature.',
+      'If the scan tool is right and the gauge is wrong, look at the gauge and its wires. If the scan tool is wrong, look at the plug and the wires of the temperature sensor.']
   },
   CODE:{
-    P0115:'Coolant sensor circuit fault. Check live data, connector and wiring. The ECM substitutes 80 °C for control on P0115, P0117 or P0118.',
-    P0116:'Range or performance fault. Diagnose other codes first. With P0116 alone Toyota tests the thermostat, then replaces the sensor if the thermostat passes.',
-    P0117:'Low circuit voltage. A reading of 140 °C or higher can indicate a short. Follow the isolation chart.',
-    P0118:'High circuit voltage. A reading of −40 °C can indicate an open circuit. Follow the isolation chart.',
-    P0125:'Insufficient warm-up for closed-loop fuel control. Use the through-December 2005 chart. Resolve other codes first. Test the thermostat and check for overcooling before replacing the coolant sensor.',
-    P0128:'Warm-up below the expected range. Check other codes and causes of excessive cooling. Test thermostat closure and opening. Confirm the full Toyota chart before considering an ECM.'
+    P0115:'The circuit of the coolant temperature sensor has a fault. Look at its plug and its wires.',
+    P0116:'The signal of the coolant temperature sensor is not plausible. Look at the coolant level and the thermostat, then at the sensor.',
+    P0117:'The signal of the coolant temperature sensor is low. Look for a short circuit.',
+    P0118:'The signal of the coolant temperature sensor is high. Look for a loose plug or an open wire.',
+    P0125:'The engine takes too long to get warm for its fuel control. Look at the coolant level and the thermostat first.'
   },
-  CP:{P0115:'Engine coolant temperature sensor',P0116:'Engine coolant temperature sensor',P0117:'Engine coolant temperature sensor',P0118:'Engine coolant temperature sensor',P0125:'Thermostat',P0128:'Thermostat'},
+  CP:{P0115:'Engine coolant temperature sensor',P0116:'Engine coolant temperature sensor',P0117:'Engine coolant temperature sensor',P0118:'Engine coolant temperature sensor',P0125:'Thermostat'},
   src:`<section><details><summary>Sources and limits</summary>
-    <p>US 2006 Toyota RM0010U, cooling system, ECT sensor and SFI. P0125 uses the May 2005 to January 2006 article. See each repair for links to the illustrated procedures.</p>
-    <p>Owner’s manual OM60B63U, pp. 274 to 275, 316 to 317 and 341. The 2006 Scheduled Maintenance Guide at 100,000 miles, footnote 5, sets the coolant interval.</p>
-    <p>U.S. water piping catalog, dual heater arrangement. The early 2UZ-FE new-car features diagram informs the engine flow only. Branch paths, motion and line colors are illustrative. Symptom suggestions supplement Toyota’s checks.</p>
+    <p>The amounts, the type and the mix of the coolant, the level check and the steps for an engine that overheats come from Toyota's 1999 owner's manual, OM60850U, pages 92, 185, 186, 221, 222 and 242. The fuse of the electric fan is on page 244. The 30,000 miles come from Toyota's 1999 scheduled maintenance guide.</p>
+    <p>What starts the electric fan is not confirmed, so treat it as a fan that can start at any time.</p>
+    <p>The texts of the trouble codes give the general meaning of each OBD-II number. The 1999 repair manual (RM661U) has the list for this engine.</p>
+    <p>Nobody compared the repair steps with the 1999 repair manual yet. Where a step needs a torque, a pressure or a temperature that no 1999 source here gives, it sends you to that book. The paths and the colors in the drawing show how the system works. They are not to scale.</p>
     </details></section>`
 });
-function coolDraw(){
-  const t=+$('ctq').value;
-  $('ctv').textContent=(t+' °C ('+Math.round(t*1.8+32)+' °F)').replaceAll('-','−');
-  $('cto').textContent=t<40?'Fully closed':t<80?'Below opening range':t<=84?'Opening range':t===95?'At least 10 mm lift':'Above opening range';
-  $('ctw').textContent=t<80?'Bypass':t<=84?'Transition':'Radiator';
-  $('ctr').textContent=t===20?'2.32 to 2.59 kΩ':t===80?'310 to 326 Ω':'Test at 20 or 80 °C';
-}
-
 // Reuse the cap, drain, fill and bleed operations after other work.
 function coolantWork(start,stop){
   const all=VW.coo.J['Change the coolant']();
