@@ -561,6 +561,12 @@ def one_seat(n, asm, s, y0, y1, x, zt, depth, back, tilt=.36, bolster=62, fc='4 
     with part(f'{n} back {L}', asm, 'estimated', 30, '4 bolts', '43' if 'Front' in n else '41', (0, 0, 1), f'{n} headrest {L}'):
         t=tilt
         us.draw_pad(n,s,a,b,xb,bz,back,t,True)
+        if Y99 and n == 'Rear No.1 seat':
+            # 1999: the lever for the seatback angle, on the outer side of each seatback (OM60850U, printed pages 34 and 36). The 2006 book has the same drawings.
+            # The place comes from the drawings. The shape, the size and the colors are estimates.
+            yo = b if s > 0 else a
+            cushion('angle lever seat', xb+62, xb+112, *sorted((yo-s*8, yo+s*4)), bz+62, bz+182, DARKP, t*.85, n=4, puff=.04)
+            cushion('seatback angle lever', xb+74, xb+100, *sorted((yo-s*2, yo+s*13)), bz+80, bz+168, DASH, t*.85, n=3.5, puff=.06)
     if n=='Front seat':
         with part(f'Front seat back board {L}',asm,'estimated',32,
                   'two upper claws and two lower hooks','',(1,0,.15),'Front seat headrest '+L):

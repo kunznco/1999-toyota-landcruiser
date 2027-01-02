@@ -16,6 +16,7 @@ import lc_controls as ctl
 import lc_dash_centers as jc
 import lc_connectors as plug
 from lc_power_leads import neck
+from lc_year import Y99
 
 X,Y,Z=np.eye(3)
 A='Audio'
@@ -42,6 +43,8 @@ SHEET=av.SHEET
 FACE=av.FACE
 ORANGE=mat('Mirror plug',(222,126,48),.07,.57)
 BOARD=mat('Console circuit board',(40,85,72),.09,.42)
+# 1999: the lens of a front personal lamp is gray when the lamp is off. An estimate from photos of a US truck of the 1998 model year.
+LENS99=mat('Personal lamp lens',(168,166,158),0,.22,.4,.35,1.3)
 
 # code: origin, transverse and vertical units as seen from the leads,
 # width, height, occupied cavities. On paired housings the first half
@@ -302,7 +305,14 @@ def overhead(zr,pill):
                 tube('spring',pts,1.4,STEEL,G,8)
         face('bin seam',1212,0,29,75,0,2,BLACK)
         face('eyeglass lid',1212,0,27,73,1,5,pill)
-        face('release',1235,0,4,23,5,6,ctl.TRIM)
+        if Y99:
+            # 1999: the front lid is the box for the owner's garage door opener (OM60850U, printed pages 141 to 144). Its latch is at the front edge,
+            # and a cover closes the opening for the button of the opener. The place of the latch comes from photos of a 1998 truck. The sizes are estimates.
+            face('release',1188,0,3.2,15,4.6,6.2,pill)
+            face('opening seam',1214,0,11.2,13.2,4.9,5.12,DARK)
+            face('opening cover',1214,0,10.4,12.4,5,5.5,pill)
+        else:
+            face('release',1235,0,4,23,5,6,ctl.TRIM)
         panel('spectacle holder',(1188,-72,1696),(1239,72,1716),pill,3)
         panel('back wall',(1220,-8,1715),(1243,72,1722),pill,2)
         lathe_v('bin bolt',(1227,43,1696),[(.1,0),(5.8,0),(5.8,-.9),(4.2,-.9),(4.2,-3.6),(.1,-3.6)],STEEL,G,6)
@@ -312,7 +322,7 @@ def overhead(zr,pill):
         for y in (-21,21):
             lathe_v('molded seat',(1248,y,base(1248)+.5),
                     [(1,0),(3,0),(3,-1.5),(2,-2),(1,-2)],DARK,G,17)
-        for sign in (-1,1):
+        for sign in (() if Y99 else (-1,1)):                # 1999: no microphone, so no grilles (OM60850U names no microphone)
             y=sign*67
             face('grille recess',1310,y,7.5,11,.1,1,FACE)
             for j in range(-2,3):
@@ -320,10 +330,18 @@ def overhead(zr,pill):
     with part(LAMP,RF,'estimated',26,'two lenses and individual bulb holders',out=-Z,move=OH):
         for s in (-1,1):
             y=53*s
-            face('lens seat',1274,y,23,24,.3,3.6,ctl.TRIM)
-            face('diffuser',1274,y,21,22,3.6,6.3,WHITEL)
-            for k in range(-19,20,4):face('lens rib',1274,y+k,19,.68,6,7.3,WHITEL)
-            face('rocker',1274,84*s,11,3,1,3.8,DARK)
+            if Y99:
+                # 1999: a long lens with a small switch at its outer end (OM60850U, printed page 85). The sizes are estimates from photos of a 1998 truck.
+                face('lens seat',1274,y,13.5,23,.3,3.4,ctl.TRIM)
+                face('diffuser',1274,y,11.5,21,3.4,5.6,LENS99)
+                for k in range(-18,19,4):face('lens rib',1274,y+k,10,.6,5.4,6.2,LENS99)
+                face('switch seat',1274,84*s,7,4.4,.1,1.6,DARK)
+                face('rocker',1274,84*s,5.8,3.2,1.6,4.4,pill)
+            else:
+                face('lens seat',1274,y,23,24,.3,3.6,ctl.TRIM)
+                face('diffuser',1274,y,21,22,3.6,6.3,WHITEL)
+                for k in range(-19,20,4):face('lens rib',1274,y+k,19,.68,6,7.3,WHITEL)
+                face('rocker',1274,84*s,11,3,1,3.8,DARK)
             panel('reflector',(1250,y-23,1707),(1297,y+23,1722),WH,3.3)
             lathe_v('lamp socket',(1277,y,1722),[(.1,0),(9.5,0),(9.5,5),(6.8,7),(.1,7)],WH,G,18)
             for x in (1255,1291):screw(x,y+16,1722)
@@ -336,6 +354,11 @@ def overhead(zr,pill):
     with part(MOON,RF,'estimated',24,'rockers retained in overhead console',out=-Z,move=OH):
         panel('switch body',(1257,-20,1704),(1287,20,1714),BLACK,2.2)
         for y,t in ((10,'SLIDE'),(-10,'TILT')):
+            if Y99:
+                # 1999: two small switches between the lamps (OM60850U, printed page 28). No source on hand shows words, so they have none. The sizes are estimates.
+                face('key seat',1274,y,9.5,8,.1,2,BLACK)
+                face('rocker',1274,y,8,6.4,2,5.2,pill)
+                continue
             face('key seat',1274,y,17,8,.1,2,BLACK)
             face('rocker',1274,y,15.6,7,2,5.6,pill)
             for x in (1266,1282):face('marker',x,y,.73,2.4,5.6,6,DARK)
