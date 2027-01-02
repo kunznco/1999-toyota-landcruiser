@@ -6,7 +6,7 @@
     const before = T.parts.map(p => p.o.visible); try { T.render3(); } catch (e) { bad(what+' THROW '+e.message); return; }
     if (T.parts.some((p, i) => p.o.visible !== before[i])) bad(what+' changes what is visible'); if (T.scene.overrideMaterial || !T.R.autoClear || !T.scene.matrixWorldAutoUpdate) bad(what+' leaves the renderer changed');
     const solid = T.parts.filter(p => p.o.visible && !G.set.has(p)).length, lost = all.filter(p => !p.o.visible && !G.set.has(p) && !p.hid && !T.gone(p) && !(T.AP && (T.AP.p === p || T.AP.kit.has(p))));
-    if (need && lost.length) bad(what+' without a ghost: '+lost.length+' '+lost[0].d.part); if (need && !G.set.size && solid < all.length*.95) bad(what+' has no ghost'); if (!solid && !T.AP) bad(what+' has only ghosts');
+    if (need && lost.length) bad(what+' without a ghost: '+lost.length+' '+lost[0].d.part); if (need && !G.set.size && solid < all.filter(p => !T.gone(p)).length*.95) bad(what+' has no ghost'); if (!solid && !T.AP) bad(what+' has only ghosts');
   };
   const time = async k => { const px = new Uint8Array(4), t = performance.now(); for (let i = 0; i < 5; i++) { T.render3(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); } R.ms[k] = Math.round((performance.now()-t)/5); await W(); };
   try {

@@ -30,7 +30,7 @@ function seatDiagram(){
     const part=(name,title,ys)=>box('Front seat '+name+' motor',title,'drive',ys,104,dx);
     return tx(x+99,18,r?'PASSENGER':'DRIVER','b')+
       '<path d="M'+(x+41)+' 60V'+(r?91:184)+' M'+(x+41)+' 44H'+(dx+26)+'V169'+(r?'':' M'+(x+41)+' 200H'+(dx+16))+' M'+(x+41)+' 241H'+(dx+16)+'V275" stroke="var(--pipe)" fill="none" stroke-width="3"/>'+
-      item('Connector '+(r?'BO3':'BM3'),'Floor plug','wire',x,28,88)+
+      item('Front seat wire '+l,'Floor plug','wire',x,28,88)+
       box('Power seat switch','Switch','ctl',91)+
       part('slide','Slide',28)+part('front lift','Front height',67)+part('rear lift','Rear height',106)+part('recline','Backrest',145)+
       (r?'':box('Lumbar support switch','Lumbar','ctl',184)+box('Front seat lumbar adjuster','Lumbar motor','drive',184,104,dx))+
@@ -190,16 +190,15 @@ VW.seat=plain({
   },
   what:n=>({
     'Front seat wire':'The wires for the motors and the heaters below the cushion. They end at plugs on the floor. Disconnect the battery before you open a plug.',
-    'Seat No.2 wire':'The short wire to the lumbar motor in the backrest. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
+    'Seat No.2 wire':'The short wire to the lumbar motor in the backrest. An owner guide says that only the driver seat of a 1999 has it.',
     'Front seat cushion frame':'The metal frame below the cushion. Its bolts hold it to the rails. Four other bolts hold the whole seat to the floor.',
     'Front seatback frame':'The metal frame inside the backrest. The head restraint sits in its two guides.',
     'Front seat back board':'The panel on the back of the seat. Two clips hold it at the top and two hooks at the bottom. Open the clips first.',
     'Front seat power drive':'The drive below the cushion that moves the seat forward and back on both rails. The teeth and the lengths in the 3D view are estimates.',
-    'Front seat lumbar adjuster':'A small motor and a bent support for the lower back. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
-    'Lumbar support switch':'The switch for the support of the lower back. An owner guide says that only the driver seat of a 1999 has it. The passenger seat got it for 2004.',
+    'Front seat lumbar adjuster':'A small motor and a bent support for the lower back. An owner guide says that only the driver seat of a 1999 has it.',
+    'Lumbar support switch':'The switch for the support of the lower back. An owner guide says that only the driver seat of a 1999 has it.',
     'Passenger seat belt reminder sensor':'A sensor in the cushion that feels when a person sits in the seat. It turns on the belt light. A heavy bag can do the same. Its shape in the 3D view is an estimate.',
     'Seat position sensor':'The 1999 owner’s manual names no such sensor in its list of the airbag parts.',
-    'Seat side airbag (if equipped)':'A 1999 truck does not have side airbags.',
     'Front seat inner belt':'The buckle of the front belt. One bolt holds it to the seat. Its wire tells the belt light if the belt is closed.',
     'Front seat heater mat':'The heater in the cushion, below the seat cover. The lines in the 3D view do not show the real path of the wire.',
     'Front seatback heater':'The heater in the backrest, below the seat cover.',
