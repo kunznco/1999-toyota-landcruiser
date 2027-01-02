@@ -362,7 +362,7 @@
    "done": true
   },
   "seat": {
-   "note": "The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Each front seat has one power control for position and cushion, one for the seatback and one for the lumbar support.",
+   "note": "The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Both front seats have power controls for position, cushion and seatback, and a heater with HI and LO. An owner guide says that only the driver seat has a power lumbar support.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -376,12 +376,12 @@
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
-   "hold": [
-    "Test a front seat heater"
-   ],
-   "say": {
-    "Seat wiring": "The wires of each front seat connect under the seat. Do not probe the airbag and belt wires."
-   }
+   "repairs": {
+    "Replace the power and lumbar switches": "Fuses of the power seats: POWER 40 A and ECU-IG 15 A.",
+    "Test a front seat heater": "Fuse of the seat heaters: SEAT HTR 15 A. The heater works only with the key at ON."
+   },
+   "keep": [],
+   "done": true
   },
   "sta": {
    "note": "The starter turns only while you hold the key at START. Hold it for 30 seconds at most. A fully charged battery shows 12.6 to 12.8 V at 20 °C (68 °F), measured 20 minutes after you take out the key.",
@@ -653,10 +653,11 @@
      "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
     ]
    ],
-   "say": {
-    "Switches": "The driver has a master switch. Each door also has a switch. Two more switches detect the key in the lock cylinders.",
-    "Receiver": "The receiver of the wireless key is behind the left rear trim."
-   }
+   "repairs": {
+    "Check door and hatch inputs": "The door light in the gauges stays on until all side doors and the back door are closed."
+   },
+   "keep": [],
+   "done": true
   }
  },
  "open": [

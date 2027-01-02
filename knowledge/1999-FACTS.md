@@ -381,15 +381,18 @@ Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapa
 
 ### Front seats
 
-The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Each front seat has one power control for position and cushion, one for the seatback and one for the lumbar support.
+The truck has a driver and a front passenger airbag, and pretensioners on the front seat belts. Both front seats have power controls for position, cushion and seatback, and a heater with HI and LO. An owner guide says that only the driver seat has a power lumbar support.
 
-Not in this manual yet: Test a front seat heater.
+- **Replace the power and lumbar switches.** Fuses of the power seats: POWER 40 A and ECU-IG 15 A.
+- **Test a front seat heater.** Fuse of the seat heaters: SEAT HTR 15 A. The heater works only with the key at ON.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Body and door locks
 
 The power door lock switch locks all side doors and the back door together. The wireless key does the same from about 1 m (3 ft) away. The first turn of the key, or the first push on UNLOCK, opens the driver door only.
+
+- **Check door and hatch inputs.** The door light in the gauges stays on until all side doors and the back door are closed.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf)
 
