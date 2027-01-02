@@ -319,12 +319,14 @@ Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb
 
 The starter turns only while you hold the key at START. Hold it for 30 seconds at most. A fully charged battery shows 12.6 to 12.8 V at 20 °C (68 °F), measured 20 minutes after you take out the key.
 
+- **Replace the starter.** Starter: 28100-50070, 12 V, 2.0 kW. It sits under the intake manifold.
 - **Replace the alternator.** A 1999 has an 80 A or a 100 A alternator, 27060-50250 or 27060-50260. Order by VIN.
+- **Find out why it does not turn.** The fuses AM2 and STARTER have 30 A each. The starter works only with the selector in P or N.
 - **Service the starter on the bench.** Starter: 28100-50070, 12 V, 2.0 kW.
 
-Not in this manual yet: Replace the starter; Find out why it does not turn; Service the alternator on the bench.
+Not in this manual yet: Service the alternator on the bench.
 
-Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 starter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-starter_motor.html) · [Toyota dealer parts catalog, 1999 alternator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Toyota dealer parts catalog, 1999 starter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-starter_motor.html) · [Toyota dealer parts catalog, 1999 alternator](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-alternator.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [IH8MUD, starter of the 100 Series (owner reports)](https://forum.ih8mud.com/threads/procedure-for-replacing-100-series-98-and-up-starter-contacts.9117/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Engine, oil and timing belt
 
@@ -373,11 +375,10 @@ Dealer catalogs list two kinds of oxygen sensor for a 1999: 89465-50060 in front
 
 - **Replace the tail pipe or the muffler.** Tail pipe: 17405-50030.
 - **Replace a front pipe with its converter.** Front pipe: 17410-50250.
-- **Check or replace a heated oxygen sensor.** Heated oxygen sensor: 89465-80011.
+- **Check or replace a heated oxygen sensor.** Rear sensor: 89465-80011.
+- **Check or replace an oxygen sensor in front of the converter.** Front sensor: 89465-50060.
 
-Not in this manual yet: Check or replace an air-fuel ratio sensor.
-
-Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oxygen_sensor.html) · [Toyota dealer parts catalog, 1999 front pipe and converter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-catalytic_converter.html) · [Toyota dealer parts catalog, 1999 tail pipe](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-muffler.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
+Sources: [Toyota dealer parts catalog, 1999 oxygen sensors](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-oxygen_sensor.html) · [Toyota dealer parts catalog, 1999 front pipe and converter](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-catalytic_converter.html) · [Toyota dealer parts catalog, 1999 tail pipe](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-muffler.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [IH8MUD, oxygen sensors of a 1999 (owner reports)](https://forum.ih8mud.com/threads/o2-sensors-replaced-99-uzj100.37267/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
 ### Front seats
 

@@ -403,22 +403,26 @@
      "https://www.sleeoffroad.com/newbie/newbieUZJ100.htm"
     ],
     [
+     "IH8MUD, starter of the 100 Series (owner reports)",
+     "https://forum.ih8mud.com/threads/procedure-for-replacing-100-series-98-and-up-starter-contacts.9117/"
+    ],
+    [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
+    "Replace the starter": "Starter: 28100-50070, 12 V, 2.0 kW. It sits under the intake manifold.",
     "Replace the alternator": "A 1999 has an 80 A or a 100 A alternator, 27060-50250 or 27060-50260. Order by VIN.",
+    "Find out why it does not turn": "The fuses AM2 and STARTER have 30 A each. The starter works only with the selector in P or N.",
     "Service the starter on the bench": "Starter: 28100-50070, 12 V, 2.0 kW."
    },
    "hold": [
-    "Replace the starter",
-    "Find out why it does not turn",
     "Service the alternator on the bench"
    ],
-   "drop": [
-    "Start",
-    "Key released",
-    "Starter stays on after you release the key"
+   "done": true,
+   "keep": [
+    "12 mm",
+    "14 mm"
    ]
   },
   "coo": {
@@ -633,16 +637,22 @@
      "https://www.sleeoffroad.com/newbie/newbieUZJ100.htm"
     ],
     [
+     "IH8MUD, oxygen sensors of a 1999 (owner reports)",
+     "https://forum.ih8mud.com/threads/o2-sensors-replaced-99-uzj100.37267/"
+    ],
+    [
      "Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)"
     ]
    ],
    "repairs": {
     "Replace the tail pipe or the muffler": "Tail pipe: 17405-50030.",
     "Replace a front pipe with its converter": "Front pipe: 17410-50250.",
-    "Check or replace a heated oxygen sensor": "Heated oxygen sensor: 89465-80011."
+    "Check or replace a heated oxygen sensor": "Rear sensor: 89465-80011.",
+    "Check or replace an oxygen sensor in front of the converter": "Front sensor: 89465-50060."
    },
-   "hold": [
-    "Check or replace an air-fuel ratio sensor"
+   "done": true,
+   "keep": [
+    "12 mm"
    ]
   },
   "body": {
@@ -5063,7 +5073,6 @@
    "Automatic transmission (A750F)": "Automatic transmission",
    "Air-fuel ratio sensor": "Oxygen sensor, front of the converter",
    "Curtain shield airbag (if equipped)": "Curtain shield airbag",
-   "Check or replace an air-fuel ratio sensor": "Check or replace an oxygen sensor in front of the converter",
    "Intake manifold & ACIS": "Intake manifold",
    "A750F transmission": "Automatic transmission",
    "Accelerator & A14": "Accelerator pedal",
