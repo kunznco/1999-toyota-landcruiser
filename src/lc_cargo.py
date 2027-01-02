@@ -9,6 +9,7 @@ from lc_lib import loft,tube,pipe,box,lathe,lathe_v,part,fillet,bolt
 from lc_mat import mat,DASH,BLACK,DARK,RUBBER,STEEL,SATIN,CARPET,LEATHER
 from lc_upholstery import CLIP,WELT,THREAD,buckle
 import lc_controls as ctl
+from lc_year import Y99
 from lc_controls import INK,PRINT
 G='Cabin'
 S='Rear No.2 seat'
@@ -187,35 +188,50 @@ def quarter(yq,pill):
     import lc_gate_shell
     lc_gate_shell.trim_duct()
     with part('Rear cup holder','Trim','estimated',42,'clips','',(0,-1,0)):
-        # Molded tray with two open tapered wells, rolled edges, bottom
-        # liners and retaining fingers below the window sill.
-        from lc_lib import mesh,triangulate,resample
-        def body(x,y):return yq(float(x),1200)+y
-        px=(2787,2893)
-        holes=[]
-        for x in px:
-            y=body(x,-50)
-            loop=[(x+37*math.cos(a),y+37*math.sin(a)) for a in np.linspace(0,math.tau,36,endpoint=False)]
-            holes.append(loop)
-            lathe_v('well',(x,y,1243),[(.1,-58),(31,-58),(34,-55),(37,-4),(40,-2),
-                    (41,0),(40.6,1.3),(38,2),(36.4,1),(35,-4),(31,-53),(28,-55),(.1,-55)],TRIM,G,36,True)
-            lathe_v('liner',(x,y,1243),[(.1,-54.8),(29,-54.8),(29,-54),(.1,-54)],RECESS,G,32,True)
-            for a in np.arange(0,math.tau-.1,math.pi*2/3):
-                finger=[]
-                for z,r in ((1197,31),(1201,28),(1210,28),(1223,32),(1231,35)):
-                    finger.append([(x+(r+t)*math.cos(a+u),y+(r+t)*math.sin(a+u),z)
-                         for u,t in ((-.17,3),(-.17,1),(-.12,0),(.12,0),(.17,1),(.17,3))])
-                loft('tab',finger,TRIM,G,mirror=True)
-        edge=resample(fillet([(2726,-5),(2726,-86),(2736,-100),(2942,-100),
-                             (2957,-88),(2957,-5)],12),7)
-        rim=np.array([(x,body(x,y)) for x,y in edge])
-        v,f=triangulate([rim]+holes,12)
-        mesh('tray',np.c_[v,np.full(len(v),1242)],f,pill,G,mirror=True)
-        rings=[]
-        for k,h,i in [(1,1242,0),(1,1239,-1),(.98,1216,0),(.95,1191,4),(.84,1179,8)]:
-            rings.append([(2841+k*(x-2841),y+i,h) for x,y in rim])
-        loft('tray shell',rings,pill,G,mirror=True,caps=False,sharp=44)
-        mesh('bottom',rings[-1],[tuple(range(len(rim)))[::-1]],pill,G,mirror=True)
+        if Y99:
+            # 1999: the cup holders of the third seat are behind a lid in the trim at each side, and the sill has no open holder (OM60850U, printed page 148).
+            # The lids are closed here. The left lid opens to the side and the right lid folds down. Their places, sizes and grips are estimates from the drawings
+            # and from a photo of a US truck of the 1998 model year.
+            def lid(x0,x1,z0,z1,side,grip):
+                def e(x,z,d):return (x,yq(x,z)+d,z)
+                loft('cup holder lid',[[e(x,z,-5) for z in np.linspace(z0,z1,9)]+[e(x,z,-1.5) for z in np.linspace(z1,z0,9)]
+                     for x in np.linspace(x0,x1,10)],pill,G,sharp=45,mirror=side)
+                for x in (x0-1,x1+1):tube('reveal',[e(x,z,-4.6) for z in np.linspace(z0,z1,8)],.9,RECESS,G,6,mirror=side)
+                for z in (z0-1,z1+1):tube('reveal',[e(x,z,-4.6) for x in np.linspace(x0,x1,8)],.9,RECESS,G,6,mirror=side)
+                (gx0,gx1),(gz0,gz1)=grip
+                loft('finger grip',[[e(x,z,-5.4) for z in (gz0,gz1)]+[e(x,z,-3) for z in (gz1,gz0)] for x in np.linspace(gx0,gx1,5)],RECESS,G,sharp=45,mirror=side)
+            lid(3192,3322,1032,1162,'L',((3300,3314),(1072,1122)))
+            lid(3512,3668,1018,1174,'R',((3560,3620),(1158,1168)))
+        else:
+            # Molded tray with two open tapered wells, rolled edges, bottom
+            # liners and retaining fingers below the window sill.
+            from lc_lib import mesh,triangulate,resample
+            def body(x,y):return yq(float(x),1200)+y
+            px=(2787,2893)
+            holes=[]
+            for x in px:
+                y=body(x,-50)
+                loop=[(x+37*math.cos(a),y+37*math.sin(a)) for a in np.linspace(0,math.tau,36,endpoint=False)]
+                holes.append(loop)
+                lathe_v('well',(x,y,1243),[(.1,-58),(31,-58),(34,-55),(37,-4),(40,-2),
+                        (41,0),(40.6,1.3),(38,2),(36.4,1),(35,-4),(31,-53),(28,-55),(.1,-55)],TRIM,G,36,True)
+                lathe_v('liner',(x,y,1243),[(.1,-54.8),(29,-54.8),(29,-54),(.1,-54)],RECESS,G,32,True)
+                for a in np.arange(0,math.tau-.1,math.pi*2/3):
+                    finger=[]
+                    for z,r in ((1197,31),(1201,28),(1210,28),(1223,32),(1231,35)):
+                        finger.append([(x+(r+t)*math.cos(a+u),y+(r+t)*math.sin(a+u),z)
+                             for u,t in ((-.17,3),(-.17,1),(-.12,0),(.12,0),(.17,1),(.17,3))])
+                    loft('tab',finger,TRIM,G,mirror=True)
+            edge=resample(fillet([(2726,-5),(2726,-86),(2736,-100),(2942,-100),
+                                 (2957,-88),(2957,-5)],12),7)
+            rim=np.array([(x,body(x,y)) for x,y in edge])
+            v,f=triangulate([rim]+holes,12)
+            mesh('tray',np.c_[v,np.full(len(v),1242)],f,pill,G,mirror=True)
+            rings=[]
+            for k,h,i in [(1,1242,0),(1,1239,-1),(.98,1216,0),(.95,1191,4),(.84,1179,8)]:
+                rings.append([(2841+k*(x-2841),y+i,h) for x,y in rim])
+            loft('tray shell',rings,pill,G,mirror=True,caps=False,sharp=44)
+            mesh('bottom',rings[-1],[tuple(range(len(rim)))[::-1]],pill,G,mirror=True)
     with part('Rear cooler intake grille','Trim','estimated',38,'clips','',(0,1,0),'Quarter trim panel R'):
         grille(yq,3524,3671,810,987,-1,pill)
     with part('Jack storage cover','Trim','estimated',40,'latch','',(0,-1,0)):
