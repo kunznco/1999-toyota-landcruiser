@@ -35,9 +35,9 @@
   T.step(T.job.length-1);$('jn').click();
   checkStep('air',ac,idx);
   check(!T.jobTrail.length && !btn('back').length,'empty trail');
-  const clutch='Set the gap of the magnetic clutch';
-  btn('open').find(b=>b.textContent.includes(clutch)).click();
-  checkStep('air',clutch,0);
+  const cool='Find out why it does not cool';
+  btn('open').find(b=>b.textContent.includes(cool)).click();
+  checkStep('air',cool,0);
   check(!btn('open').some(b=>b.textContent.includes(ac)),'no recursive loop');
   $('je').click();checkStep('air',ac,idx);
   $('je').click();check(!T.job && !T.jobTrail.length,'closed');

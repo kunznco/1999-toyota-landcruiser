@@ -126,7 +126,7 @@
   input('bcl',4.5);has('bres','class="bad"');
   input('bcl','');check(!$('bres').innerHTML,'brake reset');
 
-  // This rack moves 89 mm per side. These angles are model behavior only.
+  // The gear of a 1999 has a constant ratio. The page shows the way of the rack, and no angle or length.
   T.nav('str');
   // Vehicle left is positive scene X. Compare the actual mounted mesh
   // parents, before the rim rotates past its first half-turn.
@@ -145,7 +145,7 @@
     }
     check(Math.sign(parseFloat($('stw').getAttribute('transform').slice(7)))===-sign,
           'diagram and wheel direction');
-    input('stq',-50*sign);has('stqv','0.85 turns');
+    input('stq',-50*sign);has('stqv','50% of the way');
   }
   const gear=T.VW.str.J['Remove the steering gear']();
   const atSpec=f=>gear.findIndex(f);
@@ -154,16 +154,16 @@
   const pad=atSpec(q=>q.o?.includes('Steering wheel pad (airbag)'));
   const hub=atSpec(q=>q.o?.includes('Steering wheel nut'));
   const center=atSpec(q=>q.s?.includes('Spiral cable') && /resistance increases/.test(q.t));
-  const nut=atSpec(q=>q.r?.includes('Steering wheel nut') && /50 N·m/.test(q.t));
-  const close=atSpec(q=>q.r?.includes('Steering wheel pad (airbag)') && /8\.8 N·m/.test(q.t));
+  const nut=atSpec(q=>q.r?.includes('Steering wheel nut') && /Tighten its nut to the torque in the 1999/.test(q.t));
+  const close=atSpec(q=>q.r?.includes('Steering wheel pad (airbag)') && /two screws to the torque in the 1999/.test(q.t));
   const power=atSpec(q=>q.s?.includes('Negative battery cable') && /reconnect battery/.test(q.t));
   check(isolate>=0 && isolate<loosen && loosen<pad && pad<hub,'isolate before pad and wheel');
   check(hub<center && center<nut && nut<close && close<power,'steering and SRS refit order');
   check(T.moveTogether('Steering wheel').filter(p=>p.d.part==='Steering wheel pad screw').length===2,
         'wheel retains both pad screws');
   for(const [x,side,inside,outside] of [[-100,'left','sal','sar'],[100,'right','sar','sal']]){
-    input('stq',x);has('stm','89 mm to the '+side);has('stqv','1.65 turns to the '+side);
-    has(inside,'34.5°');has(outside,'33.4°');
+    input('stq',x);has('stm','100% of the way to the '+side);has('stqv','100% of the way to the '+side);
+    has(inside,'to the '+side+', more');has(outside,'to the '+side+', less');
   }
   T.VW.str.beforeJob();
   has('stqv','straight ahead');has('sal','straight');has('sar','straight');

@@ -495,8 +495,6 @@ VW.drv = plain({
     'There is oil under the truck': ['Find out which oil it is and where it comes from. Do not drive with a large leak, or with oil on a brake, a tire or the exhaust.', 'Check the level, the plugs, their gaskets and the breathers. Then look at the seals of the transfer case, the differentials and the front drive shafts.', 'Do not tighten a loose nut in the center of a differential flange. It sets the preload of the bearings and needs a measured repair.'],
     'A howl that varies with road speed': ['Check the oil level and the type of oil in the transfer case and both differentials. Find the cause if the oil is low or has metal in it.', 'Compare the noise with the tires, the wheel bearings and the joints of the propeller shafts.', 'If the noise comes from a differential, have the gears and the bearings measured.']
   },
-  CODE: {},
-  CP: {},
   src: `<section><details><summary>Where the facts come from</summary><ul style="font-size:.9375rem">
     <li>The controls, the locks, the oils, the greases, the wheel nuts and the lifting points come from the <a target="_blank" rel="noopener noreferrer" href="https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf">1999 owner’s manual</a> (OM60850U), pages 104 to 106, 190 to 194, 209, 243 and 244.</li>
     <li>The miles for the service come from Toyota’s <a target="_blank" rel="noopener noreferrer" href="https://assets.sipb.toyota.com/publications/en/omms-s/99ALLMS_MS0001/pdf/1999%20Toyota%20SMG.pdf">1999 maintenance guide</a>.</li>
