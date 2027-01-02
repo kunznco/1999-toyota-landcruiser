@@ -16,10 +16,10 @@ Each value on the page has a 1999 source. Where no 1999 source is on hand, the s
 
 | Contents | Amount |
 |---|---|
-| Parts that you can select | 1,827 |
+| Parts that you can select | 1,825 |
 | Systems | 13 |
-| Repairs, step by step in 3D | 47 |
-| Repairs that wait for the 1999 repair manual | 23 |
+| Repairs, step by step in 3D | 51 |
+| Repairs that wait for the 1999 repair manual | 19 |
 
 > **Warning:** Nobody compared the repair steps with the 1999 repair manual yet. Before you work on a truck, read the same job in the Toyota manual for your year and your VIN. Wrong values can cause injury or damage. Airbags, brake pressure, fuel and refrigerant are dangerous.
 
