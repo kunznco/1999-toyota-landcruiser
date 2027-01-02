@@ -596,17 +596,17 @@
    "repairs": {
     "Change the coolant": {
      "fit": "differs",
-     "note": "1999: 14.8 L, or 15.3 L with the rear heater, of Toyota Long Life Coolant. The owner's manual says to mix it with water, 50 % coolant, and never more than 70 %. Toyota's 1999 guide says to replace it every 30,000 miles or 24 months. The 2006 steps here use Super Long Life Coolant, which comes mixed."
+     "note": "1999: 14.8 L, or 15.3 L with the rear heater, of Toyota Long Life Coolant. The owner's manual says to mix it with water, 50 % coolant, and never more than 70 %. Toyota's 1999 guide says to replace it every 30,000 miles or 24 months. The steps here use this coolant. Nobody compared the torques with a 1999 book."
     },
     "Replace the thermostat": {
      "fit": "differs",
-     "note": "Dealer catalogs list thermostat 90916-03100 for both years. The coolant in these steps is the 2006 coolant: a 1999 takes Toyota Long Life Coolant. Nobody compared the torques with a 1999 book."
+     "note": "Dealer catalogs list thermostat 90916-03100 for both years. Nobody compared the torques with a 1999 book."
     }
    }
   },
   "fue": {
    "fit": "differs",
-   "note": "The tank holds 96 L in both years. The fuel vapor system differs: dealer catalogs list a different charcoal canister for each year, and an owner guide says that Toyota moved the canister to above the spare tire for 2003. The same guide says that the fuel cutoff after an airbag opens came in 2003, so a 1999 does not have it. Toyota asks for 91 octane on a 1999, and 87 octane only for a short time. The 2006 owner's manual allows 87 octane.",
+   "note": "The tank holds 96 L in both years. The fuel vapor system differs: dealer catalogs list a different charcoal canister for each year, and an owner guide says that Toyota moved the canister to above the spare tire for 2003. The same guide says that the fuel cutoff after an airbag opens came in 2003. A 1999 has another one: a sensor in the driver's footwell stops the fuel pump after a hard impact, and it has a reset switch (owner's manual, page 140). Toyota asks for 91 octane on a 1999, and 87 octane only for a short time. The 2006 owner's manual allows 87 octane.",
    "src": [
     [
      "Toyota 1999 Land Cruiser owner's manual, OM60850U",
@@ -665,17 +665,13 @@
     ]
    ],
    "repairs": {
-    "Replace the fuel pump": {
-     "fit": "differs",
-     "note": "The steps here are for the late pump housing with four latches. A dealer catalog lists the pump with its filter as one unit (23220-50160) for 2006 only. For 1999 it lists the pump alone, 23221-74110. Compare your parts before you open the tank."
-    },
     "Replace the fuel filter": {
      "fit": "check",
      "note": "Dealer catalogs list filter 23300-50090 for both years. Owners of 1998 to 2006 trucks write in one thread about this filter on the driver's side wheel well, and the four pages read for this note name no difference by year. The torques are not checked."
     },
     "Find a leak in the vapor system": {
      "fit": "differs",
-     "note": "The canister has a different number and sits in a different place: 77740-60390 for 1999, and 77740-60440 or 77740-60450 for 2006. The test with the canister pump and the key off is a 2006 test. Use the 1999 repair manual for the test."
+     "note": "The canister has a different number and sits in a different place: 77740-60390 for 1999, and 77740-60440 or 77740-60450 for 2006. The steps here are checks by eye. Use the 1999 repair manual for the test of each code."
     },
     "Remove the injectors": {
      "fit": "check",
