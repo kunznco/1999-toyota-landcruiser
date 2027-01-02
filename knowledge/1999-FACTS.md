@@ -361,8 +361,9 @@ Three dials with AUTO positions control the front system. Rear air conditioning 
 
 - **Replace the compressor.** Compressor: 88320-60680. For the refrigerant, use the amount on the label under your hood.
 - **Replace the blower motor.** Front blower motor: 87103-60250.
+- **Find out why it does not cool.** A flashing A/C light means a fault. Also check the electric fan at the condenser and its fuse, CDS FAN 20 A.
 
-Not in this manual yet: Find out why it does not cool; Check the A/C solar sensor; Replace the condenser; Set the gap of the magnetic clutch.
+Not in this manual yet: Check the A/C solar sensor; Replace the condenser; Set the gap of the magnetic clutch.
 
 Sources: [Toyota 1999 Land Cruiser owner's manual, OM60850U](https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf) · [Four Seasons refrigerant capacity guide, page 151 (aftermarket source)](https://www.4s.com/media/9782/fourseasonscapacityguide_22.pdf) · [Toyota dealer parts catalog, 1999 condenser](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_condenser.html) · [Toyota dealer parts catalog, 1999 fan motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-fan_motor.html) · [Toyota dealer parts catalog, 1999 compressor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-a_c_compressor.html) · [Toyota dealer parts catalog, 1999 blower motor](https://www.toyotapartsdeal.com/oem-1999-toyota-land_cruiser-blower_motor.html) · [Slee Off Road, 100 Series guide (owner source)](https://www.sleeoffroad.com/newbie/newbieUZJ100.htm) · [Index of Toyota service bulletins for the 1999 Land Cruiser](https://m.carcomplaints.com/Toyota/Land_Cruiser/1999/tsbs/) · Toyota 1999 Land Cruiser repair manual, RM661U1 and RM661U2 (not read for this edition)
 
