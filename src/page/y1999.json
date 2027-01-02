@@ -1353,6 +1353,23 @@
     "Front towing hook",
     "Rear towing hook"
    ]
+  },
+  {
+   "k": "cup3",
+   "fit": "differs",
+   "note": "The cup holders of the third seat are behind a lid in the trim at each side (owner's manual, page 148). The lids are closed here. Their places and sizes are estimates from the drawings in the owner's manual and from a photo of a 1998 truck, which has the same trim.",
+   "src": [
+    [
+     "Toyota 1999 Land Cruiser owner's manual, OM60850U",
+     "https://assets.sipb.toyota.com/publications/en/om-s/OM60850U/pdf/OM60850U_edited.pdf"
+    ],
+    [
+     "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ]
+   ],
+   "names": [
+    "Rear cup holder"
+   ]
   }
  ],
  "fuses": {
