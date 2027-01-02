@@ -3,8 +3,8 @@ let TB = 'learn', wkeepC = ''; const TABS = ['learn', 'fix', 'find', 'wire'], MK
 const level0 = () => { if (SU || AH || (!H && !HT)) return; HT = H = 0; trip = null; height(); heightText(); };             // height belongs to AHC and suspension only, so other views show N
 let lastV = '';
 function chrome() {                                                      // which controls fit the view that is open
-  const b = document.body.classList, v = SY || (SU ? 'sus' : ''); b.toggle('sus', SU); if (lastV !== v) b.remove('part'); lastV = v; $('hgt').hidden = !RT || !(AH || SU);
-  $('t-wire').hidden = !WIR[SY];
+  const b = document.body.classList, v = SY || (SU ? 'sus' : ''); b.toggle('sus', SU); if (lastV !== v) b.remove('part'); lastV = v; $('hgt').hidden = true;
+  $('t-wire').hidden = !WIR[SY]; $('t-find').hidden = !!SY && !Object.keys(VW[SY].SYM).length && !codeList(SY).length;
 }
 function nav(k) { stopApart(); if (!$('oOpen').hidden) toolsOpen(''); stopInspect(); viaS = ''; if (k === 'sus') { if (SU) return; mode(''); lookAt('all'); } else if (k === SY && SU) lookAt('car'); else mode(k); $$('aside').forEach(a => { a.scrollTop = 0; }); }
 function openTab(t, focus) {
@@ -49,10 +49,8 @@ function startJob(n, w, i = 0, trail = []) {
 function jobList(D) {
   $('jb').replaceChildren(...Object.keys(D.J).map(n=>{
     const l=MK('li'),b=MK('button'),w=D.side?.[n]==='rear'?'rear L':'front L';
-    const o=PROC[SY]?.[n];
     b.type='button';
-    b.append(MK('b',n),MK('span',D.J[n](w).length+' steps · '+trustName(o)));
-    const tag=fitTag(SY,n); if(tag) b.append(tag);
+    b.append(MK('b',n),MK('span',D.J[n](w).length+' steps'));
     b.onclick=()=>startJob(n);l.append(b);return l;
   }));
 }
@@ -65,28 +63,28 @@ function index() {
   const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
   add('System', 'Whole truck', '', 'home overview', wholeTruck); add('System', 'Suspension', 'Arms, springs, shock absorbers', 'torsion bar height', () => nav('sus'));
   for (const [k, D] of Object.entries(VW)) {
-    const y = fitOf(k).fit === 'absent' ? 'no' : '';                      // a system that a 1999 does not have: its entries get the tag
-    add('System', D.n, '', D.h, () => nav(k), 1, y);
-    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2, y);
-    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1, y);
-    for (const c in D.CODE || {}) add('Trouble code', c, `${D.n}. ${D.CODE[c]}`, D.CODE[c], () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0, y);
-    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }, 0, y || (C.l.length && C.l.every(w => wire99(w)) ? 'no' : '')); }
+    add('System', D.n, '', D.h, () => nav(k), 1);
+    for (const n in D.J) add('Repair', n, D.n, D.n+' '+D.J[n]((D.side || {})[n] === 'rear' ? 'rear L' : 'front L').flatMap(s => [...Object.keys(s.m || {}), ...s.s || []]).join(' '), () => { nav(k); openTab('fix'); startJob(n); }, 2);
+    for (const n in D.SYM) add('Symptom', n, D.n, D.n+' '+D.SYM[n].join(' '), () => { nav(k); openTab('find'); const d = [...$('sy').children].find(e => e.firstChild.textContent === n); d.open = true; d.scrollIntoView({block: 'nearest'}); d.firstChild.focus({preventScroll: true}); }, 1);
+    for (const c of codeList(k)) add('Trouble code', c, `${D.n}. ${codeText(k, c)}`, codeText(k, c), () => { nav(k); openTab('find'); $('co').value = c; $('co').onchange({target: $('co')}); $('co').scrollIntoView({block: 'center'}); }, 0);
+    for (const c in WIR[k] || {}) { const C = WIR[k][c]; add('Circuit', C.n, D.n, `${D.n} wiring wire ${C.l.map(w => [w.p, w.e, w.s, ...w.k, WU[w.a][0], WU[w.b][0]].join(' ')).join(' ')}`, () => { nav(k); openTab('wire'); wireSet(c, true); }, 0); }
   }
   for (const a of AREAS) {
     add('Area', a.name, a.groups.map(g => g.n).join(', '), a.kw, () => browse(a.id), 2);
     for (const g of a.groups) { if (g.l.length > 1) add('Area', g.n, a.name+', '+g.l.length+' close-ups', a.name+' '+a.kw, () => browse(a.id, g.n)); for (const {k} of g.l) add('Close-up', inspectionViews[k][0], a.name+', '+g.n, a.name+' '+g.n+' '+a.kw+' '+(inspectionViews[k][5] || ''), () => closeUp(k), -.5); }
   }
-  add('Reference','What differs on a 1999','Engine, transmission, brakes and the systems a 1999 does not have','1998 2000 2001 2002 year fit differences vvt-i a343f four speed ahc early model',()=>fitOpen(),2);
+  add('Reference','1999 facts and specifications','Engine, transmission, brakes, sizes and sources','1998 1999 year facts a343f four speed early model differences',()=>factOpen(),2);
   add('Reference','Service plan for a 1999','What Toyota asks for at each mileage','maintenance schedule interval service miles oil change timing belt 90000 spark plugs coolant tune up',()=>svcOpen(),2);
   add('Reference','Move, fold or take out the seats','Front, second and third row','3rd row remove delete fold tumble slide recline cargo space',()=>seatOpen('L3'));
-  add('Reference','Connector pin locator','EM0011U','connector face diagram terminals wiring',()=>pinOpen());
+  if (plugCodes.length) add('Reference','Connector pin locator','','connector face diagram terminals wiring',()=>pinOpen());
   for (const code of plugCodes) {
     const records=PIN[code], title=records[0][0];
     add('Connector',code,title,records.map(v=>v[1]+' '+v[0]).join(' '),()=>pinOpen(code),-.5);
   }
-  for (const f of F99.list) add('1999 fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => fuseOpen(f.n), .4);
-  add('Reference', '1999 fuse map', 'Positions, ratings and what each fuse feeds', 'fuses box list block kick panel blown 1999', () => fuseOpen(), 2);
-  add('Reference', '1999 specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => fitOpen('specs'), 2);
+  for (const f of F99.list) add('Fuse', f99label(f), (f.use || F99.none)+' · '+f99box(f.n).n, f.name+' fuse 1999 '+f.use+' '+f.n+' '+f.amps+'A', () => fuseOpen(f.n), .4);
+  add('Reference', 'Fuse map', 'Positions, ratings and what each fuse feeds', 'fuses box list block kick panel blown 1999', () => fuseOpen(), 2);
+  add('Reference', 'Toyota trouble codes', 'Igniters, throttle and sensors', 'dtc obd check engine light trouble codes 1999 igniter throttle', () => factOpen('codes'), 2);
+  add('Reference', 'Specifications', 'Bulbs, fluids, tire pressures, towing limits and sizes', 'bulb bulbs headlight fluid capacity oil grade tire pressure psi towing trailer tongue weight size dimensions battery valve clearance specs 1999', () => factOpen('specs'), 2);
 }
 function indexParts() {                                                  // the parts come with the 3D model, after the rest
   const add = (k, t, s, kw, f, b = 0, y = '') => QX.push({k, t, s, a: words(t), w: words(kw), f, b, y});
@@ -94,28 +92,24 @@ function indexParts() {                                                  // the 
     'Solar sensor':'A18 sunload sun sensor solar radiation A/C code 21 windshield',
     'Automatic light control sensor':'A31 automatic lights headlamp headlight sun sensor windshield',
     'Defroster nozzle':'defrost demist windshield air outlet',
-    'Center register':'vent air heater navigation dash',
+    'Center register':'vent air heater dash',
     'Front axle hub':'front hub bearings and nuts wheel bearings',
-    'Camshaft timing tube':'camshaft phaser actuator variable valve timing controller',
-    'Camshaft oil seal':'cam seal radial lip timing tube',
-    'Camshaft timing oil control valve':'ocv solenoid vvt valve',
-    'Camshaft timing tube screw plug':'phaser center plug',
-    'Camshaft timing tube seal washer':'phaser sealing washer',
-    'ACIS vacuum valve (VSV)':'vacuum switching valve variable intake',
+    'Camshaft oil seal':'cam seal radial lip',
     'Heater inlet tee':'heater tee T connector plastic fitting',
     'Heater outlet tee':'heater tee T connector plastic fitting'
   };
   for(const p of parts) {
-    const n=pnOf(p), d=PN[p.d.part]||{};
+    if(never99(p))continue;
+    const n=pn99(p), d=(Y99.pn.list||{})[p.d.part]||{};
     // Alternative numbers include other colors, production periods,
     // superseded numbers and mating plugs. Keep them distinguishable
     // from the number selected for this part and side.
-    const alt=[...new Set(((d.none||'')+' '+(d.x||'')).match(/\b[A-Z0-9]{5}-[A-Z0-9]{5}(?:-[A-Z0-9]{2})?\b/g)||[])].filter(x=>x!==n);
-    const n9=pn99(p), kw=[p.d.asm,n,n.replaceAll('-',''),n9,n9.replaceAll('-',''),synonyms[p.d.part]||'',...alt.flatMap(x=>[x,x.replaceAll('-','')])];
+    const alt=[...new Set((d.x||'').match(/\b[A-Z0-9]{5}-[A-Z0-9]{5}(?:-[A-Z0-9]{2})?\b/g)||[])].filter(x=>x!==n);
+    const kw=[p.d.asm,p.d.part,n,n.replaceAll('-',''),synonyms[p.d.part]||'',...alt.flatMap(x=>[x,x.replaceAll('-','')])];
     add('Part',label(p),[p.d.asm,n].filter(Boolean).join(', '),kw.join(' '),()=>{
       goPart(p);
       if(innerWidth>=900)$('part').scrollIntoView({block:'nearest'});
-    },0,({absent:'no',option:'op'})[(fitPart(p)||{}).fit]||'');
+    },0,(fitPart(p)||{}).fit==='option'?'op':'');
     if(alt.length)QX[QX.length-1].also=new Set(alt.map(x=>x.toLowerCase().replaceAll('-','')));
   }
 }
@@ -142,8 +136,8 @@ function lookup(t) {
 }
 function results() {
   const t = $('q').value.trim(), {l, all} = lookup(t), K = {}; l.forEach(r => { (K[r.e.k] ||= []).push(r); }); qQR = []; qi = -1; const box = [], best = g => Math.max(...g.map(r => r.s));
-  if (t && !l.length) box.push(MK('li', 'Nothing found. Try fewer words, a trouble code or a plug pin such as E5-21.', 'g')); else if (t && !all) box.push(MK('li', 'No result has all the words. These are close.', 'g'));
-  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', e.y === 'no' ? FIT.absent[0] : e.y === 'op' ? FIT.option[0] : '2006 map', 'fit '+(e.y === 'no' ? 'no' : 'df'))); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
+  if (t && !l.length) box.push(MK('li', 'Nothing found. Try fewer words, a trouble code or a fuse name.', 'g')); else if (t && !all) box.push(MK('li', 'No result has all the words. These are close.', 'g'));
+  for (const [k, g] of Object.entries(K).sort((a, b) => best(b[1])-best(a[1]))) { g.sort((a, b) => b.s-a.s); const h = MK('li', k+(g.length > 6 ? `s, 6 of ${g.length}` : g.length > 1 ? 's' : ''), 'g'); h.setAttribute('role', 'presentation'); box.push(h); for (const {e} of g.slice(0, 6)) { const o = MK('li', e.t); o.setAttribute('role', 'option'); o.id = 'o'+qQR.length; o.setAttribute('aria-selected', false); if (e.s) o.append(MK('span', e.s.length > 110 ? e.s.slice(0, 108)+'\u2026' : e.s)); if (e.y) o.append(MK('span', 'Option', 'fit df')); const i = qQR.push(e)-1; o.onpointerdown = v => v.preventDefault(); o.onclick = () => choose(i); box.push(o); } }
   if (t && !parts.length) box.push(MK('li', 'Parts are added when the 3D model is ready.', 'g'));
   $('ql').replaceChildren(...box); $('ql').scrollTop = 0; listOpen(!!t); if (qQR.length) mark(0); clearTimeout(qt); qt = setTimeout(() => { $('qs').textContent = t ? `${qQR.length} results` : ''; }, 700);
 }

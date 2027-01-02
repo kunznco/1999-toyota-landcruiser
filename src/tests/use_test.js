@@ -6,13 +6,13 @@ window.RES5 = {done: false, err: [], n: {}, info: {}}; (async () => {
     T.nav(''); T.sync(); await W(30); let one = 0, all = 0;
     for (const p of T.parts) { all++; if (![p.out.x, p.out.y, p.out.z].every(num) || Math.abs(p.out.length()-1) > .01) bad('direction '+p.d.part); if (!T.canApart(p)) one++; }
     R.info.onePiece = one+' of '+all;
-    const list = T.parts.filter((p, i) => T.canApart(p) && (T.kit(p).length || i % 6 === 0));
+    const list = T.parts.filter((p, i) => !T.never99(p) && T.canApart(p) && (T.kit(p).length || i % 6 === 0));
     for (const p of list) {
       const was = tri(p), at0 = p.o.position.clone(); T.pick(p); T.apart(p); if (!T.AP) { bad('no take apart '+p.d.part); continue; } c('taken apart'); if (!T.AP.items.length) bad('nothing moves '+p.d.part);
       T.apartAt(1); T.apartAt(.5); T.stopApart(); if (T.AP) bad('stays apart '+p.d.part); if (tri(p) !== was) bad(`triangles ${p.d.part} ${was} ${tri(p)}`); if (p.o.position.distanceTo(at0) > 1e-5) bad('moved '+p.d.part); if (R.n['taken apart'] % 12 === 0) await W();
     }
     T.pick(null);
-    for (const p of T.parts.filter((p, i) => i % 9 === 0)) {
+    for (const p of T.parts.filter((p, i) => i % 9 === 0 && !T.never99(p))) {
       T.pick(p); T.explode(p); if (!T.steps.length) { bad('no steps '+p.d.part); continue; } T.walk(T.steps.length-1); c('removals'); const t = $('jt').textContent; if (!/\bMove it\b/.test(t)) bad('no direction '+p.d.part+': '+t.slice(0, 60)); if (/undefined|NaN|\bnull\b/.test(t)) bad('text '+p.d.part+': '+t);
       if (T.FM.children.length && !$('jf').innerText.trim()) bad('bolts without a list '+p.d.part); T.closePlay(); if (T.FM.children.length) bad('bolts left '+p.d.part); if (T.parts.some(q => q.pull)) { bad('not back '+p.d.part); } if (R.n.removals % 10 === 0) await W();
     }

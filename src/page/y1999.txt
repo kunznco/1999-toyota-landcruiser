@@ -1,55 +1,57 @@
-// ---- 1999 edition: how each system and repair fits a 1999 truck. Y99 is src/page/y1999.json
-// fit: same = checked and the same, check = 2006 data that nobody compared yet, differs = a 1999 has it but it is different,
-// option = only trucks with the option have it, absent = a US 1999 truck does not have it
-// "all" on a system gives its fit to each repair that has no entry of its own
-// the key "sus" is the Suspension view, which is not a system and has no repairs
-const Y99 = @@Y1999@@, FIT = {same: ['Same on a 1999', 'ok'], check: ['2006 data, not checked for 1999', ''], differs: ['Differs on a 1999', 'df'], option: ['Only with the option', 'df'], absent: ['Not on a 1999', 'no']};
-const fitOf = (k, n) => { const S = Y99.systems[k] || {fit: 'check'}, r = n && S.repairs && S.repairs[n]; return r ? {src: S.src, ...r} : n ? {fit: S.fit === 'absent' ? 'absent' : S.all || 'check'} : S; };
-const fitLast = k => fitOf(k).fit === 'absent' ? 1 : 0;                  // in the lists, the systems that a 1999 has come first
-function fitTag(k, n) { const F = FIT[fitOf(k, n).fit]; return F && F !== FIT.check ? MK('span', F[0], 'fit '+F[1]) : null; }   // an unknown fit word gets no tag
-function fitSources(l) {                                                 // [label] or [label, link]. A book is named by its number, with no link
+// ---- the 1999 data. Y99 is src/page/y1999.json, and only99.txt takes out of the page what it says is not from a 1999
+// A system has "note" (its 1999 facts), "repairs" (facts for one repair) and "src". "gone" is a system that a 1999 does not have
+// The key "sus" is the Suspension view, which is not a system and has no repairs
+const Y99 = @@Y1999@@, E99 = Y99.edition;
+function factSources(l) {                                                // [label] or [label, link]. A book is named by its number, with no link
   const u = MK('ul'); u.append(...(l || []).map(([t, h]) => { const li = MK('li'); if (/^https:\/\//.test(h || '')) { const a = MK('a', t); a.href = h; a.target = '_blank'; a.rel = 'noopener noreferrer'; li.append(a); } else li.textContent = t; return li; })); return u;
 }
-function fitBox(e, k) {                                                  // the note above a system
-  const f = fitOf(k), [t, c] = FIT[f.fit] || FIT.check, more = MK('button', 'All 1999 notes'); more.type = 'button'; more.onclick = () => fitOpen(k);
-  e.className = 'y99n '+c; e.replaceChildren(MK('b', t), MK('p', f.note || Y99.edition.unchecked)); if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); e.append(d); } e.append(more); e.hidden = false;
+const factFold = (l, t = 'Sources') => { const d = MK('details'); d.append(MK('summary', t), factSources(l)); return d; };
+function factBox(e, k) {                                                 // the facts above a system
+  const f = Y99.systems[k], more = MK('button', 'All 1999 facts'); e.hidden = !f; if (!f) return; more.type = 'button'; more.onclick = () => factOpen(k);
+  e.className = 'y99n'; e.replaceChildren(MK('p', f.note)); if (f.src && f.src.length) e.append(factFold(f.src)); e.append(more);
 }
-function fitNote(k) { for (const id of ['y99sys', 'y99fix']) fitBox($(id), k); }
-function fitOpen(k) {
-  const B = $('y99body'), E = Y99.edition, glance = MK('dl'), sys = MK('ul', '', 'ys'), open = MK('ul');
+function heldBox(e, k) {                                                  // the repairs that wait for the 1999 repair manual, under the list of repairs
+  const l = (Y99.systems[k] || {}).hold || [], u = MK('ul'); e.hidden = !l.length; if (!l.length) return e.replaceChildren();
+  e.className = 'y99n'; u.append(...l.map(n => MK('li', name99(n)))); e.replaceChildren(MK('b', E99.hold), u);
+}
+const jobFact = (k, n) => ((Y99.systems[k] || {}).repairs || {})[n] || '';
+// ---- trouble codes. only.codes names the codes with one meaning on each OBD-II vehicle, and codes.add holds the 1999 codes of Toyota
+const codeAdd = k => (VW[k] && Y99.codes.add[k]) || [], codeNew = (k, c) => codeAdd(k).find(a => a.c === c);
+const codeList = k => [...Object.keys(VW[k].CODE || {}), ...codeAdd(k).map(a => a.c)], codeText = (k, c) => (VW[k].CODE || {})[c] || (codeNew(k, c) || {}).t || '';
+function codeNote(k, c) {                                                // the note under the text of a code
+  const e = $('coy'), a = codeNew(k, c), o = Y99.codes.notes[c]; e.hidden = !c; if (!c) return e.replaceChildren();
+  e.className = 'y99n'; e.replaceChildren(MK('p', o ? o.note : a ? Y99.codes.owner : Y99.codes.generic)); if (o || a) e.append(factFold((o || a).src));
+}
+function factOpen(k) {
+  const B = $('y99body'), glance = MK('dl'), sys = MK('ul', '', 'ys'), open = MK('ul'), btn = (t, f) => { const b = MK('button', t); b.type = 'button'; b.onclick = f; return b; }, head = (t, id) => { const h = MK('h2', t); h.id = id; h.style.scrollMarginTop = '72px'; return h; };
   for (const g of Y99.glance) { const d = MK('dd', g.v); if (g.note) d.append(document.createElement('br'), MK('small', g.note)); glance.append(MK('dt', g.k), d); }
-  for (const s of ['sus', ...Object.keys(VW)].sort((a, b) => fitLast(a)-fitLast(b))) {
-    const f = fitOf(s), li = MK('li'), hd = MK('div', '', 'hd'), b = MK('button', sysName(s)), tag = MK('span', (FIT[f.fit] || FIT.check)[0], 'fit '+(FIT[f.fit] || FIT.check)[1]); tag.style.marginInlineStart = '0';
-    b.type = 'button'; b.onclick = () => { $('y99').close(); leaveBrowse(); jump = true; sysHome(s); }; hd.append(b, tag); li.id = 'y99-'+s; li.append(hd, MK('p', f.note || E.unchecked));
-    const R = Object.entries(f.repairs || {}); if (R.length) { const u = MK('ul'); u.append(...R.map(([n, r]) => { const l = MK('li'); l.append(MK('b', n+'. '), (FIT[r.fit] || FIT.check)[0]+'. '+(r.note || '')); return l; })); li.append(u); }
-    if (f.src && f.src.length) { const d = MK('details'); d.append(MK('summary', 'Sources'), fitSources(f.src)); li.append(d); }
-    sys.append(li);
+  for (const s of ['sus', ...Object.keys(VW)]) {
+    const f = Y99.systems[s], li = MK('li'), hd = MK('div', '', 'hd'); if (!f) continue;
+    hd.append(btn(sysName(s), () => { $('y99').close(); leaveBrowse(); jump = true; sysHome(s); })); li.id = 'y99-'+s; li.append(hd, MK('p', f.note));
+    const R = Object.entries(f.repairs || {}).filter(([n]) => VW[s]?.J[n]); if (R.length) { const u = MK('ul'); u.append(...R.map(([n, t]) => { const l = MK('li'); l.append(MK('b', n+'. '), t); return l; })); li.append(u); }
+    if (f.src && f.src.length) li.append(factFold(f.src)); sys.append(li);
   }
   open.append(...Y99.open.map(t => MK('li', t)));
-  const fm = MK('button', 'Open the fuse map'), fb = MK('button', 'Open the 1999 fuse list'), fh = MK('h2', '1999 fuses'), sh = MK('h2', '1999 specifications'), specs = [sh, MK('p', E.specs)]; fb.type = 'button'; fb.onclick = () => f99Open(); fm.type = 'button'; fm.onclick = () => fuseOpen(); fh.id = 'y99-fuses'; sh.id = 'y99-specs'; fh.style.scrollMarginTop = sh.style.scrollMarginTop = '72px';
-  for (const g of Y99.specs) { const l = MK('dl'), s = MK('details'); for (const [a, b] of g.rows) l.append(MK('dt', a), MK('dd', b)); s.append(MK('summary', 'Source'), fitSources(g.src)); specs.push(MK('h3', g.h), l, s); }
-  const count = g => { const n = parts.filter(p => fitPart(p) === g).length, li = MK('li', g.note+' '), b = MK('small', n+(n === 1 ? ' part' : ' parts')); li.append(b); return li; };
-  const pnl = MK('ul'); pnl.append(...Object.entries(Y99.pn.list).map(([k, e]) => { const o = PN[k] || {}, same = ['n', 'L', 'R'].every(s => !e[s] || e[s] === o[s]); return MK('li', k+': '+[e.n, e.L && 'left '+e.L, e.R && 'right '+e.R].filter(Boolean).join(', ')+(same ? '. The same number as on a 2006.' : '.')); }));
-  const left = MK('ul'), drawn = MK('ul'); drawn.append(...Y99.parts.filter(g => !out99(g)).map(count)); left.append(...Y99.parts.filter(out99).map(count));
-  B.replaceChildren(MK('p', E.intro), MK('p', E.warn), MK('h2', 'A 1999 at a glance'), glance, fh, MK('p', E.fuses), fm, ' ', fb, ...specs, MK('h2', 'System by system'), sys, MK('h2', 'Left out of the 1999 truck'), MK('p', E.left), left, MK('h2', 'Drawn as the 1999 part'), MK('p', E.drawn), drawn, MK('h2', '1999 part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not settled yet'), open, MK('h2', 'Where the 1999 facts come from'), fitSources(Y99.sources), MK('p', E.help));
+  const specs = [head('Specifications', 'y99-specs'), MK('p', E99.specs)];
+  for (const g of Y99.specs) { const l = MK('dl'); for (const [a, b] of g.rows) l.append(MK('dt', a), MK('dd', b)); specs.push(MK('h3', g.h), l, factFold(g.src, 'Source')); }
+  const cu = MK('ul'); for (const a of Object.values(Y99.codes.add).flat()) { const l = MK('li'); l.append(MK('b', a.c+'. '), a.t, factFold(a.src)); cu.append(l); }
+  const pnl = MK('ul'); pnl.append(...Object.entries(Y99.pn.list).map(([k, e]) => MK('li', name99(k)+': '+[e.n, e.L && 'left '+e.L, e.R && 'right '+e.R].filter(Boolean).join(', ')+'.')));
+  const list = f => { const u = MK('ul'); u.append(...Y99.parts.filter(g => g.fit === f).map(g => { const l = MK('li'); l.append(g.note, factFold(g.src)); return l; })); return u; };
+  B.replaceChildren(MK('p', E99.intro), MK('p', E99.warn), MK('h2', 'At a glance'), glance, head('Fuses', 'y99-fuses'), MK('p', E99.fuses), btn('Open the fuse map', () => fuseOpen()), ' ', btn('Open the fuse list', () => f99Open()), ...specs, head('Toyota trouble codes', 'y99-codes'), MK('p', Y99.codes.owner), cu,
+    MK('h2', 'System by system'), sys, MK('h2', 'How the 3D model shows some parts'), list('differs'), MK('h2', 'Options that the 3D truck leaves out'), list('option'), MK('h2', 'Part numbers'), MK('p', Y99.pn.note), pnl, MK('h2', 'Not in this manual yet'), open, MK('h2', 'Where the facts come from'), factSources(Y99.sources), MK('p', E99.help));
   if (!$('y99').open) $('y99').showModal(); const at = k && $('y99-'+k); if (at) at.scrollIntoView({block: 'start'}); else $('y99').scrollTop = 0;
 }
-// Y99.parts, by part name or by group. An entry with the fit differs is a part that the model draws as the 1999 part: only its card changes.
-// An entry with the fit absent is a part of the 2006 model that a stock 1999 truck does not have. The whole truck and the views of the
-// other systems leave them out. They show in a system that a 1999 does not have, in the suspension view, in a repair, in a removal plan,
-// in a close-up view and when the reader opens the part itself
+// Y99.parts, by part name or by group. differs: a part whose card needs a note. option: only a truck with the option has it, so the whole truck leaves it out.
+// absent: a part of the model that a 1999 does not have. The page never shows it. only.hide and the fuse list add parts that no 1999 source confirms
 const P99 = new Map(); for (const g of Y99.parts) { for (const n of g.names || []) P99.set(n, g); for (const n of g.groups || []) P99.set('group '+n, g); }
-const fitPart = p => P99.get(p.d.part) || P99.get('group '+p.d.asm);
-// ---- the 1999 part numbers, from Toyota's parts site with the vehicle set to 1999. A part with no entry shows the 2006 number, marked as such
+const ABSENT = {fit: 'absent'}, stray99 = n => HIDE99.test(n) || /^Fuse .* A$/.test(n) && !fuse99(fuseParts.get(n));
+const FITS = new Map(), fitPart = p => { const k = p.d.part; if (!FITS.has(k)) FITS.set(k, stray99(k) ? ABSENT : P99.get(k) || P99.get('group '+p.d.asm)); return FITS.get(k); };
+const never99 = p => (fitPart(p) || {}).fit === 'absent';
+const lost99 = n => { const l = find(n); return l.length ? l.every(never99) : stray99(n) || (P99.get(n.replace(/ [LR]$/, '')) || {}).fit === 'absent'; };   // a part name in a repair step
+// ---- the part numbers, from Toyota's parts site with the vehicle set to 1999. A part with no entry has no number here
 const pn99 = p => { const e = (Y99.pn.list || {})[p.d.part]; return e ? e[p.d.side === 'left' ? 'L' : p.d.side === 'right' ? 'R' : 'n'] || e.n || '' : ''; };
-function pnRows(p) {                                                     // one row when the 1999 number is the 2006 number, two rows when it is not. The label stays short for a phone
-  const n = pn99(p), o = pnOf(p), e = (Y99.pn.list || {})[p.d.part] || {}, f = fitPart(p), check = 'Check the VIN and fitted equipment before ordering.';
-  if (!n) return [['Part number (2006)', pnText(p)+(o && !out99(f) ? ' Nobody compared this number with a 1999 catalog yet.' : '')]];
-  if (n === o) return [['Part number (1999)', n+". Toyota's parts site lists this number for a 1999 truck. The 2006 truck has the same number. "+check]];
-  return [['Part number (1999)', [n+". Toyota's parts site lists this number for a 1999 truck.", e.x, check].filter(Boolean).join(' ')], ['Part number (2006)', pnText(p)]];
-}
-const out99 = g => !!g && (g.fit === 'absent' || g.fit === 'option');      // an option is not on the stock truck, so the whole truck leaves it out too
-const gone99 = p => out99(fitPart(p)) && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !SU && !p.lit && !p.companion && !(SY && fitOf(SY).fit === 'absent');
+const pnText = p => { const n = pn99(p), e = (Y99.pn.list || {})[p.d.part] || {}; return n ? [n+'.', e.x, E99.pn].filter(Boolean).join(' ') : E99.nopn; };
+const gone99 = p => never99(p) || (fitPart(p) || {}).fit === 'option' && !(sel && fitPart(sel) === fitPart(p)) && !job && !steps && !inspection && !p.lit && !p.companion;
 // ---- the 1999 fuses, from the 1999 owner's manual. fuse.txt shows them one by one in the fuse map, and f99Open shows the list
 const F99 = Y99.fuses, f99label = f => `#${f.n} · ${f.name} · ${f.amps} A`, f99box = n => F99.boxes.find(b => b.rows.some(r => r.includes(n)));
 function f99Pick(n, go) { for (const e of $('f99body').querySelectorAll('[data-n]')) { const on = +e.dataset.n === n; if (e.tagName === 'BUTTON') e.setAttribute('aria-pressed', on); else { e.classList.toggle('on', on); if (on && go) e.scrollIntoView({block: 'center'}); } } }
@@ -65,15 +67,12 @@ function f99Open(n) {
     for (const i of b.rows.flat().filter(x => x > 0).sort((x, y) => x-y)) { const f = F99.list[i-1], l = MK('li'); l.dataset.n = i; l.append(MK('b', f99label(f)), MK('span', f.use || F99.none)); u.append(l); }
     o.push(MK('h2', b.n), MK('p', b.where), g, u);
   }
-  const s = MK('details'); s.append(MK('summary', 'Source'), fitSources(F99.src)); o.push(MK('p', F99.grid, 'soft'), s); $('f99body').replaceChildren(...o);
+  const s = MK('details'); s.append(MK('summary', 'Source'), factSources(F99.src)); o.push(MK('p', F99.grid, 'soft'), s); $('f99body').replaceChildren(...o);
   if (!$('f99').open) $('f99').showModal(); if (n) f99Pick(+n, true); else $('f99').scrollTop = 0;
 }
-// a wire of a system that a 1999 does not have, or with a part that a 1999 does not have at one end
-let G99 = null; const gone99Names = () => { if (G99) return G99; const s = new Set(parts.filter(p => (fitPart(p) || {}).fit === 'absent').flatMap(p => [pid(p), p.d.part])); if (parts.length) G99 = s; return s; };
-const wire99 = (w, k) => !!(k && fitOf(k).fit === 'absent') || [w.a, w.b].some(u => gone99Names().has((WU[u] || [])[1]));
-function fitInit() {
-  $('y99say').textContent = Y99.edition.short; fitBox($('y99sus'), 'sus');
+function factInit() {
+  $('y99say').textContent = E99.short; factBox($('y99sus'), 'sus');
   $('f99x').onclick = () => $('f99').close(); if (!('closedBy' in HTMLDialogElement.prototype)) $('f99').addEventListener('click', e => { if (e.target === $('f99')) $('f99').close(); });
   if (!('closedBy' in HTMLDialogElement.prototype)) $('y99').addEventListener('click', e => { if (e.target === $('y99')) $('y99').close(); });   // a click outside closes it in older browsers
-  for (const id of ['y99b', 'y99h']) $(id).onclick = () => fitOpen(); $('y99x').onclick = () => $('y99').close();
+  for (const id of ['y99b', 'y99h']) $(id).onclick = () => factOpen(); $('y99x').onclick = () => $('y99').close();
 }

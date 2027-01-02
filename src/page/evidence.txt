@@ -1,9 +1,6 @@
-// Repair sources are data, separate from the geometry. Article IDs
-// name the article in the Toyota repair manual.
-const DOCS = @@DOCS@@;
-const articleBase = '';
+// The precautions of the repairs. only99.txt takes the book numbers and the parts of other years out of them.
 const safetyNotes = {
-  jack: ['Lifting a truck with AHC', 'Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162.', ['RM0000018UP000X','OM60B63U']],
+  jack: ['Lifting the truck', 'Unload it on firm level ground. Switch height control off and stop the engine before jacking. Use Toyota’s support diagram for your lift type. Never use a plate lift. For a shop jack and stands, chock as shown in §3 before releasing the parking brake and selecting N. When raising just one end, block both sides of the wheels staying on the ground. Follow the separate chocking directions for lifting both ends and for lowering. For an emergency wheel change, follow the owner’s manual instead. Confirm stable support on the prescribed stands or a locked lift. The front jack point is on the under cover. Transfer the load completely to the prescribed supports and clear the jack before disturbing any guard. Never go under a jack-supported truck. AHC OFF does not release hydraulic pressure. See the owner’s manual, p. 162.', ['RM0000018UP000X','OM60B63U']],
   battery: ['Power and settings', 'Record codes, freeze-frame data and settings first. When a step calls for disconnection, switch off the ignition and lights, isolate the negative cable and wait at least 90 seconds for SRS reserve power. Do not use an external memory saver. Use the initialization instructions after final reconnection, when all required checks and reassembly are complete. Keep the vehicle stationary until it is safe to move. Check the compass if equipped, restore settings and check the moon roof if power was lost with it open. For the factory navigation display, cycle the ignition ON then OFF twice after reconnection. See RM0000018T2000X and owner’s manual p. 32.', ['RM0000018UO000X','RM0000018UQ000X','RM0000018T2000X','OM60B63U']],
   run: ['Engine running', 'Work outdoors away from doors, windows and vents, or use professional exhaust extraction. Keep loose clothing, hands, wires and tools away from the fan, belts and hot surfaces. Keep clear of the underside during any change in height.', ['OM60B63U']],
   shop: ['Workshop procedure', 'The steps describe the service sequence. Read the cited instructions for tool setups, diagrams, test branches and prerequisites before starting. Use qualified service when the specified equipment or training is unavailable.',[]],
@@ -16,31 +13,11 @@ const safetyNotes = {
   power: ['Electrical tests', 'Follow the specified connector face, meter range, key position and disconnection state. Use appropriate protected leads. Never apply battery power to a signal pin or perform resistance tests on a live circuit.', ['RM000000UZ300CX']],
   wheel: ['Returning to service', 'Before moving the vehicle, confirm the wheel and brake fasteners, pedal feel and all system checks. Restore normal height control on the ground with everyone clear.', ['OM60B63U']]
 };
-function evidenceLink(id,short=false){
-  const [title,url,what]=DOCS[id]||[];
-  if(!title&&!/^RM[0-9A-Z]{13}$/.test(id))return MK('span',id);
-  if(!url&&!articleBase){                      // no free copy to link to: show the title and the article number
-    const t=MK('span',short?id:(title||id));
-    t.title=(what||'2006 US RM0010U')+' · '+(title||id);
-    if(!short&&title)t.append(' ',MK('small',id));
-    return t;
-  }
-  const a=MK('a',short?id:(title||id));
-  a.href=url||(articleBase+encodeURIComponent(id)+'.html');
-  a.target='_blank';a.rel='noopener noreferrer';
-  a.title=(what||'2006 US RM0010U')+' · '+(title||id);
-  if(!short && !url && title)a.append(MK('small',id));
-  return a;
-}
-function trustName(o){
-  return o?o[0]+' · '+PRO[o[0]]:'Source pending';
-}
-function citeStep(o,i,warn){
-  const box=$('jo');
+function citeStep(o,i,warn){                                             // what stands under a step: the way back, the 1999 fact, related repairs and precautions
+  const box=$('jo'), data=(o && o[3]) || {}, fact=job && !i ? jobFact(SY,jobN) : '';
   box.replaceChildren();
-  box.hidden=!o;
-  if(!o)return;
-  const [grade,label,note,data={}]=o;
+  box.hidden=!job;
+  if(!job)return;
   function repairButton(label,func,kind){
     const b=MK('button',label,'seejob');
     b.type='button';b.dataset.repair=kind;b.onclick=func;
@@ -50,18 +27,8 @@ function citeStep(o,i,warn){
     const parent=jobTrail.at(-1);
     box.append(repairButton('Return to '+parent.title+' · step '+(parent.step+1),returnRepair,'back'));
   }
-  if(!i&&note)box.append(MK('p',note));
-  const active=job && job[i];
-  if(active?.see && data.docs?.includes(active.see)){
-    const a=evidenceLink(active.see,true);
-    a.textContent=[DOCS[active.see][0],active.section].filter(Boolean).join(' · ');
-    a.title=active.see+' · '+a.textContent;
-    a.className='stepdoc';
-    box.append(a);
-  }
-  const details=MK('details');
-  const summary=MK('summary','Sources & precautions · '+grade);
-  details.append(summary);
+  if(fact)box.append(MK('p',fact));
+  if(job[i].t.includes(BLANK))box.append(MK('p',E99.blank));
   const related=(data.related||[]).filter(([k,n]) =>
     VW[k]?.J[n] && !jobTrail.some(q => q.sys===k && q.title===n));
   if(related.length){
@@ -75,27 +42,14 @@ function citeStep(o,i,warn){
     }
     box.append(links);
   }
-  details.append(MK('strong',PRO[grade]),MK('p',label));
-  if(i&&note)details.append(MK('p',note));
+  const details=MK('details');
+  details.append(MK('summary','Precautions'));
   if(warn&&i)details.append(MK('p',warn));
-  if(data.section)details.append(MK('p',data.section));
-  if(data.docs?.length){
-    const ul=MK('ul');
-    for(const id of data.docs){
-      const li=MK('li');li.append(evidenceLink(id));ul.append(li);
-    }
-    details.append(ul);
+  for(const key of data.safety||[])if(safetyNotes[key]){
+    const [head,txt]=safetyNotes[key];
+    details.append(MK('strong',head),MK('p',txt));
   }
-  for(const key of data.safety||[]){
-    const [head,txt,links]=safetyNotes[key];
-    const p=MK('p',txt);
-    links.forEach(id=>p.append(' ',evidenceLink(id,true)));
-    details.append(MK('strong',head),p);
-  }
-  details.append(MK('p','For the 2006 U.S. Land Cruiser built in 2005. The illustrations show approximate positions. Use the article diagrams for sequences and tool orientation.'));
-  const a=MK('a','Toyota Technical Information System');
-  a.href='https://techinfo.toyota.com/';a.rel='noopener noreferrer';a.target='_blank';
-  details.append(a,MK('p','The numbers that start with RM are article numbers in the Toyota repair manual RM0010U. Look them up in the Toyota Technical Information System. Check Toyota for updates and VIN applicability.'));
+  details.append(MK('p',E99.warn));
   box.append(details);
 }
 // Only use a numerical setting on the same part, attachment and document
@@ -114,32 +68,10 @@ function jointReview(p){
   }
   return d.tq?{mismatch:true}:{};
 }
-function jointValue(p){
-  const q=jointReview(p);
-  if(q.hold)return 'On hold · verify with Toyota';
-  if(q.mismatch)return 'Withheld · part data changed';
-  return q.torque?nm(q.torque):'None on file';
-}
-function citeJoint(node,p){
-  const q=jointReview(p),page=q.source||p.d.page||'';
-  const ids=new Set(page.match(/RM[0-9A-Z]{13}/g)||[]);
-  for(const id of page.split(/\s*·\s*/)){
-    if(DOCS[id] && !ids.has(id))ids.add(id);
-  }
-  for(const id of ids){
-    const a=evidenceLink(id,true);
-    const hit=(q.points||[]).filter(([r])=>r===id);
-    if(hit.length){
-      const refs=hit.map(([,kind,at])=>at);
-      a.textContent=id+' · '+refs.join(', ');
-      a.title+='\n'+hit.map(([,kind,at,v])=>at+' · '+v.join(' / ')+' N·m').join('\n');
-    }
-    node.append(' ',a);
-  }
-  if(q.note)node.append(' '+q.note);
-  if(q.hold){
-    const a=MK('a','Verify by VIN at Toyota');
-    a.href='https://techinfo.toyota.com/';a.rel='noopener noreferrer';a.target='_blank';
-    node.append(' ',a);
-  }
+// No 1999 source gives the torques yet, so a fastener with a torque says where to look. only.torque in y1999.json holds the ones with a 1999 source
+function torque99(p){
+  const q=jointReview(p), t=O99.torque[p.d.part];
+  if(t)return t;
+  if(/^(by hand|hand[ -]tight)[^0-9]*$/i.test(q.torque||''))return q.torque;
+  return q.torque||q.hold||q.mismatch ? E99.look : 'None on file';
 }
