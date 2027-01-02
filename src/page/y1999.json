@@ -1238,8 +1238,8 @@
   },
   {
    "k": "mudf",
-   "fit": "absent",
-   "note": "A 1999 truck has a mud guard behind each rear wheel and none behind the front wheels. Press photos of 1999, 2000 and 2001 trucks show this. The whole truck leaves the front mud guards out.",
+   "fit": "option",
+   "note": "Press photos of 1999 trucks show a mud guard behind each rear wheel and none behind the front wheels. Toyota's parts site lists a left and a right front mud guard for a 1999 truck, so a truck can have them. No source in hand says which trucks got them. The whole truck leaves the front mud guards out.",
    "src": [
     [
      "Toyota Newsroom, photos of the 1998 to 2002 Land Cruiser",
@@ -1247,6 +1247,10 @@
     ],
     [
      "Photos of a US truck of the 1998 model year in a dealer listing, seen in January 2027"
+    ],
+    [
+     "Toyota Parts Center Online, with the vehicle set to the 1999 Land Cruiser",
+     "https://autoparts.toyota.com/"
     ]
    ],
    "names": [
